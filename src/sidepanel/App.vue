@@ -1372,7 +1372,13 @@ html, body {
 @media (max-width: 320px) {
   .panel-header h1,
   .dialog-heading {font-size: 16px}
-  .source-shortcuts .ui-button {flex-basis: max-content}
+  .source-shortcuts {flex-wrap: nowrap; gap: 4px}
+  .source-shortcuts .ui-button {
+    flex-basis: max-content;
+    min-width: 0;
+    padding-inline: 4px;
+    overflow-wrap: anywhere;
+  }
   .engine-choice-grid .engine-row {gap: 6px; padding-inline: 6px}
   .engine-choice-grid .engine-row img {display: none}
 }
