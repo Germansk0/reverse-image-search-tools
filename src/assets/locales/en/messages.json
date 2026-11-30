@@ -1,6 +1,47 @@
 {
+  "feedback_question": {
+    "message": "Rate your experience"
+  },
+  "feedback_oneStar": {
+    "message": "1 star"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ stars",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Dismiss rating prompt"
+  },
+  "feedback_openError": {
+    "message": "Couldn’t open the page. Select a star to try again."
+  },
+  "feedback_opening": {
+    "message": "Opening…"
+  },
+  "feedback_saving": {
+    "message": "Saving…"
+  },
+  "feedback_saveError": {
+    "message": "Couldn’t save your choice. Try again."
+  },
+  "feedback_sendFeedback": {
+    "message": "Send private feedback"
+  },
+  "feedback_reportProblem": {
+    "message": "Report a problem"
+  },
+  "feedback_helpHeading": {
+    "message": "Help & feedback"
+  },
+  "feedback_writeReview": {
+    "message": "Write a Chrome Web Store review"
+  },
   "storeDesc": {
-    "message": "Use this reverse image search Chrome extension to trace a photo to its source, identify a product from a screenshot, or compare visual matches. Preview a crop in the Chrome side panel and send it to the providers you choose.\n\n10 search engines, 4 enabled by default\n✅ Google Lens, Bing Visual Search, Yandex Images, and TinEye are enabled and selected on a fresh install.\n✅ Open Settings and choose Add engines to enable any of the six optional providers for your first search.\n✅ Try Baidu or Sogou to search a different index, or use SauceNAO to trace an illustration to its source.\n✅ Try Pinterest for ideas and check SHEIN and Wildberries for products that look like an item in a photo.\n✅ Turn search engines on or off and reorder them in Settings. Your preferences carry over after updating.\n✅ Choose one, several, or all enabled engines. Each opens results in its own tab so you can compare them.\n\nSearch by picture with a right-click\n⚡ Right-click an image on a web page and select an engine from the extension menu to search it.\n⚡ Choose All search engines to run the same lookup with all enabled providers from the submenu.\n⚡ Choose Open image to inspect the picture by itself in a separate tab before running a lookup.\n⚡ On a fresh install, the extension looks for nearby images and sizes of the photo you clicked.\n\nScreenshot image search\n✂️ Click the extension icon in the toolbar to open the Chrome side panel next to the current page.\n✂️ Choose Capture area and draw a rectangle around the part of the visible page you want to check.\n✂️ Leave out captions, menus, and clutter to keep the crop focused on the item you want to search.\n✂️ Select Use capture, check the crop preview, and click Search image after choosing your engines.\n✂️ If Capture area is missing, paste or upload a screenshot you took and search it from the panel.\n\nSearch by photo, clipboard, or URL\n⬆️ Click Choose file to add a saved image or screenshot. Check the preview and pick the providers you want to use.\n⬆️ Drag and drop up to three files in the side panel. Click the thumbnails to review them before you run a search.\n⬆️ Paste a copied image or direct link from your clipboard. The Paste button may ask for access to your clipboard.\n⬆️ Enter a direct HTTP or HTTPS address in Image link, then select Preview link to confirm it’s the right picture.\n⬆️ If the link preview fails to load, you can still search by URL with a provider that supports this type of link.\n⬆️ If an engine is marked Upload only, save the image and click Choose file to run a check with the same provider.\n\nWhat to look for in the results\n⭐ Find the source of an image by checking page dates, captions, and credits on pages that show the same photo.\n⭐ Follow the credit back to a publisher or creator and check how they describe, date, and present the picture.\n⭐ Find a higher-resolution image by comparing the dimensions of copies on several matching pages and listings.\n⭐ Find similar images and note whether the matches show the same subject, an alternate crop, or a second view.\n⭐ Try a second provider if the first set of results shows too few matches or misses details that interest you.\n⭐ Use product search by image to match an item from a saved photo, a listing picture, or a cropped screenshot.\n⭐ Compare a product’s shape and pattern across vendors to tell a close match from the exact item you’re after.\n⭐ See where an image was reused. Compare dates and captions to check how each publisher presented the picture.\n\nWhat gets sent to providers\nℹ️ Your chosen providers receive the image or its URL when you run a search, depending on the input.\nℹ️ The extension may temporarily store the file in your browser while preparing it for the provider.\nℹ️ Previewing a direct image link can contact the site that serves it before you launch your search.\nℹ️ Each provider handles your input under its own rules. Check the preview before you send the file.\n\nGet started in Chrome\n▶️ Select Add to Chrome and open the Extensions menu to pin this extension to your toolbar.\n▶️ Open the side panel and drop in a saved image to try this extension with your own photo.\n▶️ Pick two providers and compare the results in the tabs that open from your first search."
+    "message": "Use this reverse image search Chrome extension to trace a photo to its source, identify a product from a screenshot, or compare visual matches. Preview a crop in the Chrome side panel and send it to the providers you choose.\n\n10 search engines, 4 enabled by default\n✅ Google Lens, Bing Visual Search, Yandex Images, and TinEye are enabled and selected on a fresh install.\n✅ Open Settings and choose More search engines to enable any of the six optional providers for your first search.\n✅ Try Baidu or Sogou to search a different index, or use SauceNAO to trace an illustration to its source.\n✅ Try Pinterest for ideas and check SHEIN and Wildberries for products that look like an item in a photo.\n✅ Turn search engines on or off and reorder them in Settings. Your preferences carry over after updating.\n✅ Choose one, several, or all enabled engines. Each opens results in its own tab so you can compare them.\n\nSearch by picture with a right-click\n⚡ Right-click an image on a web page and select an engine from the extension menu to search it.\n⚡ Choose Search all engines to run the same lookup with all enabled providers from the submenu.\n⚡ Choose Open image to inspect the picture by itself in a separate tab before running a lookup.\n⚡ On a fresh install, the extension looks for nearby images and sizes of the photo you clicked.\n\nScreenshot image search\n✂️ Click the extension icon in the toolbar to open the Chrome side panel next to the current page.\n✂️ Choose Capture area and draw a rectangle around the part of the visible page you want to check.\n✂️ Leave out captions, menus, and clutter to keep the crop focused on the item you want to search.\n✂️ Select Use screenshot, check the crop preview, and click Search by image after choosing your engines.\n✂️ If Capture area is missing, paste or upload a screenshot you took and search it from the panel.\n\nSearch by photo, clipboard, or URL\n⬆️ Click Choose file to add a saved image or screenshot. Check the preview and pick the providers you want to use.\n⬆️ Drag and drop up to three files in the side panel. Click the thumbnails to review them before you run a search.\n⬆️ Paste a copied image or direct link from your clipboard. The Paste button may ask for access to your clipboard.\n⬆️ Enter a direct HTTP or HTTPS address in Image link, then select Preview image to confirm it’s the right picture.\n⬆️ If the link preview fails to load, you can still search by URL with a provider that supports this type of link.\n⬆️ If an engine is marked Image file only, save the image and click Choose file to run a check with the same provider.\n\nWhat to look for in the results\n⭐ Find the source of an image by checking page dates, captions, and credits on pages that show the same photo.\n⭐ Follow the credit back to a publisher or creator and check how they describe, date, and present the picture.\n⭐ Find a higher-resolution image by comparing the dimensions of copies on several matching pages and listings.\n⭐ Find similar images and note whether the matches show the same subject, an alternate crop, or a second view.\n⭐ Try a second provider if the first set of results shows too few matches or misses details that interest you.\n⭐ Use product search by image to match an item from a saved photo, a listing picture, or a cropped screenshot.\n⭐ Compare a product’s shape and pattern across vendors to tell a close match from the exact item you’re after.\n⭐ See where an image was reused. Compare dates and captions to check how each publisher presented the picture.\n\nWhat gets sent to providers\nℹ️ Your chosen providers receive the image or its URL when you run a search, depending on the input.\nℹ️ The extension may temporarily store the file in your browser while preparing it for the provider.\nℹ️ Previewing a direct image link can contact the site that serves it before you launch your search.\nℹ️ Each provider handles your input under its own rules. Check the preview before you send the file.\n\nGet started in Chrome\n▶️ Select Add to Chrome and open the Extensions menu to pin this extension to your toolbar.\n▶️ Open the side panel and drop in a saved image to try this extension with your own photo.\n▶️ Pick two providers and compare the results in the tabs that open from your first search."
   },
   "extensionName": {
     "message": "Reverse Image Search Tools",
@@ -199,11 +240,11 @@
     "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image",
+    "message": "Search for this image with all engines",
     "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Search for this image with $ENGINE$",
     "description": "Title of the action.",
     "placeholders": {
       "engine": {
@@ -409,11 +450,11 @@
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all engines",
+    "message": "Search for this image with all engines",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search image with $ENGINE$",
+    "message": "Search for this image with $ENGINE$",
     "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
@@ -427,7 +468,7 @@
     "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)",
+    "message": "Enable the search engines you want, then drag to reorder them.",
     "description": "Description of the options section."
   },
   "optionTitle_bing": {
@@ -487,7 +528,7 @@
     "description": "Title of the option."
   },
   "pinterestResultsCount": {
-    "message": "$COUNT$ from Pinterest",
+    "message": "Results from Pinterest: $COUNT$",
     "description": "Number of Pinterest results shown.",
     "placeholders": {
       "count": {
@@ -657,19 +698,19 @@
     "description": "Value of the option."
   },
   "optionValue_chromeContextMenu_main": {
-    "message": "All engines only",
+    "message": "All engines together",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Together or individually",
     "description": "Value of the option."
   },
   "optionValue_chromeContextMenu_sub": {
-    "message": "All and individual engines",
+    "message": "Together or individually",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Individual engines only",
     "description": "Value of the option."
   },
   "optionValue_chromeContextMenu_false": {
@@ -681,11 +722,11 @@
     "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use selected image link",
+    "message": "Use the image link",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload selected image",
+    "message": "Send the image file",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
@@ -773,11 +814,11 @@
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard",
+    "message": "Detect images in the clipboard",
     "description": "Title of the option."
   },
   "optionHelp_engines": {
-    "message": "Checked engines are available for side panel and right-click searches.",
+    "message": "Enabled search engines are available in the side panel and right-click menu.",
     "description": "Helper text for a setting."
   },
   "optionHelp_showInContextMenu": {
@@ -785,27 +826,27 @@
     "description": "Helper text for a setting."
   },
   "optionHelp_menuLayout": {
-    "message": "Choose the search commands shown. Off hides the extension’s menu.",
+    "message": "Choose which search commands appear. Select Off to hide the extension’s right-click menu.",
     "description": "Helper text for a setting."
   },
   "optionHelp_searchModeContextMenu": {
-    "message": "Choose how the extension gets the image from the page.",
+    "message": "Choose how the extension gets the image when you search from the right-click menu.",
     "description": "Helper text for a setting."
   },
   "optionHelp_imgFullParse": {
-    "message": "Find images that overlap or sit near the one you clicked.",
+    "message": "Also look for images that overlap or are near the image you clicked.",
     "description": "Helper text for a setting."
   },
   "optionHelp_detectAltImageDimension": {
-    "message": "Include other versions of the image supplied by the page.",
+    "message": "Also look for other versions of the image on the page.",
     "description": "Helper text for a setting."
   },
   "optionHelp_bypassImageHostBlocking": {
-    "message": "Send the image file instead of its link to certain engines.",
+    "message": "Send the image file to some search engines that might block its link.",
     "description": "Helper text for a setting."
   },
   "optionHelp_openImageCommand": {
-    "message": "Show Open image in the right-click menu and choose where it opens.",
+    "message": "Choose whether and where to open images from the right-click menu.",
     "description": "Helper text for a setting."
   },
   "optionHelp_viewImageContextMenu": {
@@ -837,7 +878,7 @@
     "description": "Helper text for a setting."
   },
   "optionHelp_appTheme": {
-    "message": "Use light, dark, or match your system.",
+    "message": "Choose a light or dark theme, or follow your system setting.",
     "description": "Helper text for a setting."
   },
   "optionHelp_tabInBackgound": {
@@ -845,11 +886,11 @@
     "description": "Helper text for a setting."
   },
   "optionHelp_panelSearchMode": {
-    "message": "When focus enters the side panel, start on Choose file or in the Image link field.",
+    "message": "Choose which control gets keyboard focus first when you switch to the side panel.",
     "description": "Helper text for a setting."
   },
   "optionHelp_confirmPaste": {
-    "message": "Review a clipboard image before searching.",
+    "message": "Preview an image from the clipboard before searching.",
     "description": "Helper text for a setting."
   },
   "optionHelp_showEngineIcons": {
@@ -857,11 +898,11 @@
     "description": "Helper text for a setting."
   },
   "optionHelp_localGoogle": {
-    "message": "When off, Google searches request US results.",
+    "message": "Turn this off to get Google results for the United States.",
     "description": "Helper text for a setting."
   },
   "optionHelp_yandexHost": {
-    "message": "Choose the .com or .ru version of Yandex for searches.",
+    "message": "Choose whether to search on yandex.com or yandex.ru.",
     "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
@@ -901,11 +942,11 @@
     "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Find alternate image sizes",
+    "message": "Look for other image sizes",
     "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Upload to engines that may block links",
+    "message": "Send the image file if links may be blocked",
     "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
@@ -917,11 +958,11 @@
     "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard",
+    "message": "Preview pasted images",
     "description": "Title of the option."
   },
   "optionTitle_yandexHost": {
-    "message": "Yandex site",
+    "message": "Yandex domain",
     "description": "Title of the option."
   },
   "optionValue_yandexHost_yandex_com": {
@@ -979,7 +1020,7 @@
     "description": "Text of the button."
   },
   "buttonLabel_useCapture": {
-    "message": "Use capture",
+    "message": "Use screenshot",
     "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
@@ -1003,7 +1044,7 @@
     "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options",
+    "message": "Settings",
     "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
@@ -1015,11 +1056,11 @@
     "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images",
+    "message": "Remove images",
     "description": "Tooltip of the button."
   },
   "buttonLabel_openOriginal": {
-    "message": "Open original",
+    "message": "Open original image",
     "description": "Link to open the original image."
   },
   "buttonLabel_copyLink": {
@@ -1097,7 +1138,7 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options",
+    "message": "Settings",
     "description": "Title of the page."
   },
   "pageTitle_browse": {
@@ -1117,7 +1158,7 @@
     "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options",
+    "message": "Settings",
     "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
@@ -1167,7 +1208,7 @@
     "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported.",
+    "message": "Search by link doesn’t work for local image files. Upload the file instead.",
     "description": "Error message."
   },
   "error_invalidSearchMode_url": {
@@ -1183,11 +1224,11 @@
     "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once.",
+    "message": "You can upload up to 3 images at a time.",
     "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "The image search on $ENGINE$ failed.",
     "description": "Error message.",
     "placeholders": {
       "engine": {
@@ -1197,19 +1238,34 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ is asking you to verify access. Complete the check in its tab, then retry if needed.",
+    "message": "$ENGINE$ needs you to verify access. Complete the check in its tab, then try again.",
     "description": "Message when a search provider requires verification.",
-    "placeholders": {"engine": {"content": "$1", "example": "Kagi"}}
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
   },
   "error_engineSignIn": {
     "message": "Sign in to $ENGINE$ in its tab, then retry the image search.",
     "description": "Message when a search provider requires sign-in.",
-    "placeholders": {"engine": {"content": "$1", "example": "Kagi"}}
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ denied access to its search page. Check the provider tab for details.",
+    "message": "$ENGINE$ denied access to its search page. Check its tab for details.",
     "description": "Message when a search provider denies access.",
-    "placeholders": {"engine": {"content": "$1", "example": "Unsplash"}}
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
   },
   "error_ikeaCookieChoice": {
     "message": "Review the IKEA cookie prompt. The search will start if the camera icon becomes available.",
@@ -1228,11 +1284,11 @@
     "description": "Message for a user who needs to use the provider's consent and upload flow."
   },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page.",
+    "message": "The browser doesn’t let this extension run on this page.",
     "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image.",
+    "message": "No image found. Select an image and try again.",
     "description": "Error message."
   },
   "error_imageShareNotSupported": {
@@ -1244,7 +1300,7 @@
     "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching.",
+    "message": "Select an area of the page before capturing an image.",
     "description": "Error message."
   },
   "error_allEnginesDisabled": {
@@ -1264,11 +1320,11 @@
     "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard.",
+    "message": "Couldn’t read the clipboard.",
     "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard.",
+    "message": "Couldn’t copy to the clipboard.",
     "description": "Error message."
   },
   "error_noCanvasAccess": {
@@ -1282,11 +1338,506 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed.",
+    "message": "Couldn’t read the web page.",
     "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details.",
+    "message": "Something went wrong. Check the browser console for details.",
     "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Settings"
+  },
+  "ui_retry": {
+    "message": "Retry"
+  },
+  "panel_newSearch": {
+    "message": "New search"
+  },
+  "panel_pageCapture": {
+    "message": "Page capture"
+  },
+  "panel_chooseImage": {
+    "message": "Choose image"
+  },
+  "panel_chooseFile": {
+    "message": "Choose file"
+  },
+  "panel_pasteLabel": {
+    "message": "Paste image or link"
+  },
+  "panel_captureArea": {
+    "message": "Capture area"
+  },
+  "panel_dropHint": {
+    "message": "Drop images anywhere in this panel."
+  },
+  "panel_imageLink": {
+    "message": "Image link"
+  },
+  "panel_previewLink": {
+    "message": "Preview image"
+  },
+  "panel_linkPrivacy": {
+    "message": "A preview may connect to the site hosting the image."
+  },
+  "panel_selectedImage": {
+    "message": "Selected image"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Preview unavailable. You can still search by file."
+  },
+  "panel_urlPreview": {
+    "message": "Preview of the linked image"
+  },
+  "panel_loadingPreview": {
+    "message": "Loading preview…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Preview unavailable. You can still search by link."
+  },
+  "panel_imagePreviews": {
+    "message": "Image previews"
+  },
+  "panel_chooseEngines": {
+    "message": "Choose search engines"
+  },
+  "panel_enableEngines": {
+    "message": "Enable search engines"
+  },
+  "panel_openTabs": {
+    "message": "Open tabs"
+  },
+  "panel_manageEngines": {
+    "message": "Manage engines"
+  },
+  "panel_filterEnabled": {
+    "message": "Filter enabled search engines"
+  },
+  "panel_filterEngines": {
+    "message": "Filter search engines"
+  },
+  "panel_availableEngines": {
+    "message": "Available search engines"
+  },
+  "ui_clearFilter": {
+    "message": "Clear filter"
+  },
+  "ui_openSettings": {
+    "message": "Open Settings"
+  },
+  "panel_uploadOnly": {
+    "message": "Image file only"
+  },
+  "ui_done": {
+    "message": "Done"
+  },
+  "settings_showEnabled": {
+    "message": "Show enabled only"
+  },
+  "settings_addEngines": {
+    "message": "More search engines",
+    "description": "Settings button that reveals the full list of built-in search engines. Users can enable more engines using the checkboxes."
+  },
+  "settings_findEngines": {
+    "message": "Find a search engine"
+  },
+  "settings_searchAllEngines": {
+    "message": "Filter search engines"
+  },
+  "ui_undo": {
+    "message": "Undo"
+  },
+  "settings_dragReorder": {
+    "message": "Drag to reorder"
+  },
+  "settings_moveUp": {
+    "message": "Move up"
+  },
+  "settings_moveDown": {
+    "message": "Move down"
+  },
+  "settings_contextMenu": {
+    "message": "Right-click menu"
+  },
+  "settings_showOnRightClick": {
+    "message": "Show in the right-click menu"
+  },
+  "settings_menuLayout": {
+    "message": "Menu options"
+  },
+  "ui_off": {
+    "message": "Off"
+  },
+  "settings_imageTab": {
+    "message": "Separate tab"
+  },
+  "settings_extensionViewer": {
+    "message": "Extension viewer"
+  },
+  "settings_advancedMenu": {
+    "message": "Advanced menu options"
+  },
+  "settings_imageInput": {
+    "message": "Image source"
+  },
+  "settings_addOpenImage": {
+    "message": "Add ‘Open image’ to menu"
+  },
+  "settings_addShareImage": {
+    "message": "Add ‘Share image’ to menu"
+  },
+  "settings_preferences": {
+    "message": "Preferences"
+  },
+  "settings_advanced": {
+    "message": "Advanced settings"
+  },
+  "settings_startingFocus": {
+    "message": "Initial focus in the side panel"
+  },
+  "panel_findMatches": {
+    "message": "Find matching images"
+  },
+  "panel_yourImage": {
+    "message": "Your image"
+  },
+  "panel_openingCapture": {
+    "message": "Opening the capture tool…"
+  },
+  "panel_preparingCapture": {
+    "message": "Preparing capture…"
+  },
+  "panel_captureInstruction": {
+    "message": "Drag to select an area on the page, then click “Use screenshot”."
+  },
+  "panel_linkTooLong": {
+    "message": "The image link can’t be longer than 2,048 characters."
+  },
+  "panel_invalidLink": {
+    "message": "Enter a direct image link starting with http:// or https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Image file required"
+  },
+  "panel_preparingImage": {
+    "message": "Preparing image…"
+  },
+  "panel_searchImage": {
+    "message": "Search by image"
+  },
+  "panel_captureNoPage": {
+    "message": "Open a webpage and try capturing again."
+  },
+  "panel_captureUnavailable": {
+    "message": "This page can’t be captured. Try another webpage."
+  },
+  "panel_captureTabChanged": {
+    "message": "You switched tabs. Start a new capture on the page you want."
+  },
+  "panel_capturePageChanged": {
+    "message": "The page changed. Start a new capture."
+  },
+  "panel_captureTabClosed": {
+    "message": "The tab you were capturing was closed."
+  },
+  "panel_captureFailed": {
+    "message": "Could not capture that area. Start a new capture and try again."
+  },
+  "panel_noActiveTab": {
+    "message": "No active browser tab. Open a tab and try again."
+  },
+  "panel_prepareFailed": {
+    "message": "Some images couldn’t be prepared. Start a new search and select the images again."
+  },
+  "panel_searchFailed": {
+    "message": "Could not start the search. Check your enabled engines and try again."
+  },
+  "panel_searchRequested": {
+    "message": "Search requested. Look for results in your open tabs."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Couldn’t confirm that the search started. Check your open tabs before trying again."
+  },
+  "panel_dropFailed": {
+    "message": "Couldn’t use what you dropped. Choose an image file or paste a direct image link."
+  },
+  "panel_readingClipboard": {
+    "message": "Reading clipboard…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Couldn’t access the clipboard. Use your keyboard to paste into the panel, or choose a file."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Copy an image or its link, then paste it here."
+  },
+  "panel_clipboardFailed": {
+    "message": "Could not read the clipboard. Try choosing a file."
+  },
+  "panel_preparingImages": {
+    "message": "Preparing images…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Images must be 300 MB or smaller."
+  },
+  "panel_invalidFile": {
+    "message": "Choose an image file and try again."
+  },
+  "panel_readFilesFailed": {
+    "message": "Could not read those files. Please try choosing them again."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Could not open Settings. Try again."
+  },
+  "panel_noMatchingEngines": {
+    "message": "No enabled engines match this filter."
+  },
+  "panel_noEngines": {
+    "message": "No engines enabled."
+  },
+  "settings_noMatches": {
+    "message": "No engines match this filter."
+  },
+  "settings_enableEngine": {
+    "message": "Enable an engine to start searching."
+  },
+  "settings_enableContextEngine": {
+    "message": "Enable a search engine to add a search command to the menu."
+  },
+  "settings_saving": {
+    "message": "Saving changes…"
+  },
+  "settings_saveFailed": {
+    "message": "Some changes could not be applied."
+  },
+  "settings_saved": {
+    "message": "Changes saved."
+  },
+  "panel_filePreview": {
+    "message": "Preview: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Couldn’t save your search engine selection."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ needs an image file.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ need an image file.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Open up to $COUNT$ search tabs?",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Up to $COUNT$ tabs",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Sent to selected engines."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ available",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ selected",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Search with $COUNT$ images",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ more",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Couldn’t confirm that the search started on $ENGINES$. Check your open tabs before trying again.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Opened $COUNT$ search tab in a group.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Opened $COUNT$ search tabs in a group.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Opened $COUNT$ search tab.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Opened $COUNT$ search tabs.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Couldn’t confirm that the search started on $ENGINES$. Check your open tabs.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Your previous selection is unchanged."
+  },
+  "panel_maxImages": {
+    "message": "Choose up to 3 images."
+  },
+  "panel_skippedOne": {
+    "message": "Couldn’t use $COUNT$ file.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Couldn’t use $COUNT$ files.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ enabled",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Drag or use the arrows to reorder"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ disabled.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Move $ENGINE$ up",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Move $ENGINE$ down",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "The menu searches with $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ moved to position $POSITION$ of $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Opening search panel…"
+  },
+  "pageStartup_panelError": {
+    "message": "Couldn’t open the search panel."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Opening Settings…"
+  },
+  "pageStartup_optionsError": {
+    "message": "Couldn’t open Settings."
+  },
+  "ui_reload": {
+    "message": "Reload"
+  },
+  "localeCode": {
+    "message": "en",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

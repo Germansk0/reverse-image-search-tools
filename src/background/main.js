@@ -57,8 +57,13 @@ import registry from 'utils/registry';
 import {optionKeys, engines, chromeMobileUA, chromeDesktopUA} from 'utils/data';
 import {targetEnv, mv3, releaseBuild} from 'utils/config';
 import {releaseEngines} from 'utils/releaseEngines';
+import {createFeedbackController} from 'utils/feedback';
 
 const queue = new Queue({concurrency: 1});
+const feedback = createFeedbackController({
+  storage,
+  openTab: properties => browser.tabs.create(properties)
+});
 
 async function addContentRequestListener({
   url,
@@ -760,6 +765,9 @@ async function getTabUrl(session, search, image, taskId) {
 }
 
 async function initSearch(session, images) {
+  if (targetEnv === 'chrome' && session.feedbackSubmissionId && !browser.extension.inIncognitoContext) {
+    feedback.recordSearch(session.feedbackSubmissionId).catch(() => {});
+  }
   if (['chrome', 'opera'].includes(targetEnv)) {
     checkSearchEngineAccess();
   }
@@ -992,7 +1000,8 @@ async function searchEngine(session, search, image, imageId, tabActive) {
     index: session.sourceTabIndex,
     windowId: session.sourceWindowId,
     active: tabActive,
-    getTab: session.inlineFeedback && targetEnv !== 'samsung'
+    getTab: targetEnv !== 'samsung' &&
+      (session.inlineFeedback || typeof browser.tabs.group === 'function')
   });
 }
 
@@ -1400,6 +1409,20 @@ async function setMessagePort(id, port) {
 }
 
 async function processMessage(request, sender) {
+  if (request.id?.startsWith('feedback')) {
+    const panelUrl = browser.runtime.getURL('/src/sidepanel/index.html');
+    if (targetEnv !== 'chrome' || browser.extension.inIncognitoContext ||
+        sender.url?.split('?')[0] !== panelUrl) return false;
+    try {
+      if (request.id === 'feedbackPromptStatus') return await feedback.status();
+      if (request.id === 'feedbackPromptClaim') return await feedback.claim();
+      if (request.id === 'feedbackDismiss') return await feedback.dismiss(request.permanent === true);
+      if (request.id === 'feedbackRate') return await feedback.rate(request.score);
+    } catch {
+      return false;
+    }
+    return false;
+  }
   if (request.id === 'showOverlay') {
     await openContentView(
       {

@@ -37,8 +37,8 @@ jobs:
         with:
           name: chrome-test-diagnostics
           path: |
-            artifacts/chromium/
-            artifacts/chromium-report/
-            artifacts/chromium-release/
+            test-results/chromium/
+            test-results/chromium-report/
+            test-results/chromium-release/
           if-no-files-found: ignore
           retention-days: 7

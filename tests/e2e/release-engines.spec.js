@@ -29,7 +29,7 @@ const releaseIds = [
 
 async function previewLink(panel) {
   await panel.getByRole('textbox', {name: 'Image link'}).fill(imageUrl);
-  await panel.getByRole('button', {name: 'Preview link'}).click();
+  await panel.getByRole('button', {name: 'Preview image'}).click();
   return panel.locator('#engine-selector-button');
 }
 
@@ -55,13 +55,13 @@ test('Chrome release selects four default engines for the first search and offer
   await settings.screenshot({
     path: testInfo.outputPath('release-engine-settings.png')
   });
-  await settings.getByRole('button', {name: 'Add engines'}).click();
+  await settings.getByRole('button', {name: 'More search engines'}).click();
   await expect(settings.locator('.engine-toggle span')).toHaveText(
     releaseNames
   );
   await expect(settings.locator('.engine-toggle input:checked')).toHaveCount(4);
   await settings
-    .getByRole('searchbox', {name: 'Search all engines'})
+    .getByRole('searchbox', {name: 'Filter search engines'})
     .fill('Taobao');
   await expect(
     settings.getByText('No engines match this filter.')
@@ -85,7 +85,7 @@ test('Chrome release selects four default engines for the first search and offer
     path: testInfo.outputPath('release-engine-picker.png')
   });
   await dialog.getByRole('button', {name: /^Done/}).click();
-  await panel.getByRole('button', {name: 'Search image', exact: true}).click();
+  await panel.getByRole('button', {name: 'Search by image', exact: true}).click();
   await expect(panel.getByText('Opened 4 search tabs in a group.')).toBeVisible();
 
   await expect
@@ -162,7 +162,7 @@ test('Chrome release preserves saved preferences and falls back from a deferred 
     .toEqual(['search_googleLens_1', 'search_bing_1']);
   const settings = await extension.context.newPage();
   await settings.goto(extension.url('options'));
-  await settings.getByRole('button', {name: 'Add engines'}).click();
+  await settings.getByRole('button', {name: 'More search engines'}).click();
   await expect(settings.locator('.engine-toggle span')).toHaveText([
     'Yandex',
     'Google Lens',

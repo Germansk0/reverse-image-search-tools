@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0
+
+- Localized the extension interface in 52 locales, including right-to-left layouts.
+- Added private feedback links and an occasional rating prompt in Chrome.
+- Grouped Chrome results from right-click searches, matching searches from the side panel.
+- Improved keyboard focus and kept search controls accessible in compact side panels.
+
 ## 2.0.0
 
 - Open the search workspace from the toolbar. Supported desktop browsers show

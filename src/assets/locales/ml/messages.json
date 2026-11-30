@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "നിങ്ങളുടെ അനുഭവം വിലയിരുത്തുക"
+  },
+  "feedback_oneStar": {
+    "message": "ഒരു നക്ഷത്രം"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ നക്ഷത്രങ്ങൾ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "റേറ്റിംഗ് അഭ്യർത്ഥന അടയ്ക്കുക"
+  },
+  "feedback_openError": {
+    "message": "പേജ് തുറക്കാനായില്ല. വീണ്ടും ശ്രമിക്കാൻ ഒരു നക്ഷത്രം തിരഞ്ഞെടുക്കുക."
+  },
+  "feedback_opening": {
+    "message": "പേജ് തുറക്കുന്നു…"
+  },
+  "feedback_saving": {
+    "message": "തിരഞ്ഞെടുപ്പ് സംരക്ഷിക്കുന്നു…"
+  },
+  "feedback_saveError": {
+    "message": "നിങ്ങളുടെ തിരഞ്ഞെടുപ്പ് സംരക്ഷിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+  },
+  "feedback_sendFeedback": {
+    "message": "സ്വകാര്യ അഭിപ്രായം അയയ്ക്കുക"
+  },
+  "feedback_reportProblem": {
+    "message": "ഒരു പ്രശ്നം റിപ്പോർട്ട് ചെയ്യുക"
+  },
+  "feedback_helpHeading": {
+    "message": "സഹായം & ഫീഡ്ബാക്ക്"
+  },
+  "feedback_writeReview": {
+    "message": "Chrome Web Store-ൽ അവലോകനം എഴുതുക"
+  },
   "storeDesc": {
-    "message": "ഈ റിവേഴ്സ് ഇമേജ് സെർച്ച് ക്രോം എക്സ്റ്റൻഷൻ ഉപയോഗിച്ച് ഒരു ഫോട്ടോ അതിൻ്റെ ഉറവിടത്തിലേക്ക് കണ്ടെത്താനും സ്ക്രീൻഷോട്ടിൽ നിന്ന് ഒരു ഉൽപ്പന്നം തിരിച്ചറിയാനും അല്ലെങ്കിൽ വിഷ്വൽ പൊരുത്തങ്ങൾ താരതമ്യം ചെയ്യാനും ഉപയോഗിക്കുക. Chrome സൈഡ് പാനലിൽ ഒരു ക്രോപ്പ് പ്രിവ്യൂ ചെയ്‌ത് നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ദാതാക്കൾക്ക് അത് അയയ്ക്കുക.\n\n10 സെർച്ച് എഞ്ചിനുകൾ, 4 ഡിഫോൾട്ടായി പ്രവർത്തനക്ഷമമാക്കി\n✅ Google Lens, Bing Visual Search, Yandex Images, TinEye എന്നിവ പ്രവർത്തനക്ഷമമാക്കുകയും ഒരു പുതിയ ഇൻസ്റ്റാളിൽ തിരഞ്ഞെടുക്കുകയും ചെയ്യുന്നു.\n✅ “Settings” തുറന്ന് നിങ്ങളുടെ ആദ്യ തിരയലിനായി ആറ് ഓപ്ഷണൽ പ്രൊവൈഡർമാരിൽ ആരെയെങ്കിലും പ്രാപ്തമാക്കാൻ “Add engines” തിരഞ്ഞെടുക്കുക.\n✅ മറ്റൊരു സൂചിക തിരയാൻ Baidu അല്ലെങ്കിൽ Sogou പരീക്ഷിക്കുക, അല്ലെങ്കിൽ അതിൻ്റെ ഉറവിടത്തിലേക്ക് ഒരു ചിത്രീകരണം കണ്ടെത്താൻ SauceNAO ഉപയോഗിക്കുക.\n✅ ആശയങ്ങൾക്കായി Pinterest പരീക്ഷിക്കുക, ഫോട്ടോയിലെ ഒരു ഇനം പോലെ തോന്നിക്കുന്ന ഉൽപ്പന്നങ്ങൾക്കായി SHEIN, Wildberries എന്നിവ പരിശോധിക്കുക.\n✅ തിരയൽ എഞ്ചിനുകൾ ഓണാക്കുകയോ ഓഫാക്കുകയോ ചെയ്‌ത് “Settings”-ൽ പുനഃക്രമീകരിക്കുക. അപ്‌ഡേറ്റ് ചെയ്‌തതിന് ശേഷം നിങ്ങളുടെ മുൻഗണനകൾ തുടരും.\n✅ ഒന്നോ നിരവധിയോ അല്ലെങ്കിൽ എല്ലാ പ്രവർത്തനക്ഷമമാക്കിയതുമായ എഞ്ചിനുകൾ തിരഞ്ഞെടുക്കുക. ഓരോന്നിനും അതിൻ്റേതായ ടാബിൽ ഫലങ്ങൾ തുറക്കുന്നതിനാൽ നിങ്ങൾക്ക് അവ താരതമ്യം ചെയ്യാം.\n\nറൈറ്റ് ക്ലിക്കിലൂടെ ചിത്രം ഉപയോഗിച്ച് തിരയൽ\n⚡ ഒരു വെബ് പേജിൽ ഒരു ഇമേജിൽ വലത്-ക്ലിക്കുചെയ്ത് അത് തിരയാൻ വിപുലീകരണ മെനുവിൽ നിന്ന് ഒരു എഞ്ചിൻ തിരഞ്ഞെടുക്കുക.\n⚡ ഉപമെനുവിൽ നിന്ന് പ്രാപ്തമാക്കിയ എല്ലാ ദാതാക്കളുമായും ഒരേ ലുക്ക്അപ്പ് പ്രവർത്തിപ്പിക്കാൻ “All enabled engines” തിരഞ്ഞെടുക്കുക.\n⚡ ഒരു ലുക്കപ്പ് പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് ഒരു പ്രത്യേക ടാബിൽ ചിത്രം സ്വയം പരിശോധിക്കാൻ “Open image” തിരഞ്ഞെടുക്കുക.\n⚡ ഒരു പുതിയ ഇൻസ്റ്റാളിൽ, നിങ്ങൾ ക്ലിക്ക് ചെയ്ത ഫോട്ടോയുടെ സമീപത്തുള്ള ചിത്രങ്ങളും വലുപ്പങ്ങളും വിപുലീകരണം തിരയുന്നു.\n\nസ്ക്രീൻഷോട്ട് ഉപയോഗിച്ച് തിരയൽ\n✂️ നിലവിലെ പേജിന് അടുത്തുള്ള Chrome സൈഡ് പാനൽ തുറക്കാൻ ടൂൾബാറിലെ വിപുലീകരണ ഐക്കണിൽ ക്ലിക്ക് ചെയ്യുക.\n✂️ “Capture area” തിരഞ്ഞെടുത്ത് നിങ്ങൾ പരിശോധിക്കാൻ ആഗ്രഹിക്കുന്ന ദൃശ്യ പേജിൻ്റെ ഭാഗത്തിന് ചുറ്റും ഒരു ദീർഘചതുരം വരയ്ക്കുക.\n✂️ നിങ്ങൾ തിരയാൻ ആഗ്രഹിക്കുന്ന ഇനത്തിൽ ക്രോപ്പ് ഫോക്കസ് ചെയ്യുന്നതിനായി അടിക്കുറിപ്പുകൾ, മെനുകൾ, അലങ്കോലങ്ങൾ എന്നിവ ഒഴിവാക്കുക.\n✂️ “Use capture” തിരഞ്ഞെടുക്കുക, ക്രോപ്പ് പ്രിവ്യൂ പരിശോധിക്കുക, നിങ്ങളുടെ എഞ്ചിനുകൾ തിരഞ്ഞെടുത്ത ശേഷം “Search image” ക്ലിക്ക് ചെയ്യുക.\n✂️ “Capture area” നഷ്‌ടപ്പെട്ടാൽ, നിങ്ങൾ എടുത്ത സ്‌ക്രീൻഷോട്ട് ഒട്ടിക്കുക അല്ലെങ്കിൽ അപ്‌ലോഡ് ചെയ്‌ത് പാനലിൽ നിന്ന് തിരയുക.\n\nഫോട്ടോ, ക്ലിപ്പ്ബോർഡ് അല്ലെങ്കിൽ URL പ്രകാരം തിരയുക\n⬆️ സംരക്ഷിച്ച ചിത്രമോ സ്ക്രീൻഷോട്ടോ ചേർക്കാൻ “Choose file” ക്ലിക്ക് ചെയ്യുക. പ്രിവ്യൂ പരിശോധിച്ച് നിങ്ങൾ ഉപയോഗിക്കാൻ ആഗ്രഹിക്കുന്ന ദാതാക്കളെ തിരഞ്ഞെടുക്കുക.\n⬆️ സൈഡ് പാനലിൽ മൂന്ന് ഫയലുകൾ വരെ വലിച്ചിടുക. നിങ്ങൾ ഒരു തിരയൽ നടത്തുന്നതിന് മുമ്പ് അവ അവലോകനം ചെയ്യുന്നതിന് ലഘുചിത്രങ്ങളിൽ ക്ലിക്കുചെയ്യുക.\n⬆️ നിങ്ങളുടെ ക്ലിപ്പ്ബോർഡിൽ നിന്ന് പകർത്തിയ ചിത്രമോ നേരിട്ടുള്ള ലിങ്കോ ഒട്ടിക്കുക. “Paste” ബട്ടൺ നിങ്ങളുടെ ക്ലിപ്പ്ബോർഡിലേക്ക് ആക്സസ് ആവശ്യപ്പെട്ടേക്കാം.\n⬆️ “Image link”-ൽ നേരിട്ടുള്ള HTTP അല്ലെങ്കിൽ HTTPS വിലാസം നൽകുക, തുടർന്ന് ഇത് ശരിയായ ചിത്രമാണെന്ന് സ്ഥിരീകരിക്കാൻ “Preview link” തിരഞ്ഞെടുക്കുക.\n⬆️ ലിങ്ക് പ്രിവ്യൂ ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെടുകയാണെങ്കിൽ, ഇത്തരത്തിലുള്ള ലിങ്ക് പിന്തുണയ്ക്കുന്ന ഒരു ദാതാവിനെ ഉപയോഗിച്ച് നിങ്ങൾക്ക് തുടർന്നും URL ഉപയോഗിച്ച് തിരയാനാകും.\n⬆️ ഒരു എഞ്ചിൻ “Upload only” എന്ന് അടയാളപ്പെടുത്തിയിട്ടുണ്ടെങ്കിൽ, അതേ ദാതാവിനൊപ്പം ഒരു ചെക്ക് റൺ ചെയ്യുന്നതിന് ചിത്രം സേവ് ചെയ്ത് “Choose file” ക്ലിക്ക് ചെയ്യുക.\n\nഫലങ്ങളിൽ എന്താണ് നോക്കേണ്ടത്\n⭐ അതേ ഫോട്ടോ കാണിക്കുന്ന പേജുകളിലെ പേജ് തീയതികൾ, അടിക്കുറിപ്പുകൾ, ക്രെഡിറ്റുകൾ എന്നിവ പരിശോധിച്ച് ചിത്രത്തിൻ്റെ ഉറവിടം കണ്ടെത്തുക.\n⭐ ഒരു പ്രസാധകനോ സ്രഷ്‌ടാവിനോ ക്രെഡിറ്റ് തിരികെ നൽകുകയും അവർ ചിത്രം വിവരിക്കുന്നതും തീയതിയും അവതരിപ്പിക്കുന്നതും എങ്ങനെയെന്ന് പരിശോധിക്കുക.\n⭐ പൊരുത്തപ്പെടുന്ന നിരവധി പേജുകളിലെയും ലിസ്റ്റിംഗുകളിലെയും പകർപ്പുകളുടെ അളവുകൾ താരതമ്യം ചെയ്തുകൊണ്ട് ഉയർന്ന മിഴിവുള്ള ചിത്രം കണ്ടെത്തുക.\n⭐ സമാന ഇമേജുകൾ കണ്ടെത്തി, പൊരുത്തങ്ങൾ ഒരേ വിഷയമാണോ, ഇതര ക്രോപ്പാണോ അല്ലെങ്കിൽ രണ്ടാമത്തെ കാഴ്‌ചയാണോ കാണിക്കുന്നതെന്ന് ശ്രദ്ധിക്കുക.\n⭐ ആദ്യ സെറ്റ് ഫലങ്ങൾ വളരെ കുറച്ച് പൊരുത്തങ്ങൾ കാണിക്കുകയോ നിങ്ങൾക്ക് താൽപ്പര്യമുള്ള വിശദാംശങ്ങൾ നഷ്‌ടപ്പെടുകയോ ചെയ്‌താൽ രണ്ടാമത്തെ ദാതാവിനെ പരീക്ഷിക്കുക.\n⭐ സംരക്ഷിച്ച ഫോട്ടോയിൽ നിന്നോ ലിസ്‌റ്റിംഗ് ചിത്രത്തിൽ നിന്നോ ക്രോപ്പ് ചെയ്‌ത സ്‌ക്രീൻഷോട്ടിൽ നിന്നോ ഒരു ഇനം പൊരുത്തപ്പെടുത്താൻ ഇമേജ് പ്രകാരമുള്ള ഉൽപ്പന്ന തിരയൽ ഉപയോഗിക്കുക.\n⭐ ഒരു ഉൽപ്പന്നത്തിൻ്റെ ആകൃതിയും പാറ്റേണും വെണ്ടർമാരിലുടനീളമുള്ള താരതമ്യം ചെയ്യുക, നിങ്ങൾ പിന്തുടരുന്ന കൃത്യമായ ഇനത്തിൽ നിന്ന് അടുത്ത പൊരുത്തമുണ്ട്.\n⭐ ഒരു ചിത്രം എവിടെയാണ് വീണ്ടും ഉപയോഗിച്ചതെന്ന് കാണുക. ഓരോ പ്രസാധകരും ചിത്രം എങ്ങനെ അവതരിപ്പിച്ചുവെന്ന് പരിശോധിക്കാൻ തീയതികളും അടിക്കുറിപ്പുകളും താരതമ്യം ചെയ്യുക.\n\nദാതാക്കൾക്ക് എന്താണ് അയയ്ക്കുന്നത്\nℹ️ നിങ്ങൾ തിരച്ചിൽ നടത്തുമ്പോൾ, ഇൻപുട്ടിനെ ആശ്രയിച്ച്, നിങ്ങൾ തിരഞ്ഞെടുത്ത ദാതാക്കൾക്ക് ചിത്രമോ അതിൻ്റെ URLയോ ലഭിക്കും.\nℹ️ ദാതാവിനായി ഫയൽ തയ്യാറാക്കുമ്പോൾ വിപുലീകരണം നിങ്ങളുടെ ബ്രൗസറിൽ താൽക്കാലികമായി സംഭരിച്ചേക്കാം.\nℹ️ ഒരു ഡയറക്ട് ഇമേജ് ലിങ്ക് പ്രിവ്യൂ ചെയ്യുന്നത് നിങ്ങളുടെ തിരയൽ ആരംഭിക്കുന്നതിന് മുമ്പ് അത് നൽകുന്ന സൈറ്റുമായി ബന്ധപ്പെടാം.\nℹ️ ഓരോ ദാതാവും അതിൻ്റേതായ നിയമങ്ങൾക്ക് വിധേയമായി നിങ്ങളുടെ ഇൻപുട്ട് കൈകാര്യം ചെയ്യുന്നു. നിങ്ങൾ ഫയൽ അയയ്ക്കുന്നതിന് മുമ്പ് പ്രിവ്യൂ പരിശോധിക്കുക.\n\nChrome-ൽ ആരംഭിക്കുക\n▶️ ഈ വിപുലീകരണം നിങ്ങളുടെ ടൂൾബാറിലേക്ക് പിൻ ചെയ്യാൻ Chrome-ലേക്ക് ചേർക്കുക തിരഞ്ഞെടുത്ത് വിപുലീകരണ മെനു തുറക്കുക.\n▶️ നിങ്ങളുടെ സ്വന്തം ഫോട്ടോയ്‌ക്കൊപ്പം ഈ വിപുലീകരണം പരീക്ഷിക്കുന്നതിന് സൈഡ് പാനൽ തുറന്ന് സംരക്ഷിച്ച ഒരു ഇമേജിൽ ഇടുക.\n▶️ രണ്ട് ദാതാക്കളെ തിരഞ്ഞെടുത്ത് നിങ്ങളുടെ ആദ്യ തിരയലിൽ നിന്ന് തുറക്കുന്ന ടാബുകളിലെ ഫലങ്ങൾ താരതമ്യം ചെയ്യുക."
+    "message": "ഈ റിവേഴ്സ് ഇമേജ് സെർച്ച് ക്രോം എക്സ്റ്റൻഷൻ ഉപയോഗിച്ച് ഒരു ഫോട്ടോ അതിൻ്റെ ഉറവിടത്തിലേക്ക് കണ്ടെത്താനും സ്ക്രീൻഷോട്ടിൽ നിന്ന് ഒരു ഉൽപ്പന്നം തിരിച്ചറിയാനും അല്ലെങ്കിൽ വിഷ്വൽ പൊരുത്തങ്ങൾ താരതമ്യം ചെയ്യാനും ഉപയോഗിക്കുക. Chrome സൈഡ് പാനലിൽ ഒരു ക്രോപ്പ് പ്രിവ്യൂ ചെയ്‌ത് നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ദാതാക്കൾക്ക് അത് അയയ്ക്കുക.\n\n10 സെർച്ച് എഞ്ചിനുകൾ, 4 ഡിഫോൾട്ടായി പ്രവർത്തനക്ഷമമാക്കി\n✅ Google Lens, Bing Visual Search, Yandex Images, TinEye എന്നിവ പ്രവർത്തനക്ഷമമാക്കുകയും ഒരു പുതിയ ഇൻസ്റ്റാളിൽ തിരഞ്ഞെടുക്കുകയും ചെയ്യുന്നു.\n✅ “Settings” തുറന്ന് നിങ്ങളുടെ ആദ്യ തിരയലിനായി ആറ് ഓപ്ഷണൽ പ്രൊവൈഡർമാരിൽ ആരെയെങ്കിലും പ്രാപ്തമാക്കാൻ “കൂടുതൽ തിരയൽ എഞ്ചിനുകൾ” തിരഞ്ഞെടുക്കുക.\n✅ മറ്റൊരു സൂചിക തിരയാൻ Baidu അല്ലെങ്കിൽ Sogou പരീക്ഷിക്കുക, അല്ലെങ്കിൽ അതിൻ്റെ ഉറവിടത്തിലേക്ക് ഒരു ചിത്രീകരണം കണ്ടെത്താൻ SauceNAO ഉപയോഗിക്കുക.\n✅ ആശയങ്ങൾക്കായി Pinterest പരീക്ഷിക്കുക, ഫോട്ടോയിലെ ഒരു ഇനം പോലെ തോന്നിക്കുന്ന ഉൽപ്പന്നങ്ങൾക്കായി SHEIN, Wildberries എന്നിവ പരിശോധിക്കുക.\n✅ തിരയൽ എഞ്ചിനുകൾ ഓണാക്കുകയോ ഓഫാക്കുകയോ ചെയ്‌ത് “Settings”-ൽ പുനഃക്രമീകരിക്കുക. അപ്‌ഡേറ്റ് ചെയ്‌തതിന് ശേഷം നിങ്ങളുടെ മുൻഗണനകൾ തുടരും.\n✅ ഒന്നോ നിരവധിയോ അല്ലെങ്കിൽ എല്ലാ പ്രവർത്തനക്ഷമമാക്കിയതുമായ എഞ്ചിനുകൾ തിരഞ്ഞെടുക്കുക. ഓരോന്നിനും അതിൻ്റേതായ ടാബിൽ ഫലങ്ങൾ തുറക്കുന്നതിനാൽ നിങ്ങൾക്ക് അവ താരതമ്യം ചെയ്യാം.\n\nറൈറ്റ് ക്ലിക്കിലൂടെ ചിത്രം ഉപയോഗിച്ച് തിരയൽ\n⚡ ഒരു വെബ് പേജിൽ ഒരു ഇമേജിൽ വലത്-ക്ലിക്കുചെയ്ത് അത് തിരയാൻ വിപുലീകരണ മെനുവിൽ നിന്ന് ഒരു എഞ്ചിൻ തിരഞ്ഞെടുക്കുക.\n⚡ ഉപമെനുവിൽ നിന്ന് പ്രാപ്തമാക്കിയ എല്ലാ ദാതാക്കളുമായും ഒരേ ലുക്ക്അപ്പ് പ്രവർത്തിപ്പിക്കാൻ “All enabled engines” തിരഞ്ഞെടുക്കുക.\n⚡ ഒരു ലുക്കപ്പ് പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് ഒരു പ്രത്യേക ടാബിൽ ചിത്രം സ്വയം പരിശോധിക്കാൻ “Open image” തിരഞ്ഞെടുക്കുക.\n⚡ ഒരു പുതിയ ഇൻസ്റ്റാളിൽ, നിങ്ങൾ ക്ലിക്ക് ചെയ്ത ഫോട്ടോയുടെ സമീപത്തുള്ള ചിത്രങ്ങളും വലുപ്പങ്ങളും വിപുലീകരണം തിരയുന്നു.\n\nസ്ക്രീൻഷോട്ട് ഉപയോഗിച്ച് തിരയൽ\n✂️ നിലവിലെ പേജിന് അടുത്തുള്ള Chrome സൈഡ് പാനൽ തുറക്കാൻ ടൂൾബാറിലെ വിപുലീകരണ ഐക്കണിൽ ക്ലിക്ക് ചെയ്യുക.\n✂️ “Capture area” തിരഞ്ഞെടുത്ത് നിങ്ങൾ പരിശോധിക്കാൻ ആഗ്രഹിക്കുന്ന ദൃശ്യ പേജിൻ്റെ ഭാഗത്തിന് ചുറ്റും ഒരു ദീർഘചതുരം വരയ്ക്കുക.\n✂️ നിങ്ങൾ തിരയാൻ ആഗ്രഹിക്കുന്ന ഇനത്തിൽ ക്രോപ്പ് ഫോക്കസ് ചെയ്യുന്നതിനായി അടിക്കുറിപ്പുകൾ, മെനുകൾ, അലങ്കോലങ്ങൾ എന്നിവ ഒഴിവാക്കുക.\n✂️ “Use capture” തിരഞ്ഞെടുക്കുക, ക്രോപ്പ് പ്രിവ്യൂ പരിശോധിക്കുക, നിങ്ങളുടെ എഞ്ചിനുകൾ തിരഞ്ഞെടുത്ത ശേഷം “ചിത്രം ഉപയോഗിച്ച് തിരയുക” ക്ലിക്ക് ചെയ്യുക.\n✂️ “Capture area” നഷ്‌ടപ്പെട്ടാൽ, നിങ്ങൾ എടുത്ത സ്‌ക്രീൻഷോട്ട് ഒട്ടിക്കുക അല്ലെങ്കിൽ അപ്‌ലോഡ് ചെയ്‌ത് പാനലിൽ നിന്ന് തിരയുക.\n\nഫോട്ടോ, ക്ലിപ്പ്ബോർഡ് അല്ലെങ്കിൽ URL പ്രകാരം തിരയുക\n⬆️ സംരക്ഷിച്ച ചിത്രമോ സ്ക്രീൻഷോട്ടോ ചേർക്കാൻ “Choose file” ക്ലിക്ക് ചെയ്യുക. പ്രിവ്യൂ പരിശോധിച്ച് നിങ്ങൾ ഉപയോഗിക്കാൻ ആഗ്രഹിക്കുന്ന ദാതാക്കളെ തിരഞ്ഞെടുക്കുക.\n⬆️ സൈഡ് പാനലിൽ മൂന്ന് ഫയലുകൾ വരെ വലിച്ചിടുക. നിങ്ങൾ ഒരു തിരയൽ നടത്തുന്നതിന് മുമ്പ് അവ അവലോകനം ചെയ്യുന്നതിന് ലഘുചിത്രങ്ങളിൽ ക്ലിക്കുചെയ്യുക.\n⬆️ നിങ്ങളുടെ ക്ലിപ്പ്ബോർഡിൽ നിന്ന് പകർത്തിയ ചിത്രമോ നേരിട്ടുള്ള ലിങ്കോ ഒട്ടിക്കുക. “Paste” ബട്ടൺ നിങ്ങളുടെ ക്ലിപ്പ്ബോർഡിലേക്ക് ആക്സസ് ആവശ്യപ്പെട്ടേക്കാം.\n⬆️ “Image link”-ൽ നേരിട്ടുള്ള HTTP അല്ലെങ്കിൽ HTTPS വിലാസം നൽകുക, തുടർന്ന് ഇത് ശരിയായ ചിത്രമാണെന്ന് സ്ഥിരീകരിക്കാൻ “ചിത്രത്തിന്റെ പ്രിവ്യൂ” തിരഞ്ഞെടുക്കുക.\n⬆️ ലിങ്ക് പ്രിവ്യൂ ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെടുകയാണെങ്കിൽ, ഇത്തരത്തിലുള്ള ലിങ്ക് പിന്തുണയ്ക്കുന്ന ഒരു ദാതാവിനെ ഉപയോഗിച്ച് നിങ്ങൾക്ക് തുടർന്നും URL ഉപയോഗിച്ച് തിരയാനാകും.\n⬆️ ഒരു എഞ്ചിൻ “Upload only” എന്ന് അടയാളപ്പെടുത്തിയിട്ടുണ്ടെങ്കിൽ, അതേ ദാതാവിനൊപ്പം ഒരു ചെക്ക് റൺ ചെയ്യുന്നതിന് ചിത്രം സേവ് ചെയ്ത് “Choose file” ക്ലിക്ക് ചെയ്യുക.\n\nഫലങ്ങളിൽ എന്താണ് നോക്കേണ്ടത്\n⭐ അതേ ഫോട്ടോ കാണിക്കുന്ന പേജുകളിലെ പേജ് തീയതികൾ, അടിക്കുറിപ്പുകൾ, ക്രെഡിറ്റുകൾ എന്നിവ പരിശോധിച്ച് ചിത്രത്തിൻ്റെ ഉറവിടം കണ്ടെത്തുക.\n⭐ ഒരു പ്രസാധകനോ സ്രഷ്‌ടാവിനോ ക്രെഡിറ്റ് തിരികെ നൽകുകയും അവർ ചിത്രം വിവരിക്കുന്നതും തീയതിയും അവതരിപ്പിക്കുന്നതും എങ്ങനെയെന്ന് പരിശോധിക്കുക.\n⭐ പൊരുത്തപ്പെടുന്ന നിരവധി പേജുകളിലെയും ലിസ്റ്റിംഗുകളിലെയും പകർപ്പുകളുടെ അളവുകൾ താരതമ്യം ചെയ്തുകൊണ്ട് ഉയർന്ന മിഴിവുള്ള ചിത്രം കണ്ടെത്തുക.\n⭐ സമാന ഇമേജുകൾ കണ്ടെത്തി, പൊരുത്തങ്ങൾ ഒരേ വിഷയമാണോ, ഇതര ക്രോപ്പാണോ അല്ലെങ്കിൽ രണ്ടാമത്തെ കാഴ്‌ചയാണോ കാണിക്കുന്നതെന്ന് ശ്രദ്ധിക്കുക.\n⭐ ആദ്യ സെറ്റ് ഫലങ്ങൾ വളരെ കുറച്ച് പൊരുത്തങ്ങൾ കാണിക്കുകയോ നിങ്ങൾക്ക് താൽപ്പര്യമുള്ള വിശദാംശങ്ങൾ നഷ്‌ടപ്പെടുകയോ ചെയ്‌താൽ രണ്ടാമത്തെ ദാതാവിനെ പരീക്ഷിക്കുക.\n⭐ സംരക്ഷിച്ച ഫോട്ടോയിൽ നിന്നോ ലിസ്‌റ്റിംഗ് ചിത്രത്തിൽ നിന്നോ ക്രോപ്പ് ചെയ്‌ത സ്‌ക്രീൻഷോട്ടിൽ നിന്നോ ഒരു ഇനം പൊരുത്തപ്പെടുത്താൻ ഇമേജ് പ്രകാരമുള്ള ഉൽപ്പന്ന തിരയൽ ഉപയോഗിക്കുക.\n⭐ ഒരു ഉൽപ്പന്നത്തിൻ്റെ ആകൃതിയും പാറ്റേണും വെണ്ടർമാരിലുടനീളമുള്ള താരതമ്യം ചെയ്യുക, നിങ്ങൾ പിന്തുടരുന്ന കൃത്യമായ ഇനത്തിൽ നിന്ന് അടുത്ത പൊരുത്തമുണ്ട്.\n⭐ ഒരു ചിത്രം എവിടെയാണ് വീണ്ടും ഉപയോഗിച്ചതെന്ന് കാണുക. ഓരോ പ്രസാധകരും ചിത്രം എങ്ങനെ അവതരിപ്പിച്ചുവെന്ന് പരിശോധിക്കാൻ തീയതികളും അടിക്കുറിപ്പുകളും താരതമ്യം ചെയ്യുക.\n\nദാതാക്കൾക്ക് എന്താണ് അയയ്ക്കുന്നത്\nℹ️ നിങ്ങൾ തിരച്ചിൽ നടത്തുമ്പോൾ, ഇൻപുട്ടിനെ ആശ്രയിച്ച്, നിങ്ങൾ തിരഞ്ഞെടുത്ത ദാതാക്കൾക്ക് ചിത്രമോ അതിൻ്റെ URLയോ ലഭിക്കും.\nℹ️ ദാതാവിനായി ഫയൽ തയ്യാറാക്കുമ്പോൾ വിപുലീകരണം നിങ്ങളുടെ ബ്രൗസറിൽ താൽക്കാലികമായി സംഭരിച്ചേക്കാം.\nℹ️ ഒരു ഡയറക്ട് ഇമേജ് ലിങ്ക് പ്രിവ്യൂ ചെയ്യുന്നത് നിങ്ങളുടെ തിരയൽ ആരംഭിക്കുന്നതിന് മുമ്പ് അത് നൽകുന്ന സൈറ്റുമായി ബന്ധപ്പെടാം.\nℹ️ ഓരോ ദാതാവും അതിൻ്റേതായ നിയമങ്ങൾക്ക് വിധേയമായി നിങ്ങളുടെ ഇൻപുട്ട് കൈകാര്യം ചെയ്യുന്നു. നിങ്ങൾ ഫയൽ അയയ്ക്കുന്നതിന് മുമ്പ് പ്രിവ്യൂ പരിശോധിക്കുക.\n\nChrome-ൽ ആരംഭിക്കുക\n▶️ ഈ വിപുലീകരണം നിങ്ങളുടെ ടൂൾബാറിലേക്ക് പിൻ ചെയ്യാൻ Chrome-ലേക്ക് ചേർക്കുക തിരഞ്ഞെടുത്ത് വിപുലീകരണ മെനു തുറക്കുക.\n▶️ നിങ്ങളുടെ സ്വന്തം ഫോട്ടോയ്‌ക്കൊപ്പം ഈ വിപുലീകരണം പരീക്ഷിക്കുന്നതിന് സൈഡ് പാനൽ തുറന്ന് സംരക്ഷിച്ച ഒരു ഇമേജിൽ ഇടുക.\n▶️ രണ്ട് ദാതാക്കളെ തിരഞ്ഞെടുത്ത് നിങ്ങളുടെ ആദ്യ തിരയലിൽ നിന്ന് തുറക്കുന്ന ടാബുകളിലെ ഫലങ്ങൾ താരതമ്യം ചെയ്യുക."
   },
   "extensionName": {
-    "message": "ചിത്രം ഉപയോഗിച്ച് തിരയൽ"
+    "message": "ചിത്രം ഉപയോഗിച്ച് തിരയൽ",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Chrome-ൽ ചിത്രത്തിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യൂ, അല്ലെങ്കിൽ സ്ക്രീൻഷോട്ട് ഉപയോഗിക്കൂ. 10 സെർച്ച് എൻജിനുകളിൽ സമാന ചിത്രങ്ങൾ കണ്ടെത്താം."
+    "message": "Chrome-ൽ ചിത്രത്തിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്യൂ, അല്ലെങ്കിൽ സ്ക്രീൻഷോട്ട് ഉപയോഗിക്കൂ. 10 സെർച്ച് എൻജിനുകളിൽ സമാന ചിത്രങ്ങൾ കണ്ടെത്താം.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "എല്ലാ തിരയൽ എഞ്ചിനുകളും",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "എല്ലാ തിരയൽ എഞ്ചിനുകളിലും ചിത്രം തിരയുക",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$ ഉപയോഗിച്ച് ചിത്രം തിരയുക",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "എല്ലാ തിരയൽ എഞ്ചിനുകളിലും ചിത്രം തിരയുക",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "ചിത്രം തുറക്കുക",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "ചിത്രം പങ്കിടുക",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "എല്ലാ തിരയൽ എഞ്ചിനുകളിലും ചിത്രം തിരയുക",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$ ഉപയോഗിച്ച് ചിത്രം തിരയുക",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "സെർച്ച് എഞ്ചിനുകൾ",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "തിരയൽ എഞ്ചിനുകൾ മാറ്റുകയും അവരുടെ ഓർഡർ ഇഷ്ടാനുസൃതമാക്കുകയും ചെയ്യുക (ഡ്രാഗ് ആൻഡ് ഡ്രോപ്പ്)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest ഫലങ്ങൾ: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "കൂടുതൽ ഫലങ്ങൾ ലോഡ് ചെയ്യുക",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "കൂടുതൽ ഫലങ്ങൾ ലോഡ് ചെയ്യുന്നു…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "കൂടുതൽ ഫലങ്ങൾ ലോഡ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "ഈ ചിത്രവുമായി പൊരുത്തപ്പെടുന്ന ഫലങ്ങൾ Pinterest കണ്ടെത്തിയില്ല.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "തിരയൽ മോഡ്",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "എല്ലാ തിരയൽ എഞ്ചിനുകളിലും ചിത്രം തിരയുക",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "വലത് ക്ലിക്ക് മെനു",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "പ്രവർത്തനക്ഷമമായ എല്ലാ തിരയൽ എഞ്ചിനുകളും",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "എല്ലാത്തിലും ഒരുമിച്ച് മാത്രം",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "ഒരുമിച്ചോ വെവ്വേറെയോ",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "ഒരുമിച്ചോ വെവ്വേറെയോ",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "വെവ്വേറെ മാത്രം",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "വെവ്വേറെ മാത്രം",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "വലത് ക്ലിക്ക് മെനുവിൽ കാണിക്കുക",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "തിരഞ്ഞെടുത്ത ചിത്രത്തിന്റെ ലിങ്ക് ഉപയോഗിക്കുക",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "തിരഞ്ഞെടുത്ത ചിത്രം അപ്‌ലോഡ് ചെയ്യുക",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "ഒരു ഭാഗം തിരഞ്ഞെടുക്കുക",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "തുറന്ന ചിത്രങ്ങൾ",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "ചിത്രങ്ങള് പങ്കുവയ്ക്കുക",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "ബ്രൌസർ ടൂൾബാർ",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "ബ്രൌസർ മെനു",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "ബ്രൌസറിന്റെ ടൂൾബാറിൽ നിന്നും",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "ബ്രൌസർ ടൂൾബാറിൽ നിന്നും",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "പ്രവർത്തനരഹിതമാക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "ബ്രൌസർ മെനുവിൽ നിന്നും",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "ബ്രൌസർ മെനു പോപ്പ് അപ്പ്",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "പ്രവർത്തനരഹിതമാക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL തിരഞ്ഞെടുക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "ചിത്രം തിരഞ്ഞെടുക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "പിടിച്ചെടുക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "ബ്രൌസ് ചെയ്യുക",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL തിരഞ്ഞെടുക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "ചിത്രം തിരഞ്ഞെടുക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "പിടിച്ചെടുക്കുക",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "ചിത്രം അപ്‌ലോഡ് ചെയ്യുക",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "ചിത്രത്തിന്റെ ലിങ്ക്",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "ക്ലിപ്പ്ബോർഡിൽ നിന്നും ചിത്രങ്ങൾ കണ്ടെത്തുക",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "പ്രവർത്തനക്ഷമമാക്കിയ തിരയൽ എഞ്ചിനുകൾ സൈഡ് പാനലിലും വലത് ക്ലിക്ക് മെനുവിലും ലഭ്യമാണ്.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "ഒരു വെബ് പേജ് ഇമേജ് വലത് ക്ലിക്ക് ചെയ്ത് ഒരു തിരയൽ ആരംഭിക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "മെനുവിൽ കാണിക്കേണ്ട തിരയൽ കമാൻഡുകൾ തിരഞ്ഞെടുക്കുക. ഓഫ് ആക്കിയാൽ എക്സ്റ്റൻഷന്റെ മെനു മറയും.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "വലത് ക്ലിക്ക് മെനുവിൽ നിന്ന് തിരയുമ്പോൾ എക്സ്റ്റൻഷൻ ചിത്രം എങ്ങനെ എടുക്കണമെന്ന് തിരഞ്ഞെടുക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "ക്ലിക്ക് ചെയ്ത ചിത്രത്തിന് മുകളിലോ സമീപത്തോ ഉള്ള ചിത്രങ്ങളും തിരയുന്നു.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "പേജിൽ ലഭ്യമായ ചിത്രത്തിന്റെ മറ്റ് പതിപ്പുകളും തിരയുന്നു.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "ലിങ്ക് തടഞ്ഞേക്കാവുന്ന തിരയൽ എഞ്ചിനുകളിലേക്ക് ചിത്രത്തിന്റെ ഫയൽ അയയ്ക്കുന്നു.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "വലത് ക്ലിക്ക് മെനുവിൽ «ചിത്രം തുറക്കുക» കാണിക്കുകയും ചിത്രം എവിടെ തുറക്കണമെന്ന് തിരഞ്ഞെടുക്കുകയും ചെയ്യുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "ക്ലിക്ക് ചെയ്ത ചിത്രം സ്വയം തുറക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "ഒരു ചിത്രം തുറക്കുമ്പോള് ബ്രൌസർ വിപുലീകരണത്തിലെ ഇമേജ് കാഴ്ചക്കാരനെ ഉപയോഗിക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "നിങ്ങളുടെ ഓപ്പറേറ്റിങ് സിസ്റ്റത്തിലെ പങ്കിടൽ മെനുവിൽ നിന്നും ക്ലിക്ക് ചെയ്ത ചിത്രം അയയ്ക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "പങ്കിടലിനായി വെബ്പ്, എവിഐഎഫ് ചിത്രങ്ങൾ പി. എൻ. ജി. എമ്മിലേക്ക് പരിവർത്തനം ചെയ്യുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "ടൂൾബാറിൽ നിന്നും ഒരു ചിത്രം എങ്ങനെ നൽകാമെന്ന് തിരഞ്ഞെടുക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "എല്ലാ എഞ്ചിനുകളിലും തിരയാനുള്ള ഓപ്ഷൻ എവിടെയാണ് കാണപ്പെടുന്നത് എന്ന് തിരഞ്ഞെടുക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "അപ്ലോഡ് പേജ് തുറക്കുമ്പോൾ ക്ലിപ്പ്ബോർഡിൽ നിന്നും ഒരു ചിത്രം ഉപയോഗിക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "ലൈറ്റ് അല്ലെങ്കിൽ ഡാർക്ക് തീം തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ സിസ്റ്റം ക്രമീകരണം ഉപയോഗിക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "തിരയൽ ഫലങ്ങൾ തുറക്കുമ്പോഴും നിലവിലെ ടാബ് സജീവമായിരിക്കും.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "സൈഡ് പാനലിലേക്ക് മാറുമ്പോൾ ആദ്യം ഫോക്കസ് ലഭിക്കേണ്ട ഘടകം തിരഞ്ഞെടുക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "തിരയുന്നതിനു മുമ്പ് ഒരു ക്ലിപ്പ്ബോർഡ് ചിത്രം പരിശോധിക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "എഞ്ചിൻ പേരുകൾക്കൊപ്പം ദാതാവിന്റെ ലോഗോകളും കാണിക്കുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "യുഎസിനുള്ള Google ഫലങ്ങൾ ലഭിക്കാൻ ഈ ഓപ്ഷൻ ഓഫ് ചെയ്യുക.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "തിരയലിന് യാന് ഡെക്സിന്റെ .com അല്ലെങ്കിൽ .ru പതിപ്പ് തിരഞ്ഞെടുക്കുക.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "വിവിധ തരം",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "പുതിയ ടാബുകൾ പശ്ചാത്തലത്തിൽ തുറക്കുക",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "തീം",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "സിസ്റ്റം ഡിഫോൾട്ട്",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "ലൈറ്റ്",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "ഡാർക്ക്",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "തിരയൽ എഞ്ചിൻ ഐക്കണുകൾ കാണിക്കുക",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "ഗൂഗിൾ മേഖല തിരഞ്ഞെടുക്കട്ടെ",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "സമീപത്തുള്ള ചിത്രങ്ങള് നോക്കുക",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "ചിത്രത്തിന്റെ വലുപ്പം മാറ്റുക",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "ലിങ്കുകൾ തടയുന്ന എൻജിനുകളിലേക്ക് അപ്ലോഡ് ചെയ്യുക",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "പങ്കിട്ട ചിത്രങ്ങൾ പരിവർത്തനം ചെയ്യുക",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "എല്ലായ്പ്പോഴും കാഴ്ചക്കാരന്റെ ചിത്രങ്ങൾ തുറക്കുക",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "ക്ലിപ്പ്ബോർഡിൽ നിന്നും ചിത്രങ്ങൾ സ്ഥിരീകരിക്കുക",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "യാന് ഡെ ക്സ സൈറ്റ്",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "ചിത്രം തിരഞ്ഞെടുക്കുക",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "ചിത്രം $1 തിരഞ്ഞെടുക്കുക",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "അനുമതി ആവശ്യമായി വരും",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "ഒരു ചിത്രം ഉപയോഗിച്ച് തിരയാൻ $ENGINE$ നിങ്ങളുടെ ക്യാൻവാസ് ഇമേജ് ഡാറ്റ ആക്സസ് ചെയ്യട്ടെ. ബ്രൌസറിന്റെ വിലാസ ബാറിൽ നിന്നും അനുമതി നിയന്ത്രിക്കാനാകും.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "ചിത്രം തിരഞ്ഞെടുക്കുക",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "ഒരു ഭാഗം തിരഞ്ഞെടുക്കുക",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "റദ്ദാക്കുക",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "അടയ്ക്കുക",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "ബ്രൌസ് ചെയ്യുക",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "ഒട്ടിക്കുക",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "സ്ക്രീൻഷോട്ട് ഉപയോഗിക്കുക",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "തിരയുക",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "ചിത്രം തുറക്കുക",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "ചിത്രം പങ്കിടുക",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "മെനു",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "തിരയൽ മോഡ്",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "ക്രമീകരണങ്ങൾ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "ടൂൾബാറിലേക്കുള്ള പിൻ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "ടൂൾബാറിൽ നിന്നും അൺപിൻ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "വ്യക്തമായ ചിത്രങ്ങള്",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "ഒറിജിനൽ തുറക്കുക",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "ലിങ്ക് പകർത്തുക",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "ചിത്രത്തിന്റെ ലിങ്ക് പകർത്തി.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "ലിങ്ക് പകർത്താൻ പറ്റിയില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "പ്രിവ്യൂ ലഭ്യമല്ല.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "തിരയുന്നു…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "ലിങ്ക് പകർത്തുക",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "അടയ്ക്കുക",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "തുറന്ന പേജ്",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുക",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "ഇമേജുകൾ ഇവിടെ വലിച്ചിടുക",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "ഇവിടം ഇമേജുകൾ ഇടുക",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "ഏറ്റവും വലിയ ചിത്രം",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "ഏറ്റവും വലിയ ചിത്രം",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "ഏറ്റവും ഉയരം",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "ചിത്രത്തിന്റെ ലിങ്ക്",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "ക്രമീകരണങ്ങൾ",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "ബ്രൌസ് ചെയ്യുക",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "ചിത്രം",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "ചിത്രം തുറക്കുക",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "ചിത്രം പങ്കിടുക",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "ക്രമീകരണങ്ങൾ",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "പേജിന്റെ URL സാധുവല്ല.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "സെഷൻ അവസാനിച്ചു.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "സെഷൻ അവസാനിച്ചു. $ENGINE$ എന്ന നമ്പറിലെ ചിത്രം വീണ്ടും തിരയാൻ ശ്രമിക്കുക.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "അപ്ലോഡ് ചെയ്ത ചിത്രം വളരെ വലുതാണ്. $ENGINE$ $SIZE$ വരെയുള്ള ചിത്രങ്ങൾ സ്വീകരിക്കുന്നു.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "ഇമേജ് URL സാധുവല്ല.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "പ്രാദേശിക ഫയൽ URL- കളിൽ നിന്നും ലോഡുചെയ്ത ചിത്രങ്ങൾ തിരയുന്നത് പിന്തുണയ്ക്കുന്നില്ല.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "ബ്രൌസറിന്റെ ടൂൾബാറിലെ പോപ്പ് അപ്പ് വഴി മാത്രമേ ഇമേജ് URL- കൾ തിരയാൻ സാധിക്കൂ. മറ്റൊരു തിരയൽ മോഡ് തിരഞ്ഞെടുക്കുന്നതിന് വിപുലീകരണത്തിന്റെ ഓപ്ഷനുകൾ സന്ദർശിക്കുക.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "ബ്രൌസർ മെനു പോപ്പ് അപ്പ് വഴി മാത്രമേ ഇമേജ് URL- കൾ തിരയാൻ സാധിക്കൂ. മറ്റൊരു തിരയൽ മോഡ് തിരഞ്ഞെടുക്കുന്നതിന് വിപുലീകരണത്തിന്റെ ഓപ്ഷനുകൾ സന്ദർശിക്കുക.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "തിരഞ്ഞെടുത്തവ ചിത്രങ്ങളല്ല.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "കുറച്ച് ചിത്രങ്ങള് തിരഞ്ഞെടുക്കുക. ഒരേ സമയം മൂന്നു ചിത്രങ്ങള് വരെ അപ്ലോഡ് ചെയ്യാം.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "$ENGINE$ ഉപയോഗിച്ച് ചിത്രം തിരയാനായില്ല.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ ആക്സസ് പരിശോധിക്കാൻ നിങ്ങളോട് ആവശ്യപ്പെടുന്നു. അതിന്റെ ടാബിൽ ചെക്ക് പൂര് ത്തിയാക്കുക, പിന്നെ ആവശ്യമെങ്കിൽ വീണ്ടും ശ്രമിക്കുക.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "അതിന്റെ ടാബിൽ $ENGINE$ ലേക്ക് സൈൻ ഇൻ ചെയ്ത് ഇമേജ് തിരയൽ വീണ്ടും ശ്രമിക്കുക.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ പേജിലെ തിരയൽ പേജിലേക്കുള്ള പ്രവേശനം നിഷേധിച്ചു. വിശദാംശങ്ങള് ക്ക് വിതരണക്കാരന്റെ ടാബ് പരിശോധിക്കുക.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "ഐ. കെ. ഇ. എ കുക്കിന് റെ കുറിപ്പ് പരിശോധിക്കുക. ക്യാമറ ഐക്കൺ ലഭ്യമാകുമ്പോഴാണ് തിരയൽ ആരംഭിക്കുക.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "ഈ ഐ. കെ. എ. ഇ. സ്റ്റോറിലെ ഒരു ക്യാമറ ഐക്കൺ കാണിച്ചിരുന്നില്ല. ലഭ്യമായത് സ്റ്റോറിലെ മുൻവശത്തെയും കുക്കി ക്രമീകരണങ്ങളെയും ആശ്രയിച്ചിരിക്കുന്നു.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "ചിത്രങ്ങളുടെ അപ്ലോഡ് ചെയ്യുന്നതിനായി ലെക്സിക്കയ്ക്ക് സജീവ സബ്സ്ക്രിപ്ഷൻ ആവശ്യമാണ്. നിങ്ങള് ക്ക് ഒരു കയ്യിലുണ്ടെങ്കില് , നിങ്ങള് സൈൻ ഇൻ ചെയ്ത് തിരച്ചില് വീണ്ടും ശ്രമിക്കുക.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "പിം ഇയിസിലെ തിരച്ചില് പൂർത്തിയാക്കുക. അതിന്റെ നിബന്ധനകൾ പരിശോധിച്ച് അതിന്റെ പേജിൽ നിങ്ങളുടെ ഫോട്ടോ അപ്ലോഡ് ചെയ്യുക.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "ഈ പേജിൽ ഉള്ളടക്ക സ്ക്രിപ്റ്റുകൾ അനുവദനീയമല്ല.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "ഒരു ചിത്രവും കണ്ടെത്തിയില്ല. ഒരു ചിത്രം തെരഞ്ഞെടുത്ത് വീണ്ടും തിരയുക.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "തിരഞ്ഞെടുത്ത ചിത്രം പങ്കുവെക്കാൻ കഴിയില്ല.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "തിരഞ്ഞെടുത്ത തിരയൽ എഞ്ചിൻ നിലവിലെ തിരയലുകളെ പിന്തുണയ്ക്കുന്നില്ല.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "തിരയുന്നതിനു മുമ്പ് ഒരു പേജ് ഏരിയ തിരഞ്ഞെടുക്കുക.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "തിരയൽ ആരംഭിക്കുന്നതിന് ക്രമീകരണങ്ങളിൽ ഒരു തിരയലുകള് പ്രാപ്തമാക്കുക.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "ഈ തിരയൽ എഞ്ചിൻ പ്രവർത്തനരഹിതമാണ്. മറ്റൊരു എഞ്ചിൻ തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ ക്രമീകരണങ്ങളിൽ അത് പ്രവർത്തനക്ഷമമാക്കുക.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "തിരയൽ പേജിലെ ഫലങ്ങള് ആക്സസ് ചെയ്യാൻ സാധിക്കുന്നില്ല. മെനു > വിപുലീകരണങ്ങൾ സന്ദർശിക്കുക, വിപുളീകരണത്തിനായി \"തിരയൽ പേജ് ഫലങ്ങളിലേക്ക് പ്രവേശനം അനുവദിക്കുക\" ഓപ്ഷൻ പ്രവർത്തനക്ഷമമാക്കുക.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "മാറ്റങ്ങള് പ്രാബല്യത്തില് വരുന്നതിന് ബ്രൌസർ പുനരാരംഭിക്കുക.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "ക്ലിപ്പ്ബോർഡില് നിന്നും ഡാറ്റ കിട്ടുന്നില്ല.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "ക്ലിപ്പ്ബോർഡിലേക്ക് ഡാറ്റ ചേർക്കാനാവില്ല.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "കാൻവാസ് ഡാറ്റ ആക്സസ് ചെയ്യാൻ കഴിയില്ല. വീണ്ടും തിരയുക. $ENGINE$ നിങ്ങളുടെ ക്യാൻവാസ് ഇമേജ് ഡാറ്റയിലേക്ക് പ്രവേശിക്കാൻ അനുവദിക്കുക.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "എന്തോ കുഴപ്പം സംഭവിച്ചു. വെബ് പേജ് വിശകലനം ചെയ്യാനായില്ല.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "എന്തോ കുഴപ്പം സംഭവിച്ചു. കൂടുതൽ വിശദാംശങ്ങള് ക്കായി ബ്രൌസർ കൺസോൾ തുറക്കുക.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "ui_retry": {
+    "message": "വീണ്ടും ശ്രമിക്കുക"
+  },
+  "panel_newSearch": {
+    "message": "പുതിയ തിരയൽ"
+  },
+  "panel_pageCapture": {
+    "message": "പേജ് ക്യാപ്ചർ"
+  },
+  "panel_chooseImage": {
+    "message": "ചിത്രം തിരഞ്ഞെടുക്കുക"
+  },
+  "panel_chooseFile": {
+    "message": "ഫയൽ തിരഞ്ഞെടുക്കുക"
+  },
+  "panel_pasteLabel": {
+    "message": "ചിത്രമോ ലിങ്കോ ഒട്ടിക്കുക"
+  },
+  "panel_captureArea": {
+    "message": "ഭാഗം പകർത്തുക"
+  },
+  "panel_dropHint": {
+    "message": "ഈ പാനലിൽ എവിടെയും ചിത്രങ്ങൾ വലിച്ചിടാം."
+  },
+  "panel_imageLink": {
+    "message": "ചിത്രത്തിന്റെ ലിങ്ക്"
+  },
+  "panel_previewLink": {
+    "message": "ചിത്രത്തിന്റെ പ്രിവ്യൂ"
+  },
+  "panel_linkPrivacy": {
+    "message": "പ്രിവ്യൂ കാണിക്കുമ്പോൾ ചിത്രം ഹോസ്റ്റ് ചെയ്യുന്ന സൈറ്റുമായി ബന്ധപ്പെടാം."
+  },
+  "panel_selectedImage": {
+    "message": "തിരഞ്ഞെടുത്ത ചിത്രം"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "പ്രിവ്യൂ ലഭ്യമല്ല. എന്നാലും ഫയൽ ഉപയോഗിച്ച് തിരയാം."
+  },
+  "panel_urlPreview": {
+    "message": "ഇമേജ് URL പ്രിവ്യൂ"
+  },
+  "panel_loadingPreview": {
+    "message": "പ്രിവ്യൂ ലോഡ് ചെയ്യുന്നു…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "പ്രിവ്യൂ ലഭ്യമല്ല. എന്നാലും ലിങ്ക് ഉപയോഗിച്ച് തിരയാം."
+  },
+  "panel_imagePreviews": {
+    "message": "ചിത്ര പ്രിവ്യൂ"
+  },
+  "panel_chooseEngines": {
+    "message": "തിരയൽ എഞ്ചിനുകൾ തിരഞ്ഞെടുക്കുക"
+  },
+  "panel_enableEngines": {
+    "message": "തിരയൽ എഞ്ചിനുകൾ പ്രവർത്തനക്ഷമമാക്കുക"
+  },
+  "panel_openTabs": {
+    "message": "ടാബുകൾ തുറക്കുക"
+  },
+  "panel_manageEngines": {
+    "message": "തിരയൽ എഞ്ചിനുകൾ നിയന്ത്രിക്കുക"
+  },
+  "panel_filterEnabled": {
+    "message": "സജീവ തിരയൽ എഞ്ചിനുകൾ ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "panel_filterEngines": {
+    "message": "തിരയൽ എഞ്ചിനുകൾ ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "panel_availableEngines": {
+    "message": "ലഭ്യമായ തിരയൽ എഞ്ചിനുകൾ"
+  },
+  "ui_clearFilter": {
+    "message": "ഫിൽട്ടർ നീക്കുക"
+  },
+  "ui_openSettings": {
+    "message": "ക്രമീകരണങ്ങൾ തുറക്കുക"
+  },
+  "panel_uploadOnly": {
+    "message": "ഫയൽ അപ്‌ലോഡ് മാത്രം"
+  },
+  "ui_done": {
+    "message": "പൂർത്തിയായി"
+  },
+  "settings_showEnabled": {
+    "message": "പ്രവർത്തനക്ഷമമായവ മാത്രം കാണിക്കുക"
+  },
+  "settings_addEngines": {
+    "message": "കൂടുതൽ തിരയൽ എഞ്ചിനുകൾ"
+  },
+  "settings_findEngines": {
+    "message": "തിരയൽ എഞ്ചിനുകൾ കണ്ടെത്തുക"
+  },
+  "settings_searchAllEngines": {
+    "message": "തിരയൽ എഞ്ചിനുകൾ ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "ui_undo": {
+    "message": "പഴയപടിയാക്കുക"
+  },
+  "settings_dragReorder": {
+    "message": "ക്രമം മാറ്റാൻ വലിക്കുക"
+  },
+  "settings_moveUp": {
+    "message": "മുകളിലേക്ക് നീക്കുക"
+  },
+  "settings_moveDown": {
+    "message": "താഴേക്ക് നീക്കുക"
+  },
+  "settings_contextMenu": {
+    "message": "വലത് ക്ലിക്ക് മെനു"
+  },
+  "settings_showOnRightClick": {
+    "message": "വലത് ക്ലിക്ക് മെനുവിൽ കാണിക്കുക"
+  },
+  "settings_menuLayout": {
+    "message": "മെനു ഓപ്ഷനുകൾ"
+  },
+  "ui_off": {
+    "message": "ഓഫ്"
+  },
+  "settings_imageTab": {
+    "message": "വേറൊരു ടാബിൽ"
+  },
+  "settings_extensionViewer": {
+    "message": "ചിത്ര വ്യൂവർ"
+  },
+  "settings_advancedMenu": {
+    "message": "വിപുലമായ മെനു ഓപ്ഷനുകൾ"
+  },
+  "settings_imageInput": {
+    "message": "ചിത്രത്തിന്റെ ഉറവിടം"
+  },
+  "settings_addOpenImage": {
+    "message": "മെനുവിൽ ചിത്രങ്ങൾ തുറക്കുന്നതിനുള്ള കമാൻഡ് ചേർക്കുക"
+  },
+  "settings_addShareImage": {
+    "message": "മെനുവിൽ ചിത്രങ്ങൾ പങ്കിടുന്നതിനുള്ള കമാൻഡ് ചേർക്കുക"
+  },
+  "settings_preferences": {
+    "message": "മുൻഗണനകൾ"
+  },
+  "settings_advanced": {
+    "message": "വിപുലമായ ക്രമീകരണങ്ങൾ"
+  },
+  "settings_startingFocus": {
+    "message": "സൈഡ് പാനലിലെ പ്രാരംഭ ഫോക്കസ്"
+  },
+  "panel_findMatches": {
+    "message": "പൊരുത്തപ്പെടുന്ന ചിത്രങ്ങൾ കണ്ടെത്തുക"
+  },
+  "panel_yourImage": {
+    "message": "നിങ്ങളുടെ ചിത്രം"
+  },
+  "panel_openingCapture": {
+    "message": "സ്ക്രീൻഷോട്ട് ടൂൾ തുറക്കുന്നു…"
+  },
+  "panel_preparingCapture": {
+    "message": "സ്ക്രീൻഷോട്ട് തയ്യാറാക്കുന്നു…"
+  },
+  "panel_captureInstruction": {
+    "message": "പേജിൽ വലിച്ച് ഒരു ഭാഗം തിരഞ്ഞെടുക്കുക. തുടർന്ന് «സ്ക്രീൻഷോട്ട് ഉപയോഗിക്കുക» ക്ലിക്ക് ചെയ്യുക."
+  },
+  "panel_linkTooLong": {
+    "message": "ചിത്രത്തിന്റെ ലിങ്കിന് പരമാവധി 2,048 അക്ഷരങ്ങളേ പാടുള്ളൂ."
+  },
+  "panel_invalidLink": {
+    "message": "http:// അല്ലെങ്കിൽ https:// എന്ന് തുടങ്ങുന്ന ചിത്രത്തിന്റെ നേരിട്ടുള്ള ലിങ്ക് നൽകുക."
+  },
+  "panel_uploadNeeded": {
+    "message": "ചിത്ര ഫയൽ ആവശ്യമാണ്"
+  },
+  "panel_preparingImage": {
+    "message": "ചിത്രം തയ്യാറാക്കുന്നു…"
+  },
+  "panel_searchImage": {
+    "message": "ചിത്രം ഉപയോഗിച്ച് തിരയുക"
+  },
+  "panel_captureNoPage": {
+    "message": "ഒരു വെബ് പേജ് തുറന്ന് വീണ്ടും ക്യാപ്ചർ ചെയ്യാൻ ശ്രമിക്കുക."
+  },
+  "panel_captureUnavailable": {
+    "message": "ഈ പേജിൽ സ്ക്രീൻഷോട്ട് എടുക്കാനാവില്ല. മറ്റൊരു വെബ് പേജിൽ ശ്രമിക്കുക."
+  },
+  "panel_captureTabChanged": {
+    "message": "നിങ്ങൾ മറ്റൊരു ടാബിലേക്ക് മാറി. വേണ്ട പേജിൽ വീണ്ടും സ്ക്രീൻഷോട്ട് എടുക്കുക."
+  },
+  "panel_capturePageChanged": {
+    "message": "പേജ് മാറി. പുതിയ സ്ക്രീൻഷോട്ട് എടുക്കാൻ തുടങ്ങുക."
+  },
+  "panel_captureTabClosed": {
+    "message": "സ്ക്രീൻഷോട്ട് എടുക്കുകയായിരുന്ന ടാബ് അടച്ചു."
+  },
+  "panel_captureFailed": {
+    "message": "ആ ഭാഗം പകർത്താനായില്ല. സ്ക്രീൻഷോട്ട് എടുക്കാൻ വീണ്ടും ശ്രമിക്കുക."
+  },
+  "panel_noActiveTab": {
+    "message": "സജീവമായ ബ്രൗസർ ടാബ് ഇല്ല. ഒരു ടാബ് തുറന്ന് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "panel_prepareFailed": {
+    "message": "എല്ലാ ചിത്രങ്ങളും തയ്യാറാക്കാന് കഴിഞ്ഞില്ല. പുതിയൊരു തിരയൽ ആരംഭിക്കുക, വീണ്ടും ചിത്രങ്ങള് തിരഞ്ഞെടുക്കുക."
+  },
+  "panel_searchFailed": {
+    "message": "തിരയൽ തുടങ്ങാനായില്ല. സജീവ തിരയൽ എഞ്ചിനുകൾ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "panel_searchRequested": {
+    "message": "തിരയൽ അഭ്യർത്ഥന അയച്ചു. ഫലങ്ങൾ തുറന്ന ടാബുകളിൽ നോക്കുക."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "തിരയൽ തുടങ്ങിയോ എന്ന് സ്ഥിരീകരിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് തുറന്ന ടാബുകൾ പരിശോധിക്കുക."
+  },
+  "panel_dropFailed": {
+    "message": "വലിച്ചിട്ട ഇനം ഉപയോഗിക്കാനായില്ല. ഒരു ചിത്രം തിരഞ്ഞെടുക്കുകയോ അതിന്റെ നേരിട്ടുള്ള ലിങ്ക് ഒട്ടിക്കുകയോ ചെയ്യുക."
+  },
+  "panel_readingClipboard": {
+    "message": "ക്ലിപ്പ്ബോർഡ് വായിക്കുന്നു…"
+  },
+  "panel_clipboardDenied": {
+    "message": "ക്ലിപ്പ്ബോർഡ് ആക്‌സസ് ചെയ്യാനായില്ല. കീബോർഡ് കുറുക്കുവഴി ഉപയോഗിച്ച് പാനലിൽ ഒട്ടിക്കുക അല്ലെങ്കിൽ ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക."
+  },
+  "panel_clipboardEmpty": {
+    "message": "ചിത്രമോ അതിന്റെ ലിങ്കോ പകർത്തി ഇവിടെ ഒട്ടിക്കുക."
+  },
+  "panel_clipboardFailed": {
+    "message": "ക്ലിപ്പ്ബോർഡ് വായിക്കാനായില്ല. ഒരു ഫയൽ തിരഞ്ഞെടുത്തുനോക്കുക."
+  },
+  "panel_preparingImages": {
+    "message": "ചിത്രങ്ങൾ തയ്യാറാക്കുന്നു…"
+  },
+  "panel_imageTooLarge": {
+    "message": "ചിത്ര ഫയലിന്റെ വലുപ്പം 300 MB-യിൽ കൂടരുത്."
+  },
+  "panel_invalidFile": {
+    "message": "ഒരു ഇമേജ് ഫയൽ തെരഞ്ഞെടുത്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "panel_readFilesFailed": {
+    "message": "ഫയലുകൾ വായിക്കാനായില്ല. അവ വീണ്ടും തിരഞ്ഞെടുക്കുക."
+  },
+  "panel_openSettingsFailed": {
+    "message": "ക്രമീകരണങ്ങൾ തുറക്കാൻ കഴിഞ്ഞില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+  },
+  "panel_noMatchingEngines": {
+    "message": "ഈ ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്ന സജീവ തിരയൽ എഞ്ചിനുകളില്ല."
+  },
+  "panel_noEngines": {
+    "message": "തിരയൽ എഞ്ചിനുകളൊന്നും പ്രവർത്തനക്ഷമമല്ല."
+  },
+  "settings_noMatches": {
+    "message": "ഈ ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്ന തിരയൽ എഞ്ചിനുകളില്ല."
+  },
+  "settings_enableEngine": {
+    "message": "ഒരു എഞ്ചിൻ തിരയാൻ തുടങ്ങട്ടെ."
+  },
+  "settings_enableContextEngine": {
+    "message": "മെനുവിൽ ഒരു തിരയൽ കമാൻഡ് ചേർക്കാൻ ഒരു തിരച്ചിൽ എഞ്ചിൻ പ്രാപ്തമാക്കുക."
+  },
+  "settings_saving": {
+    "message": "മാറ്റങ്ങൾ സംരക്ഷിക്കുന്നു…"
+  },
+  "settings_saveFailed": {
+    "message": "ചില മാറ്റങ്ങൾ പ്രയോഗിക്കാനായില്ല."
+  },
+  "settings_saved": {
+    "message": "മാറ്റങ്ങൾ സംരക്ഷിച്ചു."
+  },
+  "panel_filePreview": {
+    "message": "പ്രിവ്യൂഃ $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "തിരയൽ എഞ്ചിനുകളുടെ തിരഞ്ഞെടുപ്പ് സംരക്ഷിച്ചിട്ടില്ല."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — ചിത്ര ഫയൽ ആവശ്യമാണ്",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — ചിത്ര ഫയൽ ആവശ്യമാണ്",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "തിരയൽ തുടങ്ങണോ? പരമാവധി $COUNT$ ടാബുകൾ തുറക്കും.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "പരമാവധി $COUNT$ ടാബുകൾ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "തിരയുമ്പോൾ ചിത്രമോ അതിന്റെ ലിങ്കോ തിരഞ്ഞെടുത്ത തിരയൽ എഞ്ചിനുകളിലേക്ക് അയയ്ക്കും."
+  },
+  "panel_availableCount": {
+    "message": "ലഭ്യമായ $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ തിരഞ്ഞെടുത്തത്",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "$COUNT$ ചിത്രങ്ങൾ ഉപയോഗിച്ച് തിരയുക",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ അധികമായി",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "$ENGINES$ ഉപയോഗിച്ചുള്ള തിരയൽ തുടങ്ങിയോ എന്ന് സ്ഥിരീകരിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് തുറന്ന ടാബുകൾ പരിശോധിക്കുക.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "ഫലത്തിന്റെ $COUNT$ ടാബ് ഒരു ഗ്രൂപ്പിൽ തുറന്നു.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "ഫലങ്ങളുടെ $COUNT$ ടാബുകൾ ഒരു ഗ്രൂപ്പിൽ തുറന്നു.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "ഫലത്തിന്റെ $COUNT$ ടാബ് തുറന്നു.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "ഫലങ്ങളുടെ $COUNT$ ടാബുകൾ തുറന്നു.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ $ENGINES$ ഉപയോഗിച്ചുള്ള തിരയൽ തുടങ്ങിയോ എന്ന് സ്ഥിരീകരിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുന്നതിന് മുമ്പ് തുറന്ന ടാബുകൾ പരിശോധിക്കുക.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "നിങ്ങളുടെ മുൻനിര തിരഞ്ഞെടുപ്പ് മാറ്റമില്ലാത്തതാണ്."
+  },
+  "panel_maxImages": {
+    "message": "പരമാവധി 3 ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുക."
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ ഫയൽ ഒഴിവാക്കി.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ ഫയലുകൾ ഒഴിവാക്കി.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ പ്രാപ്തമാക്കിയത്",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "ക്രമം മാറ്റാൻ വലിക്കുകയോ അമ്പടയാളങ്ങൾ ഉപയോഗിക്കുകയോ ചെയ്യുക"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ പ്രവർത്തനരഹിതമാക്കി.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "മുകളിലേക്ക് നീക്കുക — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "താഴേക്ക് നീക്കുക — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "മെനുവിലെ തിരയൽ എഞ്ചിൻ: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "ആകെയുള്ള $TOTAL$ എണ്ണത്തിൽ $ENGINE$ ഇപ്പോൾ $POSITION$-ാം സ്ഥാനത്താണ്.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "തിരയൽ പാനൽ തുറക്കുന്നു."
+  },
+  "pageStartup_panelError": {
+    "message": "തിരയൽ പാനൽ തുറക്കാൻ കഴിഞ്ഞില്ല."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "തുറക്കൽ ക്രമീകരണങ്ങൾ..."
+  },
+  "pageStartup_optionsError": {
+    "message": "ക്രമീകരണങ്ങൾ തുറക്കാൻ കഴിഞ്ഞില്ല."
+  },
+  "ui_reload": {
+    "message": "വീണ്ടും ലോഡ് ചെയ്യുക"
+  },
+  "localeCode": {
+    "message": "ml",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

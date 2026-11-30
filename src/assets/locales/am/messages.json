@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "ተሞክሮዎን ይገምግሙ"
+  },
+  "feedback_oneStar": {
+    "message": "አንድ ኮከብ"
+  },
+  "feedback_stars": {
+    "message": "ከ5 $COUNT$ ኮከቦች",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "የደረጃ መስጫ ጥያቄውን ዝጋ"
+  },
+  "feedback_openError": {
+    "message": "ገጹ መክፈት አልተቻለም። እንደገና ለመሞከር ኮከብ ይምረጡ።"
+  },
+  "feedback_opening": {
+    "message": "ገጹን በመክፈት ላይ…"
+  },
+  "feedback_saving": {
+    "message": "ምርጫዎን በማስቀመጥ ላይ…"
+  },
+  "feedback_saveError": {
+    "message": "ምርጫዎን ማስቀመጥ አልተቻለም። እንደገና ይሞክሩ።"
+  },
+  "feedback_sendFeedback": {
+    "message": "የግል አስተያየት ይላኩ"
+  },
+  "feedback_reportProblem": {
+    "message": "ችግር አሳውቅ"
+  },
+  "feedback_helpHeading": {
+    "message": "እርዳታ እና ግብረመልስ"
+  },
+  "feedback_writeReview": {
+    "message": "በChrome Web Store ላይ ግምገማ ይጻፉ"
+  },
   "storeDesc": {
-    "message": "ይህን የChrome ቅጥያ በመጠቀም የፎቶን ምንጭ ይፈልጉ፣ በቅጽበታዊ ገጽ እይታ ላይ ያለን ምርት ይለዩ ወይም ተመሳሳይ ምስሎችን ያነጻጽሩ። የቆረጡትን የምስል ክፍል በChrome የጎን ፓነል ይመልከቱና ወደ መረጡት የፍለጋ አገልግሎት ይላኩ።\n\n10 የፍለጋ ፕሮግራሞች፣ 4 በነባሪ የነቃ\n✅ Google Lens፣ Bing Visual Search፣ Yandex Images እና TinEye ነቅተው በአዲስ ጫን ላይ ተመርጠዋል።\n✅ ለመጀመሪያ ፍለጋዎ ከስድስቱ አማራጭ አቅራቢዎች ለማንቃት “Settings” ይክፈቱ እና “Add engines” ን ይምረጡ።\n✅ የተለየ ኢንዴክስ ለመፈለግ Baiduን ወይም Sogouን ሞክሩ ወይም SauceNAOን በመጠቀም ስዕላዊ መግለጫን ከምንጩ ለማወቅ።\n✅ ለሀሳብ Pinterestን ሞክሩ እና በፎቶ ላይ ያለ እቃ ለሚመስሉ ምርቶች SHEIN እና Wildberries ፈትሹ።\n✅ የፍለጋ ፕሮግራሞችን ያብሩ ወይም ያጥፉ እና በ“Settings” ውስጥ እንደገና ይዘዙዋቸው። ምርጫዎችዎ ከተዘመኑ በኋላ ያልፋሉ።\n✅ አንድ፣ ብዙ ወይም ሁሉንም የነቁ ሞተሮችን ይምረጡ። እነሱን ማወዳደር እንዲችሉ እያንዳንዱ በራሱ ትር ውስጥ ውጤቶችን ይከፍታል።\n\nበምስል መፈለግ በቀኝ ጠቅታ\n⚡ በድረ-ገጹ ላይ ያለውን ምስል በቀኝ ጠቅ ያድርጉ እና ከቅጥያ ሜኑ ውስጥ ለመፈለግ አንድ ሞተር ይምረጡ።\n⚡ ከንዑስ ምናሌው ውስጥ ካሉ ሁሉም የነቁ አቅራቢዎች ጋር ተመሳሳይ ፍለጋን ለማሄድ “All enabled engines” ን ይምረጡ።\n⚡ ፍተሻ ከማካሄድዎ በፊት ምስሉን በራሱ ለማየት “Open image” ን ይምረጡ።\n⚡ በአዲስ ጭነት ላይ ቅጥያው እርስዎ ጠቅ ያደረጉትን ፎቶ በአቅራቢያ ያሉ ምስሎችን እና መጠኖችን ይፈልጋል።\n\nበቅጽበታዊ ገጽ እይታ መፈለግ\n✂️ አሁን ካለው ገጽ ቀጥሎ ያለውን የChrome የጎን ፓነል ለመክፈት በመሳሪያ አሞሌው ላይ ያለውን የኤክስቴንሽን አዶ ጠቅ ያድርጉ።\n✂️ “Capture area” ን ይምረጡ እና በሚታየው ገጽ ዙሪያ አራት ማዕዘን ይሳሉ።\n✂️ ሰብሉ በሚፈልጉት ንጥል ላይ እንዲያተኩር መግለጫ ጽሑፎችን፣ ሜኑዎችን እና የተዝረከረኩ ነገሮችን ይተዉ።\n✂️ “Use capture” ን ይምረጡ፣ የሰብል ቅድመ እይታን ይመልከቱ እና ሞተሮችን ከመረጡ በኋላ “Search image” ን ጠቅ ያድርጉ።\n✂️ “Capture area” ከጠፋ ያነሱትን ስክሪን ሾት ይለጥፉ ወይም ይስቀሉ እና ከፓነሉ ላይ ይፈልጉት።\n\nበፎቶ፣ በቅንጥብ ሰሌዳ ወይም በዩአርኤል ይፈልጉ\n⬆️ የተቀመጠ ምስል ወይም ቅጽበታዊ ገጽ እይታን ለመጨመር “Choose file” የሚለውን ይጫኑ። ቅድመ እይታውን ይመልከቱ እና ሊጠቀሙባቸው የሚፈልጓቸውን አቅራቢዎች ይምረጡ።\n⬆️ በጎን ፓነል ውስጥ እስከ ሶስት ፋይሎችን ጎትት እና ጣል አድርግ። ፍለጋ ከማካሄድዎ በፊት እነሱን ለመገምገም ጥፍር አከሎችን ጠቅ ያድርጉ።\n⬆️ የተቀዳ ምስል ወይም ቀጥታ ማገናኛ ከቅንጥብ ሰሌዳህ ላይ ለጥፍ። የ“Paste” ቁልፍ ወደ ቅንጥብ ሰሌዳዎ መዳረሻ ሊጠይቅ ይችላል።\n⬆️ በቀጥታ የኤችቲቲፒ ወይም HTTPS አድራሻ በ“Image link” ያስገቡ እና ትክክለኛው ምስል መሆኑን ለማረጋገጥ “Preview link” ን ይምረጡ።\n⬆️ የሊንኩ ቅድመ እይታ መጫን ካልተሳካ አሁንም ይህን አይነት ሊንክ ከሚደግፍ አቅራቢ ጋር በዩአርኤል መፈለግ ይችላሉ።\n⬆️ አንድ ሞተር “Upload only” የሚል ምልክት ከተደረገበት ምስሉን ያስቀምጡ እና “Choose file” ን ጠቅ በማድረግ ከተመሳሳዩ አቅራቢ ጋር ቼክ ለማስኬድ።\n\nበውጤቶቹ ውስጥ ምን መፈለግ እንዳለበት\n⭐ ተመሳሳዩን ፎቶ በሚያሳዩ ገፆች ላይ የገጽ ቀኖችን፣ መግለጫ ጽሑፎችን እና ክሬዲቶችን በመፈተሽ የምስሉን ምንጭ ያግኙ።\n⭐ ክሬዲቱን ለአሳታሚ ወይም ፈጣሪ መልሰው ይከተሉ እና ምስሉን እንዴት እንደሚገልጹ፣ ቀን እና እንደሚያቀርቡ ያረጋግጡ።\n⭐ የቅጂዎችን መጠን በበርካታ ተዛማጅ ገፆች እና ዝርዝሮች ላይ በማነፃፀር ከፍተኛ ጥራት ያለው ምስል ያግኙ።\n⭐ ተመሳሳይ ምስሎችን ፈልጉ፤ ውጤቶቹ ተመሳሳይ ነገርን፣ የተለየ የፎቶ ክፍልን ወይም ከሌላ አቅጣጫ የታየ ምስልን ያሳዩ እንደሆነ ይመልከቱ።\n⭐ የመጀመሪያው የውጤቶች ስብስብ በጣም ጥቂት ግጥሚያዎች ካሳዩ ወይም እርስዎን የሚስቡ ዝርዝሮችን ካጡ ሁለተኛ አቅራቢን ይሞክሩ።\n⭐ ከተቀመጠ ፎቶ፣ የዝርዝር ምስል ወይም ከተቆረጠ ቅጽበታዊ ገጽ እይታ ጋር ለማዛመድ የምርት ፍለጋን በምስል ይጠቀሙ።\n⭐ እርስዎ ከሚከታተሉት ትክክለኛ ንጥል ጋር መመሳሰልን ለመለየት የምርትን ቅርፅ እና ስርዓተ-ጥለት በአቅራቢዎች ያወዳድሩ።\n⭐ ምስል እንደገና ጥቅም ላይ የዋለበትን ይመልከቱ። እያንዳንዱ አስፋፊ ስዕሉን እንዴት እንዳቀረበ ለማየት ቀኖችን እና መግለጫ ጽሑፎችን ያወዳድሩ።\n\nወደ አቅራቢዎች የሚላከው\nℹ️ የመረጧቸው አቅራቢዎች እንደ ግቤቱ ፍለጋ ሲያደርጉ ምስሉን ወይም ዩአርኤሉን ይቀበላሉ።\nℹ️ ቅጥያው ፋይሉን ለአገልግሎት አቅራቢው በሚያዘጋጅበት ጊዜ ለጊዜው በአሳሽዎ ውስጥ ሊያከማች ይችላል።\nℹ️ ቀጥታ የምስል ማገናኛን ቅድመ እይታ ማየት ፍለጋዎን ከመጀመርዎ በፊት የሚያገለግለውን ጣቢያ ማግኘት ይችላል።\nℹ️ እያንዳንዱ አቅራቢ የእርስዎን ግብአት በራሱ ደንቦች ያስተናግዳል። ፋይሉን ከመላክዎ በፊት ቅድመ እይታውን ይመልከቱ።\n\nበ Chrome ውስጥ ይጀምሩ\n▶️ ወደ Chrome አክልን ይምረጡ እና ይህን ቅጥያ ከመሳሪያ አሞሌዎ ጋር ለማያያዝ የኤክስቴንሽን ሜኑውን ይክፈቱ።\n▶️ ይህንን ቅጥያ በራስዎ ፎቶ ለመሞከር የጎን ፓነሉን ይክፈቱ እና የተቀመጠ ምስል ያስገቡ።\n▶️ ሁለት አቅራቢዎችን ይምረጡ እና ውጤቱን ከመጀመሪያው ፍለጋ በሚከፈቱት ትሮች ውስጥ ያወዳድሩ።"
+    "message": "ይህን የChrome ቅጥያ በመጠቀም የፎቶን ምንጭ ይፈልጉ፣ በቅጽበታዊ ገጽ እይታ ላይ ያለን ምርት ይለዩ ወይም ተመሳሳይ ምስሎችን ያነጻጽሩ። የቆረጡትን የምስል ክፍል በChrome የጎን ፓነል ይመልከቱና ወደ መረጡት የፍለጋ አገልግሎት ይላኩ።\n\n10 የፍለጋ ፕሮግራሞች፣ 4 በነባሪ የነቃ\n✅ Google Lens፣ Bing Visual Search፣ Yandex Images እና TinEye ነቅተው በአዲስ ጫን ላይ ተመርጠዋል።\n✅ ለመጀመሪያ ፍለጋዎ ከስድስቱ አማራጭ አቅራቢዎች ለማንቃት “Settings” ይክፈቱ እና “ተጨማሪ የፍለጋ ሞተሮች” ን ይምረጡ።\n✅ የተለየ ኢንዴክስ ለመፈለግ Baiduን ወይም Sogouን ሞክሩ ወይም SauceNAOን በመጠቀም ስዕላዊ መግለጫን ከምንጩ ለማወቅ።\n✅ ለሀሳብ Pinterestን ሞክሩ እና በፎቶ ላይ ያለ እቃ ለሚመስሉ ምርቶች SHEIN እና Wildberries ፈትሹ።\n✅ የፍለጋ ፕሮግራሞችን ያብሩ ወይም ያጥፉ እና በ“Settings” ውስጥ እንደገና ይዘዙዋቸው። ምርጫዎችዎ ከተዘመኑ በኋላ ያልፋሉ።\n✅ አንድ፣ ብዙ ወይም ሁሉንም የነቁ ሞተሮችን ይምረጡ። እነሱን ማወዳደር እንዲችሉ እያንዳንዱ በራሱ ትር ውስጥ ውጤቶችን ይከፍታል።\n\nበምስል መፈለግ በቀኝ ጠቅታ\n⚡ በድረ-ገጹ ላይ ያለውን ምስል በቀኝ ጠቅ ያድርጉ እና ከቅጥያ ሜኑ ውስጥ ለመፈለግ አንድ ሞተር ይምረጡ።\n⚡ ከንዑስ ምናሌው ውስጥ ካሉ ሁሉም የነቁ አቅራቢዎች ጋር ተመሳሳይ ፍለጋን ለማሄድ “All enabled engines” ን ይምረጡ።\n⚡ ፍተሻ ከማካሄድዎ በፊት ምስሉን በራሱ ለማየት “Open image” ን ይምረጡ።\n⚡ በአዲስ ጭነት ላይ ቅጥያው እርስዎ ጠቅ ያደረጉትን ፎቶ በአቅራቢያ ያሉ ምስሎችን እና መጠኖችን ይፈልጋል።\n\nበቅጽበታዊ ገጽ እይታ መፈለግ\n✂️ አሁን ካለው ገጽ ቀጥሎ ያለውን የChrome የጎን ፓነል ለመክፈት በመሳሪያ አሞሌው ላይ ያለውን የኤክስቴንሽን አዶ ጠቅ ያድርጉ።\n✂️ “Capture area” ን ይምረጡ እና በሚታየው ገጽ ዙሪያ አራት ማዕዘን ይሳሉ።\n✂️ ሰብሉ በሚፈልጉት ንጥል ላይ እንዲያተኩር መግለጫ ጽሑፎችን፣ ሜኑዎችን እና የተዝረከረኩ ነገሮችን ይተዉ።\n✂️ “Use capture” ን ይምረጡ፣ የሰብል ቅድመ እይታን ይመልከቱ እና ሞተሮችን ከመረጡ በኋላ “ምስል ፈልግ” ን ጠቅ ያድርጉ።\n✂️ “Capture area” ከጠፋ ያነሱትን ስክሪን ሾት ይለጥፉ ወይም ይስቀሉ እና ከፓነሉ ላይ ይፈልጉት።\n\nበፎቶ፣ በቅንጥብ ሰሌዳ ወይም በዩአርኤል ይፈልጉ\n⬆️ የተቀመጠ ምስል ወይም ቅጽበታዊ ገጽ እይታን ለመጨመር “Choose file” የሚለውን ይጫኑ። ቅድመ እይታውን ይመልከቱ እና ሊጠቀሙባቸው የሚፈልጓቸውን አቅራቢዎች ይምረጡ።\n⬆️ በጎን ፓነል ውስጥ እስከ ሶስት ፋይሎችን ጎትት እና ጣል አድርግ። ፍለጋ ከማካሄድዎ በፊት እነሱን ለመገምገም ጥፍር አከሎችን ጠቅ ያድርጉ።\n⬆️ የተቀዳ ምስል ወይም ቀጥታ ማገናኛ ከቅንጥብ ሰሌዳህ ላይ ለጥፍ። የ“Paste” ቁልፍ ወደ ቅንጥብ ሰሌዳዎ መዳረሻ ሊጠይቅ ይችላል።\n⬆️ በቀጥታ የኤችቲቲፒ ወይም HTTPS አድራሻ በ“Image link” ያስገቡ እና ትክክለኛው ምስል መሆኑን ለማረጋገጥ “የምስሉን ቅድመ ዕይታ አሳይ” ን ይምረጡ።\n⬆️ የሊንኩ ቅድመ እይታ መጫን ካልተሳካ አሁንም ይህን አይነት ሊንክ ከሚደግፍ አቅራቢ ጋር በዩአርኤል መፈለግ ይችላሉ።\n⬆️ አንድ ሞተር “Upload only” የሚል ምልክት ከተደረገበት ምስሉን ያስቀምጡ እና “Choose file” ን ጠቅ በማድረግ ከተመሳሳዩ አቅራቢ ጋር ቼክ ለማስኬድ።\n\nበውጤቶቹ ውስጥ ምን መፈለግ እንዳለበት\n⭐ ተመሳሳዩን ፎቶ በሚያሳዩ ገፆች ላይ የገጽ ቀኖችን፣ መግለጫ ጽሑፎችን እና ክሬዲቶችን በመፈተሽ የምስሉን ምንጭ ያግኙ።\n⭐ ክሬዲቱን ለአሳታሚ ወይም ፈጣሪ መልሰው ይከተሉ እና ምስሉን እንዴት እንደሚገልጹ፣ ቀን እና እንደሚያቀርቡ ያረጋግጡ።\n⭐ የቅጂዎችን መጠን በበርካታ ተዛማጅ ገፆች እና ዝርዝሮች ላይ በማነፃፀር ከፍተኛ ጥራት ያለው ምስል ያግኙ።\n⭐ ተመሳሳይ ምስሎችን ፈልጉ፤ ውጤቶቹ ተመሳሳይ ነገርን፣ የተለየ የፎቶ ክፍልን ወይም ከሌላ አቅጣጫ የታየ ምስልን ያሳዩ እንደሆነ ይመልከቱ።\n⭐ የመጀመሪያው የውጤቶች ስብስብ በጣም ጥቂት ግጥሚያዎች ካሳዩ ወይም እርስዎን የሚስቡ ዝርዝሮችን ካጡ ሁለተኛ አቅራቢን ይሞክሩ።\n⭐ ከተቀመጠ ፎቶ፣ የዝርዝር ምስል ወይም ከተቆረጠ ቅጽበታዊ ገጽ እይታ ጋር ለማዛመድ የምርት ፍለጋን በምስል ይጠቀሙ።\n⭐ እርስዎ ከሚከታተሉት ትክክለኛ ንጥል ጋር መመሳሰልን ለመለየት የምርትን ቅርፅ እና ስርዓተ-ጥለት በአቅራቢዎች ያወዳድሩ።\n⭐ ምስል እንደገና ጥቅም ላይ የዋለበትን ይመልከቱ። እያንዳንዱ አስፋፊ ስዕሉን እንዴት እንዳቀረበ ለማየት ቀኖችን እና መግለጫ ጽሑፎችን ያወዳድሩ።\n\nወደ አቅራቢዎች የሚላከው\nℹ️ የመረጧቸው አቅራቢዎች እንደ ግቤቱ ፍለጋ ሲያደርጉ ምስሉን ወይም ዩአርኤሉን ይቀበላሉ።\nℹ️ ቅጥያው ፋይሉን ለአገልግሎት አቅራቢው በሚያዘጋጅበት ጊዜ ለጊዜው በአሳሽዎ ውስጥ ሊያከማች ይችላል።\nℹ️ ቀጥታ የምስል ማገናኛን ቅድመ እይታ ማየት ፍለጋዎን ከመጀመርዎ በፊት የሚያገለግለውን ጣቢያ ማግኘት ይችላል።\nℹ️ እያንዳንዱ አቅራቢ የእርስዎን ግብአት በራሱ ደንቦች ያስተናግዳል። ፋይሉን ከመላክዎ በፊት ቅድመ እይታውን ይመልከቱ።\n\nበ Chrome ውስጥ ይጀምሩ\n▶️ ወደ Chrome አክልን ይምረጡ እና ይህን ቅጥያ ከመሳሪያ አሞሌዎ ጋር ለማያያዝ የኤክስቴንሽን ሜኑውን ይክፈቱ።\n▶️ ይህንን ቅጥያ በራስዎ ፎቶ ለመሞከር የጎን ፓነሉን ይክፈቱ እና የተቀመጠ ምስል ያስገቡ።\n▶️ ሁለት አቅራቢዎችን ይምረጡ እና ውጤቱን ከመጀመሪያው ፍለጋ በሚከፈቱት ትሮች ውስጥ ያወዳድሩ።"
   },
   "extensionName": {
-    "message": "በምስል መፈለግ"
+    "message": "በምስል መፈለግ",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "በChrome ፎቶን በቀኝ ጠቅ ያድርጉ ወይም ቅጽበታዊ ገጽ እይታ ይጠቀሙ። ተመሳሳይ ምስሎችን በ10 የፍለጋ ሞተሮች ያግኙ።"
+    "message": "በChrome ፎቶን በቀኝ ጠቅ ያድርጉ ወይም ቅጽበታዊ ገጽ እይታ ይጠቀሙ። ተመሳሳይ ምስሎችን በ10 የፍለጋ ሞተሮች ያግኙ።",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "ሁሉም የፍለጋ ሞተሮች",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "ምስሉን በሁሉም ሞተሮች ፈልግ",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "ምስሉን በ$ENGINE$ ፈልግ",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "ምስሉን በሁሉም ሞተሮች ፈልግ",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "ምስል ክፈት",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "ምስሉን አጋራ",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "ምስሉን በሁሉም ሞተሮች ፈልግ",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "ምስሉን በ$ENGINE$ ፈልግ",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "የፍለጋ ሞተሮች",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "የፍለጋ ሞተሮችን መለወጥ እና ትዕዛዛቸውን ማበጀት (ጎትት እና ጣል)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "የPinterest ውጤቶች፦ $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "ተጨማሪ ውጤቶችን ጫን",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "ተጨማሪ ውጤቶችን በመጫን ላይ…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "ተጨማሪ ውጤቶችን መጫን አልተቻለም። እንደገና ይሞክሩ።",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest ለዚህ ምስል ተዛማጅ ውጤት አላገኘም።",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "የፍለጋ ሁነታ",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "ምስሉን በሁሉም ሞተሮች ፈልግ",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "የቀኝ ጠቅታ ምናሌ",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "ሁሉም የነቁ ሞተሮች",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "ሁሉም አንድ ላይ",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "አንድ ላይ ወይም ለየብቻ",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "አንድ ላይ ወይም ለየብቻ",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "ለየብቻ ብቻ",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "ለየብቻ ብቻ",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "በቀኝ ጠቅታ ምናሌ አሳይ",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "የምስሉን አገናኝ ተጠቀም",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "የተመረጠውን ምስል ስቀል",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "አካባቢ ምረጥ",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "ክፍት ምስሎች",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "ምስሎችን ያጋሩ",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "የአሳሽ መሳሪያ አሞሌ",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "የአሳሽ ምናሌ",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "ከአሳሽ መሳሪያ አሞሌ",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "ከአሳሽ መሳሪያ አሞሌ አዝራር",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "ማሰናከል",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "ከአሳሽ ምናሌ",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "ከአሳሽ ምናሌ አወጣጥ",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "ማሰናከል",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "የ URL ን ይምረጡ",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "ምስል ይምረጡ",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "መያዝ",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "አሰሳ",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "የ URL ን ይምረጡ",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "ምስል ይምረጡ",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "መያዝ",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "ምስል ስቀል",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "የምስል አገናኝ",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "ከክሊፕቦርድ ምስሎችን ይምረጡ",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "የተመረጡት ሞተሮች በጎን ፓነል እና በቀኝ ጠቅታ ምናሌው ይገኛሉ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "የድር ገጽ ምስልን በቀኝ ጠቅ በማድረግ ፍለጋ ይጀምሩ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "የሚታዩትን የፍለጋ ትዕዛዞች ይምረጡ። ሲጠፋ የቅጥያው ምናሌ አይታይም።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "ከቀኝ ጠቅታ ምናሌ ሲፈልጉ ቅጥያው ምስሉን እንዴት እንደሚያገኝ ይምረጡ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "ጠቅ ካደረጉበት ምስል ጋር የተደራረቡ ወይም በአቅራቢያው ያሉ ምስሎችንም ይፈልጋል።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "በገጹ ላይ የሚገኙ ሌሎች የምስሉን ስሪቶችም ይፈልጉ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "አገናኙን ሊያግዱ ለሚችሉ የፍለጋ ሞተሮች የምስሉን ፋይል ይልካል።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "የምስል መክፈቻውን በቀኝ ጠቅታ ምናሌ ያሳዩ እና ምስሉ የሚከፈትበትን ቦታ ይምረጡ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "በራሱ ላይ ጠቅ ያደረገውን ምስል ይክፈቱ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "ምስል ሲከፈት የፍለጋ አስፋፊ ውስጥ ያለውን ምስል ተመልካች ይጠቀሙ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "የስርዓተ ክወናዎ የመጋራት ምናሌ በመጠቀም ጠቅ ያደረገውን ምስል ይላኩ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "ለጋራ WebP እና AVIF ምስሎችን ወደ PNG ይቀይሩ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "ከመሳሪያ አሞሌው ውስጥ ምስል እንዴት እንደሚሰጥ ይምረጡ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "ሁሉንም ሞተሮች ለመፈለግ አማራጭ የት እንደሚታይ ይምረጡ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "የማስገባት ገጽ ሲከፈት ከክሊፕቦርዱ ላይ ያለውን ምስል ይጠቀሙ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "ብሩህ ወይም ጨለማ ገጽታ ይምረጡ ወይም የስርዓትዎን ቅንብር ይከተሉ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "የፍለጋ ውጤቶች ሲከፈቱ አሁን ያለው ትር ንቁ ሆኖ ይቆያል።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "የጎን ፓነሉ ትኩረት ሲያገኝ መጀመሪያ የትኛው መቆጣጠሪያ እንደሚመረጥ ይወስኑ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "ከመፈለግህ በፊት የክሊፕቦርድ ምስል ተመልከት።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "ከሞተር ስሞች ጋር የአቅራቢ አርማዎችን ያሳዩ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "የአሜሪካ የGoogle ውጤቶችን ለማግኘት ይህን አማራጭ ያጥፉ።",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "com ወይም .ru የያንድክስ ስሪት ይምረጡ ለፍለጋዎች.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "የተለያዩ",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "አዲስ ትሮችን ከበስተጀርባ ክፈት",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "ገጽታ",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "የስርዓት ነባሪ",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "ብሩህ",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "ጨለማ",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "የፍለጋ ሞተር አዶዎችን አሳይ",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "ጉግል ክልል ይምረጡ",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "በአቅራቢያ ያሉትን ምስሎች ፈልግ",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "አማራጭ የምስል መጠኖች ይፈልጉ",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "አገናኞችን ሊያግዱ በሚችሉ ሞተሮች ላይ ይስቀሉ",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "የተጋሩ ምስሎችን ይቀይሩ",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "ሁልጊዜ ተመልካቹ ውስጥ ምስሎችን ይክፈቱ",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "ከክሊፕቦርድ የተወሰዱ ምስሎችን ያረጋግጡ",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "የያንድክስ ጣቢያ",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "ምስል ይምረጡ",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "ምስል $1 ይምረጡ",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "ፈቃድ ያስፈልጋል",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "$ENGINE$ ምስል ጋር ለመፈለግ የእርስዎን ሸራ ምስል ውሂብ ለመድረስ መፍቀድ. ፍቃዱ በአሳሽ አድራሻ አሞሌ ላይ ሊስተዳደር ይችላል።",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "ምስል ይምረጡ",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "አካባቢ ምረጥ",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "ተወው",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "ዝጋ",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "አሰሳ",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "ለጥፍ",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "የተቀረጸውን ምስል ተጠቀም",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "ፈልግ",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "ምስል ክፈት",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "ምስሉን አጋራ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "ምናሌ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "የፍለጋ ሁነታ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "ቅንብሮች",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "ወደ መሳሪያ አሞሌ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "ከመሳሪያ አሞሌው ላይ አጣራ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "ግልጽ ምስሎች",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "ዋናውን ክፈት",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "አገናኙን ቅዳ",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "የምስሉ አገናኝ ተቀድቷል።",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "አገናኙን መገልበጥ አልቻልኩም። እባክህ እንደገና ሞክር።",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "ቅድመ ዕይታ አይገኝም።",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "በመፈለግ ላይ…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "አገናኙን ቅዳ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "ዝጋ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "ክፍት ገጽ",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "ምስሎችን ይምረጡ",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "ምስሎችን እዚህ ስቧቸው",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "ምስሎችን እዚህ ጣል",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "ትልቁ ምስል",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "ሰፊው ምስል",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "ከፍተኛው ምስል",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "የምስል አገናኝ",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "ቅንብሮች",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "አሰሳ",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "ምስል",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "ምስል ክፈት",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "ምስሉን አጋራ",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "ቅንብሮች",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "የገጹ ዩአርኤል ልክ አይደለም።",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "ስብሰባው አልፏል።",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "ስብሰባው አልፏል። በ $ENGINE$ ላይ ያለውን ምስል እንደገና ለመፈለግ ሞክር።",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "የተጫነው ምስል በጣም ትልቅ ነው። $ENGINE$ እስከ $SIZE$ የሚደርሱ ምስሎችን ይቀበላል ።",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "የ ምስሉ ዩ አር ኤል ልክ አይደለም.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "ከአካባቢያዊ ፋይል ዩአርኤሎች የተጫኑ ምስሎችን መፈለግ አይደገፍም።",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "የምስል ዩአርኤሎችን መፈለግ የሚደገፈው በአሳሽ መሳሪያ አሞሌ ብቅ-ባይ ውስጥ ብቻ ነው። የተለየ የፍለጋ ሁነታ ለመምረጥ የማስፋፊያውን አማራጮች ይጎብኙ።",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "የምስል ዩአርኤሎችን መፈለግ የሚደገፈው በአሳሽ ምናሌ ብቅ-ባይ ውስጥ ብቻ ነው። የተለየ የፍለጋ ሁነታ ለመምረጥ የማስፋፊያውን አማራጮች ይጎብኙ።",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "የተመረጡት ዕቃዎች ምስሎች አይደሉም።",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "ያነሰ ምስሎችን ይምረጡ። እስከ ሶስት ምስሎች በአንድ ጊዜ ሊጫኑ ይችላሉ.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "በ$ENGINE$ ላይ ምስሉን መፈለግ አልተቻለም።",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ መዳረሻውን እንዲያረጋግጡ ይጠይቃል. በካርታው ውስጥ ያለውን ቼክ አጠናቅቅ፣ ከዚያም አስፈላጊ ከሆነ እንደገና ሞክር።",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "በካርታው ውስጥ ወደ $ENGINE$ ይግቡ፣ ከዚያም የምስል ፍለጋውን እንደገና ይሞክሩ።",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ የፍለጋ ገጹን ለመድረስ ፈቃደኛ አልሆነም። ዝርዝር መረጃ ለማግኘት የአቅራቢውን ትር ይመልከቱ።",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "የ IKEA ኩኪ ጥያቄን ይመልከቱ. የካሜራ አዶው ከተገኘ ፍለጋው ይጀምራል።",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "ይህ የ IKEA መደብር ፊት ለፊት አንድ ካሜራ አዶ አላሳየም ነበር. ተደራሽነት በሱቅ ፊት ለፊት እና በኩኪ ቅንብሮች ላይ የተመሠረተ ነው።",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "ለሌክሲካ ምስሎችን ለማውረድ ንቁ የሆነ ምዝገባ ያስፈልጋል። ካለህ መልመጃህን አስገባና ፍለጋውን እንደገና ሞክር።",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "በፒም አይስ ውስጥ ያለውን ፍለጋ ያጠናቅቁ። የሥዕል መግለጫዎቹን ተመልከት፤ ፎቶህን በገጹ ላይ አውርድ።",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "በዚህ ገጽ ላይ የይዘት ስክሪፕቶች አይፈቀዱም።",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "ምንም ምስል አልተገኘም። አንድ ምስል በመምረጥ እንደገና ለመፈለግ ሞክር።",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "የተመረጠው ምስል ሊጋራ አይችልም።",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "የተመረጠው የፍለጋ ሞተር የአሁኑን የፍለጊያ ዘዴ አይደግፍም።",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "ከመፈለግህ በፊት ለመያዝ የሚፈለገውን የገጽ አካባቢ ምረጥ።",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "ፍለጋን ለመጀመር በቅንብሮች ውስጥ የፍለጋ ሞተር ያስችል።",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "ይህ የፍለጋ ሞተር ተሰርዟል። ሌላ ሞተር ይምረጡ ወይም በቅንብሮች ውስጥ ያግኙት።",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "የፍለጋ ገጽ ውጤቶችን ማግኘት አይቻልም። ምናሌ > ቅጥያዎች ይጎብኙ እና ቅጥያው \"የፍለጋ ገጽ ውጤቶችን ለመድረስ ፍቃድ ይስጡ\" የሚለውን አማራጭ ይክፈቱ።",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "ለውጦቹ እንዲታከሙ አሳሹን ዳግም ይጀምሩ።",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "ከክሊፕቦርዱ ውሂብ ማግኘት አልቻልኩም.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "ወደ ክሊፕቦርድ ውሂብ ማከል አይችሉም.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "የሸራሸራ ውሂብ መዳረሻ ማግኘት አይችሉም. እንደገና ፍለጋ ይሞክሩ እና $ENGINE$ የእርስዎን ሸራ ምስል ውሂብ መዳረሻ ያስችልዎታል.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "የሆነ ነገር ተበላሸ። ድረ ገጹን መመርመር አልተቻለም።",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "የሆነ ነገር ተበላሸ። ተጨማሪ ዝርዝሮችን ለማግኘት የአሳሽ ኮንሶሉን ይክፈቱ.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "ቅንብሮች"
+  },
+  "ui_retry": {
+    "message": "እንደገና ሞክር"
+  },
+  "panel_newSearch": {
+    "message": "አዲስ ፍለጋ"
+  },
+  "panel_pageCapture": {
+    "message": "ገጽ ማግኛ"
+  },
+  "panel_chooseImage": {
+    "message": "ምስል ይምረጡ"
+  },
+  "panel_chooseFile": {
+    "message": "ፋይል ምረጥ"
+  },
+  "panel_pasteLabel": {
+    "message": "ምስል ወይም አገናኝ ለጥፍ"
+  },
+  "panel_captureArea": {
+    "message": "አካባቢ አንሳ"
+  },
+  "panel_dropHint": {
+    "message": "ምስሎችን በዚህ ፓነል ውስጥ በማንኛውም ቦታ ጎትተው ይጣሉ።"
+  },
+  "panel_imageLink": {
+    "message": "የምስል አገናኝ"
+  },
+  "panel_previewLink": {
+    "message": "የምስሉን ቅድመ ዕይታ አሳይ"
+  },
+  "panel_linkPrivacy": {
+    "message": "የምስሉን ቅድመ ዕይታ ማሳየት ከጣቢያው ጋር ግንኙነት ሊፈጥር ይችላል።"
+  },
+  "panel_selectedImage": {
+    "message": "የተመረጠው ምስል"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "ቅድመ ዕይታው አይገኝም። በፋይሉ መፈለግ ይችላሉ።"
+  },
+  "panel_urlPreview": {
+    "message": "የምስል ዩ አር ኤል ቅድመ እይታ"
+  },
+  "panel_loadingPreview": {
+    "message": "ቅድመ ዕይታውን በመጫን ላይ…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "ቅድመ ዕይታው አይገኝም። በአገናኙ መፈለግ ይችላሉ።"
+  },
+  "panel_imagePreviews": {
+    "message": "የሥዕል ቅድመ እይታዎች"
+  },
+  "panel_chooseEngines": {
+    "message": "የፍለጋ ሞተሮችን ምረጥ"
+  },
+  "panel_enableEngines": {
+    "message": "የፍለጋ ሞተሮችን አንቃ"
+  },
+  "panel_openTabs": {
+    "message": "ትሮችን ክፈት"
+  },
+  "panel_manageEngines": {
+    "message": "የፍለጋ ሞተሮችን አስተዳድር"
+  },
+  "panel_filterEnabled": {
+    "message": "የነቁ የፍለጋ ሞተሮችን አጣራ"
+  },
+  "panel_filterEngines": {
+    "message": "የፍለጋ ሞተሮችን አጣራ"
+  },
+  "panel_availableEngines": {
+    "message": "የሚገኙ የፍለጋ ሞተሮች"
+  },
+  "ui_clearFilter": {
+    "message": "ማጣሪያውን አጽዳ"
+  },
+  "ui_openSettings": {
+    "message": "ቅንብሮችን ክፈት"
+  },
+  "panel_uploadOnly": {
+    "message": "የምስል ፋይል ብቻ"
+  },
+  "ui_done": {
+    "message": "ጨርስ"
+  },
+  "settings_showEnabled": {
+    "message": "የነቁትን ብቻ አሳይ"
+  },
+  "settings_addEngines": {
+    "message": "ተጨማሪ የፍለጋ ሞተሮች"
+  },
+  "settings_findEngines": {
+    "message": "የፍለጋ ሞተሮችን ፈልግ"
+  },
+  "settings_searchAllEngines": {
+    "message": "የፍለጋ ሞተሮችን አጣራ"
+  },
+  "ui_undo": {
+    "message": "ቀልብስ"
+  },
+  "settings_dragReorder": {
+    "message": "ለማስተካከል ጎትት"
+  },
+  "settings_moveUp": {
+    "message": "ወደ ላይ አንቀሳቅስ"
+  },
+  "settings_moveDown": {
+    "message": "ወደ ታች አንቀሳቅስ"
+  },
+  "settings_contextMenu": {
+    "message": "የቀኝ ጠቅታ ምናሌ"
+  },
+  "settings_showOnRightClick": {
+    "message": "በቀኝ ጠቅታ ምናሌ አሳይ"
+  },
+  "settings_menuLayout": {
+    "message": "የምናሌ አቀማመጥ"
+  },
+  "ui_off": {
+    "message": "ጠፍቷል"
+  },
+  "settings_imageTab": {
+    "message": "በተለየ ትር"
+  },
+  "settings_extensionViewer": {
+    "message": "የምስል መመልከቻ"
+  },
+  "settings_advancedMenu": {
+    "message": "የላቁ የምናሌ አማራጮች"
+  },
+  "settings_imageInput": {
+    "message": "የምስል ምንጭ"
+  },
+  "settings_addOpenImage": {
+    "message": "በምስሎች ላይ ለመክፈት ትእዛዝ ይጨምሩ"
+  },
+  "settings_addShareImage": {
+    "message": "በምስሎች ላይ ለማጋራት ትዕዛዝ አክሉ"
+  },
+  "settings_preferences": {
+    "message": "ምርጫዎች"
+  },
+  "settings_advanced": {
+    "message": "የላቁ ቅንብሮች"
+  },
+  "settings_startingFocus": {
+    "message": "በጎን ፓነል ውስጥ የመጀመሪያ ትኩረት"
+  },
+  "panel_findMatches": {
+    "message": "ተመሳሳይ ምስሎችን ፈልግ"
+  },
+  "panel_yourImage": {
+    "message": "የእርስዎ ምስል"
+  },
+  "panel_openingCapture": {
+    "message": "የማያ ገጽ መቅረጫውን በመክፈት ላይ…"
+  },
+  "panel_preparingCapture": {
+    "message": "የተቀረጸውን ምስል በማዘጋጀት ላይ…"
+  },
+  "panel_captureInstruction": {
+    "message": "በገጹ ላይ በመጎተት አካባቢውን ይምረጡ፣ ከዚያ «የተቀረጸውን ምስል ተጠቀም»ን ጠቅ ያድርጉ።"
+  },
+  "panel_linkTooLong": {
+    "message": "የምስሉ አገናኝ ከ2,048 ቁምፊዎች መብለጥ የለበትም።"
+  },
+  "panel_invalidLink": {
+    "message": "በhttp:// ወይም https:// የሚጀምር ቀጥተኛ የምስል አገናኝ ያስገቡ።"
+  },
+  "panel_uploadNeeded": {
+    "message": "የምስል ፋይል ያስፈልጋል"
+  },
+  "panel_preparingImage": {
+    "message": "ምስሉን በማዘጋጀት ላይ…"
+  },
+  "panel_searchImage": {
+    "message": "ምስል ፈልግ"
+  },
+  "panel_captureNoPage": {
+    "message": "አንድ ድረ ገጽ ይክፈቱ እና እንደገና ለመያዝ ይሞክሩ."
+  },
+  "panel_captureUnavailable": {
+    "message": "በዚህ ገጽ ላይ የማያ ገጽ ምስል ማንሳት አይቻልም። ሌላ ድረ ገጽ ይሞክሩ።"
+  },
+  "panel_captureTabChanged": {
+    "message": "ወደ ሌላ ትር ተሸጋግረዋል። በሚፈልጉት ገጽ ላይ ቀረጻውን እንደገና ይጀምሩ።"
+  },
+  "panel_capturePageChanged": {
+    "message": "ገጹ ተለውጧል። ቀረጻውን እንደገና ይጀምሩ።"
+  },
+  "panel_captureTabClosed": {
+    "message": "ምስል የሚቀረጽበት ትር ተዘግቷል።"
+  },
+  "panel_captureFailed": {
+    "message": "ይህን አካባቢ መቅረጽ አልተቻለም። ቀረጻውን እንደገና ይጀምሩ።"
+  },
+  "panel_noActiveTab": {
+    "message": "ንቁ የአሳሽ ትር የለም። ትር ከፍተው እንደገና ይሞክሩ።"
+  },
+  "panel_prepareFailed": {
+    "message": "እያንዳንዱን ምስል ማዘጋጀት አልቻልኩም. አዲስ ፍለጋ ይጀምሩ እና ምስሎችን እንደገና ይምረጡ."
+  },
+  "panel_searchFailed": {
+    "message": "ፍለጋውን መጀመር አልተቻለም። የነቁትን ሞተሮች ይፈትሹና እንደገና ይሞክሩ።"
+  },
+  "panel_searchRequested": {
+    "message": "የፍለጋ ጥያቄው ተልኳል። ውጤቶቹን በተከፈቱት ትሮች ይመልከቱ።"
+  },
+  "panel_searchUnconfirmed": {
+    "message": "ፍለጋው መጀመሩን ማረጋገጥ አልተቻለም። እንደገና ከመሞከርዎ በፊት የተከፈቱትን ትሮች ይመልከቱ።"
+  },
+  "panel_dropFailed": {
+    "message": "የጣሉትን ንጥል መጠቀም አልተቻለም። ምስል ይምረጡ ወይም ቀጥተኛ አገናኙን ይለጥፉ።"
+  },
+  "panel_readingClipboard": {
+    "message": "ከቅንጥብ ሰሌዳ በማንበብ ላይ…"
+  },
+  "panel_clipboardDenied": {
+    "message": "ቅንጥብ ሰሌዳውን መጠቀም አልተቻለም። በቁልፍ ሰሌዳው በፓነሉ ውስጥ ይለጥፉ ወይም ፋይል ይምረጡ።"
+  },
+  "panel_clipboardEmpty": {
+    "message": "ምስሉን ወይም አገናኙን ቅድተው እዚህ ይለጥፉ።"
+  },
+  "panel_clipboardFailed": {
+    "message": "ቅንጥብ ሰሌዳውን ማንበብ አልተቻለም። ፋይል ይምረጡ።"
+  },
+  "panel_preparingImages": {
+    "message": "ምስሎቹን በማዘጋጀት ላይ…"
+  },
+  "panel_imageTooLarge": {
+    "message": "የምስል ፋይሉ ከ300 ሜባ መብለጥ የለበትም።"
+  },
+  "panel_invalidFile": {
+    "message": "አንድ ምስል ፋይል ይምረጡ እና እንደገና ይሞክሩ."
+  },
+  "panel_readFilesFailed": {
+    "message": "ፋይሎቹን ማንበብ አልተቻለም። እንደገና ይምረጡ።"
+  },
+  "panel_openSettingsFailed": {
+    "message": "ቅንብሮችን መክፈት አልተቻለም። እባክህ እንደገና ሞክር።"
+  },
+  "panel_noMatchingEngines": {
+    "message": "ከማጣሪያው ጋር የሚዛመድ የነቃ ሞተር የለም።"
+  },
+  "panel_noEngines": {
+    "message": "የነቃ የፍለጋ ሞተር የለም።"
+  },
+  "settings_noMatches": {
+    "message": "ከማጣሪያው ጋር የሚዛመድ ሞተር የለም።"
+  },
+  "settings_enableEngine": {
+    "message": "ፍለጋውን ለመጀመር ሞተር ያስችል።"
+  },
+  "settings_enableContextEngine": {
+    "message": "የፍለጋ ሞተር ወደ ምናሌው የፍለጊያ ትእዛዝ ለማከል ያስችል።"
+  },
+  "settings_saving": {
+    "message": "ለውጦችን በማስቀመጥ ላይ…"
+  },
+  "settings_saveFailed": {
+    "message": "አንዳንድ ለውጦችን መተግበር አልተቻለም።"
+  },
+  "settings_saved": {
+    "message": "ለውጦቹ ተቀምጠዋል።"
+  },
+  "panel_filePreview": {
+    "message": "ቅድመ እይታ: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "የሞተሮች ምርጫ አልተቀመጠም።"
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — የምስል ፋይል ያስፈልጋል",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — የምስል ፋይል ያስፈልጋል",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "ፍለጋውን ይጀምሩ? እስከ $COUNT$ ትሮች ይከፈታሉ።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "እስከ $COUNT$ ትሮች",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "ሲፈልጉ ምስሉ ወይም አገናኙ ወደ ተመረጡት ሞተሮች ይላካል።"
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ ይገኛል",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ ተመርጧል",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "በ$COUNT$ ምስሎች ፈልግ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ ተጨማሪ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "ፍለጋው በ$ENGINES$ ላይ መጀመሩን ማረጋገጥ አልተቻለም። እንደገና ከመሞከርዎ በፊት የተከፈቱትን ትሮች ይመልከቱ።",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "የውጤት ትር $COUNT$ በቡድን ተከፍቷል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "በቡድን የተከፈቱ የውጤት ትሮች፦ $COUNT$።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "የውጤት ትር $COUNT$ ተከፍቷል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "የተከፈቱ የውጤት ትሮች፦ $COUNT$።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ ፍለጋው በ$ENGINES$ ላይ መጀመሩን ማረጋገጥ አልተቻለም። እንደገና ከመሞከርዎ በፊት የተከፈቱትን ትሮች ይመልከቱ።",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "የቀድሞ ምርጫህ አልተለወጠም።"
+  },
+  "panel_maxImages": {
+    "message": "እስከ 3 ምስሎችን ይምረጡ።"
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ ፋይል ተዘሏል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ ፋይሎች ተዘለዋል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ ተቆጣጣሪ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "ቅደም ተከተሉን ለመቀየር ጎትቱ ወይም ቀስቶቹን ይጠቀሙ"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ ተሰናክሏል።",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "ወደ ላይ አንቀሳቅስ — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "ወደ ታች አንቀሳቅስ — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "የምናሌው የፍለጋ ሞተር፦ $ENGINE$።",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$፦ ከ$TOTAL$ ውስጥ ቦታ $POSITION$።",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "የፍለጋ ፓነል በመክፈት..."
+  },
+  "pageStartup_panelError": {
+    "message": "የፍለጋ ፓነሉን መክፈት አልተቻለም።"
+  },
+  "pageStartup_optionsOpening": {
+    "message": "የመክፈቻ ቅንብሮች..."
+  },
+  "pageStartup_optionsError": {
+    "message": "ቅንብሮችን መክፈት አልተቻለም።"
+  },
+  "ui_reload": {
+    "message": "እንደገና ጫን"
+  },
+  "localeCode": {
+    "message": "am",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

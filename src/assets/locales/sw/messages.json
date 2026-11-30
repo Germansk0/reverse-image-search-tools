@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Kadiria matumizi yako"
+  },
+  "feedback_oneStar": {
+    "message": "Nyota moja"
+  },
+  "feedback_stars": {
+    "message": "Nyota $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Funga ombi la kutoa ukadiriaji"
+  },
+  "feedback_openError": {
+    "message": "Ukurasa haukuweza kufunguliwa. Chagua nyota ili ujaribu tena."
+  },
+  "feedback_opening": {
+    "message": "Inafungua ukurasa…"
+  },
+  "feedback_saving": {
+    "message": "Inahifadhi chaguo lako…"
+  },
+  "feedback_saveError": {
+    "message": "Chaguo lako halikuweza kuhifadhiwa. Jaribu tena."
+  },
+  "feedback_sendFeedback": {
+    "message": "Tuma maoni ya faragha"
+  },
+  "feedback_reportProblem": {
+    "message": "Ripoti tatizo"
+  },
+  "feedback_helpHeading": {
+    "message": "Msaada & maoni"
+  },
+  "feedback_writeReview": {
+    "message": "Andika ukaguzi kwenye Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Tumia kiendelezi hiki cha Chrome kutafuta kwa picha: tafuta chanzo cha picha, tambua bidhaa kwenye picha ya skrini au linganisha picha zinazofanana. Kagua sehemu uliyokata kwenye paneli ya kando ya Chrome na uitume kwa huduma za utafutaji unazochagua.\n\nInjini 10 za utaftaji, 4 zimewezeshwa kwa chaguo-msingi\n✅ Google Lens, Bing Visual Search, Yandex Images, na TinEye zimewashwa na kuchaguliwa kwenye usakinishaji mpya.\n✅ Fungua “Settings” na uchague “Add engines” ili kuwasha watoa huduma wowote kati ya sita wa hiari kwa utafutaji wako wa kwanza.\n✅ Jaribu Baidu au Sogou ili kutafuta faharasa tofauti, au tumia SauceNAO kufuatilia kielelezo hadi chanzo chake.\n✅ Jaribu Pinterest kwa mawazo na uangalie SHEIN na Wildberries kwa bidhaa zinazofanana na kipengee kwenye picha.\n✅ Washa au zima injini za utafutaji na uzipange upya katika “Settings”. Mapendeleo yako yanaendelea baada ya kusasisha.\n✅ Chagua injini moja, kadhaa, au zote zilizowezeshwa. Kila moja hufungua matokeo kwenye kichupo chake ili uweze kuyalinganisha.\n\nKutafuta kwa picha kwa kubofya kulia\n⚡ Bofya kulia picha kwenye ukurasa wa wavuti na uchague injini kutoka kwa menyu ya kiendelezi ili kuitafuta.\n⚡ Chagua “All enabled engines” ili kuendesha utafutaji sawa na watoa huduma wote waliowezeshwa kutoka kwenye menyu ndogo.\n⚡ Chagua “Open image” ili kukagua picha yenyewe katika kichupo tofauti kabla ya kutafuta.\n⚡ Kwenye usakinishaji mpya, kiendelezi hutafuta picha na saizi zilizo karibu za picha uliyobofya.\n\nKutafuta kwa picha ya skrini\n✂️ Bofya ikoni ya kiendelezi kwenye upau wa vidhibiti ili kufungua paneli ya kando ya Chrome karibu na ukurasa wa sasa.\n✂️ Chagua “Capture area” na chora mstatili kuzunguka sehemu ya ukurasa unaoonekana unaotaka kuangalia.\n✂️ Wacha manukuu, menyu na msongamano ili kuweka mazao yakilenga kipengee unachotaka kutafuta.\n✂️ Chagua “Use capture”, angalia onyesho la kukagua, na ubofye “Search image” baada ya kuchagua injini zako.\n✂️ Ikiwa “Capture area” haipo, bandika au pakia picha ya skrini uliyopiga na utafute kutoka kwenye kidirisha.\n\nTafuta kwa picha, ubao wa kunakili au URL\n⬆️ Bofya “Choose file” ili kuongeza picha au picha ya skrini iliyohifadhiwa. Angalia onyesho la kukagua na uchague watoa huduma unaotaka kutumia.\n⬆️ Buruta na udondoshe hadi faili tatu kwenye kidirisha cha pembeni. Bofya vijipicha ili kuvikagua kabla ya kufanya utafutaji.\n⬆️ Bandika picha iliyonakiliwa au kiungo cha moja kwa moja kutoka kwenye ubao wako wa kunakili. Kitufe cha “Paste” kinaweza kuomba ufikiaji wa ubao wako wa kunakili.\n⬆️ Weka anwani ya moja kwa moja ya HTTP au HTTPS katika “Image link”, kisha uchague “Preview link” ili kuthibitisha kuwa ni picha sahihi.\n⬆️ Ikiwa onyesho la kukagua kiungo litashindwa kupakia, bado unaweza kutafuta kwa kutumia URL ukitumia mtoa huduma anayetumia aina hii ya kiungo.\n⬆️ Ikiwa injini imewekwa alama ya “Upload only”, hifadhi picha na ubofye “Choose file” ili kufanya ukaguzi na mtoa huduma sawa.\n\nNini cha kutafuta katika matokeo\n⭐ Kagua tarehe za uchapishaji, maelezo ya picha na majina ya wapigapicha kwenye kurasa zenye picha ileile ili ujue ilikotoka.\n⭐ Fuata mkopo kwa mchapishaji au mtayarishaji na uangalie jinsi wanavyoelezea, tarehe na kuwasilisha picha.\n⭐ Pata taswira ya ubora wa juu kwa kulinganisha vipimo vya nakala kwenye kurasa na uorodheshaji kadhaa zinazolingana.\n⭐ Chunguza picha zinazolingana na uangalie kama zinaonyesha kitu kilekile, sehemu tofauti ya picha, au mwonekano kutoka upande mwingine.\n⭐ Jaribu mtoa huduma wa pili ikiwa seti ya kwanza ya matokeo inaonyesha mechi chache sana au inakosa maelezo yanayokuvutia.\n⭐ Tumia utafutaji wa bidhaa kwa picha ili kulinganisha kipengee kutoka kwa picha iliyohifadhiwa, picha ya orodha, au picha ya skrini iliyopunguzwa.\n⭐ Linganisha umbo na mchoro wa bidhaa kwa wachuuzi ili kueleza uwiano wa karibu kutoka kwa bidhaa unayotaka.\n⭐ Angalia mahali ambapo picha ilitumiwa tena. Linganisha tarehe na maelezo mafupi ili kuangalia jinsi kila mchapishaji alivyowasilisha picha.\n\nNini hutumwa kwa watoa huduma\nℹ️ Watoa huduma uliowachagua hupokea picha au URL yake unapotafuta, kulingana na ingizo.\nℹ️ Kiendelezi kinaweza kuhifadhi faili kwa muda kwenye kivinjari chako huku ikiitayarisha kwa mtoa huduma.\nℹ️ Kuchungulia kiungo cha picha moja kwa moja kunaweza kuwasiliana na tovuti inayoihudumia kabla ya kuzindua utafutaji wako.\nℹ️ Kila mtoa huduma hushughulikia mchango wako chini ya sheria zake. Angalia onyesho la kukagua kabla ya kutuma faili.\n\nAnza kutumia Chrome\n▶️ Chagua Ongeza kwenye Chrome na ufungue menyu ya Viendelezi ili kubandika kiendelezi hiki kwenye upau wako wa vidhibiti.\n▶️ Fungua kidirisha cha pembeni na udondoshe picha iliyohifadhiwa ili kujaribu kiendelezi hiki kwa picha yako mwenyewe.\n▶️ Chagua watoa huduma wawili na ulinganishe matokeo katika vichupo vinavyofunguliwa kutoka kwa utafutaji wako wa kwanza."
+    "message": "Tumia kiendelezi hiki cha Chrome kutafuta kwa picha: tafuta chanzo cha picha, tambua bidhaa kwenye picha ya skrini au linganisha picha zinazofanana. Kagua sehemu uliyokata kwenye paneli ya kando ya Chrome na uitume kwa huduma za utafutaji unazochagua.\n\nInjini 10 za utaftaji, 4 zimewezeshwa kwa chaguo-msingi\n✅ Google Lens, Bing Visual Search, Yandex Images, na TinEye zimewashwa na kuchaguliwa kwenye usakinishaji mpya.\n✅ Fungua “Settings” na uchague “Injini zaidi za utafutaji” ili kuwasha watoa huduma wowote kati ya sita wa hiari kwa utafutaji wako wa kwanza.\n✅ Jaribu Baidu au Sogou ili kutafuta faharasa tofauti, au tumia SauceNAO kufuatilia kielelezo hadi chanzo chake.\n✅ Jaribu Pinterest kwa mawazo na uangalie SHEIN na Wildberries kwa bidhaa zinazofanana na kipengee kwenye picha.\n✅ Washa au zima injini za utafutaji na uzipange upya katika “Settings”. Mapendeleo yako yanaendelea baada ya kusasisha.\n✅ Chagua injini moja, kadhaa, au zote zilizowezeshwa. Kila moja hufungua matokeo kwenye kichupo chake ili uweze kuyalinganisha.\n\nKutafuta kwa picha kwa kubofya kulia\n⚡ Bofya kulia picha kwenye ukurasa wa wavuti na uchague injini kutoka kwa menyu ya kiendelezi ili kuitafuta.\n⚡ Chagua “All enabled engines” ili kuendesha utafutaji sawa na watoa huduma wote waliowezeshwa kutoka kwenye menyu ndogo.\n⚡ Chagua “Open image” ili kukagua picha yenyewe katika kichupo tofauti kabla ya kutafuta.\n⚡ Kwenye usakinishaji mpya, kiendelezi hutafuta picha na saizi zilizo karibu za picha uliyobofya.\n\nKutafuta kwa picha ya skrini\n✂️ Bofya ikoni ya kiendelezi kwenye upau wa vidhibiti ili kufungua paneli ya kando ya Chrome karibu na ukurasa wa sasa.\n✂️ Chagua “Capture area” na chora mstatili kuzunguka sehemu ya ukurasa unaoonekana unaotaka kuangalia.\n✂️ Wacha manukuu, menyu na msongamano ili kuweka mazao yakilenga kipengee unachotaka kutafuta.\n✂️ Chagua “Use capture”, angalia onyesho la kukagua, na ubofye “Tafuta kwa picha” baada ya kuchagua injini zako.\n✂️ Ikiwa “Capture area” haipo, bandika au pakia picha ya skrini uliyopiga na utafute kutoka kwenye kidirisha.\n\nTafuta kwa picha, ubao wa kunakili au URL\n⬆️ Bofya “Choose file” ili kuongeza picha au picha ya skrini iliyohifadhiwa. Angalia onyesho la kukagua na uchague watoa huduma unaotaka kutumia.\n⬆️ Buruta na udondoshe hadi faili tatu kwenye kidirisha cha pembeni. Bofya vijipicha ili kuvikagua kabla ya kufanya utafutaji.\n⬆️ Bandika picha iliyonakiliwa au kiungo cha moja kwa moja kutoka kwenye ubao wako wa kunakili. Kitufe cha “Paste” kinaweza kuomba ufikiaji wa ubao wako wa kunakili.\n⬆️ Weka anwani ya moja kwa moja ya HTTP au HTTPS katika “Image link”, kisha uchague “Hakiki picha” ili kuthibitisha kuwa ni picha sahihi.\n⬆️ Ikiwa onyesho la kukagua kiungo litashindwa kupakia, bado unaweza kutafuta kwa kutumia URL ukitumia mtoa huduma anayetumia aina hii ya kiungo.\n⬆️ Ikiwa injini imewekwa alama ya “Upload only”, hifadhi picha na ubofye “Choose file” ili kufanya ukaguzi na mtoa huduma sawa.\n\nNini cha kutafuta katika matokeo\n⭐ Kagua tarehe za uchapishaji, maelezo ya picha na majina ya wapigapicha kwenye kurasa zenye picha ileile ili ujue ilikotoka.\n⭐ Fuata mkopo kwa mchapishaji au mtayarishaji na uangalie jinsi wanavyoelezea, tarehe na kuwasilisha picha.\n⭐ Pata taswira ya ubora wa juu kwa kulinganisha vipimo vya nakala kwenye kurasa na uorodheshaji kadhaa zinazolingana.\n⭐ Chunguza picha zinazolingana na uangalie kama zinaonyesha kitu kilekile, sehemu tofauti ya picha, au mwonekano kutoka upande mwingine.\n⭐ Jaribu mtoa huduma wa pili ikiwa seti ya kwanza ya matokeo inaonyesha mechi chache sana au inakosa maelezo yanayokuvutia.\n⭐ Tumia utafutaji wa bidhaa kwa picha ili kulinganisha kipengee kutoka kwa picha iliyohifadhiwa, picha ya orodha, au picha ya skrini iliyopunguzwa.\n⭐ Linganisha umbo na mchoro wa bidhaa kwa wachuuzi ili kueleza uwiano wa karibu kutoka kwa bidhaa unayotaka.\n⭐ Angalia mahali ambapo picha ilitumiwa tena. Linganisha tarehe na maelezo mafupi ili kuangalia jinsi kila mchapishaji alivyowasilisha picha.\n\nNini hutumwa kwa watoa huduma\nℹ️ Watoa huduma uliowachagua hupokea picha au URL yake unapotafuta, kulingana na ingizo.\nℹ️ Kiendelezi kinaweza kuhifadhi faili kwa muda kwenye kivinjari chako huku ikiitayarisha kwa mtoa huduma.\nℹ️ Kuchungulia kiungo cha picha moja kwa moja kunaweza kuwasiliana na tovuti inayoihudumia kabla ya kuzindua utafutaji wako.\nℹ️ Kila mtoa huduma hushughulikia mchango wako chini ya sheria zake. Angalia onyesho la kukagua kabla ya kutuma faili.\n\nAnza kutumia Chrome\n▶️ Chagua Ongeza kwenye Chrome na ufungue menyu ya Viendelezi ili kubandika kiendelezi hiki kwenye upau wako wa vidhibiti.\n▶️ Fungua kidirisha cha pembeni na udondoshe picha iliyohifadhiwa ili kujaribu kiendelezi hiki kwa picha yako mwenyewe.\n▶️ Chagua watoa huduma wawili na ulinganishe matokeo katika vichupo vinavyofunguliwa kutoka kwa utafutaji wako wa kwanza."
   },
   "extensionName": {
-    "message": "Kutafuta kwa picha"
+    "message": "Kutafuta kwa picha",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Tafuta picha zinazofanana katika Chrome kwa kubofya kulia au kutumia picha ya skrini. Linganisha matokeo ya injini 10."
+    "message": "Tafuta picha zinazofanana katika Chrome kwa kubofya kulia au kutumia picha ya skrini. Linganisha matokeo ya injini 10.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "injini zote za utafutaji",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Tafuta picha kwa injini zote",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Tafuta picha kwa $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Tafuta picha kwa injini zote",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Fungua picha",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Shiriki picha",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Tafuta picha kwa injini zote",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Tafuta picha kwa $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Injini za utafutaji",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Toga injini za utafutaji na Customize amri yao (vivutio na kuacha)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Matokeo kutoka Pinterest: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Pakia matokeo zaidi",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Inapakia matokeo zaidi…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Matokeo zaidi hayakuweza kupakiwa. Jaribu tena.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest haikupata matokeo yanayolingana na picha hii.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Njia ya kutafuta",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Tafuta picha kwa injini zote",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Menyu ya kubofya kulia",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Injini zote zilizowashwa",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Zote kwa pamoja tu",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Zote kwa pamoja au moja moja",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Zote kwa pamoja au moja moja",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Moja moja tu",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Moja moja tu",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Onyesha kwenye menyu ya kubofya kulia",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Tumia kiungo cha picha uliyochagua",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Pakia picha uliyochagua",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Chagua eneo",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Picha za wazi",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Shiriki picha",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Browser zana bar",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Browser menyu",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Kutoka kwenye kivinjari cha zana",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Kutoka popup bar zana browser",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Kulemaza",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Kutoka kwenye menyu ya kivinjari",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Kutoka popup menu browser",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Kulemaza",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Chagua URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Chagua picha",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Kuwakamata",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Tazama",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Chagua URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Chagua picha",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Kuwakamata",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Pakia picha",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Kiungo cha picha",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Kugundua picha kutoka clipboard",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Injini zilizowashwa zinapatikana kwenye paneli ya kando na menyu ya kubofya kulia.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Anza utafutaji kwa kubofya kulia kwenye picha ya ukurasa wa wavuti.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Chagua amri za utafutaji zitakazoonyeshwa. Ukizima chaguo hili, menyu ya kiendelezi itafichwa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Chagua jinsi kiendelezi kinavyopata picha ukitafuta kutoka kwenye menyu ya kubofya kulia.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Hutafuta pia picha zinazopishana na picha uliyobofya au zilizo karibu nayo.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Hutafuta pia matoleo mengine ya picha yaliyo kwenye ukurasa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Hutuma faili ya picha kwa injini za utafutaji zinazoweza kuzuia kiungo chake.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Onyesha “Fungua picha” kwenye menyu ya kubofya kulia na uchague mahali picha itakapofunguliwa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Fungua picha iliyochorwa kwa njia yake.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Tumia viewer picha katika kiendelezi cha kivinjari wakati wa kufungua picha.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Tuma picha iliyobofya kwa kutumia menyu ya kushiriki ya mfumo wako wa uendeshaji.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Geuza picha za WebP na AVIF kwa PNG kwa kushiriki.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Chagua jinsi ya kutoa picha kutoka baraza la zana.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Chagua mahali ambapo chaguo la kutafuta injini zote inaonekana.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Tumia picha kutoka clipboard wakati ukurasa upload kufunguliwa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Chagua mandhari angavu au nyeusi, au tumia mpangilio wa mfumo.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Kichupo kinachotumika kitaendelea kutumika matokeo yanapofunguliwa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Chagua kidhibiti kitakachochaguliwa kwanza unapoingia kwenye paneli ya kando.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Chunguza picha ya ubao kabla ya kutafuta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Onyesha nembo za muuzaji pamoja na majina ya injini.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Zima chaguo hili kupata matokeo ya Google ya Marekani.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Chagua toleo .com au .ru ya Yandex kwa utafutaji.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Aina mbalimbali",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Fungua vichupo vipya chinichini",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Mandhari",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Chaguomsingi la mfumo",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Angavu",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Nyeusi",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Onyesha ikoni za injini ya utafutaji",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Acha Google kuchagua mkoa",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Tafuta picha zilizo karibu",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Tafuta ukubwa mwingine wa picha",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Pakia kwenye injini ambazo zinaweza kuzuia viungo",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Geuza picha zilizoshirikiwa",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Daima wazi picha katika mtazamaji",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Tathmini picha kutoka clipboard",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Tovuti ya Yandex",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Chagua picha",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Chagua picha $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Inahitajika",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Ruhusu $ENGINE$ kupata data yako canvas picha kutafuta na picha. ruhusa inaweza kusimamiwa kutoka bar ya anwani ya browser.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Chagua picha",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Chagua eneo",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Ghairi",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Funga",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Tazama",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Bandika",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Tumia picha ya skrini",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Tafuta",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Fungua picha",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Shiriki picha",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Menyu",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Njia ya kutafuta",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Mipangilio",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Pin kwa Toolbar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Kuondoa kutoka zana bar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Picha za wazi",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Fungua picha asili",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Nakili kiungo",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Kiungo cha picha kimenakiliwa.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Haikuweza kunakili kiungo. Tafadhali jaribu tena.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Onyesho la kuchungulia halipatikani.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Inatafuta…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Nakili kiungo",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Funga",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Ukurasa wazi",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Chagua picha",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Drag picha hapa",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Drop picha hapa",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Picha kubwa zaidi",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Picha pana zaidi",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Picha ya juu zaidi",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Kiungo cha picha",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Mipangilio",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Tazama",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Picha",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Fungua picha",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Shiriki picha",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Mipangilio",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "URL ya ukurasa si halali.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Mkutano umekwisha.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Mkutano umekwisha. Jaribu kutafuta picha tena kwenye $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Picha iliyowekwa ni kubwa mno. $ENGINE$ inakubali picha hadi $SIZE$ kwa ukubwa.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "URL ya picha si halali.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Kutafuta picha zilizopakiwa kutoka URL za faili za ndani haziungwa mkono.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Kutafuta URL za picha huungwa mkono tu kutoka kwenye bar ya zana ya kivinjari popup. Tembelea chaguzi za kiendelezi kuchagua njia tofauti ya utafutaji.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Kutafuta URL picha ni mkono tu kutoka browser menu popup. Tembelea chaguzi za kiendelezi kuchagua njia tofauti ya utafutaji.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Vitu vilivyochaguliwa si picha.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Chagua picha chache. Hadi picha tatu inaweza kupakiwa mara moja.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Utafutaji wa picha kwa $ENGINE$ umeshindwa.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ inakuuliza kuthibitisha ufikiaji. Timiza ukaguzi katika kichupo chake, kisha ujaribu tena ikiwa ni lazima.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Ingia katika $ENGINE$ katika tab yake, kisha jaribu tena kutafuta picha.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ alikataa kupata ukurasa wake wa utafutaji. Angalia tab ya mtoa huduma kwa maelezo.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Angalia ombi la kuki la IKEA. Utafutaji utaanza ikiwa ikoni ya kamera itakuwa inapatikana.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Duka hili la IKEA halikuonyesha picha ya kamera. Upatikanaji unategemea duka na mipangilio yake ya kuki.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica inahitaji usajili wa kazi kwa kupakia picha. Ikiwa una moja, ingia na ujaribu tena kutafuta.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Kamilisha kutafuta katika PimEyes. Chunguza masharti yake na utumie Upakie Picha Yako kwenye ukurasa wake.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Hati za maudhui haziruhusiwi kwenye ukurasa huu.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Hakuna picha iliyopatikana. Jaribu kutafuta tena kwa kuchagua picha.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Picha iliyochaguliwa haiwezi kushirikiwa.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Injini ya utafutaji iliyochaguliwa haitegemei njia ya sasa ya utaftaji.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Chagua eneo la ukurasa ili uweke picha kabla ya kutafuta.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Weka injini ya utafutaji katika Mipangilio ili kuanza kutafuta.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Injini hii ya utafutaji imelemazwa. Chagua injini nyingine au uifanye iweze kutumiwa katika Mipangilio.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Haiwezi kupata matokeo ya ukurasa wa utafutaji. Tembelea menyu > Upanuzi na uwezeshe chaguo \"Ruhusu ufikiaji wa matokeo ya ukurasa wa utafutaji\" kwa upanuzi.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Anza upya kivinjari ili mabadiliko yatoke katika athari.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Siwezi kupata data kutoka clipboard.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Siwezi kuongeza data kwenye clipboard.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Haiwezi kupata data canvas. Jaribu kutafuta tena na kuruhusu $ENGINE$ kupata picha yako ya picha ya canvas.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Kitu kilikwenda vibaya. Ukurasa wa wavuti haukuweza kuchunguzwa.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Kitu kilikwenda vibaya. Fungua kifaa cha kuvinjari kwa maelezo zaidi.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Mipangilio"
+  },
+  "ui_retry": {
+    "message": "Jaribu tena"
+  },
+  "panel_newSearch": {
+    "message": "Utafutaji mpya"
+  },
+  "panel_pageCapture": {
+    "message": "Ukurasa wa kukamata"
+  },
+  "panel_chooseImage": {
+    "message": "Chagua picha"
+  },
+  "panel_chooseFile": {
+    "message": "Chagua faili"
+  },
+  "panel_pasteLabel": {
+    "message": "Bandika picha au kiungo"
+  },
+  "panel_captureArea": {
+    "message": "Nasa eneo"
+  },
+  "panel_dropHint": {
+    "message": "Dondosha picha popote kwenye paneli hii."
+  },
+  "panel_imageLink": {
+    "message": "Kiungo cha picha"
+  },
+  "panel_previewLink": {
+    "message": "Hakiki picha"
+  },
+  "panel_linkPrivacy": {
+    "message": "Onyesho la kuchungulia linaweza kuwasiliana na tovuti inayohifadhi picha."
+  },
+  "panel_selectedImage": {
+    "message": "Picha iliyochaguliwa"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Onyesho la kuchungulia halipatikani. Bado unaweza kutafuta kwa kutumia faili."
+  },
+  "panel_urlPreview": {
+    "message": "Picha URL Preview"
+  },
+  "panel_loadingPreview": {
+    "message": "Inapakia onyesho la kuchungulia…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Onyesho la kuchungulia halipatikani. Bado unaweza kutafuta kwa kutumia kiungo."
+  },
+  "panel_imagePreviews": {
+    "message": "Picha za awali"
+  },
+  "panel_chooseEngines": {
+    "message": "Chagua injini za utafutaji"
+  },
+  "panel_enableEngines": {
+    "message": "Washa injini za utafutaji"
+  },
+  "panel_openTabs": {
+    "message": "Fungua vichupo"
+  },
+  "panel_manageEngines": {
+    "message": "Dhibiti injini za utafutaji"
+  },
+  "panel_filterEnabled": {
+    "message": "Chuja injini za utafutaji zilizowashwa"
+  },
+  "panel_filterEngines": {
+    "message": "Chuja injini za utafutaji"
+  },
+  "panel_availableEngines": {
+    "message": "Injini za utafutaji zinazopatikana"
+  },
+  "ui_clearFilter": {
+    "message": "Ondoa kichujio"
+  },
+  "ui_openSettings": {
+    "message": "Fungua mipangilio"
+  },
+  "panel_uploadOnly": {
+    "message": "Kupakia faili pekee"
+  },
+  "ui_done": {
+    "message": "Nimemaliza"
+  },
+  "settings_showEnabled": {
+    "message": "Onyesha zilizowashwa tu"
+  },
+  "settings_addEngines": {
+    "message": "Injini zaidi za utafutaji"
+  },
+  "settings_findEngines": {
+    "message": "Tafuta injini za utafutaji"
+  },
+  "settings_searchAllEngines": {
+    "message": "Chuja injini za utafutaji"
+  },
+  "ui_undo": {
+    "message": "Tendua"
+  },
+  "settings_dragReorder": {
+    "message": "Buruta ili kupanga upya"
+  },
+  "settings_moveUp": {
+    "message": "Sogeza juu"
+  },
+  "settings_moveDown": {
+    "message": "Sogeza chini"
+  },
+  "settings_contextMenu": {
+    "message": "Menyu ya kubofya kulia"
+  },
+  "settings_showOnRightClick": {
+    "message": "Onyesha kwenye menyu ya kubofya kulia"
+  },
+  "settings_menuLayout": {
+    "message": "Chaguo za menyu"
+  },
+  "ui_off": {
+    "message": "Zima"
+  },
+  "settings_imageTab": {
+    "message": "Katika kichupo tofauti"
+  },
+  "settings_extensionViewer": {
+    "message": "Kitazamaji cha picha"
+  },
+  "settings_advancedMenu": {
+    "message": "Chaguo za kina za menyu"
+  },
+  "settings_imageInput": {
+    "message": "Chanzo cha picha"
+  },
+  "settings_addOpenImage": {
+    "message": "Ongeza amri ya kufungua picha kwenye orodha"
+  },
+  "settings_addShareImage": {
+    "message": "Ongeza amri ya kushiriki picha kwenye orodha"
+  },
+  "settings_preferences": {
+    "message": "Mapendeleo"
+  },
+  "settings_advanced": {
+    "message": "Mipangilio ya kina"
+  },
+  "settings_startingFocus": {
+    "message": "Sehemu inayochaguliwa kwanza kwenye paneli ya kando"
+  },
+  "panel_findMatches": {
+    "message": "Tafuta picha zinazolingana"
+  },
+  "panel_yourImage": {
+    "message": "Picha yako"
+  },
+  "panel_openingCapture": {
+    "message": "Inafungua zana ya kunasa skrini…"
+  },
+  "panel_preparingCapture": {
+    "message": "Inatayarisha picha ya skrini…"
+  },
+  "panel_captureInstruction": {
+    "message": "Buruta ili uchague eneo la ukurasa, kisha ubofye “Tumia picha ya skrini”."
+  },
+  "panel_linkTooLong": {
+    "message": "Kiungo cha picha hakiwezi kuwa na zaidi ya herufi 2,048."
+  },
+  "panel_invalidLink": {
+    "message": "Weka kiungo cha moja kwa moja cha picha kinachoanza na http:// au https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Faili ya picha inahitajika"
+  },
+  "panel_preparingImage": {
+    "message": "Inatayarisha picha…"
+  },
+  "panel_searchImage": {
+    "message": "Tafuta kwa picha"
+  },
+  "panel_captureNoPage": {
+    "message": "Fungua ukurasa wa wavuti na jaribu kukamata tena."
+  },
+  "panel_captureUnavailable": {
+    "message": "Huwezi kunasa picha ya skrini kwenye ukurasa huu. Jaribu ukurasa mwingine wa wavuti."
+  },
+  "panel_captureTabChanged": {
+    "message": "Umehamia kwenye kichupo kingine. Anza kunasa upya kwenye ukurasa unaotaka."
+  },
+  "panel_capturePageChanged": {
+    "message": "Ukurasa umebadilika. Anza kunasa skrini upya."
+  },
+  "panel_captureTabClosed": {
+    "message": "Kichupo ulichokuwa ukinasa kimefungwa."
+  },
+  "panel_captureFailed": {
+    "message": "Eneo hilo halikuweza kunaswa. Anza kunasa upya na ujaribu tena."
+  },
+  "panel_noActiveTab": {
+    "message": "Hakuna kichupo kinachotumika. Fungua kichupo kisha ujaribu tena."
+  },
+  "panel_prepareFailed": {
+    "message": "Haikuweza kutayarisha kila picha. Anza utafutaji mpya na kuchagua picha tena."
+  },
+  "panel_searchFailed": {
+    "message": "Utafutaji haukuweza kuanza. Kagua injini zilizowashwa na ujaribu tena."
+  },
+  "panel_searchRequested": {
+    "message": "Ombi la utafutaji limetumwa. Angalia matokeo kwenye vichupo vilivyo wazi."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Haikuwezekana kuthibitisha kama utafutaji ulianza. Angalia vichupo vilivyo wazi kabla ya kujaribu tena."
+  },
+  "panel_dropFailed": {
+    "message": "Kipengee ulichodondosha hakikuweza kutumika. Chagua picha au bandika kiungo chake cha moja kwa moja."
+  },
+  "panel_readingClipboard": {
+    "message": "Inasoma kutoka kwenye ubao wa kunakili…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Ubao wa kunakili haupatikani. Tumia njia ya mkato ya kibodi kubandika kwenye paneli au chagua faili."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Nakili picha au kiungo chake, kisha ubandike hapa."
+  },
+  "panel_clipboardFailed": {
+    "message": "Ubao wa kunakili haukuweza kusomwa. Jaribu kuchagua faili."
+  },
+  "panel_preparingImages": {
+    "message": "Inatayarisha picha…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Faili ya picha isizidi MB 300."
+  },
+  "panel_invalidFile": {
+    "message": "Chagua faili ya picha na ujaribu tena."
+  },
+  "panel_readFilesFailed": {
+    "message": "Faili hazikuweza kusomwa. Zichague tena."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Haikuweza kufungua Mipangilio. Tafadhali jaribu tena."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Hakuna injini iliyowashwa inayolingana na kichujio."
+  },
+  "panel_noEngines": {
+    "message": "Hakuna injini za utafutaji zilizowashwa."
+  },
+  "settings_noMatches": {
+    "message": "Hakuna injini inayolingana na kichujio."
+  },
+  "settings_enableEngine": {
+    "message": "Weka injini ya kuanza kutafuta."
+  },
+  "settings_enableContextEngine": {
+    "message": "Kuwezesha search engine kuongeza amri ya utafutaji kwenye orodha."
+  },
+  "settings_saving": {
+    "message": "Inahifadhi mabadiliko…"
+  },
+  "settings_saveFailed": {
+    "message": "Baadhi ya mabadiliko hayakuweza kutekelezwa."
+  },
+  "settings_saved": {
+    "message": "Mabadiliko yamehifadhiwa."
+  },
+  "panel_filePreview": {
+    "message": "Maoni ya awali: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Injini ulizochagua hazikuhifadhiwa."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Faili ya picha inahitajika",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Faili ya picha inahitajika",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Uanze kutafuta? Hadi vichupo $COUNT$ vitafunguliwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Hadi vichupo $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Unapotafuta, picha au kiungo chake hutumwa kwa injini za utafutaji ulizochagua."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ waliochaguliwa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Tafuta kwa kutumia picha $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ zaidi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Haikuwezekana kuthibitisha kama utafutaji kwa $ENGINES$ ulianza. Angalia vichupo vilivyo wazi kabla ya kujaribu tena.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Kichupo $COUNT$ cha matokeo kimefunguliwa katika kikundi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Vichupo $COUNT$ vya matokeo vimefunguliwa katika kikundi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Kichupo $COUNT$ cha matokeo kimefunguliwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Vichupo $COUNT$ vya matokeo vimefunguliwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Haikuwezekana kuthibitisha kama utafutaji kwa $ENGINES$ ulianza. Angalia vichupo vilivyo wazi kabla ya kujaribu tena.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Uchaguzi wako wa awali haubadiliki."
+  },
+  "panel_maxImages": {
+    "message": "Chagua hadi picha 3."
+  },
+  "panel_skippedOne": {
+    "message": "Faili $COUNT$ imerukwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Faili $COUNT$ zimerukwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ imewezeshwa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Buruta au tumia vishale ili kupanga upya"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ imezimwa.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Sogeza juu — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Sogeza chini — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Injini ya utafutaji kwenye menyu: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ sasa iko nafasi ya $POSITION$ kati ya $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Kufungua jopo la utafutaji..."
+  },
+  "pageStartup_panelError": {
+    "message": "Haikuweza kufungua jopo la utafutaji."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Kufungua Mipangilio..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Haikuweza kufungua Mipangilio."
+  },
+  "ui_reload": {
+    "message": "Pakia upya"
+  },
+  "localeCode": {
+    "message": "sw",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

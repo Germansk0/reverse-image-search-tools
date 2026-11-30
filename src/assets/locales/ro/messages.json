@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Evaluează-ți experiența"
+  },
+  "feedback_oneStar": {
+    "message": "O stea"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ stele",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Închide solicitarea de evaluare"
+  },
+  "feedback_openError": {
+    "message": "Pagina nu a putut fi deschisă. Alege o stea pentru a încerca din nou."
+  },
+  "feedback_opening": {
+    "message": "Se deschide pagina…"
+  },
+  "feedback_saving": {
+    "message": "Se salvează alegerea…"
+  },
+  "feedback_saveError": {
+    "message": "Alegerea ta nu a putut fi salvată. Încearcă din nou."
+  },
+  "feedback_sendFeedback": {
+    "message": "Trimite feedback privat"
+  },
+  "feedback_reportProblem": {
+    "message": "Raportează o problemă"
+  },
+  "feedback_helpHeading": {
+    "message": "Ajutor & feedback"
+  },
+  "feedback_writeReview": {
+    "message": "Scrie o recenzie în Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Utilizați această extensie Chrome de căutare inversă a imaginilor pentru a urmări o fotografie până la sursa acesteia, pentru a identifica un produs dintr-o captură de ecran sau pentru a compara potrivirile vizuale. Previzualizați o decupare în panoul lateral Chrome și trimiteți-o furnizorilor pe care îi alegeți.\n\n10 motoare de căutare, 4 activate implicit\n✅ Google Lens, Bing Visual Search, Yandex Images și TinEye sunt activate și selectate la o nouă instalare.\n✅ Deschideți “Settings” și alegeți “Add engines” pentru a activa oricare dintre cei șase furnizori opționali pentru prima dvs. căutare.\n✅ Încercați Baidu sau Sogou pentru a căuta un alt index sau utilizați SauceNAO pentru a urmări o ilustrație până la sursa acesteia.\n✅ Încercați Pinterest pentru idei și verificați SHEIN și Wildberries pentru produse care arată ca un articol dintr-o fotografie.\n✅ Porniți sau dezactivați motoarele de căutare și reordonați-le în “Settings”. Preferințele dvs. se păstrează după actualizare.\n✅ Alegeți unul, mai multe sau toate motoarele activate. Fiecare deschide rezultatele în propria filă, astfel încât să le puteți compara.\n\nCăutare după imagine cu clic dreapta\n⚡ Faceți clic dreapta pe o imagine de pe o pagină web și selectați un motor din meniul de extensii pentru a o căuta.\n⚡ Alegeți “All enabled engines” pentru a rula aceeași căutare cu toți furnizorii activați din submeniu.\n⚡ Alegeți “Open image” pentru a inspecta singur fotografia într-o filă separată înainte de a efectua o căutare.\n⚡ La o instalare nouă, extensia caută imagini din apropiere și dimensiuni ale fotografiei pe care ați dat clic.\n\nCăutare folosind o captură de ecran\n✂️ Faceți clic pe pictograma extensiei din bara de instrumente pentru a deschide panoul lateral Chrome de lângă pagina curentă.\n✂️ Alegeți “Capture area” și desenați un dreptunghi în jurul părții vizibile a paginii pe care doriți să o verificați.\n✂️ Lăsați subtitrările, meniurile și dezordinea pentru a menține decuparea concentrată pe elementul pe care doriți să îl căutați.\n✂️ Selectați “Use capture”, verificați previzualizarea decupării și faceți clic pe “Search image” după ce ați ales motoarele.\n✂️ Dacă “Capture area” lipsește, inserați sau încărcați o captură de ecran pe care ați făcut-o și căutați-o din panou.\n\nCăutați după fotografie, clipboard sau URL\n⬆️ Faceți clic pe “Choose file” pentru a adăuga o imagine sau o captură de ecran salvată. Verificați previzualizarea și alegeți furnizorii pe care doriți să îi utilizați.\n⬆️ Trageți și plasați până la trei fișiere în panoul lateral. Faceți clic pe miniaturi pentru a le examina înainte de a efectua o căutare.\n⬆️ Lipiți o imagine copiată sau un link direct din clipboard. Butonul “Paste” poate solicita accesul la clipboard.\n⬆️ Introduceți o adresă HTTP sau HTTPS directă în “Image link”, apoi selectați “Preview link” pentru a confirma că este imaginea potrivită.\n⬆️ Dacă previzualizarea linkului nu reușește să se încarce, puteți căuta în continuare după URL cu un furnizor care acceptă acest tip de link.\n⬆️ Dacă un motor este marcat “Upload only”, salvați imaginea și faceți clic pe “Choose file” pentru a efectua o verificare la același furnizor.\n\nCe să cauți în rezultate\n⭐ Găsiți sursa unei imagini verificând datele paginii, subtitrările și creditele de pe paginile care arată aceeași fotografie.\n⭐ Urmăriți creditul către un editor sau un creator și verificați cum descriu, datează și prezintă imaginea.\n⭐ Găsiți o imagine cu rezoluție mai mare comparând dimensiunile copiilor pe mai multe pagini și listări care se potrivesc.\n⭐ Găsiți imagini similare și observați dacă potrivirile arată același subiect, o decupare alternativă sau o a doua vizualizare.\n⭐ Încercați un al doilea furnizor dacă primul set de rezultate arată prea puține potriviri sau lipsește detalii care vă interesează.\n⭐ Utilizați căutarea de produse după imagine pentru a potrivi un articol dintr-o fotografie salvată, o imagine de listă sau o captură de ecran decupată.\n⭐ Comparați forma și modelul unui produs de la furnizori pentru a identifica o potrivire strânsă cu articolul exact pe care îl căutați.\n⭐ Vedeți unde a fost reutilizată o imagine. Comparați datele și legendele pentru a verifica modul în care fiecare editor a prezentat imaginea.\n\nCeea ce este trimis furnizorilor\nℹ️ Furnizorii aleși de dvs. primesc imaginea sau adresa URL a acesteia atunci când efectuați o căutare, în funcție de intrare.\nℹ️ Extensia poate stoca temporar fișierul în browser în timp ce îl pregătește pentru furnizor.\nℹ️ Previzualizarea unui link direct de imagine poate contacta site-ul care îl deservește înainte de a lansa căutarea.\nℹ️ Fiecare furnizor se ocupă de intrarea dvs. conform propriilor reguli. Verificați previzualizarea înainte de a trimite fișierul.\n\nÎncepeți în Chrome\n▶️ Selectați Adăugați în Chrome și deschideți meniul Extensii pentru a fixa această extensie în bara de instrumente.\n▶️ Deschide panoul lateral și plasează o imagine salvată pentru a încerca această extensie cu propria ta fotografie.\n▶️ Alegeți doi furnizori și comparați rezultatele din filele care se deschid de la prima căutare."
+    "message": "Utilizați această extensie Chrome de căutare inversă a imaginilor pentru a urmări o fotografie până la sursa acesteia, pentru a identifica un produs dintr-o captură de ecran sau pentru a compara potrivirile vizuale. Previzualizați o decupare în panoul lateral Chrome și trimiteți-o furnizorilor pe care îi alegeți.\n\n10 motoare de căutare, 4 activate implicit\n✅ Google Lens, Bing Visual Search, Yandex Images și TinEye sunt activate și selectate la o nouă instalare.\n✅ Deschideți “Settings” și alegeți “Mai multe motoare de căutare” pentru a activa oricare dintre cei șase furnizori opționali pentru prima dvs. căutare.\n✅ Încercați Baidu sau Sogou pentru a căuta un alt index sau utilizați SauceNAO pentru a urmări o ilustrație până la sursa acesteia.\n✅ Încercați Pinterest pentru idei și verificați SHEIN și Wildberries pentru produse care arată ca un articol dintr-o fotografie.\n✅ Porniți sau dezactivați motoarele de căutare și reordonați-le în “Settings”. Preferințele dvs. se păstrează după actualizare.\n✅ Alegeți unul, mai multe sau toate motoarele activate. Fiecare deschide rezultatele în propria filă, astfel încât să le puteți compara.\n\nCăutare după imagine cu clic dreapta\n⚡ Faceți clic dreapta pe o imagine de pe o pagină web și selectați un motor din meniul de extensii pentru a o căuta.\n⚡ Alegeți “All enabled engines” pentru a rula aceeași căutare cu toți furnizorii activați din submeniu.\n⚡ Alegeți “Open image” pentru a inspecta singur fotografia într-o filă separată înainte de a efectua o căutare.\n⚡ La o instalare nouă, extensia caută imagini din apropiere și dimensiuni ale fotografiei pe care ați dat clic.\n\nCăutare folosind o captură de ecran\n✂️ Faceți clic pe pictograma extensiei din bara de instrumente pentru a deschide panoul lateral Chrome de lângă pagina curentă.\n✂️ Alegeți “Capture area” și desenați un dreptunghi în jurul părții vizibile a paginii pe care doriți să o verificați.\n✂️ Lăsați subtitrările, meniurile și dezordinea pentru a menține decuparea concentrată pe elementul pe care doriți să îl căutați.\n✂️ Selectați “Use capture”, verificați previzualizarea decupării și faceți clic pe “Caută după imagine” după ce ați ales motoarele.\n✂️ Dacă “Capture area” lipsește, inserați sau încărcați o captură de ecran pe care ați făcut-o și căutați-o din panou.\n\nCăutați după fotografie, clipboard sau URL\n⬆️ Faceți clic pe “Choose file” pentru a adăuga o imagine sau o captură de ecran salvată. Verificați previzualizarea și alegeți furnizorii pe care doriți să îi utilizați.\n⬆️ Trageți și plasați până la trei fișiere în panoul lateral. Faceți clic pe miniaturi pentru a le examina înainte de a efectua o căutare.\n⬆️ Lipiți o imagine copiată sau un link direct din clipboard. Butonul “Paste” poate solicita accesul la clipboard.\n⬆️ Introduceți o adresă HTTP sau HTTPS directă în “Image link”, apoi selectați “Vezi previzualizarea” pentru a confirma că este imaginea potrivită.\n⬆️ Dacă previzualizarea linkului nu reușește să se încarce, puteți căuta în continuare după URL cu un furnizor care acceptă acest tip de link.\n⬆️ Dacă un motor este marcat “Upload only”, salvați imaginea și faceți clic pe “Choose file” pentru a efectua o verificare la același furnizor.\n\nCe să cauți în rezultate\n⭐ Găsiți sursa unei imagini verificând datele paginii, subtitrările și creditele de pe paginile care arată aceeași fotografie.\n⭐ Urmăriți creditul către un editor sau un creator și verificați cum descriu, datează și prezintă imaginea.\n⭐ Găsiți o imagine cu rezoluție mai mare comparând dimensiunile copiilor pe mai multe pagini și listări care se potrivesc.\n⭐ Găsiți imagini similare și observați dacă potrivirile arată același subiect, o decupare alternativă sau o a doua vizualizare.\n⭐ Încercați un al doilea furnizor dacă primul set de rezultate arată prea puține potriviri sau lipsește detalii care vă interesează.\n⭐ Utilizați căutarea de produse după imagine pentru a potrivi un articol dintr-o fotografie salvată, o imagine de listă sau o captură de ecran decupată.\n⭐ Comparați forma și modelul unui produs de la furnizori pentru a identifica o potrivire strânsă cu articolul exact pe care îl căutați.\n⭐ Vedeți unde a fost reutilizată o imagine. Comparați datele și legendele pentru a verifica modul în care fiecare editor a prezentat imaginea.\n\nCeea ce este trimis furnizorilor\nℹ️ Furnizorii aleși de dvs. primesc imaginea sau adresa URL a acesteia atunci când efectuați o căutare, în funcție de intrare.\nℹ️ Extensia poate stoca temporar fișierul în browser în timp ce îl pregătește pentru furnizor.\nℹ️ Previzualizarea unui link direct de imagine poate contacta site-ul care îl deservește înainte de a lansa căutarea.\nℹ️ Fiecare furnizor se ocupă de intrarea dvs. conform propriilor reguli. Verificați previzualizarea înainte de a trimite fișierul.\n\nÎncepeți în Chrome\n▶️ Selectați Adăugați în Chrome și deschideți meniul Extensii pentru a fixa această extensie în bara de instrumente.\n▶️ Deschide panoul lateral și plasează o imagine salvată pentru a încerca această extensie cu propria ta fotografie.\n▶️ Alegeți doi furnizori și comparați rezultatele din filele care se deschid de la prima căutare."
   },
   "extensionName": {
-    "message": "Caută după poză"
+    "message": "Caută după poză",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Caută după imagine în Chrome cu clic dreapta sau dintr-o captură de ecran. Compară imagini similare din 10 motoare de căutare."
+    "message": "Caută după imagine în Chrome cu clic dreapta sau dintr-o captură de ecran. Compară imagini similare din 10 motoare de căutare.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "toate motoarele de căutare",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Caută imaginea cu toate motoarele",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Caută imaginea cu $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Caută imaginea cu toate motoarele",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Deschide imaginea",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Distribuie imaginea",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Caută imaginea cu toate motoarele",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Caută imaginea cu $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Motoare de căutare",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Togajează motoarele de căutare și personalizează comanda lor (îndepărtează)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Rezultate de pe Pinterest: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Încarcă mai multe rezultate",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Se încarcă mai multe rezultate…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Nu s-au putut încărca mai multe rezultate. Încearcă din nou.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest nu a găsit rezultate care să corespundă acestei imagini.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Modul de căutare",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Caută imaginea cu toate motoarele",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Meniu la clic dreapta",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Toate motoarele active",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Doar toate odată",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Toate odată sau individual",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Toate odată sau individual",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Doar individual",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Doar individual",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Afișează în meniul de clic dreapta",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Folosește linkul imaginii selectate",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Încarcă imaginea selectată",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Selectează o zonă",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Imagini deschise",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Compartați imagini",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Bară de instrumente browser",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Menu-ul browserului",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Din barul de instrumente al browserului",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Din popup-ul barului de instrumente al browserului",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Disponibilitate",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Din meniul browserului",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Din menu-ul browser",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Disponibilitate",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Selectaţi URL-ul",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Alege imaginea",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Captura",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Foloseste",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Selectaţi URL-ul",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Alege imaginea",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Captura",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Încarcă o imagine",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Linkul imaginii",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Detectați imagini de pe clipboard",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Motoarele active sunt disponibile în panoul lateral și în meniul de clic dreapta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Inițiați o căutare făcând clicul drept pe o imagine de pe pagină web.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Alege comenzile de căutare afișate. Opțiunea „Dezactivat” ascunde meniul extensiei.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Alege cum preia extensia imaginea când pornești căutarea din meniul de clic dreapta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Caută și imagini care se suprapun cu imaginea selectată sau se află lângă ea.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Caută și alte versiuni ale imaginii disponibile pe pagină.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Trimite fișierul imaginii către motoarele de căutare care ar putea bloca linkul.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Afișează „Deschide imaginea” în meniul de clic dreapta și alege unde se deschide imaginea.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Deschide imaginea cu clic pe sine.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Utilizați vizualizatorul de imagini în extinderea browserului atunci când deschideți o imagine.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Trimiteți imaginea cu clic folosind meniul de partajare al sistemului de operare.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Convert imagini WebP și AVIF în PNG pentru a fi împărtășite.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Alegeți cum să furnizați o imagine din bara de instrumente.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Alege unde apare opțiunea pentru căutarea tuturor motoarelor.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Folosește o imagine de pe clipboard când se deschide pagina de încărcare.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Alege o temă luminoasă sau întunecată ori folosește setarea sistemului.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Fila curentă rămâne activă când se deschid rezultatele.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Alege ce element primește primul focalizarea când treci la panoul lateral.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Examinaţi o imagine de pe clipboard înainte de a căuta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Află logo-urile furnizorului alături de numele motorului.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Dezactivează opțiunea pentru a obține rezultate Google pentru Statele Unite.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Alege versiunea .com sau .ru a Yandex pentru căutări.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Diverse",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Deschide filele noi în fundal",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Temă",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Implicită a sistemului",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Luminoasă",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Întunecată",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Află icoanele motorului de căutare",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Lasă Google să aleagă regiunea",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Caută imagini din apropiere",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Găsiți dimensiuni de imagini alternative",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Încărcare pe motoare care pot bloca legăturile",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Convert imagini împărțite",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Deschide întotdeauna imaginile în telespectator",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Confirm imagini de pe clipboard",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Site-ul Yandex",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Alege imaginea",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Selectați imaginea $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Permisie necesară",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Permiteți $ENGINE$ să acceseze datele de imagine de canvas pentru a căuta cu o imagine. Permisia poate fi gestionată din bară de adrese a browserului.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Alege imaginea",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Selectează o zonă",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Anulează",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Închide",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Foloseste",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Lipește",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Folosește captura",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Caută",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Deschide imaginea",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Distribuie imaginea",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Meniu",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Modul de căutare",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Setări",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Pin-ul la bară de instrumente",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Desprinde de la bară de instrumente",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Imagini clare",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Deschide originalul",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Copiază linkul",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Linkul imaginii a fost copiat.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Nu am putut copia link-ul. Te rog, încearcă din nou.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Previzualizarea nu este disponibilă.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Se caută…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Copiază linkul",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Închide",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Pagină deschisă",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Selectați imagini",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Trage imagini aici",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Aruncați imagini aici",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Cea mai mare imagine",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Imaginea cea mai largă",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Cea mai înaltă imagine",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Linkul imaginii",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Setări",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Foloseste",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Imaginea",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Deschide imaginea",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Distribuie imaginea",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Setări",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "URL-ul paginii nu este valabil.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Sesiunea a expirat.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Sesiunea a expirat. Încearcă din nou să cauţi imaginea pe $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Imaginea încărcată este prea mare. $ENGINE$ acceptă imagini de până la $SIZE$ de dimensiuni.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "URL-ul imaginii nu este valabil.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Căutarea de imagini încărcate din URL-urile de fișiere locale nu este susținută.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Căutarea URL-urilor pentru imagini este suportată numai din popup-ul barului de instrumente al browserului. Vizitați opțiunile extinderii pentru a selecta un alt mod de căutare.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Căutarea URL-urilor pentru imagini este suportată numai din menu-ul popup al browserului. Vizitați opțiunile extinderii pentru a selecta un alt mod de căutare.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Obiectele selectate nu sunt imagini.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Selectează mai puţine imagini. Până la trei imagini pot fi încărcate simultan.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Căutarea imaginii cu $ENGINE$ nu a reușit.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ vă cere să verificaţi accesul. Completaţi verificarea în fişă, apoi încercaţi din nou dacă este necesar.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Intră în $ENGINE$ în fișierul său, apoi încercați din nou căutarea de imagine.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ a refuzat accesul la pagina de căutare. Verificaţi tabul furnizor pentru detalii.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Revizuiţi promptul de cookie IKEA. Căutarea va începe dacă icona camerei devine disponibilă.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Acest magazin IKEA nu a arătat o icoană de cameră. Disponibilitatea depinde de magazin și de setările de cookie-uri.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica necesită un abonament activ pentru încărcarea de imagini. Dacă ai unul, semnalizează-te şi încearcă din nou căutarea.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Termină căutarea în PimEyes. Revizuiţi termenii şi folosiţi pagina de încărcare a fotografiilor.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Scriptele de conținut nu sunt permise pe această pagină.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Nu am găsit nicio imagine. Încearcă din nou să cauţi prin selectarea unei imagini.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Imaginea selectată nu poate fi împărtășită.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Motorul de căutare selectat nu suportă metoda de căutat curentă.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Selectați o zonă de pagină pentru a capta înainte de a căuta.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Activați un motor de căutare în Setări pentru a începe căutarea.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Acest motor de căutare este dezactivat. Alege un alt motor sau activează-l în Setări.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Nu pot accesa rezultatele paginii de căutare. Vizitați meniul > Extensiuni și activați opțiunea \"Permiteți accesul la rezultatele paginii de căutare\" pentru extensie.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Reluarea browserului pentru modificările care vor avea efect.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Nu pot obţine date de pe clipboard.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Nu pot adăuga date la clipboard.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Nu pot accesa datele de pe canvas. Încearcă să cauţi din nou şi permite $ENGINE$ să acceseze datele de imagini de canvas.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Ceva a mers prost. Pagina web nu a putut fi analizată.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Ceva a mers prost. Deschideţi consola browserului pentru mai multe detalii.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Setări"
+  },
+  "ui_retry": {
+    "message": "Încearcă din nou"
+  },
+  "panel_newSearch": {
+    "message": "Căutare nouă"
+  },
+  "panel_pageCapture": {
+    "message": "Captura de pagină"
+  },
+  "panel_chooseImage": {
+    "message": "Alege imaginea"
+  },
+  "panel_chooseFile": {
+    "message": "Alege fișierul"
+  },
+  "panel_pasteLabel": {
+    "message": "Lipește o imagine sau un link"
+  },
+  "panel_captureArea": {
+    "message": "Capturează o zonă"
+  },
+  "panel_dropHint": {
+    "message": "Plasează imaginile oriunde în acest panou."
+  },
+  "panel_imageLink": {
+    "message": "Linkul imaginii"
+  },
+  "panel_previewLink": {
+    "message": "Vezi previzualizarea"
+  },
+  "panel_linkPrivacy": {
+    "message": "Pentru previzualizare, este posibil să se acceseze site-ul care găzduiește imaginea."
+  },
+  "panel_selectedImage": {
+    "message": "Imaginea selectată"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Previzualizarea nu este disponibilă. Poți căuta totuși folosind fișierul."
+  },
+  "panel_urlPreview": {
+    "message": "Previzualizarea URL-urilor"
+  },
+  "panel_loadingPreview": {
+    "message": "Se încarcă previzualizarea…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Previzualizarea nu este disponibilă. Poți căuta totuși folosind linkul."
+  },
+  "panel_imagePreviews": {
+    "message": "Previzualizări ale imaginii"
+  },
+  "panel_chooseEngines": {
+    "message": "Alege motoare de căutare"
+  },
+  "panel_enableEngines": {
+    "message": "Activează motoare de căutare"
+  },
+  "panel_openTabs": {
+    "message": "Deschide filele"
+  },
+  "panel_manageEngines": {
+    "message": "Gestionează motoarele de căutare"
+  },
+  "panel_filterEnabled": {
+    "message": "Filtrează motoarele de căutare active"
+  },
+  "panel_filterEngines": {
+    "message": "Filtrează motoarele de căutare"
+  },
+  "panel_availableEngines": {
+    "message": "Motoare de căutare disponibile"
+  },
+  "ui_clearFilter": {
+    "message": "Șterge filtrul"
+  },
+  "ui_openSettings": {
+    "message": "Deschide setările"
+  },
+  "panel_uploadOnly": {
+    "message": "Doar fișiere"
+  },
+  "ui_done": {
+    "message": "Gata"
+  },
+  "settings_showEnabled": {
+    "message": "Afișează doar motoarele active"
+  },
+  "settings_addEngines": {
+    "message": "Mai multe motoare de căutare"
+  },
+  "settings_findEngines": {
+    "message": "Găsește motoare de căutare"
+  },
+  "settings_searchAllEngines": {
+    "message": "Filtrează motoarele de căutare"
+  },
+  "ui_undo": {
+    "message": "Anulează modificarea"
+  },
+  "settings_dragReorder": {
+    "message": "Trage pentru a schimba ordinea"
+  },
+  "settings_moveUp": {
+    "message": "Mută în sus"
+  },
+  "settings_moveDown": {
+    "message": "Mută în jos"
+  },
+  "settings_contextMenu": {
+    "message": "Meniu la clic dreapta"
+  },
+  "settings_showOnRightClick": {
+    "message": "Afișează în meniul de clic dreapta"
+  },
+  "settings_menuLayout": {
+    "message": "Opțiuni de meniu"
+  },
+  "ui_off": {
+    "message": "Dezactivat"
+  },
+  "settings_imageTab": {
+    "message": "Într-o filă separată"
+  },
+  "settings_extensionViewer": {
+    "message": "Vizualizator de imagini"
+  },
+  "settings_advancedMenu": {
+    "message": "Opțiuni avansate de meniu"
+  },
+  "settings_imageInput": {
+    "message": "Sursa imaginii"
+  },
+  "settings_addOpenImage": {
+    "message": "Adăugaţi o comandă pentru deschiderea imaginilor în meniu"
+  },
+  "settings_addShareImage": {
+    "message": "Adăugaţi o comandă pentru a împărtăşi imagini în meniu"
+  },
+  "settings_preferences": {
+    "message": "Preferințe"
+  },
+  "settings_advanced": {
+    "message": "Setări avansate"
+  },
+  "settings_startingFocus": {
+    "message": "Focalizare inițială în panoul lateral"
+  },
+  "panel_findMatches": {
+    "message": "Găsește imagini similare"
+  },
+  "panel_yourImage": {
+    "message": "Imaginea ta"
+  },
+  "panel_openingCapture": {
+    "message": "Se deschide instrumentul de captură…"
+  },
+  "panel_preparingCapture": {
+    "message": "Se pregătește captura…"
+  },
+  "panel_captureInstruction": {
+    "message": "Trage pentru a selecta o zonă a paginii, apoi apasă pe „Folosește captura”."
+  },
+  "panel_linkTooLong": {
+    "message": "Linkul imaginii nu poate avea mai mult de 2.048 de caractere."
+  },
+  "panel_invalidLink": {
+    "message": "Introdu linkul direct către imagine, începând cu http:// sau https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Este necesar un fișier imagine"
+  },
+  "panel_preparingImage": {
+    "message": "Se pregătește imaginea…"
+  },
+  "panel_searchImage": {
+    "message": "Caută după imagine"
+  },
+  "panel_captureNoPage": {
+    "message": "Deschide o pagină web şi încearcă să captezi din nou."
+  },
+  "panel_captureUnavailable": {
+    "message": "Nu se poate face o captură pe această pagină. Încearcă pe altă pagină web."
+  },
+  "panel_captureTabChanged": {
+    "message": "Ai trecut la altă filă. Începe o captură nouă în pagina dorită."
+  },
+  "panel_capturePageChanged": {
+    "message": "Pagina s-a schimbat. Începe o captură nouă."
+  },
+  "panel_captureTabClosed": {
+    "message": "Fila din care făceai captura a fost închisă."
+  },
+  "panel_captureFailed": {
+    "message": "Zona nu a putut fi capturată. Începe o captură nouă și încearcă din nou."
+  },
+  "panel_noActiveTab": {
+    "message": "Nu există nicio filă activă. Deschide o filă și încearcă din nou."
+  },
+  "panel_prepareFailed": {
+    "message": "Nu am putut pregăti fiecare imagine. Începe o nouă căutare și alege imaginile din nou."
+  },
+  "panel_searchFailed": {
+    "message": "Căutarea nu a putut fi pornită. Verifică motoarele active și încearcă din nou."
+  },
+  "panel_searchRequested": {
+    "message": "Cererea de căutare a fost trimisă. Caută rezultatele în filele deschise."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Nu s-a putut confirma dacă a început căutarea. Verifică filele deschise înainte de a reîncerca."
+  },
+  "panel_dropFailed": {
+    "message": "Elementul pe care l-ai tras nu poate fi folosit. Alege o imagine sau lipește linkul direct către ea."
+  },
+  "panel_readingClipboard": {
+    "message": "Se citește din clipboard…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Clipboardul nu poate fi accesat. Lipește în panou folosind comanda rapidă de la tastatură sau alege un fișier."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Copiază o imagine sau linkul ei și lipește aici."
+  },
+  "panel_clipboardFailed": {
+    "message": "Clipboardul nu a putut fi citit. Încearcă să alegi un fișier."
+  },
+  "panel_preparingImages": {
+    "message": "Se pregătesc imaginile…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Fișierul imagine nu poate depăși 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Alege un fişier de imagine şi încearcă din nou."
+  },
+  "panel_readFilesFailed": {
+    "message": "Fișierele nu au putut fi citite. Selectează-le din nou."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Nu am putut deschide Setările. Te rog, încearcă din nou."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Niciun motor activ nu corespunde filtrului."
+  },
+  "panel_noEngines": {
+    "message": "Niciun motor de căutare nu este activ."
+  },
+  "settings_noMatches": {
+    "message": "Niciun motor de căutare nu corespunde filtrului."
+  },
+  "settings_enableEngine": {
+    "message": "Activaţi un motor să înceapă căutarea."
+  },
+  "settings_enableContextEngine": {
+    "message": "Activați un motor de căutare pentru a adăuga o comandă de căutat la meniu."
+  },
+  "settings_saving": {
+    "message": "Se salvează modificările…"
+  },
+  "settings_saveFailed": {
+    "message": "Unele modificări nu au putut fi aplicate."
+  },
+  "settings_saved": {
+    "message": "Modificările au fost salvate."
+  },
+  "panel_filePreview": {
+    "message": "Preview: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Selecția motoarelor de căutare nu a fost salvată."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Este necesar un fișier imagine",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Este necesar un fișier imagine",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Pornești căutarea? Se vor deschide cel mult $COUNT$ file.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Cel mult $COUNT$ file",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "La căutare, imaginea sau linkul ei este trimis către motoarele selectate."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ disponibil",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ selectat",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Caută folosind $COUNT$ imagini",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ mai mult",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Nu s-a putut confirma dacă a început căutarea cu $ENGINES$. Verifică filele deschise înainte de a reîncerca.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "S-a deschis $COUNT$ filă cu rezultate într-un grup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "File cu rezultate deschise într-un grup: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "S-a deschis $COUNT$ filă cu rezultate.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "File cu rezultate deschise: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Nu s-a putut confirma dacă a început căutarea cu $ENGINES$. Verifică filele deschise înainte de a reîncerca.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Selecţia ta anterioară nu a fost schimbată."
+  },
+  "panel_maxImages": {
+    "message": "Alege cel mult 3 imagini."
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ fișier omis.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ fișiere omise.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ activat",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Trage sau folosește săgețile pentru a schimba ordinea"
+  },
+  "settings_engineDisabled": {
+    "message": "Motorul de căutare $ENGINE$ a fost dezactivat.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Mută în sus — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Mută în jos — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Motorul de căutare din meniu: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ este acum pe poziția $POSITION$ din $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Deschiderea panelului de căutare..."
+  },
+  "pageStartup_panelError": {
+    "message": "Nu am putut deschide panelul de căutare."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Deschiderea setărilor..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Nu am putut deschide Setările."
+  },
+  "ui_reload": {
+    "message": "Reîncarcă"
+  },
+  "localeCode": {
+    "message": "ro",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

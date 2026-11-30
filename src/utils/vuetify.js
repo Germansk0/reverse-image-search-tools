@@ -47,6 +47,9 @@ async function configVuetify(app) {
   const theme = await getAppTheme();
 
   const vuetify = createVuetify({
+    locale: {
+      rtl: {en: document.documentElement.dir === 'rtl'}
+    },
     theme: {
       themes: {light: LightTheme, dark: DarkTheme},
       defaultTheme: theme

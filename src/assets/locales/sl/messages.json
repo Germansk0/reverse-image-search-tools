@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Ocenite svojo izkušnjo"
+  },
+  "feedback_oneStar": {
+    "message": "Ena zvezda."
+  },
+  "feedback_stars": {
+    "message": "Ocena $COUNT$ od 5",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Zapri poziv k ocenjevanju"
+  },
+  "feedback_openError": {
+    "message": "Strani ni bilo mogoče odpreti. Izberi zvezdico in poskusi znova."
+  },
+  "feedback_opening": {
+    "message": "Odpiranje strani…"
+  },
+  "feedback_saving": {
+    "message": "Shranjevanje izbire…"
+  },
+  "feedback_saveError": {
+    "message": "Izbire ni bilo mogoče shraniti. Poskusi znova."
+  },
+  "feedback_sendFeedback": {
+    "message": "Pošlji zasebne povratne informacije"
+  },
+  "feedback_reportProblem": {
+    "message": "Prijavi težavo"
+  },
+  "feedback_helpHeading": {
+    "message": "Pomoč in povratna informacija"
+  },
+  "feedback_writeReview": {
+    "message": "Napiši mnenje v Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Uporabite to razširitev Chrome za povratno iskanje slik, da izsledite fotografijo do njenega vira, prepoznate izdelek na posnetku zaslona ali primerjate vizualna ujemanja. Predoglejte si obrezovanje na stranski plošči Chroma in ga pošljite ponudnikom, ki jih izberete.\n\n10 iskalnikov, 4 privzeto omogočeni\n✅ Google Lens, Bing Visual Search, Yandex Images in TinEye so omogočeni in izbrani pri novi namestitvi.\n✅ Odprite “Settings” in izberite “Add engines”, da omogočite katerega koli od šestih izbirnih ponudnikov za vaše prvo iskanje.\n✅ Poskusite Baidu ali Sogou za iskanje po drugem kazalu ali uporabite SauceNAO za sledenje ilustracije do vira.\n✅ Preizkusite Pinterest za ideje in preverite SHEIN in Wildberries za izdelke, ki izgledajo kot predmet na fotografiji.\n✅ Vklopite ali izklopite iskalnike in jih preuredite v “Settings”. Vaše nastavitve se prenesejo po posodobitvi.\n✅ Izberite enega, več ali vse omogočene motorje. Vsak odpre rezultate v svojem zavihku, da jih lahko primerjate.\n\nIskanje po sliki z desnim klikom\n⚡ Z desno miškino tipko kliknite sliko na spletni strani in v meniju razširitev izberite motor, da ga poiščete.\n⚡ Izberite “All enabled engines”, da zaženete isto iskanje z vsemi omogočenimi ponudniki v podmeniju.\n⚡ Izberite “Open image”, da pregledate sliko samo na ločenem zavihku, preden zaženete iskanje.\n⚡ Pri novi namestitvi razširitev poišče bližnje slike in velikosti fotografije, ki ste jo kliknili.\n\nIskanje s posnetkom zaslona\n✂️ Kliknite ikono razširitve v orodni vrstici, da odprete stransko ploščo Chroma poleg trenutne strani.\n✂️ Izberite “Capture area” in narišite pravokotnik okrog dela vidne strani, ki ga želite preveriti.\n✂️ Opustite napise, menije in navlako, da bo obrezek osredotočen na element, ki ga želite iskati.\n✂️ Izberite “Use capture”, preverite predogled obrezovanja in po izbiri motorjev kliknite “Search image”.\n✂️ Če “Capture area” manjka, prilepite ali naložite posnetek zaslona, ​​ki ste ga naredili, in ga poiščite na plošči.\n\nIščite po fotografiji, odložišču ali URL-ju\n⬆️ Kliknite “Choose file”, da dodate shranjeno sliko ali posnetek zaslona. Preverite predogled in izberite ponudnike, ki jih želite uporabiti.\n⬆️ Povlecite in spustite do tri datoteke na stransko ploščo. Kliknite sličice, da jih pregledate, preden zaženete iskanje.\n⬆️ Prilepite kopirano sliko ali neposredno povezavo iz odložišča. Gumb “Paste” lahko zahteva dostop do vašega odložišča.\n⬆️ V “Image link” vnesite neposredni naslov HTTP ali HTTPS, nato izberite “Preview link”, da potrdite, da je prava slika.\n⬆️ Če se predogled povezave ne naloži, lahko še vedno iščete po URL-ju pri ponudniku, ki podpira to vrsto povezave.\n⬆️ Če je motor označen z “Upload only”, shranite sliko in kliknite “Choose file”, da izvedete preverjanje pri istem ponudniku.\n\nKaj iskati v rezultatih\n⭐ Poiščite vir slike tako, da preverite datume strani, napise in avtorje na straneh, ki prikazujejo isto fotografijo.\n⭐ Sledite zaslugam nazaj do založnika ali ustvarjalca in preverite, kako opisujejo, datirajo in predstavljajo sliko.\n⭐ Poiščite sliko višje ločljivosti tako, da primerjate dimenzije kopij na več ujemajočih se straneh in seznamih.\n⭐ Poiščite podobne slike in upoštevajte, ali ujemanja prikazujejo isti predmet, nadomestni obrez ali drugi pogled.\n⭐ Poskusite z drugim ponudnikom, če prvi niz rezultatov kaže premalo ujemanj ali manjka podrobnosti, ki vas zanimajo.\n⭐ Uporabite iskanje izdelkov po sliki, da ujemate izdelek s shranjene fotografije, slike seznama ali obrezanega posnetka zaslona.\n⭐ Primerjajte obliko in vzorec izdelka pri različnih prodajalcih, da ugotovite tesno ujemanje z natančnim izdelkom, ki ga iščete.\n⭐ Oglejte si, kje je bila slika ponovno uporabljena. Primerjajte datume in napise, da preverite, kako je vsak založnik predstavil sliko.\n\nKaj se pošlje ponudnikom\nℹ️ Vaši izbrani ponudniki prejmejo sliko ali njen URL, ko zaženete iskanje, odvisno od vnosa.\nℹ️ Razširitev lahko začasno shrani datoteko v vaš brskalnik, medtem ko jo pripravlja za ponudnika.\nℹ️ Predogled neposredne povezave do slike lahko vzpostavi stik s spletnim mestom, ki jo ponuja, preden začnete iskanje.\nℹ️ Vsak ponudnik obravnava vaš vnos po svojih pravilih. Preverite predogled, preden pošljete datoteko.\n\nZačnite uporabljati Chrome\n▶️ Izberite Dodaj v Chrome in odprite meni Razširitve, da to razširitev pripnete v orodno vrstico.\n▶️ Odprite stransko ploščo in spustite shranjeno sliko, da preizkusite to razširitev s svojo fotografijo.\n▶️ Izberite dva ponudnika in primerjajte rezultate v zavihkih, ki se odprejo pri prvem iskanju."
+    "message": "Uporabite to razširitev Chrome za povratno iskanje slik, da izsledite fotografijo do njenega vira, prepoznate izdelek na posnetku zaslona ali primerjate vizualna ujemanja. Predoglejte si obrezovanje na stranski plošči Chroma in ga pošljite ponudnikom, ki jih izberete.\n\n10 iskalnikov, 4 privzeto omogočeni\n✅ Google Lens, Bing Visual Search, Yandex Images in TinEye so omogočeni in izbrani pri novi namestitvi.\n✅ Odprite “Settings” in izberite “Več iskalnikov”, da omogočite katerega koli od šestih izbirnih ponudnikov za vaše prvo iskanje.\n✅ Poskusite Baidu ali Sogou za iskanje po drugem kazalu ali uporabite SauceNAO za sledenje ilustracije do vira.\n✅ Preizkusite Pinterest za ideje in preverite SHEIN in Wildberries za izdelke, ki izgledajo kot predmet na fotografiji.\n✅ Vklopite ali izklopite iskalnike in jih preuredite v “Settings”. Vaše nastavitve se prenesejo po posodobitvi.\n✅ Izberite enega, več ali vse omogočene motorje. Vsak odpre rezultate v svojem zavihku, da jih lahko primerjate.\n\nIskanje po sliki z desnim klikom\n⚡ Z desno miškino tipko kliknite sliko na spletni strani in v meniju razširitev izberite motor, da ga poiščete.\n⚡ Izberite “All enabled engines”, da zaženete isto iskanje z vsemi omogočenimi ponudniki v podmeniju.\n⚡ Izberite “Open image”, da pregledate sliko samo na ločenem zavihku, preden zaženete iskanje.\n⚡ Pri novi namestitvi razširitev poišče bližnje slike in velikosti fotografije, ki ste jo kliknili.\n\nIskanje s posnetkom zaslona\n✂️ Kliknite ikono razširitve v orodni vrstici, da odprete stransko ploščo Chroma poleg trenutne strani.\n✂️ Izberite “Capture area” in narišite pravokotnik okrog dela vidne strani, ki ga želite preveriti.\n✂️ Opustite napise, menije in navlako, da bo obrezek osredotočen na element, ki ga želite iskati.\n✂️ Izberite “Use capture”, preverite predogled obrezovanja in po izbiri motorjev kliknite “Išči po sliki”.\n✂️ Če “Capture area” manjka, prilepite ali naložite posnetek zaslona, ​​ki ste ga naredili, in ga poiščite na plošči.\n\nIščite po fotografiji, odložišču ali URL-ju\n⬆️ Kliknite “Choose file”, da dodate shranjeno sliko ali posnetek zaslona. Preverite predogled in izberite ponudnike, ki jih želite uporabiti.\n⬆️ Povlecite in spustite do tri datoteke na stransko ploščo. Kliknite sličice, da jih pregledate, preden zaženete iskanje.\n⬆️ Prilepite kopirano sliko ali neposredno povezavo iz odložišča. Gumb “Paste” lahko zahteva dostop do vašega odložišča.\n⬆️ V “Image link” vnesite neposredni naslov HTTP ali HTTPS, nato izberite “Predogled slike”, da potrdite, da je prava slika.\n⬆️ Če se predogled povezave ne naloži, lahko še vedno iščete po URL-ju pri ponudniku, ki podpira to vrsto povezave.\n⬆️ Če je motor označen z “Upload only”, shranite sliko in kliknite “Choose file”, da izvedete preverjanje pri istem ponudniku.\n\nKaj iskati v rezultatih\n⭐ Poiščite vir slike tako, da preverite datume strani, napise in avtorje na straneh, ki prikazujejo isto fotografijo.\n⭐ Sledite zaslugam nazaj do založnika ali ustvarjalca in preverite, kako opisujejo, datirajo in predstavljajo sliko.\n⭐ Poiščite sliko višje ločljivosti tako, da primerjate dimenzije kopij na več ujemajočih se straneh in seznamih.\n⭐ Poiščite podobne slike in upoštevajte, ali ujemanja prikazujejo isti predmet, nadomestni obrez ali drugi pogled.\n⭐ Poskusite z drugim ponudnikom, če prvi niz rezultatov kaže premalo ujemanj ali manjka podrobnosti, ki vas zanimajo.\n⭐ Uporabite iskanje izdelkov po sliki, da ujemate izdelek s shranjene fotografije, slike seznama ali obrezanega posnetka zaslona.\n⭐ Primerjajte obliko in vzorec izdelka pri različnih prodajalcih, da ugotovite tesno ujemanje z natančnim izdelkom, ki ga iščete.\n⭐ Oglejte si, kje je bila slika ponovno uporabljena. Primerjajte datume in napise, da preverite, kako je vsak založnik predstavil sliko.\n\nKaj se pošlje ponudnikom\nℹ️ Vaši izbrani ponudniki prejmejo sliko ali njen URL, ko zaženete iskanje, odvisno od vnosa.\nℹ️ Razširitev lahko začasno shrani datoteko v vaš brskalnik, medtem ko jo pripravlja za ponudnika.\nℹ️ Predogled neposredne povezave do slike lahko vzpostavi stik s spletnim mestom, ki jo ponuja, preden začnete iskanje.\nℹ️ Vsak ponudnik obravnava vaš vnos po svojih pravilih. Preverite predogled, preden pošljete datoteko.\n\nZačnite uporabljati Chrome\n▶️ Izberite Dodaj v Chrome in odprite meni Razširitve, da to razširitev pripnete v orodno vrstico.\n▶️ Odprite stransko ploščo in spustite shranjeno sliko, da preizkusite to razširitev s svojo fotografijo.\n▶️ Izberite dva ponudnika in primerjajte rezultate v zavihkih, ki se odprejo pri prvem iskanju."
   },
   "extensionName": {
-    "message": "Iskanje po sliki"
+    "message": "Iskanje po sliki",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Poiščite podobne slike v Chromu z desnim klikom ali posnetkom zaslona. Primerjajte zadetke iz 10 iskalnikov."
+    "message": "Poiščite podobne slike v Chromu z desnim klikom ali posnetkom zaslona. Primerjajte zadetke iz 10 iskalnikov.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "vse iskalnike",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Poišči sliko z vsemi iskalniki",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Poišči sliko z iskalnikom $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Poišči sliko z vsemi iskalniki",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Odpri sliko",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Deli sliko",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Poišči sliko z vsemi iskalniki",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Poišči sliko z iskalnikom $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Iskalniki",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Preprosto preveri iskalnike in prilagodi njihovo naročilo (pusti in pritegni)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Rezultati s Pinteresta: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Naloži več rezultatov",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Nalaganje dodatnih rezultatov…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Dodatnih rezultatov ni bilo mogoče naložiti. Poskusi znova.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest ni našel rezultatov, ki ustrezajo tej sliki.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Režim iskanja",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Poišči sliko z vsemi iskalniki",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Meni ob desnem kliku",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Vsi omogočeni iskalniki",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Samo vsi hkrati",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Vsi hkrati ali posamezno",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Vsi hkrati ali posamezno",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Samo posamezno",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Samo posamezno",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Prikaži v meniju ob desnem kliku",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Uporabi povezavo do izbrane slike",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Naloži izbrano sliko",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Izberi območje",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Odprte slike",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Slika se deli",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Pritiskovalec orodje",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Meni brskalnika",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Iz orodnega traka brskalnika",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Iz vtisnika v orodnem traku brskalnika",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Odklonite",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Iz menija brskalnika",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Iz vtisnega menija brskalnika",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Odklonite",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Izberite URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Izberite sliko",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Ujeti",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Pritiskaj",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Izberite URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Izberite sliko",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Ujeti",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Naloži sliko",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Povezava do slike",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Odkrite slike s plošče za klipe",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Omogočeni iskalniki so na voljo v stranski plošči in meniju ob desnem kliku.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Začnite iskanje z desnim klikom na sliko spletne strani.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Izberi ukaze za iskanje, ki naj bodo prikazani. Možnost »Izklopljeno« skrije meni razširitve.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Izberi, kako razširitev pridobi sliko pri iskanju iz menija ob desnem kliku.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Poišče tudi slike, ki se prekrivajo s kliknjeno sliko ali so v njeni bližini.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Poišče tudi druge različice slike na strani.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Pošlje slikovno datoteko iskalnikom, ki bi lahko blokirali njeno povezavo.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Prikaži »Odpri sliko« v meniju ob desnem kliku in izberi, kje se slika odpre.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Odpri kliknjeno sliko sam.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Pri odprtju slike uporabite oglednik slike v razširitvi brskalnika.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Pošlji kliknjeno sliko z menujom za skupno rabo operacijskega sistema.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Preoblikovati slike WebP in AVIF v PNG za skupno rabo.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Izberite, kako zagotoviti sliko iz trakov orodja.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Izberite, kje se prikaže možnost iskanja vseh motorjev.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Uporabite sliko s plošče za prenos, ko se odprete strani za prenos.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Izberi svetlo ali temno temo ali upoštevaj nastavitev sistema.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Trenutni zavihek ostane dejaven, ko se odprejo rezultati.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Izberi, kateri element prvi dobi fokus ob prehodu v stransko ploščo.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Preden iščete, preglejte sliko na ploščadi.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Pokažite logotip ponudnika poleg imen motorjev.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Izklopi to možnost za Googlove rezultate za ZDA.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Za iskanje izberite verzijo Yandexa .com ali .ru.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Različni",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Odpiraj nove zavihke v ozadju",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Tema",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Sistemsko privzeto",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Svetla",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Temna",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Pokažite ikone iskalnika",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Naj Google izbere regijo",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Poiščite bližnje slike",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Poiščite druge velikosti slike",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Nagradnja v motorje, ki lahko blokirajo povezave",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Preoblikovanje deljenih slik",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Vedno odprite slike v gledalacu",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Potrdite slike s plošče",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Yandexovo spletno mesto",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Izberite sliko",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Izberite sliko $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Potreben dovoljenje",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Pustite $ENGINE$, da dostopa do podatkov o slikovnem obrazu, da bi iskal s slikom. Dovoljenje je mogoče upravljati iz strežnika.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Izberite sliko",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Izberi območje",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Prekliči",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Zapri",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Pritiskaj",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Prilepi",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Uporabi posnetek",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Išči",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Odpri sliko",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Deli sliko",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Meni",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Režim iskanja",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Nastavitve",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Priključitev na orodje",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Odklopite od pramenilnika",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Jasne slike",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Odpri izvirnik",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Kopiraj povezavo",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Povezava do slike je kopirana.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Ne morem kopirati povezave. Prosim, poskusite še enkrat.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Predogled ni na voljo.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Iskanje…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Kopiraj povezavo",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Zapri",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Odprta stran",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Izberite slike",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Premakni slike tukaj",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Slike pustite tukaj",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Največja slika",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Najširša slika",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Najvišja slika",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Povezava do slike",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Nastavitve",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Pritiskaj",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Slika",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Odpri sliko",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Deli sliko",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Nastavitve",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "URL strani ni veljavna.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Seans je potekel.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Seans je potekel. Poskusite ponovno iskati sliko na $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Naročena slika je prevelika. $ENGINE$ sprejme slike do $SIZE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "URL slike ni veljavna.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Iskanje slik, naloženih iz lokalnih URL-ov datoteke, ni podprto.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Iskanje URL-jev s slikami je podprto samo iz izpadke na orodnem traku brskalnika. Oglejte si možnosti razširitve, da izberete drugačen način iskanja.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Iskanje URL-jev s slikami je podprto samo iz izpadnega menija brskalnika. Oglejte si možnosti razširitve, da izberete drugačen način iskanja.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Izbrani predmeti niso slike.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Izberite manj slik. Na voljo je do treh slik hkrati.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Iskanje slike z iskalnikom $ENGINE$ ni uspelo.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ te prosi, da preverite dostop. Izpolnite pregled v njegovem tablu, nato poskusite znova, če je potrebno.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Vnesite se na številko $ENGINE$ v vložki, nato poskusite znova iskanje slike.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ je zavrnil dostop do strani iskanja. Preverite v vpisniku ponudnika za podrobnosti.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Preglejte piškotko iz IKEA. Iskanje se bo začelo, če bo ikona kamere na voljo.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "V tej trgovini IKEA ni bilo ikone kamere. Dostupnost je odvisna od trgovine in nastavitev piškotkov.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Za naložbe slik je potrebna aktivna naročnina. Če ga imate, se prijavite in poskusite znova iskati.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Končaj iskanje v PimEyesu. Preglejte njegove pogoje in uporabite Na svoji strani naložite svojo fotografijo.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Na tej strani ni dovoljeno skriptov za vsebino.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Ni bilo slike. Poskusite znova iskati sliko.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Izbrano sliko ni mogoče deliti.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Izbran iskalnik ne podpira trenutne metode iskanja.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Izberite območje strani, ki ga želite zasneti pred iskanjem.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "V nastavitev omogočite iskalnik za začetek iskanja.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Ta iskalnik je izključen. Izberite drug motor ali ga omogočite v nastavitev.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Ne morem dostopati do rezultatov iskanja. Obiščite menij > razširitve in omogočite možnost \"Povzurujte dostop do rezultatov iskalne strani\" za razširitev.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Ponovno zagnite brskalnik za spremembe.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Ne morem dobiti podatkov iz plošče.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Ne morem dodati podatkov na ploščo.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Ne morem dostopati do podatkov. Poskusite znova iskati in dovolite $ENGINE$ dostopa do podatkov s slikami.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Nekaj se je zgodilo. Spletne strani ni bilo mogoče pregledati.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Nekaj se je zgodilo. Odpri konzolo za več podrobnosti.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Nastavitve"
+  },
+  "ui_retry": {
+    "message": "Poskusi znova"
+  },
+  "panel_newSearch": {
+    "message": "Novo iskanje"
+  },
+  "panel_pageCapture": {
+    "message": "Zgraba strani"
+  },
+  "panel_chooseImage": {
+    "message": "Izberite sliko"
+  },
+  "panel_chooseFile": {
+    "message": "Izberi datoteko"
+  },
+  "panel_pasteLabel": {
+    "message": "Prilepi sliko ali povezavo"
+  },
+  "panel_captureArea": {
+    "message": "Zajemi območje"
+  },
+  "panel_dropHint": {
+    "message": "Spustite slike kamor koli v to ploščo."
+  },
+  "panel_imageLink": {
+    "message": "Povezava do slike"
+  },
+  "panel_previewLink": {
+    "message": "Predogled slike"
+  },
+  "panel_linkPrivacy": {
+    "message": "Za predogled se lahko vzpostavi povezava s spletnim mestom, na katerem je slika."
+  },
+  "panel_selectedImage": {
+    "message": "Izbrana slika"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Predogled ni na voljo. Še vedno lahko iščeš z datoteko."
+  },
+  "panel_urlPreview": {
+    "message": "Predizgled URL-jev sliko"
+  },
+  "panel_loadingPreview": {
+    "message": "Nalaganje predogleda…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Predogled ni na voljo. Še vedno lahko iščeš s povezavo."
+  },
+  "panel_imagePreviews": {
+    "message": "Predizgled slike"
+  },
+  "panel_chooseEngines": {
+    "message": "Izberi iskalnike"
+  },
+  "panel_enableEngines": {
+    "message": "Omogoči iskalnike"
+  },
+  "panel_openTabs": {
+    "message": "Odpri zavihke"
+  },
+  "panel_manageEngines": {
+    "message": "Upravljaj iskalnike"
+  },
+  "panel_filterEnabled": {
+    "message": "Filtriraj omogočene iskalnike"
+  },
+  "panel_filterEngines": {
+    "message": "Filtriraj iskalnike"
+  },
+  "panel_availableEngines": {
+    "message": "Razpoložljivi iskalniki"
+  },
+  "ui_clearFilter": {
+    "message": "Počisti filter"
+  },
+  "ui_openSettings": {
+    "message": "Odpri nastavitve"
+  },
+  "panel_uploadOnly": {
+    "message": "Samo slikovna datoteka"
+  },
+  "ui_done": {
+    "message": "Končano"
+  },
+  "settings_showEnabled": {
+    "message": "Prikaži samo omogočene"
+  },
+  "settings_addEngines": {
+    "message": "Več iskalnikov"
+  },
+  "settings_findEngines": {
+    "message": "Poišči iskalnike"
+  },
+  "settings_searchAllEngines": {
+    "message": "Filtriraj iskalnike"
+  },
+  "ui_undo": {
+    "message": "Razveljavi"
+  },
+  "settings_dragReorder": {
+    "message": "Povleci za spremembo vrstnega reda"
+  },
+  "settings_moveUp": {
+    "message": "Premakni navzgor"
+  },
+  "settings_moveDown": {
+    "message": "Premakni navzdol"
+  },
+  "settings_contextMenu": {
+    "message": "Meni ob desnem kliku"
+  },
+  "settings_showOnRightClick": {
+    "message": "Prikaži v meniju ob desnem kliku"
+  },
+  "settings_menuLayout": {
+    "message": "Možnosti menija"
+  },
+  "ui_off": {
+    "message": "Izklopljeno"
+  },
+  "settings_imageTab": {
+    "message": "V ločenem zavihku"
+  },
+  "settings_extensionViewer": {
+    "message": "Pregledovalnik slik"
+  },
+  "settings_advancedMenu": {
+    "message": "Napredne možnosti menija"
+  },
+  "settings_imageInput": {
+    "message": "Vir slike"
+  },
+  "settings_addOpenImage": {
+    "message": "Dodaj ukaz za odprtje slik v meniju"
+  },
+  "settings_addShareImage": {
+    "message": "V menije dodajte ukaz za izmenjavo slik"
+  },
+  "settings_preferences": {
+    "message": "Nastavitve"
+  },
+  "settings_advanced": {
+    "message": "Napredne nastavitve"
+  },
+  "settings_startingFocus": {
+    "message": "Začetni fokus v stranski plošči"
+  },
+  "panel_findMatches": {
+    "message": "Poiščite ujemajoče se slike"
+  },
+  "panel_yourImage": {
+    "message": "Tvoja slika"
+  },
+  "panel_openingCapture": {
+    "message": "Odpiranje orodja za zajem…"
+  },
+  "panel_preparingCapture": {
+    "message": "Priprava posnetka…"
+  },
+  "panel_captureInstruction": {
+    "message": "Povleci, da označiš območje strani, nato klikni »Uporabi posnetek«."
+  },
+  "panel_linkTooLong": {
+    "message": "Povezava do slike lahko vsebuje največ 2048 znakov."
+  },
+  "panel_invalidLink": {
+    "message": "Vnesi neposredno povezavo do slike, ki se začne z http:// ali https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Zahtevana je slikovna datoteka"
+  },
+  "panel_preparingImage": {
+    "message": "Priprava slike…"
+  },
+  "panel_searchImage": {
+    "message": "Išči po sliki"
+  },
+  "panel_captureNoPage": {
+    "message": "Odpri spletno stran in poskusite ponovno."
+  },
+  "panel_captureUnavailable": {
+    "message": "Na tej strani ni mogoče narediti posnetka zaslona. Poskusi na drugi spletni strani."
+  },
+  "panel_captureTabChanged": {
+    "message": "Preklopil si na drug zavihek. Začni nov zajem na želeni strani."
+  },
+  "panel_capturePageChanged": {
+    "message": "Stran se je spremenila. Začni nov zajem."
+  },
+  "panel_captureTabClosed": {
+    "message": "Zavihek, ki si ga zajemal, se je zaprl."
+  },
+  "panel_captureFailed": {
+    "message": "Tega območja ni bilo mogoče zajeti. Začni nov zajem in poskusi znova."
+  },
+  "panel_noActiveTab": {
+    "message": "Ni aktivnega zavihka. Odpri zavihek in poskusi znova."
+  },
+  "panel_prepareFailed": {
+    "message": "Nisem mogel pripraviti vsake slike. Začnite novo iskanje in ponovno izberite slike."
+  },
+  "panel_searchFailed": {
+    "message": "Iskanja ni bilo mogoče začeti. Preveri omogočene iskalnike in poskusi znova."
+  },
+  "panel_searchRequested": {
+    "message": "Zahteva za iskanje je poslana. Rezultate poišči v odprtih zavihkih."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Ni bilo mogoče potrditi začetka iskanja. Pred ponovnim poskusom preveri odprte zavihke."
+  },
+  "panel_dropFailed": {
+    "message": "Spuščenega elementa ni mogoče uporabiti. Izberi sliko ali prilepi njeno neposredno povezavo."
+  },
+  "panel_readingClipboard": {
+    "message": "Branje iz odložišča…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Dostop do odložišča ni mogoč. Prilepi vsebino v ploščo z bližnjico na tipkovnici ali izberi datoteko."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Kopiraj sliko ali njeno povezavo in jo prilepi sem."
+  },
+  "panel_clipboardFailed": {
+    "message": "Odložišča ni bilo mogoče prebrati. Poskusi izbrati datoteko."
+  },
+  "panel_preparingImages": {
+    "message": "Priprava slik…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Slikovna datoteka je lahko velika največ 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Izberite datoteko s sliko in poskusite znova."
+  },
+  "panel_readFilesFailed": {
+    "message": "Datotek ni bilo mogoče prebrati. Izberi jih znova."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Ne morem odpreti nastavitev. Prosim, poskusite še enkrat."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Noben omogočen iskalnik ne ustreza filtru."
+  },
+  "panel_noEngines": {
+    "message": "Noben iskalnik ni omogočen."
+  },
+  "settings_noMatches": {
+    "message": "Noben iskalnik ne ustreza filtru."
+  },
+  "settings_enableEngine": {
+    "message": "Vključite motor, da začne iskanje."
+  },
+  "settings_enableContextEngine": {
+    "message": "Vključite iskalnik, da v menije doda zapoved za iskanje."
+  },
+  "settings_saving": {
+    "message": "Shranjevanje sprememb…"
+  },
+  "settings_saveFailed": {
+    "message": "Nekaterih sprememb ni bilo mogoče uveljaviti."
+  },
+  "settings_saved": {
+    "message": "Spremembe so shranjene."
+  },
+  "panel_filePreview": {
+    "message": "Preveritev: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Izbira iskalnikov ni bila shranjena."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Zahtevana je slikovna datoteka",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Zahtevana je slikovna datoteka",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Začneš iskanje? Odprtih bo največ $COUNT$ zavihkov.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Največ $COUNT$ zavihkov",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Med iskanjem se slika ali njena povezava pošlje izbranim iskalnikom."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ na voljo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ izbrani",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Išči po slikah ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ več",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Ni bilo mogoče potrditi začetka iskanja z $ENGINES$. Pred ponovnim poskusom preveri odprte zavihke.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "V skupini je odprt $COUNT$ zavihek z rezultati.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Število zavihkov z rezultati v odprti skupini: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Odprt je $COUNT$ zavihek z rezultati.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Število odprtih zavihkov z rezultati: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Ni bilo mogoče potrditi začetka iskanja z $ENGINES$. Pred ponovnim poskusom preveri odprte zavihke.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Vaša prejšnja izbira se ni spremenila."
+  },
+  "panel_maxImages": {
+    "message": "Izberi največ 3 slike."
+  },
+  "panel_skippedOne": {
+    "message": "Preskočena datoteka: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Preskočene datoteke: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ omogočeno",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Vrstni red spremeni z vlečenjem ali puščicami"
+  },
+  "settings_engineDisabled": {
+    "message": "Iskalnik $ENGINE$ je onemogočen.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Premakni navzgor — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Premakni navzdol — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Iskalnik v meniju: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "Iskalnik $ENGINE$ je zdaj na mestu $POSITION$ od $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Odprite iskalni panel..."
+  },
+  "pageStartup_panelError": {
+    "message": "Ne morem odpreti iskalnega panela."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Odprite nastavitve..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Ne morem odpreti nastavitev."
+  },
+  "ui_reload": {
+    "message": "Znova naloži"
+  },
+  "localeCode": {
+    "message": "sl",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

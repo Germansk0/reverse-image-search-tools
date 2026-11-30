@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Оцініть свій досвід"
+  },
+  "feedback_oneStar": {
+    "message": "Одна зірка"
+  },
+  "feedback_stars": {
+    "message": "Оцінка $COUNT$ із 5",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Закрити запит на оцінку"
+  },
+  "feedback_openError": {
+    "message": "Не вдалося відкрити сторінку. Виберіть зірку, щоб спробувати ще раз."
+  },
+  "feedback_opening": {
+    "message": "Відкриття сторінки…"
+  },
+  "feedback_saving": {
+    "message": "Збереження вибору…"
+  },
+  "feedback_saveError": {
+    "message": "Не вдалося зберегти вибір. Спробуйте ще раз."
+  },
+  "feedback_sendFeedback": {
+    "message": "Надіслати приватний відгук"
+  },
+  "feedback_reportProblem": {
+    "message": "Повідомити про проблему"
+  },
+  "feedback_helpHeading": {
+    "message": "Допомога & зворотна інформація"
+  },
+  "feedback_writeReview": {
+    "message": "Написати відгук у Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Це розширення Chrome дає змогу виконувати пошук за зображенням: знаходити джерело фотографії, розпізнавати товар зі знімка екрана або порівнювати схожі зображення. Перегляньте обрізану ділянку на бічній панелі Chrome та надішліть її до вибраних пошукових сервісів.\n\n10 пошукових систем, 4 включені за замовчуванням\n✅ Google Lens, Bing Visual Search, Yandex Images і TinEye увімкнено та вибрано під час нової інсталяції.\n✅ Відкрийте “Settings” і виберіть “Add engines”, щоб увімкнути будь-якого з шести додаткових постачальників для вашого першого пошуку.\n✅ Спробуйте Baidu або Sogou, щоб знайти інший покажчик, або використовуйте SauceNAO, щоб відстежити ілюстрацію до її джерела.\n✅ Спробуйте Pinterest, щоб отримати ідеї, і перевірте SHEIN і Wildberries, щоб знайти продукти, які виглядають як предмет на фотографії.\n✅ Увімкніть або вимкніть пошукові системи та змініть їх порядок у “Settings”. Після оновлення ваші налаштування збережуться.\n✅ Виберіть один, кілька або всі включені двигуни. Кожен відкриває результати у власній вкладці, щоб ви могли їх порівняти.\n\nПошук за зображенням через контекстне меню\n⚡ Клацніть правою кнопкою миші зображення на веб-сторінці та виберіть механізм із меню розширення для пошуку.\n⚡ Виберіть “All enabled engines”, щоб запустити той самий пошук з усіма активованими постачальниками з підменю.\n⚡ Виберіть “Open image”, щоб переглянути зображення окремо в окремій вкладці перед пошуком.\n⚡ Під час нової інсталяції розширення шукає зображення поблизу та розміри фотографії, яку ви натиснули.\n\nПошук за знімком екрана\n✂️ Натисніть значок розширення на панелі інструментів, щоб відкрити бічну панель Chrome поруч із поточною сторінкою.\n✂️ Виберіть “Capture area” і намалюйте прямокутник навколо тієї частини видимої сторінки, яку ви хочете перевірити.\n✂️ Не використовуйте підписи, меню та безлад, щоб кадрування було зосереджено на об’єкті, який ви хочете шукати.\n✂️ Виберіть “Use capture”, перевірте попередній перегляд кадрування та натисніть “Search image” після вибору механізмів.\n✂️ Якщо “Capture area” відсутній, вставте або завантажте зроблений знімок екрана та знайдіть його на панелі.\n\nПошук за фотографією, буфером обміну або URL-адресою\n⬆️ Натисніть “Choose file”, щоб додати збережене зображення або знімок екрана. Перегляньте попередній перегляд і виберіть постачальників, яких ви хочете використовувати.\n⬆️ Перетягніть до трьох файлів на бічну панель. Клацніть мініатюри, щоб переглянути їх перед тим, як почати пошук.\n⬆️ Вставте скопійоване зображення або пряме посилання з буфера обміну. Кнопка “Paste” може запитувати доступ до буфера обміну.\n⬆️ Введіть пряму адресу HTTP або HTTPS у “Image link”, а потім виберіть “Preview link”, щоб підтвердити, що це правильне зображення.\n⬆️ Якщо попередній перегляд посилання не завантажується, ви все одно можете здійснювати пошук за URL-адресою за допомогою постачальника, який підтримує цей тип посилань.\n⬆️ Якщо механізм позначено як “Upload only”, збережіть зображення та натисніть “Choose file”, щоб запустити перевірку в того самого постачальника.\n\nЩо шукати в результатах\n⭐ Щоб дізнатися, звідки взялася світлина, перевірте дати публікації, підписи й відомості про авторство на сторінках, де її розміщено.\n⭐ Зверніться до видавця чи творця та перевірте, як вони описують, датують і представляють зображення.\n⭐ Знайдіть зображення з вищою роздільною здатністю, порівнявши розміри копій на кількох відповідних сторінках і списках.\n⭐ Перегляньте результати й перевірте, чи вони показують той самий об’єкт, інше кадрування або інший ракурс.\n⭐ Спробуйте другого постачальника, якщо перший набір результатів показує замало збігів або пропускає деталі, які вас цікавлять.\n⭐ Використовуйте пошук продукту за зображенням, щоб знайти товар на збереженій фотографії, зображенні списку або обрізаному знімку екрана.\n⭐ Порівняйте форму та візерунок продукту різних постачальників, щоб відрізнити схожість із продуктом, який ви шукаєте.\n⭐ Подивіться, де зображення було використано повторно. Порівняйте дати та підписи, щоб перевірити, як кожен видавець представив зображення.\n\nЩо надсилається постачальникам\nℹ️ Вибрані вами постачальники отримують зображення або його URL-адресу під час пошуку, залежно від введених даних.\nℹ️ Розширення може тимчасово зберігати файл у вашому браузері під час підготовки його для постачальника.\nℹ️ Попередній перегляд прямого посилання на зображення може зв’язатися з сайтом, який його обслуговує, перш ніж почати пошук.\nℹ️ Кожен постачальник обробляє ваші дані за власними правилами. Перевірте попередній перегляд, перш ніж надсилати файл.\n\nПочніть роботу в Chrome\n▶️ Виберіть «Додати до Chrome» і відкрийте меню «Розширення», щоб закріпити це розширення на панелі інструментів.\n▶️ Відкрийте бічну панель і скиньте збережене зображення, щоб спробувати це розширення зі своєю власною фотографією.\n▶️ Виберіть двох постачальників і порівняйте результати на вкладках, які відкриваються під час першого пошуку."
+    "message": "Це розширення Chrome дає змогу виконувати пошук за зображенням: знаходити джерело фотографії, розпізнавати товар зі знімка екрана або порівнювати схожі зображення. Перегляньте обрізану ділянку на бічній панелі Chrome та надішліть її до вибраних пошукових сервісів.\n\n10 пошукових систем, 4 включені за замовчуванням\n✅ Google Lens, Bing Visual Search, Yandex Images і TinEye увімкнено та вибрано під час нової інсталяції.\n✅ Відкрийте “Settings” і виберіть “Інші пошукові системи”, щоб увімкнути будь-якого з шести додаткових постачальників для вашого першого пошуку.\n✅ Спробуйте Baidu або Sogou, щоб знайти інший покажчик, або використовуйте SauceNAO, щоб відстежити ілюстрацію до її джерела.\n✅ Спробуйте Pinterest, щоб отримати ідеї, і перевірте SHEIN і Wildberries, щоб знайти продукти, які виглядають як предмет на фотографії.\n✅ Увімкніть або вимкніть пошукові системи та змініть їх порядок у “Settings”. Після оновлення ваші налаштування збережуться.\n✅ Виберіть один, кілька або всі включені двигуни. Кожен відкриває результати у власній вкладці, щоб ви могли їх порівняти.\n\nПошук за зображенням через контекстне меню\n⚡ Клацніть правою кнопкою миші зображення на веб-сторінці та виберіть механізм із меню розширення для пошуку.\n⚡ Виберіть “All enabled engines”, щоб запустити той самий пошук з усіма активованими постачальниками з підменю.\n⚡ Виберіть “Open image”, щоб переглянути зображення окремо в окремій вкладці перед пошуком.\n⚡ Під час нової інсталяції розширення шукає зображення поблизу та розміри фотографії, яку ви натиснули.\n\nПошук за знімком екрана\n✂️ Натисніть значок розширення на панелі інструментів, щоб відкрити бічну панель Chrome поруч із поточною сторінкою.\n✂️ Виберіть “Capture area” і намалюйте прямокутник навколо тієї частини видимої сторінки, яку ви хочете перевірити.\n✂️ Не використовуйте підписи, меню та безлад, щоб кадрування було зосереджено на об’єкті, який ви хочете шукати.\n✂️ Виберіть “Use capture”, перевірте попередній перегляд кадрування та натисніть “Шукати за зображенням” після вибору механізмів.\n✂️ Якщо “Capture area” відсутній, вставте або завантажте зроблений знімок екрана та знайдіть його на панелі.\n\nПошук за фотографією, буфером обміну або URL-адресою\n⬆️ Натисніть “Choose file”, щоб додати збережене зображення або знімок екрана. Перегляньте попередній перегляд і виберіть постачальників, яких ви хочете використовувати.\n⬆️ Перетягніть до трьох файлів на бічну панель. Клацніть мініатюри, щоб переглянути їх перед тим, як почати пошук.\n⬆️ Вставте скопійоване зображення або пряме посилання з буфера обміну. Кнопка “Paste” може запитувати доступ до буфера обміну.\n⬆️ Введіть пряму адресу HTTP або HTTPS у “Image link”, а потім виберіть “Переглянути зображення”, щоб підтвердити, що це правильне зображення.\n⬆️ Якщо попередній перегляд посилання не завантажується, ви все одно можете здійснювати пошук за URL-адресою за допомогою постачальника, який підтримує цей тип посилань.\n⬆️ Якщо механізм позначено як “Upload only”, збережіть зображення та натисніть “Choose file”, щоб запустити перевірку в того самого постачальника.\n\nЩо шукати в результатах\n⭐ Щоб дізнатися, звідки взялася світлина, перевірте дати публікації, підписи й відомості про авторство на сторінках, де її розміщено.\n⭐ Зверніться до видавця чи творця та перевірте, як вони описують, датують і представляють зображення.\n⭐ Знайдіть зображення з вищою роздільною здатністю, порівнявши розміри копій на кількох відповідних сторінках і списках.\n⭐ Перегляньте результати й перевірте, чи вони показують той самий об’єкт, інше кадрування або інший ракурс.\n⭐ Спробуйте другого постачальника, якщо перший набір результатів показує замало збігів або пропускає деталі, які вас цікавлять.\n⭐ Використовуйте пошук продукту за зображенням, щоб знайти товар на збереженій фотографії, зображенні списку або обрізаному знімку екрана.\n⭐ Порівняйте форму та візерунок продукту різних постачальників, щоб відрізнити схожість із продуктом, який ви шукаєте.\n⭐ Подивіться, де зображення було використано повторно. Порівняйте дати та підписи, щоб перевірити, як кожен видавець представив зображення.\n\nЩо надсилається постачальникам\nℹ️ Вибрані вами постачальники отримують зображення або його URL-адресу під час пошуку, залежно від введених даних.\nℹ️ Розширення може тимчасово зберігати файл у вашому браузері під час підготовки його для постачальника.\nℹ️ Попередній перегляд прямого посилання на зображення може зв’язатися з сайтом, який його обслуговує, перш ніж почати пошук.\nℹ️ Кожен постачальник обробляє ваші дані за власними правилами. Перевірте попередній перегляд, перш ніж надсилати файл.\n\nПочніть роботу в Chrome\n▶️ Виберіть «Додати до Chrome» і відкрийте меню «Розширення», щоб закріпити це розширення на панелі інструментів.\n▶️ Відкрийте бічну панель і скиньте збережене зображення, щоб спробувати це розширення зі своєю власною фотографією.\n▶️ Виберіть двох постачальників і порівняйте результати на вкладках, які відкриваються під час першого пошуку."
   },
   "extensionName": {
-    "message": "Пошук за фото"
+    "message": "Пошук за фото",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Пошук за зображенням у Chrome правим кліком або за знімком екрана. Порівнюйте схожі зображення з 10 пошукових систем."
+    "message": "Пошук за зображенням у Chrome правим кліком або за знімком екрана. Порівнюйте схожі зображення з 10 пошукових систем.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "всі пошукові системи",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Шукати зображення в усіх пошукових системах",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Шукати зображення через $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Шукати зображення в усіх пошукових системах",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Відкрити зображення",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Поділитися зображенням",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Шукати зображення в усіх пошукових системах",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Шукати зображення через $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Пошукові системи",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Переміщення пошукових систем і налаштування їх замовлення (втягти і відпустити)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Результати з Pinterest: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Завантажити ще результати",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Завантаження додаткових результатів…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Не вдалося завантажити додаткові результати. Спробуйте ще раз.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "У Pinterest не знайдено результатів для цього зображення.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Режим пошуку",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Шукати зображення в усіх пошукових системах",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Контекстне меню",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Усі ввімкнені пошукові системи",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Лише всі одночасно",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Усі одночасно або окремо",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Усі одночасно або окремо",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Лише окремо",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Лише окремо",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Показувати в контекстному меню",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Використати посилання на вибране зображення",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Завантажити вибране зображення",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Виберіть область",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Відкриті зображення",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Поділитися зображеннями",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Бар інструментів браузера",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Меню браузера",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "З панелі інструментів браузера",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "З панелі інструментів браузера",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Виключити",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "З меню браузера",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "З пов'язаного з меню браузера",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Виключити",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Виберіть URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Виберіть зображення",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Зловлення",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Проверка",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Виберіть URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Виберіть зображення",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Зловлення",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Завантажити зображення",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Посилання на зображення",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Виявлення зображень з клейборда",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Увімкнені пошукові системи доступні на бічній панелі й у контекстному меню.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Почніть пошук, натискаючи праворуч зображення веб-сторінки.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Виберіть команди пошуку, які відображатимуться. Варіант «Вимкнено» приховує меню розширення.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Виберіть, як розширення отримує зображення під час пошуку з контекстного меню.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Також шукає зображення, які накладаються на вибране або розташовані поруч із ним.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Також шукає інші версії зображення на сторінці.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Надсилає файл зображення до пошукових систем, які можуть заблокувати посилання.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Додайте команду «Відкрити зображення» до контекстного меню й виберіть, де відкриватиметься зображення.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Відкрийте кликнуте зображення самостійно.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Використовуйте проглядач зображень у розширенні браузера при відкритті зображення.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Відправте кликнуну зображення за допомогою меню обміну операційною системою.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Конвертувати зображення WebP та AVIF на PNG для обміну.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Виберіть, як надати зображення з панелі інструментів.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Виберіть, де виходить опція пошуку всіх двигунів.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Використовуйте зображення з кліпборда, коли відкриється сторінка завантаження.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Виберіть світлу чи темну тему або використайте системне налаштування.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Коли відкриваються результати пошуку, поточна вкладка залишається активною.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Виберіть, який елемент першим отримає фокус після переходу на бічну панель.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Перед пошуком перегляньте зображення на клеймовій таблиці.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Покажіть логотипи постачальника поряд з іменами двигунів.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Вимкніть цей параметр, щоб отримувати результати Google для США.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Виберіть версію Яндекса .com або .ru для пошуку.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Різні",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Відкривати нові вкладки у фоновому режимі",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Тема",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Як у системі",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Світла",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Темна",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Покажіть ікони пошукової системи",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Дайте Google вибрати регіон",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Шукайте сусідні зображення",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Знайдіть альтернативні розміри зображення",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Завантаження на двигуни, які можуть заблокувати посилання",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Конвертувати розділені зображення",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Завжди відкрийте зображення в глядачі",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Повірте зображення з клейборда",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Сайт Яндекс",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Виберіть зображення",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Виберіть зображення $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Потрібно дозволу",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Дозвольте $ENGINE$ отримати доступ до даних зображення на платформі для пошуку з зображенням. Використання дозволів можна здійснювати з адресної панелі браузера.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Виберіть зображення",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Виберіть область",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Скасувати",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Закрити",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Проверка",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Вставити",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Використати знімок",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Шукати",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Відкрити зображення",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Поділитися зображенням",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Меню",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Режим пошуку",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Налаштування",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Пін до панелі інструментів",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Відвійти від панелі інструментів",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Яскраві зображення",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Відкрити оригінал",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Копіювати посилання",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Посилання на зображення скопійовано.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Не змогла скопіювати посилання. Прошу вас спробувати ще раз.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Попередній перегляд недоступний.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Пошук…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Копіювати посилання",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Закрити",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Відкрита сторінка",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Виберіть зображення",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Перетягнути зображення тут",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Відкрийте зображення тут",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Найбільший зображення",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Найширокіший зображення",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Найвищий зображення",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Посилання на зображення",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Налаштування",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Проверка",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Знімка",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Відкрити зображення",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Поділитися зображенням",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Налаштування",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "URL-адреса сторінки не дійсна.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Сеанс закінчився.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Сеанс закінчився. Попробуйте знову шукати зображення на $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Завантажений зображення занадто великий. $ENGINE$ приймає зображення розміром до $SIZE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "URL-адреса зображення не дійсний.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Пошук зображень, завантажених з локальних URL-адресів файлів, не підтримується.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Пошук URL-адресів зображень підтримується тільки з панелі інструментів браузера. Перегляньте опції розширення, щоб вибрати інший режим пошуку.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Пошук URL-адресів зображень підтримується тільки з повторення меню браузера. Перегляньте опції розширення, щоб вибрати інший режим пошуку.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Вибрані предмети не є зображеннями.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Виберіть менше зображень. До трьох зображень можна завантажити одночасно.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Не вдалося знайти зображення через $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ просить вас перевірити доступ. Завершити перевірку в її кнопці, а потім спробувати знову, якщо потрібно.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Підвідайте на $ENGINE$ у його вкладці, а потім спробуйте пошук зображення.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ відмовив доступу до його пошукової сторінки. Проверяйте вкладку провайдера для деталей.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Переглянь прошу печеньки IKEA. Пошук почнеться, якщо ікона камери стане доступною.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "На цьому магазині IKEA не показалася ікона камери. Доступність залежить від магазину і його налаштування файлів cookie.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica вимагає активної підписки на завантаження зображень. Якщо у вас є, підпишіться і спробуйте знову пошук.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Завершіть пошук у Пім-Ойес. Перегляньте його умови і використовуйте Завантаження Вашої фотографії на його сторінці.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Скриптови контенту не дозволені на цій сторінці.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Нікого не знайдено. Попробуйте знову шукати, вибравши зображення.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Вибраний зображення не може бути поділено.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Вибрана пошукова система не підтримує поточний метод пошуку.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Виберіть область сторінки, яку потрібно зафіксувати перед пошуком.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Знайдіть пошукову систему в налаштуваннях для початку пошуку.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Цей пошуковий двигун виключений. Виберіть інший двигун або включте його в параграфі Настройки.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Не можу отримати доступ до результатів пошуку. Відвідіть меню > розширення і включте опцію \"Дозвольте отримати доступ до результатів пошукової сторінки\" для розширення.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Позавантажити браузер для внесення змін.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Не можу отримати дані з клейборда.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Не можу додати дані до клейборда.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Не можу отримати доступ до даних. Попробуйте знову шукати і дозволите $ENGINE$ отримати доступ до даних зображення.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Щось погано. Веб-сторінку не вдалося проаналізувати.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Щось погано. Відкрийте консоль для браузера для отримання деталей.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Налаштування"
+  },
+  "ui_retry": {
+    "message": "Спробувати ще раз"
+  },
+  "panel_newSearch": {
+    "message": "Новий пошук"
+  },
+  "panel_pageCapture": {
+    "message": "Зловживання сторінки"
+  },
+  "panel_chooseImage": {
+    "message": "Виберіть зображення"
+  },
+  "panel_chooseFile": {
+    "message": "Вибрати файл"
+  },
+  "panel_pasteLabel": {
+    "message": "Вставити зображення або посилання"
+  },
+  "panel_captureArea": {
+    "message": "Захопити область"
+  },
+  "panel_dropHint": {
+    "message": "Перетягніть зображення в будь-яке місце на цій панелі."
+  },
+  "panel_imageLink": {
+    "message": "Посилання на зображення"
+  },
+  "panel_previewLink": {
+    "message": "Переглянути зображення"
+  },
+  "panel_linkPrivacy": {
+    "message": "Для попереднього перегляду може знадобитися з’єднання із сайтом, на якому розміщено зображення."
+  },
+  "panel_selectedImage": {
+    "message": "Вибраний зображення"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Попередній перегляд недоступний. Ви все одно можете шукати за файлом."
+  },
+  "panel_urlPreview": {
+    "message": "Вигляд URL зображення"
+  },
+  "panel_loadingPreview": {
+    "message": "Завантаження попереднього перегляду…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Попередній перегляд недоступний. Ви все одно можете шукати за посиланням."
+  },
+  "panel_imagePreviews": {
+    "message": "Передбачення зображень"
+  },
+  "panel_chooseEngines": {
+    "message": "Вибрати пошукові системи"
+  },
+  "panel_enableEngines": {
+    "message": "Увімкнути пошукові системи"
+  },
+  "panel_openTabs": {
+    "message": "Відкрити вкладки"
+  },
+  "panel_manageEngines": {
+    "message": "Керувати пошуковими системами"
+  },
+  "panel_filterEnabled": {
+    "message": "Фільтрувати ввімкнені пошукові системи"
+  },
+  "panel_filterEngines": {
+    "message": "Фільтрувати пошукові системи"
+  },
+  "panel_availableEngines": {
+    "message": "Доступні пошукові системи"
+  },
+  "ui_clearFilter": {
+    "message": "Очистити фільтр"
+  },
+  "ui_openSettings": {
+    "message": "Відкрити налаштування"
+  },
+  "panel_uploadOnly": {
+    "message": "Лише завантаження файлу"
+  },
+  "ui_done": {
+    "message": "Готово"
+  },
+  "settings_showEnabled": {
+    "message": "Показувати лише ввімкнені"
+  },
+  "settings_addEngines": {
+    "message": "Інші пошукові системи"
+  },
+  "settings_findEngines": {
+    "message": "Знайти пошукові системи"
+  },
+  "settings_searchAllEngines": {
+    "message": "Фільтрувати пошукові системи"
+  },
+  "ui_undo": {
+    "message": "Скасувати дію"
+  },
+  "settings_dragReorder": {
+    "message": "Перетягніть, щоб змінити порядок"
+  },
+  "settings_moveUp": {
+    "message": "Перемістити вгору"
+  },
+  "settings_moveDown": {
+    "message": "Перемістити вниз"
+  },
+  "settings_contextMenu": {
+    "message": "Контекстне меню"
+  },
+  "settings_showOnRightClick": {
+    "message": "Показувати в контекстному меню"
+  },
+  "settings_menuLayout": {
+    "message": "Команди в меню"
+  },
+  "ui_off": {
+    "message": "Вимкнено"
+  },
+  "settings_imageTab": {
+    "message": "В окремій вкладці"
+  },
+  "settings_extensionViewer": {
+    "message": "Переглядач зображень"
+  },
+  "settings_advancedMenu": {
+    "message": "Розширені параметри меню"
+  },
+  "settings_imageInput": {
+    "message": "Джерело зображення"
+  },
+  "settings_addOpenImage": {
+    "message": "Додайте команду для відкриття зображень в меню"
+  },
+  "settings_addShareImage": {
+    "message": "Додайте команду для обміну зображеннями в меню"
+  },
+  "settings_preferences": {
+    "message": "Загальні налаштування"
+  },
+  "settings_advanced": {
+    "message": "Розширені налаштування"
+  },
+  "settings_startingFocus": {
+    "message": "Початковий фокус на бічній панелі"
+  },
+  "panel_findMatches": {
+    "message": "Знайти відповідні зображення"
+  },
+  "panel_yourImage": {
+    "message": "Ваше зображення"
+  },
+  "panel_openingCapture": {
+    "message": "Відкриття інструмента для знімків екрана…"
+  },
+  "panel_preparingCapture": {
+    "message": "Підготовка знімка…"
+  },
+  "panel_captureInstruction": {
+    "message": "Виділіть область на сторінці й натисніть «Використати знімок»."
+  },
+  "panel_linkTooLong": {
+    "message": "Посилання на зображення може містити щонайбільше 2048 символів."
+  },
+  "panel_invalidLink": {
+    "message": "Введіть пряме посилання на зображення, що починається з http:// або https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Потрібен файл зображення"
+  },
+  "panel_preparingImage": {
+    "message": "Підготовка зображення…"
+  },
+  "panel_searchImage": {
+    "message": "Шукати за зображенням"
+  },
+  "panel_captureNoPage": {
+    "message": "Відкрийте веб-сторінку і спробуйте знову зафіксувати."
+  },
+  "panel_captureUnavailable": {
+    "message": "На цій сторінці не можна зробити знімок екрана. Спробуйте на іншій вебсторінці."
+  },
+  "panel_captureTabChanged": {
+    "message": "Ви перемкнули вкладку. Почніть новий знімок на потрібній сторінці."
+  },
+  "panel_capturePageChanged": {
+    "message": "Сторінка змінилася. Почніть захоплення заново."
+  },
+  "panel_captureTabClosed": {
+    "message": "Вкладку, з якої робили знімок, закрито."
+  },
+  "panel_captureFailed": {
+    "message": "Не вдалося зробити знімок цієї області. Почніть захоплення заново."
+  },
+  "panel_noActiveTab": {
+    "message": "Немає активної вкладки браузера. Відкрийте вкладку й спробуйте ще раз."
+  },
+  "panel_prepareFailed": {
+    "message": "Не міг підготувати кожну зображення. Почніть новий пошук і знову виберіть зображення."
+  },
+  "panel_searchFailed": {
+    "message": "Не вдалося почати пошук. Перевірте ввімкнені пошукові системи та спробуйте ще раз."
+  },
+  "panel_searchRequested": {
+    "message": "Пошуковий запит надіслано. Перегляньте результати у відкритих вкладках."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Не вдалося підтвердити, що пошук почався. Перш ніж спробувати ще раз, перевірте відкриті вкладки."
+  },
+  "panel_dropFailed": {
+    "message": "Не вдалося використати перетягнутий елемент. Виберіть зображення або вставте пряме посилання на нього."
+  },
+  "panel_readingClipboard": {
+    "message": "Читання буфера обміну…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Немає доступу до буфера обміну. Вставте вміст на панель сполученням клавіш або виберіть файл."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Скопіюйте зображення чи посилання на нього й вставте сюди."
+  },
+  "panel_clipboardFailed": {
+    "message": "Не вдалося прочитати буфер обміну. Спробуйте вибрати файл."
+  },
+  "panel_preparingImages": {
+    "message": "Підготовка зображень…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Розмір файлу зображення не може перевищувати 300 МБ."
+  },
+  "panel_invalidFile": {
+    "message": "Виберіть файл зображення і спробуйте ще раз."
+  },
+  "panel_readFilesFailed": {
+    "message": "Не вдалося прочитати файли. Виберіть їх знову."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Не вдалося відкрити налаштування. Прошу вас спробувати ще раз."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Жодна ввімкнена система не відповідає фільтру."
+  },
+  "panel_noEngines": {
+    "message": "Немає ввімкнених пошукових систем."
+  },
+  "settings_noMatches": {
+    "message": "Жодна пошукова система не відповідає фільтру."
+  },
+  "settings_enableEngine": {
+    "message": "Знайдіть пошуковий механізм."
+  },
+  "settings_enableContextEngine": {
+    "message": "Подібніть пошукову систему, щоб додати команду пошуку до меню."
+  },
+  "settings_saving": {
+    "message": "Збереження змін…"
+  },
+  "settings_saveFailed": {
+    "message": "Не вдалося застосувати деякі зміни."
+  },
+  "settings_saved": {
+    "message": "Зміни збережено."
+  },
+  "panel_filePreview": {
+    "message": "Передбачення: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Вибір пошукових систем не збережено."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Потрібен файл зображення",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Потрібен файл зображення",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Почати пошук? Відкриється щонайбільше $COUNT$ вкладок.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "До $COUNT$ вкладок",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Під час пошуку зображення або посилання надсилається вибраним пошуковим системам."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ доступні",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ обраний",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Шукати за зображеннями ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ більше",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Не вдалося підтвердити, що пошук через $ENGINES$ почався. Перш ніж спробувати ще раз, перевірте відкриті вкладки.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Відкрито $COUNT$ вкладку з результатами в групі.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Відкрито вкладок із результатами в групі: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Відкрито $COUNT$ вкладку з результатами.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Відкрито вкладок із результатами: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Не вдалося підтвердити, що пошук через $ENGINES$ почався. Перш ніж спробувати ще раз, перевірте відкриті вкладки.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Ваш попередній вибір не змінився."
+  },
+  "panel_maxImages": {
+    "message": "Виберіть не більше 3 зображень."
+  },
+  "panel_skippedOne": {
+    "message": "Пропущено $COUNT$ файл.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Пропущено файлів: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ включено",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Змінюйте порядок перетягуванням або стрілками"
+  },
+  "settings_engineDisabled": {
+    "message": "Пошукову систему $ENGINE$ вимкнено.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Перемістити вгору — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Перемістити вниз — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Пошукова система в меню: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ тепер на позиції $POSITION$ із $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Відкриваючи панель пошуку..."
+  },
+  "pageStartup_panelError": {
+    "message": "Не вдалося відкрити панель пошуку."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Відкриття налаштувань..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Не вдалося відкрити налаштування."
+  },
+  "ui_reload": {
+    "message": "Перезавантажити"
+  },
+  "localeCode": {
+    "message": "uk",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

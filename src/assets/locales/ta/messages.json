@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "உங்கள் அனுபவத்தை மதிப்பிடுங்கள்"
+  },
+  "feedback_oneStar": {
+    "message": "ஒரு நட்சத்திரம்"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ நட்சத்திரங்கள்",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "மதிப்பிடுவதற்கான கோரிக்கையை மூடு"
+  },
+  "feedback_openError": {
+    "message": "பக்கத்தைத் திறக்க முடியவில்லை. மீண்டும் முயல ஒரு நட்சத்திரத்தைத் தேர்ந்தெடுங்கள்."
+  },
+  "feedback_opening": {
+    "message": "பக்கம் திறக்கப்படுகிறது…"
+  },
+  "feedback_saving": {
+    "message": "உங்கள் தேர்வு சேமிக்கப்படுகிறது…"
+  },
+  "feedback_saveError": {
+    "message": "உங்கள் தேர்வைச் சேமிக்க முடியவில்லை. மீண்டும் முயலுங்கள்."
+  },
+  "feedback_sendFeedback": {
+    "message": "தனிப்பட்ட கருத்தை அனுப்பு"
+  },
+  "feedback_reportProblem": {
+    "message": "சிக்கலைப் புகாரளி"
+  },
+  "feedback_helpHeading": {
+    "message": "உதவி & பின்னூட்டம்"
+  },
+  "feedback_writeReview": {
+    "message": "Chrome Web Store-இல் மதிப்புரை எழுதுங்கள்"
+  },
   "storeDesc": {
-    "message": "ஒரு புகைப்படத்தை அதன் மூலத்தைக் கண்டறிய, ஸ்கிரீன்ஷாட்டில் இருந்து தயாரிப்பை அடையாளம் காண அல்லது காட்சிப் பொருத்தங்களை ஒப்பிடுவதற்கு இந்த தலைகீழ் படத் தேடல் Chrome நீட்டிப்பைப் பயன்படுத்தவும். Chrome பக்க பேனலில் ஒரு செதுக்குதலை முன்னோட்டமிட்டு, நீங்கள் தேர்வு செய்யும் வழங்குநர்களுக்கு அனுப்பவும்.\n\n10 தேடுபொறிகள், 4 இயல்புநிலையாக இயக்கப்பட்டது\n✅ Google Lens, Bing Visual Search, Yandex Images மற்றும் TinEye ஆகியவை இயக்கப்பட்டு புதிய நிறுவலில் தேர்ந்தெடுக்கப்பட்டன.\n✅ “Settings” ஐத் திறந்து, உங்கள் முதல் தேடலுக்கான ஆறு விருப்ப வழங்குநர்களில் ஏதேனும் ஒன்றை இயக்க “Add engines” ஐத் தேர்ந்தெடுக்கவும்.\n✅ வேறொரு குறியீட்டைத் தேட Baidu அல்லது Sogou ஐ முயற்சிக்கவும் அல்லது அதன் மூலத்திற்கு விளக்கப்படத்தைக் கண்டறிய SauceNAO ஐப் பயன்படுத்தவும்.\n✅ யோசனைகளுக்கு Pinterest ஐ முயற்சிக்கவும் மற்றும் புகைப்படத்தில் உள்ள உருப்படியைப் போன்ற தயாரிப்புகளுக்கு SHEIN மற்றும் Wildberries ஐச் சரிபார்க்கவும்.\n✅ தேடுபொறிகளை இயக்கவும் அல்லது முடக்கவும் மற்றும் அவற்றை “Settings” இல் மறுவரிசைப்படுத்தவும். புதுப்பித்த பிறகு உங்கள் விருப்பத்தேர்வுகள் தொடரும்.\n✅ ஒன்று, பல அல்லது அனைத்து இயக்கப்பட்ட என்ஜின்களையும் தேர்வு செய்யவும். ஒவ்வொன்றும் அதன் சொந்த தாவலில் முடிவுகளைத் திறக்கும், எனவே நீங்கள் அவற்றை ஒப்பிடலாம்.\n\nவலது கிளிக் மூலம் படம் தேடுதல்\n⚡ இணையப் பக்கத்தில் உள்ள படத்தை வலது கிளிக் செய்து, அதைத் தேட, நீட்டிப்பு மெனுவிலிருந்து ஒரு இயந்திரத்தைத் தேர்ந்தெடுக்கவும்.\n⚡ துணைமெனுவிலிருந்து செயல்படுத்தப்பட்ட அனைத்து வழங்குநர்களுடனும் ஒரே தேடலை இயக்க “All enabled engines” ஐத் தேர்வு செய்யவும்.\n⚡ தேடலை இயக்கும் முன் படத்தைத் தனித்தனி தாவலில் ஆய்வு செய்ய “Open image” ஐத் தேர்ந்தெடுக்கவும்.\n⚡ புதிய நிறுவலில், நீட்டிப்பு அருகிலுள்ள படங்கள் மற்றும் நீங்கள் கிளிக் செய்த புகைப்படத்தின் அளவுகளைத் தேடும்.\n\nஸ்கிரீன்ஷாட் மூலம் படம் தேடுதல்\n✂️ தற்போதைய பக்கத்திற்கு அடுத்துள்ள Chrome பக்க பேனலைத் திறக்க, கருவிப்பட்டியில் உள்ள நீட்டிப்பு ஐகானைக் கிளிக் செய்யவும்.\n✂️ “Capture area” ஐத் தேர்ந்தெடுத்து, நீங்கள் பார்க்க விரும்பும் பக்கத்தின் பகுதியைச் சுற்றி ஒரு செவ்வகத்தை வரையவும்.\n✂️ நீங்கள் தேட விரும்பும் பொருளின் மீது செதுக்கப்படுவதைத் தொடர, தலைப்புகள், மெனுக்கள் மற்றும் ஒழுங்கீனம் ஆகியவற்றை விட்டுவிடுங்கள்.\n✂️ “Use capture”ஐத் தேர்ந்தெடுத்து, பயிர் மாதிரிக்காட்சியைச் சரிபார்த்து, உங்கள் இயந்திரத்தைத் தேர்ந்தெடுத்த பிறகு “Search image” என்பதைக் கிளிக் செய்யவும்.\n✂️ “Capture area” காணவில்லை என்றால், நீங்கள் எடுத்த ஸ்கிரீன்ஷாட்டை ஒட்டவும் அல்லது பதிவேற்றவும் மற்றும் பேனலில் இருந்து தேடவும்.\n\nபுகைப்படம், கிளிப்போர்டு அல்லது URL மூலம் தேடவும்\n⬆️ சேமித்த படம் அல்லது ஸ்கிரீன்ஷாட்டைச் சேர்க்க “Choose file”ஐக் கிளிக் செய்யவும். முன்னோட்டத்தைச் சரிபார்த்து, நீங்கள் பயன்படுத்த விரும்பும் வழங்குநர்களைத் தேர்ந்தெடுக்கவும்.\n⬆️ பக்கவாட்டு பேனலில் மூன்று கோப்புகள் வரை இழுத்து விடவும். நீங்கள் தேடலை இயக்கும் முன் சிறுபடங்களை மதிப்பாய்வு செய்ய கிளிக் செய்யவும்.\n⬆️ உங்கள் கிளிப்போர்டில் இருந்து நகலெடுக்கப்பட்ட படம் அல்லது நேரடி இணைப்பை ஒட்டவும். “Paste” பொத்தான் உங்கள் கிளிப்போர்டுக்கான அணுகலைக் கேட்கலாம்.\n⬆️ “Image link” இல் நேரடி HTTP அல்லது HTTPS முகவரியை உள்ளிட்டு, அது சரியான படம் என்பதை உறுதிப்படுத்த “Preview link” ஐத் தேர்ந்தெடுக்கவும்.\n⬆️ இணைப்பு முன்னோட்டத்தை ஏற்ற முடியவில்லை என்றால், இந்த வகையான இணைப்பை ஆதரிக்கும் வழங்குநரைக் கொண்டு URL மூலம் தேடலாம்.\n⬆️ ஒரு இன்ஜின் “Upload only” எனக் குறிக்கப்பட்டிருந்தால், படத்தைச் சேமித்து, அதே வழங்குனருடன் சரிபார்ப்பை இயக்க “Choose file” என்பதைக் கிளிக் செய்யவும்.\n\nமுடிவுகளில் என்ன பார்க்க வேண்டும்\n⭐ அதே புகைப்படத்தைக் காட்டும் பக்கங்களில் உள்ள பக்கத் தேதிகள், தலைப்புகள் மற்றும் வரவுகளைச் சரிபார்த்து படத்தின் மூலத்தைக் கண்டறியவும்.\n⭐ ஒரு வெளியீட்டாளர் அல்லது படைப்பாளரிடம் கிரெடிட்டைப் பின்தொடரவும், அவர்கள் படத்தை எவ்வாறு விவரிக்கிறார்கள், தேதி மற்றும் வழங்குகிறார்கள் என்பதைச் சரிபார்க்கவும்.\n⭐ பொருந்தக்கூடிய பல பக்கங்கள் மற்றும் பட்டியல்களில் உள்ள நகல்களின் பரிமாணங்களை ஒப்பிட்டு அதிக தெளிவுத்திறன் கொண்ட படத்தைக் கண்டறியவும்.\n⭐ ஒத்த படங்களைக் கண்டறிந்து, போட்டிகள் ஒரே விஷயத்தைக் காட்டுகிறதா, மாற்று செதுக்குகிறதா அல்லது இரண்டாவது பார்வையைக் காட்டுகிறதா என்பதைக் கவனியுங்கள்.\n⭐ முதல் செட் முடிவுகள் மிகக் குறைவான பொருத்தங்களைக் காட்டினால் அல்லது உங்களுக்கு விருப்பமான விவரங்களைத் தவறவிட்டால், இரண்டாவது வழங்குநரை முயற்சிக்கவும்.\n⭐ சேமித்த புகைப்படம், பட்டியல் படம் அல்லது செதுக்கப்பட்ட ஸ்கிரீன்ஷாட் ஆகியவற்றிலிருந்து ஒரு பொருளைப் பொருத்த படத்தின் மூலம் தயாரிப்பு தேடலைப் பயன்படுத்தவும்.\n⭐ ஒரு தயாரிப்பின் வடிவத்தையும் வடிவத்தையும் விற்பனையாளர்கள் முழுவதும் ஒப்பிட்டுப் பார்த்து, நீங்கள் பின்பற்றும் சரியான பொருளிலிருந்து நெருங்கிய பொருத்தத்தைக் கூறவும்.\n⭐ ஒரு படம் எங்கு மீண்டும் பயன்படுத்தப்பட்டது என்பதைப் பார்க்கவும். ஒவ்வொரு வெளியீட்டாளரும் படத்தை எவ்வாறு வழங்கினார்கள் என்பதைச் சரிபார்க்க தேதிகளையும் தலைப்புகளையும் ஒப்பிடவும்.\n\nவழங்குநர்களுக்கு என்ன அனுப்பப்படும்\nℹ️ உள்ளீட்டைப் பொறுத்து, நீங்கள் தேடலை இயக்கும்போது, நீங்கள் தேர்ந்தெடுத்த வழங்குநர்கள் படம் அல்லது அதன் URL ஐப் பெறுவார்கள்.\nℹ️ வழங்குநருக்கு கோப்பை தயார் செய்யும் போது நீட்டிப்பு தற்காலிகமாக உங்கள் உலாவியில் சேமிக்கலாம்.\nℹ️ நேரடி பட இணைப்பை முன்னோட்டமிடுவதன் மூலம், உங்கள் தேடலைத் தொடங்குவதற்கு முன், அதைச் சேவை செய்யும் தளத்தைத் தொடர்புகொள்ளலாம்.\nℹ️ ஒவ்வொரு வழங்குநரும் அதன் சொந்த விதிகளின் கீழ் உங்கள் உள்ளீட்டைக் கையாளுகிறார்கள். கோப்பை அனுப்பும் முன் முன்னோட்டத்தைப் பார்க்கவும்.\n\nChrome இல் தொடங்கவும்\n▶️ இந்த நீட்டிப்பை உங்கள் கருவிப்பட்டியில் பொருத்த, Chrome இல் சேர் என்பதைத் தேர்ந்தெடுத்து நீட்டிப்புகள் மெனுவைத் திறக்கவும்.\n▶️ பக்கவாட்டுப் பேனலைத் திறந்து, உங்கள் சொந்தப் புகைப்படத்துடன் இந்த நீட்டிப்பை முயற்சிக்க, சேமித்த படத்தில் விடவும்.\n▶️ இரண்டு வழங்குநர்களைத் தேர்ந்தெடுத்து, உங்கள் முதல் தேடலில் இருந்து திறக்கும் தாவல்களில் உள்ள முடிவுகளை ஒப்பிடவும்."
+    "message": "ஒரு புகைப்படத்தை அதன் மூலத்தைக் கண்டறிய, ஸ்கிரீன்ஷாட்டில் இருந்து தயாரிப்பை அடையாளம் காண அல்லது காட்சிப் பொருத்தங்களை ஒப்பிடுவதற்கு இந்த தலைகீழ் படத் தேடல் Chrome நீட்டிப்பைப் பயன்படுத்தவும். Chrome பக்க பேனலில் ஒரு செதுக்குதலை முன்னோட்டமிட்டு, நீங்கள் தேர்வு செய்யும் வழங்குநர்களுக்கு அனுப்பவும்.\n\n10 தேடுபொறிகள், 4 இயல்புநிலையாக இயக்கப்பட்டது\n✅ Google Lens, Bing Visual Search, Yandex Images மற்றும் TinEye ஆகியவை இயக்கப்பட்டு புதிய நிறுவலில் தேர்ந்தெடுக்கப்பட்டன.\n✅ “Settings” ஐத் திறந்து, உங்கள் முதல் தேடலுக்கான ஆறு விருப்ப வழங்குநர்களில் ஏதேனும் ஒன்றை இயக்க “மேலும் தேடுபொறிகள்” ஐத் தேர்ந்தெடுக்கவும்.\n✅ வேறொரு குறியீட்டைத் தேட Baidu அல்லது Sogou ஐ முயற்சிக்கவும் அல்லது அதன் மூலத்திற்கு விளக்கப்படத்தைக் கண்டறிய SauceNAO ஐப் பயன்படுத்தவும்.\n✅ யோசனைகளுக்கு Pinterest ஐ முயற்சிக்கவும் மற்றும் புகைப்படத்தில் உள்ள உருப்படியைப் போன்ற தயாரிப்புகளுக்கு SHEIN மற்றும் Wildberries ஐச் சரிபார்க்கவும்.\n✅ தேடுபொறிகளை இயக்கவும் அல்லது முடக்கவும் மற்றும் அவற்றை “Settings” இல் மறுவரிசைப்படுத்தவும். புதுப்பித்த பிறகு உங்கள் விருப்பத்தேர்வுகள் தொடரும்.\n✅ ஒன்று, பல அல்லது அனைத்து இயக்கப்பட்ட என்ஜின்களையும் தேர்வு செய்யவும். ஒவ்வொன்றும் அதன் சொந்த தாவலில் முடிவுகளைத் திறக்கும், எனவே நீங்கள் அவற்றை ஒப்பிடலாம்.\n\nவலது கிளிக் மூலம் படம் தேடுதல்\n⚡ இணையப் பக்கத்தில் உள்ள படத்தை வலது கிளிக் செய்து, அதைத் தேட, நீட்டிப்பு மெனுவிலிருந்து ஒரு இயந்திரத்தைத் தேர்ந்தெடுக்கவும்.\n⚡ துணைமெனுவிலிருந்து செயல்படுத்தப்பட்ட அனைத்து வழங்குநர்களுடனும் ஒரே தேடலை இயக்க “All enabled engines” ஐத் தேர்வு செய்யவும்.\n⚡ தேடலை இயக்கும் முன் படத்தைத் தனித்தனி தாவலில் ஆய்வு செய்ய “Open image” ஐத் தேர்ந்தெடுக்கவும்.\n⚡ புதிய நிறுவலில், நீட்டிப்பு அருகிலுள்ள படங்கள் மற்றும் நீங்கள் கிளிக் செய்த புகைப்படத்தின் அளவுகளைத் தேடும்.\n\nஸ்கிரீன்ஷாட் மூலம் படம் தேடுதல்\n✂️ தற்போதைய பக்கத்திற்கு அடுத்துள்ள Chrome பக்க பேனலைத் திறக்க, கருவிப்பட்டியில் உள்ள நீட்டிப்பு ஐகானைக் கிளிக் செய்யவும்.\n✂️ “Capture area” ஐத் தேர்ந்தெடுத்து, நீங்கள் பார்க்க விரும்பும் பக்கத்தின் பகுதியைச் சுற்றி ஒரு செவ்வகத்தை வரையவும்.\n✂️ நீங்கள் தேட விரும்பும் பொருளின் மீது செதுக்கப்படுவதைத் தொடர, தலைப்புகள், மெனுக்கள் மற்றும் ஒழுங்கீனம் ஆகியவற்றை விட்டுவிடுங்கள்.\n✂️ “Use capture”ஐத் தேர்ந்தெடுத்து, பயிர் மாதிரிக்காட்சியைச் சரிபார்த்து, உங்கள் இயந்திரத்தைத் தேர்ந்தெடுத்த பிறகு “படம் மூலம் தேடு” என்பதைக் கிளிக் செய்யவும்.\n✂️ “Capture area” காணவில்லை என்றால், நீங்கள் எடுத்த ஸ்கிரீன்ஷாட்டை ஒட்டவும் அல்லது பதிவேற்றவும் மற்றும் பேனலில் இருந்து தேடவும்.\n\nபுகைப்படம், கிளிப்போர்டு அல்லது URL மூலம் தேடவும்\n⬆️ சேமித்த படம் அல்லது ஸ்கிரீன்ஷாட்டைச் சேர்க்க “Choose file”ஐக் கிளிக் செய்யவும். முன்னோட்டத்தைச் சரிபார்த்து, நீங்கள் பயன்படுத்த விரும்பும் வழங்குநர்களைத் தேர்ந்தெடுக்கவும்.\n⬆️ பக்கவாட்டு பேனலில் மூன்று கோப்புகள் வரை இழுத்து விடவும். நீங்கள் தேடலை இயக்கும் முன் சிறுபடங்களை மதிப்பாய்வு செய்ய கிளிக் செய்யவும்.\n⬆️ உங்கள் கிளிப்போர்டில் இருந்து நகலெடுக்கப்பட்ட படம் அல்லது நேரடி இணைப்பை ஒட்டவும். “Paste” பொத்தான் உங்கள் கிளிப்போர்டுக்கான அணுகலைக் கேட்கலாம்.\n⬆️ “Image link” இல் நேரடி HTTP அல்லது HTTPS முகவரியை உள்ளிட்டு, அது சரியான படம் என்பதை உறுதிப்படுத்த “படத்தின் முன்னோட்டம்” ஐத் தேர்ந்தெடுக்கவும்.\n⬆️ இணைப்பு முன்னோட்டத்தை ஏற்ற முடியவில்லை என்றால், இந்த வகையான இணைப்பை ஆதரிக்கும் வழங்குநரைக் கொண்டு URL மூலம் தேடலாம்.\n⬆️ ஒரு இன்ஜின் “Upload only” எனக் குறிக்கப்பட்டிருந்தால், படத்தைச் சேமித்து, அதே வழங்குனருடன் சரிபார்ப்பை இயக்க “Choose file” என்பதைக் கிளிக் செய்யவும்.\n\nமுடிவுகளில் என்ன பார்க்க வேண்டும்\n⭐ அதே புகைப்படத்தைக் காட்டும் பக்கங்களில் உள்ள பக்கத் தேதிகள், தலைப்புகள் மற்றும் வரவுகளைச் சரிபார்த்து படத்தின் மூலத்தைக் கண்டறியவும்.\n⭐ ஒரு வெளியீட்டாளர் அல்லது படைப்பாளரிடம் கிரெடிட்டைப் பின்தொடரவும், அவர்கள் படத்தை எவ்வாறு விவரிக்கிறார்கள், தேதி மற்றும் வழங்குகிறார்கள் என்பதைச் சரிபார்க்கவும்.\n⭐ பொருந்தக்கூடிய பல பக்கங்கள் மற்றும் பட்டியல்களில் உள்ள நகல்களின் பரிமாணங்களை ஒப்பிட்டு அதிக தெளிவுத்திறன் கொண்ட படத்தைக் கண்டறியவும்.\n⭐ ஒத்த படங்களைக் கண்டறிந்து, போட்டிகள் ஒரே விஷயத்தைக் காட்டுகிறதா, மாற்று செதுக்குகிறதா அல்லது இரண்டாவது பார்வையைக் காட்டுகிறதா என்பதைக் கவனியுங்கள்.\n⭐ முதல் செட் முடிவுகள் மிகக் குறைவான பொருத்தங்களைக் காட்டினால் அல்லது உங்களுக்கு விருப்பமான விவரங்களைத் தவறவிட்டால், இரண்டாவது வழங்குநரை முயற்சிக்கவும்.\n⭐ சேமித்த புகைப்படம், பட்டியல் படம் அல்லது செதுக்கப்பட்ட ஸ்கிரீன்ஷாட் ஆகியவற்றிலிருந்து ஒரு பொருளைப் பொருத்த படத்தின் மூலம் தயாரிப்பு தேடலைப் பயன்படுத்தவும்.\n⭐ ஒரு தயாரிப்பின் வடிவத்தையும் வடிவத்தையும் விற்பனையாளர்கள் முழுவதும் ஒப்பிட்டுப் பார்த்து, நீங்கள் பின்பற்றும் சரியான பொருளிலிருந்து நெருங்கிய பொருத்தத்தைக் கூறவும்.\n⭐ ஒரு படம் எங்கு மீண்டும் பயன்படுத்தப்பட்டது என்பதைப் பார்க்கவும். ஒவ்வொரு வெளியீட்டாளரும் படத்தை எவ்வாறு வழங்கினார்கள் என்பதைச் சரிபார்க்க தேதிகளையும் தலைப்புகளையும் ஒப்பிடவும்.\n\nவழங்குநர்களுக்கு என்ன அனுப்பப்படும்\nℹ️ உள்ளீட்டைப் பொறுத்து, நீங்கள் தேடலை இயக்கும்போது, நீங்கள் தேர்ந்தெடுத்த வழங்குநர்கள் படம் அல்லது அதன் URL ஐப் பெறுவார்கள்.\nℹ️ வழங்குநருக்கு கோப்பை தயார் செய்யும் போது நீட்டிப்பு தற்காலிகமாக உங்கள் உலாவியில் சேமிக்கலாம்.\nℹ️ நேரடி பட இணைப்பை முன்னோட்டமிடுவதன் மூலம், உங்கள் தேடலைத் தொடங்குவதற்கு முன், அதைச் சேவை செய்யும் தளத்தைத் தொடர்புகொள்ளலாம்.\nℹ️ ஒவ்வொரு வழங்குநரும் அதன் சொந்த விதிகளின் கீழ் உங்கள் உள்ளீட்டைக் கையாளுகிறார்கள். கோப்பை அனுப்பும் முன் முன்னோட்டத்தைப் பார்க்கவும்.\n\nChrome இல் தொடங்கவும்\n▶️ இந்த நீட்டிப்பை உங்கள் கருவிப்பட்டியில் பொருத்த, Chrome இல் சேர் என்பதைத் தேர்ந்தெடுத்து நீட்டிப்புகள் மெனுவைத் திறக்கவும்.\n▶️ பக்கவாட்டுப் பேனலைத் திறந்து, உங்கள் சொந்தப் புகைப்படத்துடன் இந்த நீட்டிப்பை முயற்சிக்க, சேமித்த படத்தில் விடவும்.\n▶️ இரண்டு வழங்குநர்களைத் தேர்ந்தெடுத்து, உங்கள் முதல் தேடலில் இருந்து திறக்கும் தாவல்களில் உள்ள முடிவுகளை ஒப்பிடவும்."
   },
   "extensionName": {
-    "message": "படம் மூலம் தேடல்"
+    "message": "படம் மூலம் தேடல்",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Chrome-இல் படத்தை வலது கிளிக் செய்யவும் அல்லது ஸ்கிரீன்ஷாட்டைப் பயன்படுத்தவும். 10 தேடுபொறிகளில் ஒத்த படங்களைக் கண்டறியுங்கள்."
+    "message": "Chrome-இல் படத்தை வலது கிளிக் செய்யவும் அல்லது ஸ்கிரீன்ஷாட்டைப் பயன்படுத்தவும். 10 தேடுபொறிகளில் ஒத்த படங்களைக் கண்டறியுங்கள்.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "அனைத்து தேடுபொறிகளும்",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "அனைத்துத் தேடுபொறிகளிலும் படத்தைத் தேடு",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$ மூலம் படத்தைத் தேடு",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "அனைத்துத் தேடுபொறிகளிலும் படத்தைத் தேடு",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "படத்தைத் திற",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "படத்தைப் பகிர்",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "அனைத்துத் தேடுபொறிகளிலும் படத்தைத் தேடு",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$ மூலம் படத்தைத் தேடு",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "தேடுபொறிகள்",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "தேடுபொறிகள் சுருக்கவும் மற்றும் அவர்களின் ஆர்டரை தனிப்பயனாக்க (இழுத்து மற்றும் கைவிட)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest முடிவுகள்: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "மேலும் முடிவுகளை ஏற்று",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "மேலும் முடிவுகள் ஏற்றப்படுகின்றன…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "மேலும் முடிவுகளை ஏற்ற முடியவில்லை. மீண்டும் முயலுங்கள்.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "இந்தப் படத்துடன் பொருந்தும் முடிவுகளை Pinterest கண்டுபிடிக்கவில்லை.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "தேடல் முறை",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "அனைத்துத் தேடுபொறிகளிலும் படத்தைத் தேடு",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "வலது கிளிக் மெனு",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "இயக்கப்பட்ட அனைத்துத் தேடுபொறிகள்",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "அனைத்திலும் ஒரே நேரத்தில் மட்டும்",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "அனைத்திலும் ஒரே நேரத்தில் அல்லது தனித்தனியாக",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "அனைத்திலும் ஒரே நேரத்தில் அல்லது தனித்தனியாக",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "தனித்தனியாக மட்டும்",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "தனித்தனியாக மட்டும்",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "வலது கிளிக் மெனுவில் காட்டு",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "தேர்ந்தெடுத்த படத்தின் இணைப்பைப் பயன்படுத்து",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "தேர்ந்தெடுத்த படத்தைப் பதிவேற்று",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "பகுதியைத் தேர்ந்தெடு",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "திறந்த படங்கள்",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "படங்களை பகிர்ந்து கொள்ளவும்",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "உலாவி கருவி பட்டியில்",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "உலாவி மெனு",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Browser கருவி பட்டியில் இருந்து",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Browser toolbar popup இலிருந்து",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "செயலிழக்கச் செய்யவும்",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Browser மெனுவிலிருந்து",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Browser மெனு பாப்அப்",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "செயலிழக்கச் செய்யவும்",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL ஐத் தேர்ந்தெடுக்கவும்",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "படத்தை தேர்வு செய்யவும்",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "கைப்பற்றுதல்",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "சுற்றிப் பார்க்கவும்",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL ஐத் தேர்ந்தெடுக்கவும்",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "படத்தை தேர்வு செய்யவும்",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "கைப்பற்றுதல்",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "படத்தைப் பதிவேற்று",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "படத்தின் இணைப்பு",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "கிளிப்போர்டில் இருந்து படங்களை கண்டறியவும்",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "இயக்கப்பட்ட தேடுபொறிகள் பக்கப் பலகையிலும் வலது கிளிக் மெனுவிலும் கிடைக்கும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "ஒரு வலைப்பக்கத்தின் படத்தை வலது கிளிக் செய்வதன் மூலம் தேடலைத் தொடங்கவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "மெனுவில் காட்ட வேண்டிய தேடல் கட்டளைகளைத் தேர்ந்தெடுங்கள். முடக்கினால் நீட்டிப்பின் மெனு மறைக்கப்படும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "வலது கிளிக் மெனுவிலிருந்து தேடும்போது, நீட்டிப்பு படத்தை எப்படிப் பெற வேண்டும் என்பதைத் தேர்ந்தெடுங்கள்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "கிளிக் செய்த படத்தின் மேல் அல்லது அருகில் உள்ள படங்களையும் தேடுகிறது.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "பக்கத்தில் உள்ள படத்தின் பிற பதிப்புகளையும் தேடுகிறது.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "படத்தின் இணைப்பைத் தடுக்கக்கூடிய தேடுபொறிகளுக்குப் படக் கோப்பை அனுப்புகிறது.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "வலது கிளிக் மெனுவில் «படத்தைத் திற» என்பதைக் காட்டி, படத்தை எங்கு திறக்க வேண்டும் என்பதைத் தேர்ந்தெடுங்கள்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "கிளிக் செய்யப்பட்ட படத்தை தானாகவே திறக்கவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "ஒரு படத்தை திறக்கும் போது உலாவி நீட்டிப்பில் உள்ள பட பார்வையாளர் பயன்படுத்தவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "உங்கள் இயக்க முறைமையின் பகிர்வு மெனுவைப் பயன்படுத்தி கிளிக் செய்த படத்தை அனுப்பவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "பகிர்வுக்காக WebP மற்றும் AVIF படங்களை PNG ஆக மாற்றவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "கருவிகள் பட்டியில் இருந்து ஒரு படத்தை எவ்வாறு வழங்குவது என்பதைத் தேர்ந்தெடுக்கவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "எல்லா தேடுபொறிகளையும் தேட விருப்பம் தோன்றும் இடத்தைத் தேர்ந்தெடுக்கவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "பதிவேற்றப் பக்கம் திறக்கும் போது கிளிப்போர்டில் இருந்து ஒரு படத்தைப் பயன்படுத்தவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "வெளிர் அல்லது அடர் தீமைத் தேர்ந்தெடுங்கள், அல்லது கணினியின் அமைப்பைப் பயன்படுத்துங்கள்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "தேடல் முடிவுகள் திறக்கும்போதும் தற்போதைய தாவல் செயலில் இருக்கும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "பக்கப் பலகைக்கு மாறும்போது முதலில் எந்தக் கட்டுப்பாடு குவிப்பைப் பெற வேண்டும் என்பதைத் தேர்ந்தெடுங்கள்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "தேடல் செய்வதற்கு முன் ஒரு கிளிப்போர்டு படத்தை சரிபார்க்கவும்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "இயந்திரத்தின் பெயர்களுடன் வழங்குநரின் லோகோக்களைக் காட்டுங்கள்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "அமெரிக்காவுக்கான Google முடிவுகளைப் பெற இந்த விருப்பத்தை முடக்குங்கள்.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "தேடலுக்கு Yandex இன் .com அல்லது .ru பதிப்பைத் தேர்ந்தெடுக்கவும்.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "பல்வேறு",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "புதிய தாவல்களைப் பின்னணியில் திற",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "தீம்",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "கணினி இயல்புநிலை",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "வெளிர்",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "அடர்",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "தேடல் இயந்திர சின்னங்களை காண்பி",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Google பகுதியை தேர்வு செய்யட்டும்",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "அருகில் உள்ள படங்களைத் தேடுங்கள்",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "மாற்று பட அளவுகளை கண்டறியவும்",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "இணைப்புகளைத் தடுக்கக்கூடிய இயந்திரங்களுக்கு ஏற்றவும்",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "பகிரப்பட்ட படங்களை மாற்றவும்",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "எப்போதும் பார்வையாளரில் படங்களை திறக்கவும்",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "கிளிப்போர்டில் இருந்து படங்களை உறுதிப்படுத்தவும்",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "யாண்டெக்ஸ் தளம்",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "படத்தை தேர்வு செய்யவும்",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "படம் $1 ஐத் தேர்ந்தெடுக்கவும்",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "அனுமதி தேவை",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "$ENGINE$ உங்கள் கேன்வாஸ் படத் தரவை அணுக அனுமதிக்கிறது ஒரு படத்துடன் தேட. அனுமதிகளை உலாவியின் முகவரி பட்டியில் இருந்து நிர்வகிக்க முடியும்.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "படத்தை தேர்வு செய்யவும்",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "பகுதியைத் தேர்ந்தெடு",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "ரத்துசெய்",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "மூடு",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "சுற்றிப் பார்க்கவும்",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "ஒட்டு",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "திரைப்பிடிப்பைப் பயன்படுத்து",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "தேடு",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "படத்தைத் திற",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "படத்தைப் பகிர்",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "மெனு",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "தேடல் முறை",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "அமைப்புகள்",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "கருவி பட்டியில் Pin",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "கருவி பட்டியில் இருந்து Unpin",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "தெளிவான படங்கள்",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "அசல் படத்தைத் திற",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "இணைப்பை நகலெடு",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "படத்தின் இணைப்பு நகலெடுக்கப்பட்டது.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "இணைப்பை நகலெடுக்க முடியவில்லை. தயவு செய்து மீண்டும் முயற்சிக்கவும்.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "முன்னோட்டம் கிடைக்கவில்லை.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "தேடுகிறது…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "இணைப்பை நகலெடு",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "மூடு",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "திறந்த பக்கம்",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "படங்களைத் தேர்ந்தெடுக்கவும்",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "படங்களை இங்கே இழுக்கவும்",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "படங்களை இங்கே கைவிடவும்",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "மிகப்பெரிய படம்",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "பரந்த படங்கள்",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "மிக உயரமான படம்",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "படத்தின் இணைப்பு",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "அமைப்புகள்",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "சுற்றிப் பார்க்கவும்",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "படங்கள்",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "படத்தைத் திற",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "படத்தைப் பகிர்",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "அமைப்புகள்",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "பக்க URL செல்லுபடியாகும் அல்ல.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "அமர்வு முடிந்துவிட்டது.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "அமர்வு முடிந்துவிட்டது. $ENGINE$ என்ற எண்ணில் மீண்டும் படத்தைத் தேடுங்கள்.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "பதிவேற்றப்பட்ட படம் மிகப் பெரியது. $ENGINE$ $SIZE$ வரை படங்களை ஏற்றுக்கொள்கிறது.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "படத்தின் URL செல்லுபடியாகும் அல்ல.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "உள்ளூர் கோப்பு URL களில் இருந்து ஏற்றப்பட்ட படங்களைத் தேடுவது ஆதரிக்கப்படவில்லை.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "பட URL களுக்கான தேடல் உலாவி கருவி பட்டியில் உள்ள பாப்அப்பில் மட்டுமே ஆதரிக்கப்படுகிறது. வேறு தேடல் முறையைத் தேர்ந்தெடுக்க நீட்டிப்பின் விருப்பங்களை பார்வையிடவும்.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "பட URL களுக்கான தேடல் உலாவி மெனு பாப்அப்பில் இருந்து மட்டுமே ஆதரிக்கப்படுகிறது. வேறு தேடல் முறையைத் தேர்ந்தெடுக்க நீட்டிப்பின் விருப்பங்களை பார்வையிடவும்.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "தேர்ந்தெடுக்கப்பட்ட பொருட்கள் படங்கள் அல்ல.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "குறைவான படங்களைத் தேர்ந்தெடுக்கவும். ஒரே நேரத்தில் மூன்று படங்கள் வரை பதிவேற்றப்படலாம்.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "$ENGINE$ மூலம் படத்தைத் தேட முடியவில்லை.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ அணுகலை சரிபார்க்கும்படி கேட்கிறது. அதன் தாவலில் உள்ள சோதனைகளை முடிக்கவும், பின்னர் தேவைப்பட்டால் மீண்டும் முயற்சிக்கவும்.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "அதன் தாவலில் $ENGINE$ இல் உள்நுழைந்து, பின்னர் பட தேடலை மீண்டும் முயற்சிக்கவும்.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ அதன் தேடல் பக்கத்திற்கு அணுகலை மறுத்தது. விவரங்களுக்கு வழங்குநர் தாவலைப் பார்க்கவும்.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "IKEA குக்கீ விண்ணப்பத்தை பார்க்கவும். கேமரா ஐகான் கிடைத்தால் தேடல் தொடங்கும்.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "இந்த IKEA கடை முன் ஒரு கேமரா சின்னம் காட்டப்படவில்லை. கிடைக்கும் தன்மை கடை முன் மற்றும் அதன் குக்கீ அமைப்புகள் சார்ந்தது.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "லெக்சா படங்களை பதிவேற்ற செயலில் பதிவு செய்ய வேண்டும். உங்களிடம் ஒன்று இருந்தால், பதிவு செய்து மீண்டும் தேடலை முயற்சிக்கவும்.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "PimEyes இல் தேடலை முடிக்கவும். அதன் விதிமுறைகளை மறுபரிசீலனை செய்து அதன் பக்கத்தில் உங்கள் புகைப்படத்தை பதிவேற்றவும்.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "இந்த பக்கத்தில் உள்ளடக்க ஸ்கிரிப்ட்கள் அனுமதிக்கப்படவில்லை.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "எந்த படமும் காணப்படவில்லை. ஒரு படத்தைத் தேர்ந்தெடுத்து மீண்டும் தேடவும்.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "தேர்ந்தெடுக்கப்பட்ட படத்தை பகிர முடியாது.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "தேர்ந்தெடுக்கப்பட்ட தேடுபொறி தற்போதைய தேடல் முறையை ஆதரிக்காது.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "தேடலுக்கு முன் ஒரு பக்க பகுதியை தேர்ந்தெடுக்கவும்.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "தேடலைத் தொடங்க அமைப்புகள் இல் தேடுபொறியை இயக்கு.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "இந்த தேடல் இயந்திரம் முடக்கப்பட்டுள்ளது. அமைப்புகள் இல் வேறு இயந்திரத்தை தேர்ந்தெடுக்கவும் அல்லது அதை இயக்கு.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "தேடல் பக்க முடிவுகளை அணுக முடியவில்லை. மெனு > நீட்டிப்புகள் பார்வையிடவும் மற்றும் நீட்டிப்புக்கான \"தேடல் பக்க முடிவுகளை அணுக அனுமதி\" விருப்பத்தை இயக்கவும்.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "மாற்றங்கள் நடைமுறைக்கு வர உலாவியை மறுதொடக்கம் செய்யவும்.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "கிளிப்போர்டில் இருந்து தரவு பெற முடியவில்லை.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "கிளிப்ட் போர்டில் தரவுகளை சேர்க்க முடியாது.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "கேன்வாஸ் தரவுகளை அணுக முடியவில்லை. மீண்டும் தேடவும் மற்றும் உங்கள் கேன்வாஸ் படத்தை தரவு அணுக $ENGINE$ அனுமதிக்க.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "ஏதோ தவறு நடந்தது. இணையப் பக்கத்தை பகுப்பாய்வு செய்ய முடியவில்லை.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "ஏதோ தவறு நடந்தது. மேலும் விவரங்களுக்கு உலாவி கன்சோலை திறக்கவும்.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "அமைப்புகள்"
+  },
+  "ui_retry": {
+    "message": "மீண்டும் முயலவும்"
+  },
+  "panel_newSearch": {
+    "message": "புதிய தேடல்"
+  },
+  "panel_pageCapture": {
+    "message": "பக்கத்தை கைப்பற்றுதல்"
+  },
+  "panel_chooseImage": {
+    "message": "படத்தை தேர்வு செய்யவும்"
+  },
+  "panel_chooseFile": {
+    "message": "கோப்பைத் தேர்ந்தெடு"
+  },
+  "panel_pasteLabel": {
+    "message": "படத்தை அல்லது இணைப்பை ஒட்டு"
+  },
+  "panel_captureArea": {
+    "message": "பகுதியைப் படம்பிடி"
+  },
+  "panel_dropHint": {
+    "message": "இந்தப் பலகையில் எங்கு வேண்டுமானாலும் படங்களை இழுத்து விடுங்கள்."
+  },
+  "panel_imageLink": {
+    "message": "படத்தின் இணைப்பு"
+  },
+  "panel_previewLink": {
+    "message": "படத்தின் முன்னோட்டம்"
+  },
+  "panel_linkPrivacy": {
+    "message": "முன்னோட்டத்தைக் காட்ட, படம் உள்ள இணையதளத்துடன் இணைப்பு ஏற்படுத்தப்படலாம்."
+  },
+  "panel_selectedImage": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட படம்"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "முன்னோட்டம் கிடைக்கவில்லை. கோப்பைப் பயன்படுத்தித் தேடலாம்."
+  },
+  "panel_urlPreview": {
+    "message": "பட URL முன்னோட்ட"
+  },
+  "panel_loadingPreview": {
+    "message": "முன்னோட்டம் ஏற்றப்படுகிறது…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "முன்னோட்டம் கிடைக்கவில்லை. இணைப்பைப் பயன்படுத்தித் தேடலாம்."
+  },
+  "panel_imagePreviews": {
+    "message": "பட முன்னோட்டங்கள்"
+  },
+  "panel_chooseEngines": {
+    "message": "தேடுபொறிகளைத் தேர்ந்தெடு"
+  },
+  "panel_enableEngines": {
+    "message": "தேடுபொறிகளை இயக்கு"
+  },
+  "panel_openTabs": {
+    "message": "தாவல்களைத் திற"
+  },
+  "panel_manageEngines": {
+    "message": "தேடுபொறிகளை நிர்வகி"
+  },
+  "panel_filterEnabled": {
+    "message": "இயக்கப்பட்ட தேடுபொறிகளை வடிகட்டு"
+  },
+  "panel_filterEngines": {
+    "message": "தேடுபொறிகளை வடிகட்டு"
+  },
+  "panel_availableEngines": {
+    "message": "கிடைக்கக்கூடிய தேடுபொறிகள்"
+  },
+  "ui_clearFilter": {
+    "message": "வடிப்பானை அழி"
+  },
+  "ui_openSettings": {
+    "message": "அமைப்புகளைத் திற"
+  },
+  "panel_uploadOnly": {
+    "message": "கோப்பைப் பதிவேற்றுவது மட்டும்"
+  },
+  "ui_done": {
+    "message": "முடிந்தது"
+  },
+  "settings_showEnabled": {
+    "message": "இயக்கப்பட்டவற்றை மட்டும் காட்டு"
+  },
+  "settings_addEngines": {
+    "message": "மேலும் தேடுபொறிகள்"
+  },
+  "settings_findEngines": {
+    "message": "தேடுபொறிகளைக் கண்டறி"
+  },
+  "settings_searchAllEngines": {
+    "message": "தேடுபொறிகளை வடிகட்டு"
+  },
+  "ui_undo": {
+    "message": "செயல்தவிர்"
+  },
+  "settings_dragReorder": {
+    "message": "வரிசையை மாற்ற இழுக்கவும்"
+  },
+  "settings_moveUp": {
+    "message": "மேலே நகர்த்து"
+  },
+  "settings_moveDown": {
+    "message": "கீழே நகர்த்து"
+  },
+  "settings_contextMenu": {
+    "message": "வலது கிளிக் மெனு"
+  },
+  "settings_showOnRightClick": {
+    "message": "வலது கிளிக் மெனுவில் காட்டு"
+  },
+  "settings_menuLayout": {
+    "message": "மெனு விருப்பங்கள்"
+  },
+  "ui_off": {
+    "message": "முடக்கப்பட்டது"
+  },
+  "settings_imageTab": {
+    "message": "தனித் தாவலில்"
+  },
+  "settings_extensionViewer": {
+    "message": "படக் காட்சி கருவி"
+  },
+  "settings_advancedMenu": {
+    "message": "மேம்பட்ட மெனு விருப்பங்கள்"
+  },
+  "settings_imageInput": {
+    "message": "படத்தின் மூலம்"
+  },
+  "settings_addOpenImage": {
+    "message": "மெனுவில் படங்களை திறக்க ஒரு கட்டளை சேர்க்கவும்"
+  },
+  "settings_addShareImage": {
+    "message": "படங்களை பகிர்ந்து கொள்ள ஒரு கட்டளை மெனுவில் சேர்க்கவும்"
+  },
+  "settings_preferences": {
+    "message": "விருப்பத்தேர்வுகள்"
+  },
+  "settings_advanced": {
+    "message": "மேம்பட்ட அமைப்புகள்"
+  },
+  "settings_startingFocus": {
+    "message": "பக்கப் பலகையின் தொடக்கக் குவிப்பு"
+  },
+  "panel_findMatches": {
+    "message": "பொருந்தும் படங்களைக் கண்டறியவும்"
+  },
+  "panel_yourImage": {
+    "message": "உங்கள் படம்"
+  },
+  "panel_openingCapture": {
+    "message": "திரைப்பிடிப்புக் கருவி திறக்கப்படுகிறது…"
+  },
+  "panel_preparingCapture": {
+    "message": "திரைப்பிடிப்பு தயாராகிறது…"
+  },
+  "panel_captureInstruction": {
+    "message": "பக்கத்தில் ஒரு பகுதியை இழுத்துத் தேர்ந்தெடுத்து, «திரைப்பிடிப்பைப் பயன்படுத்து» என்பதைக் கிளிக் செய்யுங்கள்."
+  },
+  "panel_linkTooLong": {
+    "message": "படத்தின் இணைப்பில் 2,048 எழுத்துகளுக்கு மேல் இருக்கக் கூடாது."
+  },
+  "panel_invalidLink": {
+    "message": "http:// அல்லது https:// என்று தொடங்கும் படத்தின் நேரடி இணைப்பை உள்ளிடுங்கள்."
+  },
+  "panel_uploadNeeded": {
+    "message": "படக் கோப்பு தேவை"
+  },
+  "panel_preparingImage": {
+    "message": "படம் தயாராகிறது…"
+  },
+  "panel_searchImage": {
+    "message": "படம் மூலம் தேடு"
+  },
+  "panel_captureNoPage": {
+    "message": "ஒரு வலைப்பக்கத்தை திறந்து மீண்டும் கைப்பற்ற முயற்சி."
+  },
+  "panel_captureUnavailable": {
+    "message": "இந்தப் பக்கத்தில் திரைப்பிடிப்பை எடுக்க முடியாது. வேறொரு இணையப் பக்கத்தில் முயலுங்கள்."
+  },
+  "panel_captureTabChanged": {
+    "message": "வேறொரு தாவலுக்கு மாறிவிட்டீர்கள். விரும்பிய பக்கத்தில் மீண்டும் திரைப்பிடிப்பைத் தொடங்குங்கள்."
+  },
+  "panel_capturePageChanged": {
+    "message": "பக்கம் மாறிவிட்டது. புதிய திரைப்பிடிப்பைத் தொடங்குங்கள்."
+  },
+  "panel_captureTabClosed": {
+    "message": "திரைப்பிடிப்பு எடுத்துக்கொண்டிருந்த தாவல் மூடப்பட்டது."
+  },
+  "panel_captureFailed": {
+    "message": "அந்தப் பகுதியைப் படம்பிடிக்க முடியவில்லை. புதிய திரைப்பிடிப்பைத் தொடங்கி மீண்டும் முயலுங்கள்."
+  },
+  "panel_noActiveTab": {
+    "message": "செயலில் உள்ள உலாவித் தாவல் இல்லை. ஒரு தாவலைத் திறந்து மீண்டும் முயலுங்கள்."
+  },
+  "panel_prepareFailed": {
+    "message": "ஒவ்வொரு படத்தையும் தயார் செய்ய முடியவில்லை. புதிய தேடலைத் தொடங்கி மீண்டும் படங்களைத் தேர்ந்தெடுங்கள்."
+  },
+  "panel_searchFailed": {
+    "message": "தேடலைத் தொடங்க முடியவில்லை. இயக்கப்பட்ட தேடுபொறிகளைச் சரிபார்த்து மீண்டும் முயலுங்கள்."
+  },
+  "panel_searchRequested": {
+    "message": "தேடல் கோரிக்கை அனுப்பப்பட்டது. திறந்த தாவல்களில் முடிவுகளைப் பாருங்கள்."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "தேடல் தொடங்கியதா என்பதை உறுதிப்படுத்த முடியவில்லை. மீண்டும் முயலும் முன் திறந்த தாவல்களைப் பாருங்கள்."
+  },
+  "panel_dropFailed": {
+    "message": "இழுத்துவிட்ட உருப்படியைப் பயன்படுத்த முடியவில்லை. ஒரு படத்தைத் தேர்ந்தெடுங்கள் அல்லது அதன் நேரடி இணைப்பை ஒட்டுங்கள்."
+  },
+  "panel_readingClipboard": {
+    "message": "கிளிப்போர்டைப் படிக்கிறது…"
+  },
+  "panel_clipboardDenied": {
+    "message": "கிளிப்போர்டை அணுக முடியவில்லை. விசைப்பலகைக் குறுக்குவழி மூலம் பலகையில் ஒட்டுங்கள் அல்லது ஒரு கோப்பைத் தேர்ந்தெடுங்கள்."
+  },
+  "panel_clipboardEmpty": {
+    "message": "படத்தை அல்லது அதன் இணைப்பை நகலெடுத்து இங்கே ஒட்டுங்கள்."
+  },
+  "panel_clipboardFailed": {
+    "message": "கிளிப்போர்டைப் படிக்க முடியவில்லை. ஒரு கோப்பைத் தேர்ந்தெடுத்துப் பாருங்கள்."
+  },
+  "panel_preparingImages": {
+    "message": "படங்கள் தயாராகின்றன…"
+  },
+  "panel_imageTooLarge": {
+    "message": "படக் கோப்பின் அளவு 300 MB-க்கு மேல் இருக்கக் கூடாது."
+  },
+  "panel_invalidFile": {
+    "message": "ஒரு பட கோப்பைத் தேர்ந்தெடுத்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "panel_readFilesFailed": {
+    "message": "கோப்புகளைப் படிக்க முடியவில்லை. அவற்றை மீண்டும் தேர்ந்தெடுங்கள்."
+  },
+  "panel_openSettingsFailed": {
+    "message": "அமைப்புகள் திறக்க முடியவில்லை. தயவு செய்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "panel_noMatchingEngines": {
+    "message": "இந்த வடிப்பானுக்குப் பொருந்தும் இயக்கப்பட்ட தேடுபொறிகள் இல்லை."
+  },
+  "panel_noEngines": {
+    "message": "தேடுபொறிகள் எதுவும் இயக்கப்படவில்லை."
+  },
+  "settings_noMatches": {
+    "message": "இந்த வடிப்பானுக்குப் பொருந்தும் தேடுபொறிகள் இல்லை."
+  },
+  "settings_enableEngine": {
+    "message": "ஒரு இயந்திரம் தேடத் தொடங்கவும்."
+  },
+  "settings_enableContextEngine": {
+    "message": "மெனுவில் தேடல் கட்டளை சேர்க்க தேடுபொறிக்கு உதவுங்கள்."
+  },
+  "settings_saving": {
+    "message": "மாற்றங்கள் சேமிக்கப்படுகின்றன…"
+  },
+  "settings_saveFailed": {
+    "message": "சில மாற்றங்களைப் பயன்படுத்த முடியவில்லை."
+  },
+  "settings_saved": {
+    "message": "மாற்றங்கள் சேமிக்கப்பட்டன."
+  },
+  "panel_filePreview": {
+    "message": "முன்னோட்டஃ $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "தேடுபொறித் தேர்வு சேமிக்கப்படவில்லை."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — படக் கோப்பு தேவை",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — படக் கோப்பு தேவை",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "தேடலைத் தொடங்கவா? அதிகபட்சம் $COUNT$ தாவல்கள் திறக்கப்படும்.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "அதிகபட்சம் $COUNT$ தாவல்கள்",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "தேடும்போது, படமோ அதன் இணைப்போ தேர்ந்தெடுத்த தேடுபொறிகளுக்கு அனுப்பப்படும்."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ கிடைக்கும்",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ தேர்ந்தெடுக்கப்பட்டது",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "$COUNT$ படங்கள் மூலம் தேடு",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ கூடுதல்",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "$ENGINES$ மூலம் தேடல் தொடங்கியதா என்பதை உறுதிப்படுத்த முடியவில்லை. மீண்டும் முயலும் முன் திறந்த தாவல்களைப் பாருங்கள்.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "முடிவுக்கான $COUNT$ தாவல் குழுவில் திறக்கப்பட்டது.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "முடிவுகளுக்கான $COUNT$ தாவல்கள் ஒரே குழுவில் திறக்கப்பட்டன.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "முடிவுக்கான $COUNT$ தாவல் திறக்கப்பட்டது.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "முடிவுகளுக்கான $COUNT$ தாவல்கள் திறக்கப்பட்டன.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ $ENGINES$ மூலம் தேடல் தொடங்கியதா என்பதை உறுதிப்படுத்த முடியவில்லை. மீண்டும் முயலும் முன் திறந்த தாவல்களைப் பாருங்கள்.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "உங்கள் முந்தைய தேர்வு மாறவில்லை."
+  },
+  "panel_maxImages": {
+    "message": "அதிகபட்சம் 3 படங்களைத் தேர்ந்தெடுங்கள்."
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ கோப்பு தவிர்க்கப்பட்டது.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ கோப்புகள் தவிர்க்கப்பட்டன.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ இயக்கப்பட்ட",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "வரிசையை மாற்ற இழுக்கவும் அல்லது அம்புக்குறிகளைப் பயன்படுத்தவும்"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ முடக்கப்பட்டுள்ளது.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "மேலே நகர்த்து — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "கீழே நகர்த்து — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "மெனுவில் பயன்படுத்தப்படும் தேடுபொறி: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "மொத்தம் $TOTAL$ தேடுபொறிகளில் $ENGINE$ இப்போது $POSITION$-ஆம் இடத்தில் உள்ளது.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "தேடல் குழு திறக்க."
+  },
+  "pageStartup_panelError": {
+    "message": "தேடல் குழு திறக்க முடியவில்லை."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "திறப்பு அமைப்புகள்..."
+  },
+  "pageStartup_optionsError": {
+    "message": "அமைப்புகள் திறக்க முடியவில்லை."
+  },
+  "ui_reload": {
+    "message": "மீண்டும் ஏற்று"
+  },
+  "localeCode": {
+    "message": "ta",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

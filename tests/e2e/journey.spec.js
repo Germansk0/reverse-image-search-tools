@@ -30,7 +30,7 @@ async function selectLink(page) {
   const input = page.getByRole('textbox', {name: 'Image link'});
   await input.fill(imageUrl);
   await input.press('Enter');
-  const preview = page.getByRole('img', {name: 'Image URL preview'});
+  const preview = page.getByRole('img', {name: 'Preview of the linked image'});
   await expect(preview).toBeVisible();
   await expect(preview).toHaveJSProperty('naturalWidth', 96);
 }
@@ -81,7 +81,7 @@ test('the native side panel captures real pixels from the active page', async ({
       .click();
   });
   const frame = await frameOpened;
-  const useCapture = frame.getByRole('button', {name: 'Use capture'});
+  const useCapture = frame.getByRole('button', {name: 'Use screenshot'});
   await expect(useCapture).toBeDisabled();
   await expect(useCapture).toBeInViewport({ratio: 1});
   await expect
@@ -135,7 +135,7 @@ test('first-use chooser and Settings fit the intended viewports', async ({
   await expect(panel.getByRole('button', {name: /Choose file/})).toBeVisible();
   await expect(panel.getByRole('textbox', {name: 'Image link'})).toBeVisible();
   await expect(
-    panel.getByText('Link previews may contact the site.')
+    panel.getByText('A preview may connect to the site hosting the image.')
   ).toHaveCount(0);
   await expectPanelToFit(panel);
   await screenshot(panel, testInfo, 'first-use');
@@ -171,7 +171,7 @@ test('first-use chooser and Settings fit the intended viewports', async ({
   await screenshot(settings, testInfo, 'settings');
   await settings.getByText('Advanced settings', {exact: true}).click();
   const focus = settings.getByRole('combobox', {
-    name: 'Starting focus in the side panel'
+    name: 'Initial focus in the side panel'
   });
   await expect(focus).toHaveValue('browse');
   await focus.selectOption('url');
@@ -191,7 +191,7 @@ test('validates a link, previews it and opens only the selected result tabs', as
   await link.press('Enter');
   await expect(link).toHaveAttribute('aria-invalid', 'true');
   await expect(
-    panel.getByText(/direct image link that starts with http or https/)
+    panel.getByText(/direct image link starting with http:\/\/ or https:\/\//)
   ).toBeVisible();
   await screenshot(panel, testInfo, 'invalid-link');
 
@@ -199,7 +199,7 @@ test('validates a link, previews it and opens only the selected result tabs', as
   await chooseOnly(panel, ['Bing', 'TinEye']);
   await expect(engineButton(panel)).toContainText('Bing, TinEye');
   await screenshot(panel, testInfo, 'link-ready');
-  await panel.getByRole('button', {name: 'Search image', exact: true}).click();
+  await panel.getByRole('button', {name: 'Search by image', exact: true}).click();
   await expect(panel.getByText(/Opened 2 search tabs/)).toBeVisible();
   const newSearch = panel.getByRole('button', {
     name: 'New search',
@@ -254,7 +254,7 @@ test('validates a link, previews it and opens only the selected result tabs', as
   await expect(link).toBeVisible();
   await expect(link).toBeFocused();
   await expect(link).toHaveValue('');
-  await expect(panel.getByRole('img', {name: 'Image URL preview'})).toHaveCount(
+  await expect(panel.getByRole('img', {name: 'Preview of the linked image'})).toHaveCount(
     0
   );
   const afterReset = await extension.worker.evaluate(() =>
@@ -280,7 +280,7 @@ test('background searches leave the active tab in place and open the requested r
   await selectLink(panel);
   await chooseOnly(panel, ['Bing']);
   await panel.bringToFront();
-  await panel.getByRole('button', {name: 'Search image', exact: true}).click();
+  await panel.getByRole('button', {name: 'Search by image', exact: true}).click();
   await expect(panel.getByRole('button', {name: 'New search'})).toBeVisible();
   await expect
     .poll(() =>
@@ -311,7 +311,7 @@ test('an upload-only engine can keep its selection when changing a link to a fil
   const panel = await extension.openPanel({width: 290, height: 320});
   await selectLink(panel);
   await chooseOnly(panel, ['Baidu']);
-  await expect(panel.getByText('Baidu requires a file upload.')).toBeVisible();
+  await expect(panel.getByText('Baidu needs an image file.')).toBeVisible();
   await expect(engineButton(panel)).toBeFocused();
   await expectPanelToFit(panel);
   await screenshot(panel, testInfo, 'upload-only-link');
@@ -327,7 +327,7 @@ test('an upload-only engine can keep its selection when changing a link to a fil
   ).toBeVisible();
   await expect(engineButton(panel)).toContainText('Baidu');
   await expect(
-    panel.getByRole('button', {name: 'Search image', exact: true})
+    panel.getByRole('button', {name: 'Search by image', exact: true})
   ).toBeFocused();
   await expectPanelToFit(panel);
 });
@@ -419,7 +419,7 @@ test('previews uploaded files and delivers unchanged bytes to the provider input
   await screenshot(panel, testInfo, 'upload-ready');
 
   const resultOpened = extension.context.waitForEvent('page');
-  await panel.getByRole('button', {name: 'Search image', exact: true}).click();
+  await panel.getByRole('button', {name: 'Search by image', exact: true}).click();
   const result = await resultOpened;
   const upload = result.locator('input#upload-box');
   await expect
@@ -526,10 +526,10 @@ test('Chrome registers the grouped menu and updates it from Settings', async ({
 
   const settings = await extension.context.newPage();
   await settings.goto(extension.url('options'));
-  const menu = settings.getByRole('combobox', {name: 'Menu layout'});
+  const menu = settings.getByRole('combobox', {name: 'Menu options'});
   await expect(menu).toHaveValue('sub');
   await expect(menu.locator('option')).toHaveText([
-    'Off', 'All and individual engines', 'All engines only', 'Individual engines only'
+    'Off', 'Together or individually', 'All engines together', 'Individual engines only'
   ]);
   await settings.getByRole('button', {name: 'Move Bing up'}).press('Enter');
   await expect(
@@ -590,7 +590,7 @@ test('Chrome migrates a saved first-engine menu and preserves its off state', as
     });
   const settings = await extension.context.newPage();
   await settings.goto(extension.url('options'));
-  const menu = settings.getByRole('combobox', {name: 'Menu layout'});
+  const menu = settings.getByRole('combobox', {name: 'Menu options'});
   await expect(menu).toHaveValue('off');
   await menu.selectOption('sub');
   await expect(settings.getByRole('combobox', {name: 'Open image'})).toHaveValue('off');
@@ -639,8 +639,8 @@ test('upgrading removes Lenso from the saved engine list, selection, and menus',
 
   const settings = await extension.context.newPage();
   await settings.goto(extension.url('options'));
-  await settings.getByRole('button', {name: 'Add engines'}).click();
-  await settings.getByRole('searchbox', {name: 'Search all engines'}).fill('lenso');
+  await settings.getByRole('button', {name: 'More search engines'}).click();
+  await settings.getByRole('searchbox', {name: 'Filter search engines'}).fill('lenso');
   await expect(settings.getByText('No engines match this filter.')).toBeVisible();
 });
 
@@ -655,18 +655,18 @@ test('Chrome groups right-click preferences with the commands they affect', asyn
   const openImage = settings.getByRole('combobox', {name: 'Open image'});
   await expect(openImage).toHaveValue('viewer');
   await expect(openImage).toHaveAccessibleDescription(
-    'Show Open image in the right-click menu and choose where it opens.'
+    'Choose whether and where to open images from the right-click menu.'
   );
   await openImage.selectOption('off');
   await settings.getByText('Advanced menu options', {exact: true}).click();
   await expect(
-    settings.getByText('Confirm images from clipboard', {exact: true})
+    settings.getByText('Preview pasted images', {exact: true})
   ).toHaveCount(0);
   const menu = settings.locator('.section-context-menu');
-  const imageInput = menu.getByRole('combobox', {name: 'Image input'});
+  const imageInput = menu.getByRole('combobox', {name: 'Image source'});
   const nearby = menu.getByLabel('Look for nearby images');
-  const sizes = menu.getByLabel('Find alternate image sizes');
-  const upload = menu.getByLabel('Upload to engines that may block links');
+  const sizes = menu.getByLabel('Look for other image sizes');
+  const upload = menu.getByLabel('Send the image file if links may be blocked');
   await expect(nearby).toBeChecked();
   await expect(sizes).toBeChecked();
   await nearby.uncheck();
@@ -698,10 +698,10 @@ test('Chrome groups right-click preferences with the commands they affect', asyn
     await expect(control).toHaveAccessibleDescription(/\S/);
   }
   await expect(upload).toHaveAccessibleDescription(
-    'Send the image file instead of its link to certain engines.'
+    'Send the image file to some search engines that might block its link.'
   );
   await expect(imageInput).toHaveAccessibleDescription(
-    'Choose how the extension gets the image from the page.'
+    'Choose how the extension gets the image when you search from the right-click menu.'
   );
   await screenshot(settings, testInfo, 'settings-advanced', {fullPage: true});
   await settings.setViewportSize({width: 290, height: 680});
@@ -710,7 +710,7 @@ test('Chrome groups right-click preferences with the commands they affect', asyn
     .toBe(290);
   await expect(
     settings.getByText(
-      'Send the image file instead of its link to certain engines.'
+      'Send the image file to some search engines that might block its link.'
     )
   ).toBeVisible();
   await screenshot(settings, testInfo, 'settings-compact', {fullPage: true});
@@ -758,7 +758,7 @@ test('Chrome shows advanced provider preferences when their engines are enabled'
   await settings.goto(extension.url('options'));
   const advanced = settings.getByText('Advanced settings', {exact: true});
   const google = settings.getByLabel('Let Google choose the region');
-  const yandex = settings.getByRole('combobox', {name: 'Yandex site'});
+  const yandex = settings.getByRole('combobox', {name: 'Yandex domain'});
   const engine = name => settings.getByRole('checkbox', {name, exact: true});
 
   await advanced.click();
@@ -784,8 +784,8 @@ test('Chrome shows advanced provider preferences when their engines are enabled'
   await settings.locator('.section-misc').screenshot({path, animations: 'disabled'});
   await testInfo.attach('settings-tineye-only', {path, contentType: 'image/png'});
 
-  await settings.getByRole('button', {name: 'Add engines'}).click();
-  const filter = settings.getByRole('searchbox', {name: 'Search all engines'});
+  await settings.getByRole('button', {name: 'More search engines'}).click();
+  const filter = settings.getByRole('searchbox', {name: 'Filter search engines'});
   await filter.fill('Google Lens');
   await engine('Google Lens').check();
   await expect(google).toBeVisible();
@@ -796,13 +796,13 @@ test('Chrome shows advanced provider preferences when their engines are enabled'
   await expect(yandex).toHaveValue('yandex_ru');
 });
 
-test('a click on Preview link explains invalid input and returns focus', async ({
+test('a click on Preview image explains invalid input and returns focus', async ({
   extension
 }, testInfo) => {
   const panel = await extension.openPanel();
   const link = panel.getByRole('textbox', {name: 'Image link'});
   await link.fill('file:///tmp/sample.png');
-  const preview = panel.getByRole('button', {name: 'Preview link'});
+  const preview = panel.getByRole('button', {name: 'Preview image'});
   await expect(preview).toBeEnabled();
   await preview.click();
   await expect(link).toBeFocused();
@@ -827,14 +827,14 @@ test('New search clears a link before submitting and returns focus to image entr
   await newSearch.press('Enter');
   await expect(link).toBeFocused();
   await expect(link).toHaveValue('');
-  await expect(panel.getByRole('img', {name: 'Image URL preview'})).toHaveCount(
+  await expect(panel.getByRole('img', {name: 'Preview of the linked image'})).toHaveCount(
     0
   );
   await expect(engineButton(panel)).toBeHidden();
   await expectPanelToFit(panel);
   await selectLink(panel);
   await expect(
-    panel.getByRole('button', {name: 'Search image', exact: true})
+    panel.getByRole('button', {name: 'Search by image', exact: true})
   ).toBeEnabled();
 });
 
@@ -850,7 +850,7 @@ test('New search clears the entire batch and its warning in one step', async ({
       file('second.png'),
       {name: 'notes.txt', mimeType: 'text/plain', buffer: Buffer.from('Notes')}
     ]);
-  const warning = panel.getByText(/1 file was not usable/);
+  const warning = panel.getByText(/Couldn’t use 1 file/);
   await expect(warning).toBeVisible();
   const thumbnails = panel.getByRole('group', {name: 'Image previews'});
   await expect(thumbnails.getByRole('button')).toHaveCount(2);
@@ -925,7 +925,7 @@ test('three-file preview and results fit a short side panel', async ({
   await expectPanelToFit(panel);
   await screenshot(panel, testInfo, 'short-ready');
   await panel
-    .getByRole('button', {name: 'Search 3 images', exact: true})
+    .getByRole('button', {name: 'Search with 3 images', exact: true})
     .click();
   await expect(panel.getByText(/Opened 3 search tabs/)).toBeVisible();
   await expect(
@@ -948,11 +948,11 @@ test('skipped files and search actions stay visible in a short side panel', asyn
     },
     file('second.png')
   ]);
-  await expect(panel.getByText(/1 file was not usable/)).toBeVisible();
+  await expect(panel.getByText(/Couldn’t use 1 file/)).toBeVisible();
   await chooseOnly(panel, ['TinEye']);
   await expectPanelToFit(panel);
   await panel
-    .getByRole('button', {name: 'Search 2 images', exact: true})
+    .getByRole('button', {name: 'Search with 2 images', exact: true})
     .click();
   await expect(panel.getByText(/Opened 2 search tabs/)).toBeVisible();
   await expectPanelToFit(panel);
@@ -980,13 +980,13 @@ test('a dropped batch with a skipped file and bulk confirmation fits a short sid
     return transfer;
   }, Array.from(imageBytes));
   await panel.getByRole('main').dispatchEvent('drop', {dataTransfer});
-  await expect(panel.getByText(/1 file was not usable/)).toBeVisible();
+  await expect(panel.getByText(/Couldn’t use 1 file/)).toBeVisible();
   const {engines} = await extension.readOptions('engines');
   await expect(
     engineButton(panel).getByText(`+${engines.length - 1}`, {exact: true})
   ).toBeInViewport({ratio: 1});
   const search = panel.getByRole('button', {
-    name: 'Search 2 images',
+    name: 'Search with 2 images',
     exact: true
   });
   await expectPanelToFit(panel);
@@ -995,7 +995,7 @@ test('a dropped batch with a skipped file and bulk confirmation fits a short sid
   await expect(confirm).toBeFocused();
   await expect(confirm).toBeInViewport({ratio: 1});
   await expect(
-    panel.getByText(`Send to engines? Up to ${engines.length * 2} tabs.`)
+    panel.getByText(`Open up to ${engines.length * 2} search tabs?`)
   ).toBeInViewport({ratio: 1});
   await expect(
     panel.getByRole('img', {name: 'Preview: first.png'})

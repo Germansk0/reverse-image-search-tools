@@ -113,20 +113,24 @@ test('storage failure does not block an engine that does not need stored image d
  assert.deepEqual(attempts,['direct']);
 });
 
-test('Chrome creates result tabs in the source window', async () => {
+test('panel and right-click searches return groupable tabs in the source window', async () => {
+ for (const inlineFeedback of [true, false]) {
   let created;
   const context = {
     targetEnv:'chrome',
+    browser:{tabs:{group:async()=>{}}},
     uuidv4:()=> 'token',
     getTabUrl:async()=> 'https://example.com/result',
     getRequiredUserAgent:async()=>undefined,
     registry:{addStorageItem:async()=>{}},
-    createTab:async props=>{created=props;return {id:2,windowId:9}}
+    createTab:async props=>{created=props;return props.getTab ? {id:2,windowId:9} : undefined}
   };
   const run = runInNewContext(`(${extract('async function searchEngine(', '\nasync function setupTab(')})`,context);
-  const tab = await run({sourceWindowId:9,sourceTabIndex:4,inlineFeedback:true},{engine:'bing'},{},undefined,false);
+  const tab = await run({sourceWindowId:9,sourceTabIndex:4,inlineFeedback},{engine:'bing'},{},undefined,false);
   assert.equal(created.windowId,9);
   assert.equal(created.index,4);
   assert.equal(created.active,false);
+  assert.equal(created.getTab,true);
   assert.equal(tab.id,2);
+ }
 });

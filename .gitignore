@@ -2,6 +2,7 @@
 /app/
 /artifacts/
 /dist/
+/test-results/
 
 /report.json
 /report.html

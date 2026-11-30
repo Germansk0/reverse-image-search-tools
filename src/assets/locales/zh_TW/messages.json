@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "評價您的使用體驗"
+  },
+  "feedback_oneStar": {
+    "message": "一顆星星"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ 顆星",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "關閉評分提示"
+  },
+  "feedback_openError": {
+    "message": "無法開啟頁面。請選擇星級再試一次。"
+  },
+  "feedback_opening": {
+    "message": "正在開啟頁面…"
+  },
+  "feedback_saving": {
+    "message": "正在儲存選擇…"
+  },
+  "feedback_saveError": {
+    "message": "無法儲存您的選擇。請再試一次。"
+  },
+  "feedback_sendFeedback": {
+    "message": "傳送私人意見"
+  },
+  "feedback_reportProblem": {
+    "message": "回報問題"
+  },
+  "feedback_helpHeading": {
+    "message": "說明與意見回饋"
+  },
+  "feedback_writeReview": {
+    "message": "在 Chrome 線上應用程式商店撰寫評論"
+  },
   "storeDesc": {
-    "message": "使用這款 Chrome 擴充功能以圖搜圖：查找照片出處、辨識螢幕擷取畫面中的商品，或比對看起來相近的圖片。您可以在 Chrome 側邊面板預覽擷取的區域，再將圖片傳送至所選的搜尋服務。\n\n10 個搜尋引擎，預設啟用 4 個\n✅ 全新安裝時啟用並選擇 Google Lens、Bing Visual Search、Yandex Images 和 TinEye。\n✅ 開啟 「Settings」 並選擇 「Add engines」 為您的首次搜尋啟用六個選用供應商中的任何一個。\n✅ 嘗試使用 Baidu 或 Sogou 來搜尋不同的索引，或使用 SauceNAO 來追蹤插圖的來源。\n✅ 嘗試 Pinterest 尋找創意，並檢查 SHEIN 和 Wildberries 尋找看起來像照片中的物品的產品。\n✅ 在 「Settings」 中開啟或關閉搜尋引擎並重新排序。更新後您的偏好將保留。\n✅ 可選擇一個、多個或全部已啟用的搜尋引擎。各引擎會在不同分頁開啟搜尋結果，方便比對。\n\n按一下滑鼠右鍵以圖搜圖\n⚡ 右鍵點選網頁上的圖像，然後從擴充功能選單中選擇引擎進行搜尋。\n⚡ 選擇 「All enabled engines」 對子選單中所有啟用的提供者執行相同的尋找。\n⚡ 選擇 「Open image」 在運行查找之前在單獨的分頁中單獨檢查圖片。\n⚡ 根據初始設定，擴充功能也會尋找點選照片附近的圖片，以及同一張照片的其他尺寸。\n\n使用螢幕擷取畫面搜尋圖片\n✂️ 點選工具列中的擴充功能圖示可開啟目前頁面旁的 Chrome 側邊面板。\n✂️ 選擇 「Capture area」 並在要檢查的可見頁面部分周圍繪製一個矩形。\n✂️ 省略標題、選單和雜亂內容，以使裁切集中在您要搜尋的項目上。\n✂️ 選擇「Use capture」，檢查裁切預覽，選擇引擎後點選「Search image」。\n✂️ 如果缺少 「Capture area」，請貼上或上傳您截取的螢幕擷取畫面並從面板中搜尋。\n\n按照片、剪貼簿或 URL 搜尋\n⬆️ 點選「Choose file」新增已儲存的影像或螢幕擷取畫面。檢查預覽並選擇您要使用的提供者。\n⬆️ 在側面板中最多拖放三個檔案。在運行搜尋之前，請按一下縮圖進行查看。\n⬆️ 貼上複製的圖片或剪貼簿中的直接連結。 「Paste」 按鈕可能會要求存取您的剪貼簿。\n⬆️ 在「Image link」中輸入直接HTTP或HTTPS位址，然後選擇「Preview link」以確認它是正確的圖片。\n⬆️ 如果連結預覽載入失敗，您仍然可以透過 URL 搜尋支援此類連結的提供者。\n⬆️ 如果引擎標記為 「Upload only」，請儲存影像並點擊 「Choose file」 以與相同提供者執行檢查。\n\n在結果中尋找什麼\n⭐ 查看刊登同一張照片的網頁，核對日期、圖片說明和署名，確認照片最初刊登在哪裡。\n⭐ 追蹤版權歸出版商或創作者所有，並檢視他們如何描述、註明日期和展示圖片。\n⭐ 透過比較幾個符合頁面和清單上的副本尺寸，找到更高解析度的圖片。\n⭐ 比較搜尋結果，看看是否為同一主體、不同裁切範圍，或從另一個角度拍攝的畫面。\n⭐ 如果第一組結果顯示的匹配項太少或遺漏了您感興趣的詳細信息，請嘗試第二個提供者。\n⭐ 使用儲存的照片、商品頁圖片或裁切後的螢幕擷取畫面來搜尋同款商品。\n⭐ 比較不同供應商產品的形狀和圖案，以區分與您想要的確切產品的密切匹配。\n⭐ 查看影像重複使用的位置。比較日期和標題，以檢查每個出版商如何呈現圖片。\n\n發送給提供者的內容\nℹ️ 當您執行搜尋時，您選擇的提供者會收到圖像或其 URL，具體取決於輸入。\nℹ️ 擴充功能可能會暫時將檔案儲存在您的瀏覽器中，同時為提供者準備檔案。\nℹ️ 預覽直接圖像連結可以在啟動搜尋之前聯繫提供該連結的網站。\nℹ️ 每個提供者都會根據自己的規則處理您的輸入。在發送文件之前檢查預覽。\n\n開始使用 Chrome\n▶️ 選擇「新增至 Chrome」並開啟「擴充功能」選單，將此擴充功能固定到您的工具列。\n▶️ 開啟側板並放入已儲存的影像，以使用您自己的照片嘗試此擴充功能。\n▶️ 選擇兩個提供者並在第一次搜尋時開啟的標籤中比較結果。"
+    "message": "使用這款 Chrome 擴充功能以圖搜圖：查找照片出處、辨識螢幕擷取畫面中的商品，或比對看起來相近的圖片。您可以在 Chrome 側邊面板預覽擷取的區域，再將圖片傳送至所選的搜尋服務。\n\n10 個搜尋引擎，預設啟用 4 個\n✅ 全新安裝時啟用並選擇 Google Lens、Bing Visual Search、Yandex Images 和 TinEye。\n✅ 開啟 「Settings」 並選擇 「更多搜尋引擎」 為您的首次搜尋啟用六個選用供應商中的任何一個。\n✅ 嘗試使用 Baidu 或 Sogou 來搜尋不同的索引，或使用 SauceNAO 來追蹤插圖的來源。\n✅ 嘗試 Pinterest 尋找創意，並檢查 SHEIN 和 Wildberries 尋找看起來像照片中的物品的產品。\n✅ 在 「Settings」 中開啟或關閉搜尋引擎並重新排序。更新後您的偏好將保留。\n✅ 可選擇一個、多個或全部已啟用的搜尋引擎。各引擎會在不同分頁開啟搜尋結果，方便比對。\n\n按一下滑鼠右鍵以圖搜圖\n⚡ 右鍵點選網頁上的圖像，然後從擴充功能選單中選擇引擎進行搜尋。\n⚡ 選擇 「All enabled engines」 對子選單中所有啟用的提供者執行相同的尋找。\n⚡ 選擇 「Open image」 在運行查找之前在單獨的分頁中單獨檢查圖片。\n⚡ 根據初始設定，擴充功能也會尋找點選照片附近的圖片，以及同一張照片的其他尺寸。\n\n使用螢幕擷取畫面搜尋圖片\n✂️ 點選工具列中的擴充功能圖示可開啟目前頁面旁的 Chrome 側邊面板。\n✂️ 選擇 「Capture area」 並在要檢查的可見頁面部分周圍繪製一個矩形。\n✂️ 省略標題、選單和雜亂內容，以使裁切集中在您要搜尋的項目上。\n✂️ 選擇「Use capture」，檢查裁切預覽，選擇引擎後點選「以圖搜圖」。\n✂️ 如果缺少 「Capture area」，請貼上或上傳您截取的螢幕擷取畫面並從面板中搜尋。\n\n按照片、剪貼簿或 URL 搜尋\n⬆️ 點選「Choose file」新增已儲存的影像或螢幕擷取畫面。檢查預覽並選擇您要使用的提供者。\n⬆️ 在側面板中最多拖放三個檔案。在運行搜尋之前，請按一下縮圖進行查看。\n⬆️ 貼上複製的圖片或剪貼簿中的直接連結。 「Paste」 按鈕可能會要求存取您的剪貼簿。\n⬆️ 在「Image link」中輸入直接HTTP或HTTPS位址，然後選擇「預覽圖片」以確認它是正確的圖片。\n⬆️ 如果連結預覽載入失敗，您仍然可以透過 URL 搜尋支援此類連結的提供者。\n⬆️ 如果引擎標記為 「Upload only」，請儲存影像並點擊 「Choose file」 以與相同提供者執行檢查。\n\n在結果中尋找什麼\n⭐ 查看刊登同一張照片的網頁，核對日期、圖片說明和署名，確認照片最初刊登在哪裡。\n⭐ 追蹤版權歸出版商或創作者所有，並檢視他們如何描述、註明日期和展示圖片。\n⭐ 透過比較幾個符合頁面和清單上的副本尺寸，找到更高解析度的圖片。\n⭐ 比較搜尋結果，看看是否為同一主體、不同裁切範圍，或從另一個角度拍攝的畫面。\n⭐ 如果第一組結果顯示的匹配項太少或遺漏了您感興趣的詳細信息，請嘗試第二個提供者。\n⭐ 使用儲存的照片、商品頁圖片或裁切後的螢幕擷取畫面來搜尋同款商品。\n⭐ 比較不同供應商產品的形狀和圖案，以區分與您想要的確切產品的密切匹配。\n⭐ 查看影像重複使用的位置。比較日期和標題，以檢查每個出版商如何呈現圖片。\n\n發送給提供者的內容\nℹ️ 當您執行搜尋時，您選擇的提供者會收到圖像或其 URL，具體取決於輸入。\nℹ️ 擴充功能可能會暫時將檔案儲存在您的瀏覽器中，同時為提供者準備檔案。\nℹ️ 預覽直接圖像連結可以在啟動搜尋之前聯繫提供該連結的網站。\nℹ️ 每個提供者都會根據自己的規則處理您的輸入。在發送文件之前檢查預覽。\n\n開始使用 Chrome\n▶️ 選擇「新增至 Chrome」並開啟「擴充功能」選單，將此擴充功能固定到您的工具列。\n▶️ 開啟側板並放入已儲存的影像，以使用您自己的照片嘗試此擴充功能。\n▶️ 選擇兩個提供者並在第一次搜尋時開啟的標籤中比較結果。"
   },
   "extensionName": {
-    "message": "以圖搜圖"
+    "message": "以圖搜圖",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "在 Chrome 中以滑鼠右鍵點選圖片，或使用螢幕擷取畫面找圖。比較 10 個搜尋引擎的相似圖片結果。"
+    "message": "在 Chrome 中以滑鼠右鍵點選圖片，或使用螢幕擷取畫面找圖。比較 10 個搜尋引擎的相似圖片結果。",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "所有搜索引擎",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "使用所有搜尋引擎搜尋圖片",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "使用 $ENGINE$ 搜尋圖片",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "使用所有搜尋引擎搜尋圖片",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "開啟圖片",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "分享圖片",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "使用所有搜尋引擎搜尋圖片",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "使用 $ENGINE$ 搜尋圖片",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "搜尋引擎",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "調動搜索引擎並定製其訂單 (拖放)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest 結果：$COUNT$ 筆",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "載入更多結果",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "正在載入更多結果…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "無法載入更多結果，請再試一次。",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest 找不到與這張圖片相符的結果。",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "搜索模式",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "使用所有搜尋引擎搜尋圖片",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "右鍵選單",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "所有已啟用的搜尋引擎",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "僅限一次使用所有引擎",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "可使用所有或單一引擎",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "可使用所有或單一引擎",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "僅限使用單一引擎",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "僅限使用單一引擎",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "在右鍵選單中顯示",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "使用所選圖片的連結",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "上傳所選圖片",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "選取區域",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "開放圖像",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "分享圖像",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "瀏覽器工具列",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "瀏覽器菜單",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "從瀏覽器工具列",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "從工具列彈出視窗",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "禁用",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "從瀏覽器菜單",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "從瀏覽器菜單彈出",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "禁用",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "選擇URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "選擇圖像",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "捕獲",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "瀏覽",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "選擇URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "選擇圖像",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "捕獲",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "上傳圖片",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "圖片連結",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "檢測剪輯板的圖像",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "已啟用的搜尋引擎可在側邊面板和右鍵選單中使用。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "通過右鍵點擊網頁圖像來啓動搜索.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "選擇要顯示的搜尋指令。選取「關閉」會隱藏擴充功能選單。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "選擇從右鍵選單搜尋時，擴充功能要如何取得圖片。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "也會尋找與所點圖片重疊或位於附近的圖片。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "也會尋找頁面中這張圖片的其他版本。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "將圖片檔案傳送給可能封鎖圖片連結的搜尋引擎。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "在右鍵選單中顯示「開啟圖片」，並選擇圖片的開啟位置。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "單獨打開點擊的圖像.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "在打開圖像時使用瀏覽器擴展中的圖像查看器.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "通過操作系統的共享菜單發送點擊的圖像.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "將 WebP 和 AVIF 圖像轉換爲 PNG,以便共享.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "選擇從瀏覽器工具列提供圖片的方式。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "選擇所有搜索引擎的選項.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "在上傳頁面打開時,使用剪輯板的圖像.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "選擇淺色或深色主題，也可以跟隨系統設定。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "開啟搜尋結果時，會保持在目前的分頁。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "選擇切換到側邊面板時最先取得焦點的控制項。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "在搜索之前,請檢查剪貼板圖像.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "顯示供應商標誌和引擎名稱.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "關閉這個選項後，Google 會顯示美國地區的搜尋結果。",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "選擇.com或.ru版本的Yandex搜索.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "不同類型",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "在背景開啟新分頁",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "主題",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "跟隨系統",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "淺色",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "深色",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "顯示搜索引擎圖標",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "讓谷歌選擇區域",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "查找附近的圖像",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "找到其他圖像尺寸",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "裝載到可能阻斷鏈接的引擎",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "轉換共享圖像",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "總是在觀衆中打開圖像",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "確認從剪輯板的圖像",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "亞蘭德克斯網站",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "選擇圖像",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "選擇圖像 $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "需要許可",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "允許 $ENGINE$ 存取畫布圖片資料以進行圖片搜尋。您可以在瀏覽器網址列管理此權限。",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "選擇圖像",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "選取區域",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "取消",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "關閉",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "瀏覽",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "貼上",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "使用擷取的圖片",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "搜尋",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "開啟圖片",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "分享圖片",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "選單",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "搜索模式",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "設定",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "固定到工具列",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "從工具列取消固定",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "清晰的圖像",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "開啟原圖",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "複製連結",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "已複製圖片連結。",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "我無法複製鏈接. 請再試一次.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "無法預覽。",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "正在搜尋…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "複製連結",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "關閉",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "開放頁面",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "選擇圖像",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "拖動圖片到這裏",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "放下圖片",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "最大的圖像",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "最寬的圖像",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "最高的圖像",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "圖片連結",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "設定",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "瀏覽",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "圖像",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "開啟圖片",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "分享圖片",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "設定",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "頁面的URL不有效.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "會議已結束.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "會議已結束. 試着再查看$ENGINE$號的圖像.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "上傳的圖像太大了. $ENGINE$可接受高達 $SIZE$ 尺寸的圖像.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "圖像URL是不有效的.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "支持不支持從本地文件URL中加載的圖像搜索.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "只有工具列彈出視窗支援透過圖片網址搜尋。請在設定中選擇其他搜尋方式。",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "僅支持瀏覽器菜單彈出頁面搜索圖像URL. 訪問擴展的選項,以選擇不同的搜索模式.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "選擇的項目不是圖像.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "選擇更少的圖像. 您可以同時上傳多達3張圖像.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "無法使用 $ENGINE$ 搜尋這張圖片。",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$要求你驗證訪問. 完成其表格中的查詢,然後如果需要再嘗試.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "在其頁面中登錄$ENGINE$,然後再嘗試圖像搜索.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$拒絕訪問其搜索頁面. 查看提供商的說明表.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "查看IKEA的 Cookie提示. 搜索將開始,如果相機圖標可用.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "這家IKEA商店沒有顯示相機圖標. 可用性取決於商店前面及其 Cookie 設置.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "樂士卡需要爲上傳圖像進行活躍訂閱. 如果有,請登錄,再試一次搜索.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "完成在PimEyes的搜索. 查看其條款,並使用上傳您的照片.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "在本頁面上不允許內容腳本.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "沒有圖像. 通過選擇圖像來嘗試再次搜索.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "選擇的圖像不能共享.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "選擇的搜索引擎不支持當前的搜尋方法.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "在搜索之前,選擇一個頁面區域.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "在設置中啓用搜索引擎開始搜索.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "這部搜索引擎已被禁用. 在設置中選擇另一個引擎或啓用它.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "無法訪問搜索頁面結果. 訪問菜單>擴展,並啓用\"允許訪問搜索頁面結果\"選項.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "重新啓動瀏覽器,以便變更生效.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "沒有從剪輯板獲取數據.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "無法添加數據到剪輯板上.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "無法存取畫布資料。請重試，並允許 $ENGINE$ 存取畫布圖片資料。",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "有什麼問題發生了. 網站無法分析.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "有什麼問題發生了. 打開瀏覽器控制檯查看更多細節.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "設定"
+  },
+  "ui_retry": {
+    "message": "重試"
+  },
+  "panel_newSearch": {
+    "message": "開始新搜尋"
+  },
+  "panel_pageCapture": {
+    "message": "頁面捕獲"
+  },
+  "panel_chooseImage": {
+    "message": "選擇圖像"
+  },
+  "panel_chooseFile": {
+    "message": "選擇檔案"
+  },
+  "panel_pasteLabel": {
+    "message": "貼上圖片或連結"
+  },
+  "panel_captureArea": {
+    "message": "擷取區域"
+  },
+  "panel_dropHint": {
+    "message": "將圖片拖放到這個面板中的任意位置。"
+  },
+  "panel_imageLink": {
+    "message": "圖片連結"
+  },
+  "panel_previewLink": {
+    "message": "預覽圖片"
+  },
+  "panel_linkPrivacy": {
+    "message": "載入預覽時，可能會連線到存放圖片的網站。"
+  },
+  "panel_selectedImage": {
+    "message": "選擇的圖像"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "無法預覽，但仍可使用檔案搜尋。"
+  },
+  "panel_urlPreview": {
+    "message": "圖像URL預覽"
+  },
+  "panel_loadingPreview": {
+    "message": "正在載入預覽…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "無法預覽，但仍可使用連結搜尋。"
+  },
+  "panel_imagePreviews": {
+    "message": "圖像預覽"
+  },
+  "panel_chooseEngines": {
+    "message": "選擇搜尋引擎"
+  },
+  "panel_enableEngines": {
+    "message": "啟用搜尋引擎"
+  },
+  "panel_openTabs": {
+    "message": "開啟分頁"
+  },
+  "panel_manageEngines": {
+    "message": "管理搜尋引擎"
+  },
+  "panel_filterEnabled": {
+    "message": "篩選已啟用的搜尋引擎"
+  },
+  "panel_filterEngines": {
+    "message": "篩選搜尋引擎"
+  },
+  "panel_availableEngines": {
+    "message": "可用的搜尋引擎"
+  },
+  "ui_clearFilter": {
+    "message": "清除篩選條件"
+  },
+  "ui_openSettings": {
+    "message": "開啟設定"
+  },
+  "panel_uploadOnly": {
+    "message": "僅支援上傳檔案"
+  },
+  "ui_done": {
+    "message": "完成"
+  },
+  "settings_showEnabled": {
+    "message": "只顯示已啟用的引擎"
+  },
+  "settings_addEngines": {
+    "message": "更多搜尋引擎"
+  },
+  "settings_findEngines": {
+    "message": "尋找搜尋引擎"
+  },
+  "settings_searchAllEngines": {
+    "message": "篩選搜尋引擎"
+  },
+  "ui_undo": {
+    "message": "復原"
+  },
+  "settings_dragReorder": {
+    "message": "拖曳即可調整順序"
+  },
+  "settings_moveUp": {
+    "message": "上移"
+  },
+  "settings_moveDown": {
+    "message": "下移"
+  },
+  "settings_contextMenu": {
+    "message": "右鍵選單"
+  },
+  "settings_showOnRightClick": {
+    "message": "在右鍵選單中顯示"
+  },
+  "settings_menuLayout": {
+    "message": "選單選項"
+  },
+  "ui_off": {
+    "message": "關閉"
+  },
+  "settings_imageTab": {
+    "message": "在單獨的分頁開啟"
+  },
+  "settings_extensionViewer": {
+    "message": "圖片檢視器"
+  },
+  "settings_advancedMenu": {
+    "message": "進階選單選項"
+  },
+  "settings_imageInput": {
+    "message": "圖片來源"
+  },
+  "settings_addOpenImage": {
+    "message": "添加一個開放圖像的命令到菜單中"
+  },
+  "settings_addShareImage": {
+    "message": "添加一個共享圖像的命令到菜單中"
+  },
+  "settings_preferences": {
+    "message": "偏好設定"
+  },
+  "settings_advanced": {
+    "message": "進階設定"
+  },
+  "settings_startingFocus": {
+    "message": "側邊面板的初始焦點"
+  },
+  "panel_findMatches": {
+    "message": "尋找相符的圖片"
+  },
+  "panel_yourImage": {
+    "message": "您的圖片"
+  },
+  "panel_openingCapture": {
+    "message": "正在開啟螢幕擷取工具…"
+  },
+  "panel_preparingCapture": {
+    "message": "正在準備擷取的圖片…"
+  },
+  "panel_captureInstruction": {
+    "message": "在頁面上拖曳以選取範圍，再按一下「使用擷取的圖片」。"
+  },
+  "panel_linkTooLong": {
+    "message": "圖片連結不得超過 2,048 個字元。"
+  },
+  "panel_invalidLink": {
+    "message": "請輸入以 http:// 或 https:// 開頭的圖片直接連結。"
+  },
+  "panel_uploadNeeded": {
+    "message": "需要圖片檔案"
+  },
+  "panel_preparingImage": {
+    "message": "正在準備圖片…"
+  },
+  "panel_searchImage": {
+    "message": "以圖搜圖"
+  },
+  "panel_captureNoPage": {
+    "message": "打開一個網頁,再試拍."
+  },
+  "panel_captureUnavailable": {
+    "message": "無法擷取這個頁面的畫面。請在其他網頁上重試。"
+  },
+  "panel_captureTabChanged": {
+    "message": "您已切換分頁，請在要擷取的頁面重新開始。"
+  },
+  "panel_capturePageChanged": {
+    "message": "頁面已變更，請重新開始擷取。"
+  },
+  "panel_captureTabClosed": {
+    "message": "擷取畫面所用的分頁已關閉。"
+  },
+  "panel_captureFailed": {
+    "message": "無法擷取選取的範圍。請重新開始擷取。"
+  },
+  "panel_noActiveTab": {
+    "message": "目前沒有使用中的瀏覽器分頁。請開啟一個分頁後再試一次。"
+  },
+  "panel_prepareFailed": {
+    "message": "我不能準備每一個圖像. 開始新的搜索,然後再選擇圖像."
+  },
+  "panel_searchFailed": {
+    "message": "無法開始搜尋。請確認已啟用的搜尋引擎後再試一次。"
+  },
+  "panel_searchRequested": {
+    "message": "已送出搜尋要求。請在已開啟的分頁中查看結果。"
+  },
+  "panel_searchUnconfirmed": {
+    "message": "無法確認搜尋是否已開始。請先檢查已開啟的分頁，再試一次。"
+  },
+  "panel_dropFailed": {
+    "message": "無法使用拖曳進來的項目。請選取圖片或貼上圖片的直接連結。"
+  },
+  "panel_readingClipboard": {
+    "message": "正在讀取剪貼簿…"
+  },
+  "panel_clipboardDenied": {
+    "message": "無法存取剪貼簿。請使用鍵盤快速鍵將內容貼到側邊面板，或選取檔案。"
+  },
+  "panel_clipboardEmpty": {
+    "message": "複製圖片或圖片連結，然後貼到這裡。"
+  },
+  "panel_clipboardFailed": {
+    "message": "無法讀取剪貼簿。請試著選取檔案。"
+  },
+  "panel_preparingImages": {
+    "message": "正在準備圖片…"
+  },
+  "panel_imageTooLarge": {
+    "message": "圖片檔案不得超過 300 MB。"
+  },
+  "panel_invalidFile": {
+    "message": "選擇一個圖像文件,然後再嘗試."
+  },
+  "panel_readFilesFailed": {
+    "message": "無法讀取檔案。請重新選取。"
+  },
+  "panel_openSettingsFailed": {
+    "message": "無法打開設置. 請再試一次."
+  },
+  "panel_noMatchingEngines": {
+    "message": "沒有已啟用的搜尋引擎符合篩選條件。"
+  },
+  "panel_noEngines": {
+    "message": "尚未啟用搜尋引擎。"
+  },
+  "settings_noMatches": {
+    "message": "沒有搜尋引擎符合篩選條件。"
+  },
+  "settings_enableEngine": {
+    "message": "讓引擎開始搜索."
+  },
+  "settings_enableContextEngine": {
+    "message": "啓用搜索引擎將搜索命令添加到菜單中."
+  },
+  "settings_saving": {
+    "message": "正在儲存變更…"
+  },
+  "settings_saveFailed": {
+    "message": "部分變更無法套用。"
+  },
+  "settings_saved": {
+    "message": "已儲存變更。"
+  },
+  "panel_filePreview": {
+    "message": "預覽: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "無法儲存選取的搜尋引擎。"
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — 需要圖片檔案",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — 需要圖片檔案",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "要開始搜尋嗎？最多會開啟 $COUNT$ 個分頁。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "最多 $COUNT$ 個分頁",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "搜尋時會將圖片或連結傳送到所選的搜尋引擎。"
+  },
+  "panel_availableCount": {
+    "message": "提供可用 $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ 選擇",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "使用 $COUNT$ 張圖片搜尋",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "更多的 $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "無法確認是否已透過 $ENGINES$ 開始搜尋。請先檢查已開啟的分頁，再試一次。",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "已在分頁群組中開啟 $COUNT$ 個搜尋結果分頁。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "已將 $COUNT$ 個搜尋結果分頁開啟在同一個群組中。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "已開啟 $COUNT$ 個搜尋結果分頁。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "已開啟 $COUNT$ 個搜尋結果分頁。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ 無法確認是否已透過 $ENGINES$ 開始搜尋。請先檢查已開啟的分頁，再試一次。",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "你之前的選擇是不變的."
+  },
+  "panel_maxImages": {
+    "message": "最多可選取 3 張圖片。"
+  },
+  "panel_skippedOne": {
+    "message": "已略過 $COUNT$ 個檔案。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "已略過 $COUNT$ 個檔案。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ 啓用",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "拖曳或使用箭頭調整順序"
+  },
+  "settings_engineDisabled": {
+    "message": "已停用 $ENGINE$。",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "上移 — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "下移 — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "右鍵選單使用 $ENGINE$ 搜尋。",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "已將 $ENGINE$ 移至第 $POSITION$ 位，共 $TOTAL$ 項。",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "打開搜索面板..."
+  },
+  "pageStartup_panelError": {
+    "message": "無法打開搜索面板."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "開放設置..."
+  },
+  "pageStartup_optionsError": {
+    "message": "無法打開設置."
+  },
+  "ui_reload": {
+    "message": "重新載入"
+  },
+  "localeCode": {
+    "message": "zh-Hant",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

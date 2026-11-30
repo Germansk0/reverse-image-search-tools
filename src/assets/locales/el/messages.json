@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Αξιολογήστε την εμπειρία σας"
+  },
+  "feedback_oneStar": {
+    "message": "Ένα αστέρι"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ αστέρια",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Κλείσιμο αιτήματος αξιολόγησης"
+  },
+  "feedback_openError": {
+    "message": "Δεν ήταν δυνατό το άνοιγμα της σελίδας. Επιλέξτε ένα αστέρι για να δοκιμάσετε ξανά."
+  },
+  "feedback_opening": {
+    "message": "Άνοιγμα σελίδας…"
+  },
+  "feedback_saving": {
+    "message": "Αποθήκευση επιλογής…"
+  },
+  "feedback_saveError": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση της επιλογής σας. Δοκιμάστε ξανά."
+  },
+  "feedback_sendFeedback": {
+    "message": "Αποστολή ιδιωτικών σχολίων"
+  },
+  "feedback_reportProblem": {
+    "message": "Αναφορά προβλήματος"
+  },
+  "feedback_helpHeading": {
+    "message": "Βοήθεια & Επιστροφή"
+  },
+  "feedback_writeReview": {
+    "message": "Γράψτε κριτική στο Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Με αυτή την επέκταση του Chrome μπορείτε να κάνετε αναζήτηση με εικόνα για να βρείτε την πηγή μιας φωτογραφίας, να αναγνωρίσετε ένα προϊόν από στιγμιότυπο οθόνης ή να συγκρίνετε παρόμοιες εικόνες. Δείτε σε προεπισκόπηση την επιλεγμένη περιοχή στο πλαϊνό πλαίσιο του Chrome και στείλτε τη στις υπηρεσίες που επιλέγετε.\n\n10 μηχανές αναζήτησης, 4 ενεργοποιημένες από προεπιλογή\n✅ Τα Google Lens, Bing Visual Search, Yandex Images και TinEye είναι ενεργοποιημένα και επιλεγμένα σε νέα εγκατάσταση.\n✅ Ανοίξτε το “Settings” και επιλέξτε “Add engines” για να ενεργοποιήσετε οποιονδήποτε από τους έξι προαιρετικούς παρόχους για την πρώτη σας αναζήτηση.\n✅ Δοκιμάστε το Baidu ή το Sogou για να κάνετε αναζήτηση σε διαφορετικό ευρετήριο ή χρησιμοποιήστε το SauceNAO για να εντοπίσετε μια εικόνα στην πηγή της.\n✅ Δοκιμάστε το Pinterest για ιδέες και ελέγξτε τα SHEIN και Wildberries για προϊόντα που μοιάζουν με ένα αντικείμενο σε φωτογραφία.\n✅ Ενεργοποιήστε ή απενεργοποιήστε τις μηχανές αναζήτησης και αναδιατάξτε τις στο “Settings”. Οι προτιμήσεις σας συνεχίζονται μετά την ενημέρωση.\n✅ Επιλέξτε έναν, πολλούς ή όλους τους ενεργοποιημένους κινητήρες. Κάθε ένα ανοίγει τα αποτελέσματα στη δική του καρτέλα, ώστε να μπορείτε να τα συγκρίνετε.\n\nΑναζήτηση με εικόνα με δεξί κλικ\n⚡ Κάντε δεξί κλικ σε μια εικόνα σε μια ιστοσελίδα και επιλέξτε μια μηχανή από το μενού επέκτασης για να την αναζητήσετε.\n⚡ Επιλέξτε “All enabled engines” για να εκτελέσετε την ίδια αναζήτηση με όλους τους ενεργοποιημένους παρόχους από το υπομενού.\n⚡ Επιλέξτε “Open image” για να επιθεωρήσετε την εικόνα από μόνη της σε ξεχωριστή καρτέλα πριν εκτελέσετε μια αναζήτηση.\n⚡ Σε μια νέα εγκατάσταση, η επέκταση αναζητά κοντινές εικόνες και μεγέθη της φωτογραφίας που κάνατε κλικ.\n\nΑναζήτηση με στιγμιότυπο οθόνης\n✂️ Κάντε κλικ στο εικονίδιο της επέκτασης στη γραμμή εργαλείων για να ανοίξετε το πλαϊνό πλαίσιο του Chrome δίπλα στην τρέχουσα σελίδα.\n✂️ Επιλέξτε “Capture area” και σχεδιάστε ένα ορθογώνιο γύρω από το τμήμα της ορατής σελίδας που θέλετε να ελέγξετε.\n✂️ Αφήστε έξω τους υπότιτλους, τα μενού και την ακαταστασία για να διατηρήσετε την περικοπή εστιασμένη στο στοιχείο που θέλετε να αναζητήσετε.\n✂️ Επιλέξτε “Use capture”, ελέγξτε την προεπισκόπηση περικοπής και κάντε κλικ στο “Search image” αφού επιλέξετε τους κινητήρες σας.\n✂️ Εάν το “Capture area” λείπει, επικολλήστε ή ανεβάστε ένα στιγμιότυπο οθόνης που τραβήξατε και αναζητήστε το από τον πίνακα.\n\nΑναζήτηση κατά φωτογραφία, πρόχειρο ή διεύθυνση URL\n⬆️ Κάντε κλικ στο “Choose file” για να προσθέσετε μια αποθηκευμένη εικόνα ή στιγμιότυπο οθόνης. Ελέγξτε την προεπισκόπηση και επιλέξτε τους παρόχους που θέλετε να χρησιμοποιήσετε.\n⬆️ Σύρετε και αποθέστε έως και τρία αρχεία στο πλαϊνό πλαίσιο. Κάντε κλικ στις μικρογραφίες για να τις ελέγξετε προτού εκτελέσετε μια αναζήτηση.\n⬆️ Επικολλήστε μια αντιγραμμένη εικόνα ή απευθείας σύνδεσμο από το πρόχειρό σας. Το κουμπί “Paste” μπορεί να ζητήσει πρόσβαση στο πρόχειρό σας.\n⬆️ Εισαγάγετε μια άμεση διεύθυνση HTTP ή HTTPS στο “Image link” και, στη συνέχεια, επιλέξτε “Preview link” για να επιβεβαιώσετε ότι είναι η σωστή εικόνα.\n⬆️ Εάν η προεπισκόπηση συνδέσμου αποτύχει να φορτωθεί, μπορείτε και πάλι να κάνετε αναζήτηση κατά διεύθυνση URL με έναν πάροχο που υποστηρίζει αυτόν τον τύπο συνδέσμου.\n⬆️ Εάν ένας κινητήρας φέρει την ένδειξη “Upload only”, αποθηκεύστε την εικόνα και κάντε κλικ στο “Choose file” για να εκτελέσετε έλεγχο με τον ίδιο πάροχο.\n\nΤι να αναζητήσετε στα αποτελέσματα\n⭐ Βρείτε την πηγή μιας εικόνας ελέγχοντας τις ημερομηνίες σελίδας, τους λεζάντες και τους τίτλους σε σελίδες που εμφανίζουν την ίδια φωτογραφία.\n⭐ Ακολουθήστε την πίστωση σε έναν εκδότη ή δημιουργό και ελέγξτε πώς περιγράφουν, χρονολογούν και παρουσιάζουν την εικόνα.\n⭐ Βρείτε μια εικόνα υψηλότερης ανάλυσης συγκρίνοντας τις διαστάσεις των αντιγράφων σε πολλές αντίστοιχες σελίδες και καταχωρίσεις.\n⭐ Βρείτε παρόμοιες εικόνες και σημειώστε εάν οι αντιστοιχίες δείχνουν το ίδιο θέμα, μια εναλλακτική περικοπή ή μια δεύτερη προβολή.\n⭐ Δοκιμάστε έναν δεύτερο πάροχο εάν το πρώτο σύνολο αποτελεσμάτων εμφανίζει πολύ λίγες αντιστοιχίσεις ή χάνει λεπτομέρειες που σας ενδιαφέρουν.\n⭐ Χρησιμοποιήστε την αναζήτηση προϊόντος ανά εικόνα για να αντιστοιχίσετε ένα στοιχείο από μια αποθηκευμένη φωτογραφία, μια εικόνα καταχώρισης ή ένα περικομμένο στιγμιότυπο οθόνης.\n⭐ Συγκρίνετε το σχήμα και το μοτίβο ενός προϊόντος μεταξύ των προμηθευτών για να διακρίνετε την αντιστοιχία από το ακριβές αντικείμενο που αναζητάτε.\n⭐ Δείτε πού επαναχρησιμοποιήθηκε μια εικόνα. Συγκρίνετε ημερομηνίες και λεζάντες για να ελέγξετε πώς παρουσίασε την εικόνα κάθε εκδότης.\n\nΤι αποστέλλεται στους παρόχους\nℹ️ Οι επιλεγμένοι πάροχοι λαμβάνουν την εικόνα ή τη διεύθυνση URL της όταν εκτελείτε μια αναζήτηση, ανάλογα με την είσοδο.\nℹ️ Η επέκταση ενδέχεται να αποθηκεύσει προσωρινά το αρχείο στο πρόγραμμα περιήγησής σας κατά την προετοιμασία του για τον πάροχο.\nℹ️ Η προεπισκόπηση ενός απευθείας συνδέσμου εικόνας μπορεί να επικοινωνήσει με τον ιστότοπο που τον εξυπηρετεί πριν ξεκινήσετε την αναζήτησή σας.\nℹ️ Κάθε πάροχος χειρίζεται τα στοιχεία σας σύμφωνα με τους δικούς του κανόνες. Ελέγξτε την προεπισκόπηση πριν στείλετε το αρχείο.\n\nΞεκινήστε στο Chrome\n▶️ Επιλέξτε Προσθήκη στο Chrome και ανοίξτε το μενού Επεκτάσεις για να καρφιτσώσετε αυτήν την επέκταση στη γραμμή εργαλείων σας.\n▶️ Ανοίξτε το πλαϊνό πλαίσιο και αποθέστε μια αποθηκευμένη εικόνα για να δοκιμάσετε αυτήν την επέκταση με τη δική σας φωτογραφία.\n▶️ Επιλέξτε δύο παρόχους και συγκρίνετε τα αποτελέσματα στις καρτέλες που ανοίγουν από την πρώτη σας αναζήτηση."
+    "message": "Με αυτή την επέκταση του Chrome μπορείτε να κάνετε αναζήτηση με εικόνα για να βρείτε την πηγή μιας φωτογραφίας, να αναγνωρίσετε ένα προϊόν από στιγμιότυπο οθόνης ή να συγκρίνετε παρόμοιες εικόνες. Δείτε σε προεπισκόπηση την επιλεγμένη περιοχή στο πλαϊνό πλαίσιο του Chrome και στείλτε τη στις υπηρεσίες που επιλέγετε.\n\n10 μηχανές αναζήτησης, 4 ενεργοποιημένες από προεπιλογή\n✅ Τα Google Lens, Bing Visual Search, Yandex Images και TinEye είναι ενεργοποιημένα και επιλεγμένα σε νέα εγκατάσταση.\n✅ Ανοίξτε το “Settings” και επιλέξτε “Περισσότερες μηχανές αναζήτησης” για να ενεργοποιήσετε οποιονδήποτε από τους έξι προαιρετικούς παρόχους για την πρώτη σας αναζήτηση.\n✅ Δοκιμάστε το Baidu ή το Sogou για να κάνετε αναζήτηση σε διαφορετικό ευρετήριο ή χρησιμοποιήστε το SauceNAO για να εντοπίσετε μια εικόνα στην πηγή της.\n✅ Δοκιμάστε το Pinterest για ιδέες και ελέγξτε τα SHEIN και Wildberries για προϊόντα που μοιάζουν με ένα αντικείμενο σε φωτογραφία.\n✅ Ενεργοποιήστε ή απενεργοποιήστε τις μηχανές αναζήτησης και αναδιατάξτε τις στο “Settings”. Οι προτιμήσεις σας συνεχίζονται μετά την ενημέρωση.\n✅ Επιλέξτε έναν, πολλούς ή όλους τους ενεργοποιημένους κινητήρες. Κάθε ένα ανοίγει τα αποτελέσματα στη δική του καρτέλα, ώστε να μπορείτε να τα συγκρίνετε.\n\nΑναζήτηση με εικόνα με δεξί κλικ\n⚡ Κάντε δεξί κλικ σε μια εικόνα σε μια ιστοσελίδα και επιλέξτε μια μηχανή από το μενού επέκτασης για να την αναζητήσετε.\n⚡ Επιλέξτε “All enabled engines” για να εκτελέσετε την ίδια αναζήτηση με όλους τους ενεργοποιημένους παρόχους από το υπομενού.\n⚡ Επιλέξτε “Open image” για να επιθεωρήσετε την εικόνα από μόνη της σε ξεχωριστή καρτέλα πριν εκτελέσετε μια αναζήτηση.\n⚡ Σε μια νέα εγκατάσταση, η επέκταση αναζητά κοντινές εικόνες και μεγέθη της φωτογραφίας που κάνατε κλικ.\n\nΑναζήτηση με στιγμιότυπο οθόνης\n✂️ Κάντε κλικ στο εικονίδιο της επέκτασης στη γραμμή εργαλείων για να ανοίξετε το πλαϊνό πλαίσιο του Chrome δίπλα στην τρέχουσα σελίδα.\n✂️ Επιλέξτε “Capture area” και σχεδιάστε ένα ορθογώνιο γύρω από το τμήμα της ορατής σελίδας που θέλετε να ελέγξετε.\n✂️ Αφήστε έξω τους υπότιτλους, τα μενού και την ακαταστασία για να διατηρήσετε την περικοπή εστιασμένη στο στοιχείο που θέλετε να αναζητήσετε.\n✂️ Επιλέξτε “Use capture”, ελέγξτε την προεπισκόπηση περικοπής και κάντε κλικ στο “Αναζήτηση με εικόνα” αφού επιλέξετε τους κινητήρες σας.\n✂️ Εάν το “Capture area” λείπει, επικολλήστε ή ανεβάστε ένα στιγμιότυπο οθόνης που τραβήξατε και αναζητήστε το από τον πίνακα.\n\nΑναζήτηση κατά φωτογραφία, πρόχειρο ή διεύθυνση URL\n⬆️ Κάντε κλικ στο “Choose file” για να προσθέσετε μια αποθηκευμένη εικόνα ή στιγμιότυπο οθόνης. Ελέγξτε την προεπισκόπηση και επιλέξτε τους παρόχους που θέλετε να χρησιμοποιήσετε.\n⬆️ Σύρετε και αποθέστε έως και τρία αρχεία στο πλαϊνό πλαίσιο. Κάντε κλικ στις μικρογραφίες για να τις ελέγξετε προτού εκτελέσετε μια αναζήτηση.\n⬆️ Επικολλήστε μια αντιγραμμένη εικόνα ή απευθείας σύνδεσμο από το πρόχειρό σας. Το κουμπί “Paste” μπορεί να ζητήσει πρόσβαση στο πρόχειρό σας.\n⬆️ Εισαγάγετε μια άμεση διεύθυνση HTTP ή HTTPS στο “Image link” και, στη συνέχεια, επιλέξτε “Προεπισκόπηση εικόνας” για να επιβεβαιώσετε ότι είναι η σωστή εικόνα.\n⬆️ Εάν η προεπισκόπηση συνδέσμου αποτύχει να φορτωθεί, μπορείτε και πάλι να κάνετε αναζήτηση κατά διεύθυνση URL με έναν πάροχο που υποστηρίζει αυτόν τον τύπο συνδέσμου.\n⬆️ Εάν ένας κινητήρας φέρει την ένδειξη “Upload only”, αποθηκεύστε την εικόνα και κάντε κλικ στο “Choose file” για να εκτελέσετε έλεγχο με τον ίδιο πάροχο.\n\nΤι να αναζητήσετε στα αποτελέσματα\n⭐ Βρείτε την πηγή μιας εικόνας ελέγχοντας τις ημερομηνίες σελίδας, τους λεζάντες και τους τίτλους σε σελίδες που εμφανίζουν την ίδια φωτογραφία.\n⭐ Ακολουθήστε την πίστωση σε έναν εκδότη ή δημιουργό και ελέγξτε πώς περιγράφουν, χρονολογούν και παρουσιάζουν την εικόνα.\n⭐ Βρείτε μια εικόνα υψηλότερης ανάλυσης συγκρίνοντας τις διαστάσεις των αντιγράφων σε πολλές αντίστοιχες σελίδες και καταχωρίσεις.\n⭐ Βρείτε παρόμοιες εικόνες και σημειώστε εάν οι αντιστοιχίες δείχνουν το ίδιο θέμα, μια εναλλακτική περικοπή ή μια δεύτερη προβολή.\n⭐ Δοκιμάστε έναν δεύτερο πάροχο εάν το πρώτο σύνολο αποτελεσμάτων εμφανίζει πολύ λίγες αντιστοιχίσεις ή χάνει λεπτομέρειες που σας ενδιαφέρουν.\n⭐ Χρησιμοποιήστε την αναζήτηση προϊόντος ανά εικόνα για να αντιστοιχίσετε ένα στοιχείο από μια αποθηκευμένη φωτογραφία, μια εικόνα καταχώρισης ή ένα περικομμένο στιγμιότυπο οθόνης.\n⭐ Συγκρίνετε το σχήμα και το μοτίβο ενός προϊόντος μεταξύ των προμηθευτών για να διακρίνετε την αντιστοιχία από το ακριβές αντικείμενο που αναζητάτε.\n⭐ Δείτε πού επαναχρησιμοποιήθηκε μια εικόνα. Συγκρίνετε ημερομηνίες και λεζάντες για να ελέγξετε πώς παρουσίασε την εικόνα κάθε εκδότης.\n\nΤι αποστέλλεται στους παρόχους\nℹ️ Οι επιλεγμένοι πάροχοι λαμβάνουν την εικόνα ή τη διεύθυνση URL της όταν εκτελείτε μια αναζήτηση, ανάλογα με την είσοδο.\nℹ️ Η επέκταση ενδέχεται να αποθηκεύσει προσωρινά το αρχείο στο πρόγραμμα περιήγησής σας κατά την προετοιμασία του για τον πάροχο.\nℹ️ Η προεπισκόπηση ενός απευθείας συνδέσμου εικόνας μπορεί να επικοινωνήσει με τον ιστότοπο που τον εξυπηρετεί πριν ξεκινήσετε την αναζήτησή σας.\nℹ️ Κάθε πάροχος χειρίζεται τα στοιχεία σας σύμφωνα με τους δικούς του κανόνες. Ελέγξτε την προεπισκόπηση πριν στείλετε το αρχείο.\n\nΞεκινήστε στο Chrome\n▶️ Επιλέξτε Προσθήκη στο Chrome και ανοίξτε το μενού Επεκτάσεις για να καρφιτσώσετε αυτήν την επέκταση στη γραμμή εργαλείων σας.\n▶️ Ανοίξτε το πλαϊνό πλαίσιο και αποθέστε μια αποθηκευμένη εικόνα για να δοκιμάσετε αυτήν την επέκταση με τη δική σας φωτογραφία.\n▶️ Επιλέξτε δύο παρόχους και συγκρίνετε τα αποτελέσματα στις καρτέλες που ανοίγουν από την πρώτη σας αναζήτηση."
   },
   "extensionName": {
-    "message": "Αναζήτηση με εικόνα"
+    "message": "Αναζήτηση με εικόνα",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Αναζητήστε με φωτογραφία στο Chrome. Κάντε δεξί κλικ ή χρησιμοποιήστε στιγμιότυπο οθόνης. Συγκρίνετε εικόνες από 10 μηχανές."
+    "message": "Αναζητήστε με φωτογραφία στο Chrome. Κάντε δεξί κλικ ή χρησιμοποιήστε στιγμιότυπο οθόνης. Συγκρίνετε εικόνες από 10 μηχανές.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "όλες οι μηχανές αναζήτησης",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Αναζήτηση εικόνας με όλες τις μηχανές",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Αναζήτηση εικόνας με $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Αναζήτηση εικόνας με όλες τις μηχανές",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Άνοιγμα εικόνας",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Κοινή χρήση εικόνας",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Αναζήτηση εικόνας με όλες τις μηχανές",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Αναζήτηση εικόνας με $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Μηχανές αναζήτησης",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Προχωρήστε στις μηχανές αναζήτησης και προσαρμόστε την παραγγελία τους (συρθείτε και παραίτε)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Αποτελέσματα Pinterest: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Φόρτωση περισσότερων αποτελεσμάτων",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Φόρτωση περισσότερων αποτελεσμάτων…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Δεν ήταν δυνατή η φόρτωση περισσότερων αποτελεσμάτων. Δοκιμάστε ξανά.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Το Pinterest δεν βρήκε αποτελέσματα που να ταιριάζουν με αυτή την εικόνα.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Τρόπος αναζήτησης",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Αναζήτηση εικόνας με όλες τις μηχανές",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Μενού δεξιού κλικ",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Όλες οι ενεργές μηχανές αναζήτησης",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Μόνο όλες μαζί",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Όλες μαζί ή μεμονωμένα",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Όλες μαζί ή μεμονωμένα",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Μόνο μεμονωμένα",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Μόνο μεμονωμένα",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Εμφάνιση στο μενού δεξιού κλικ",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Χρήση του συνδέσμου της εικόνας",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Μεταφόρτωση της επιλεγμένης εικόνας",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Επιλέξτε μια περιοχή",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Ανοιχτές εικόνες",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Μοιράστε εικόνες",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Δράση εργαλείων του προγράμματος περιήγησης",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Μένο του προγράμματος περιήγησης",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Από τη γραμμή εργαλείων του προγράμματος περιήγησης",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Από το popup της γραμμής εργαλείων του προγράμματος περιήγησης",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Απαλλαγή",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Από το μενού του προγράμματος περιήγησης",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Από το menu του προγράμματος περιήγησης",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Απαλλαγή",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Επιλέξτε URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Επιλέξτε εικόνα",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Καταλήψεις",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Επισήμανση",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Επιλέξτε URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Επιλέξτε εικόνα",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Καταλήψεις",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Μεταφόρτωση εικόνας",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Σύνδεσμος εικόνας",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Αναγνωρίζοντας εικόνες από το clipboard",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Οι ενεργές μηχανές αναζήτησης είναι διαθέσιμες στο πλαϊνό πλαίσιο και στο μενού δεξιού κλικ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Ξεκινήστε μια αναζήτηση κάνοντας δεξί κλικ σε μια εικόνα σελίδας.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Επιλέξτε ποιες εντολές αναζήτησης εμφανίζονται. Η επιλογή «Ανενεργό» αποκρύπτει το μενού της επέκτασης.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Επιλέξτε πώς λαμβάνει η επέκταση την εικόνα όταν κάνετε αναζήτηση από το μενού δεξιού κλικ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Αναζητά επίσης εικόνες που επικαλύπτονται με την εικόνα στην οποία κάνατε κλικ ή βρίσκονται κοντά της.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Αναζητά και άλλες εκδόσεις της εικόνας που υπάρχουν στη σελίδα.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Στέλνει το αρχείο εικόνας στις μηχανές που ενδέχεται να αποκλείουν τον σύνδεσμο.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Εμφανίστε το «Άνοιγμα εικόνας» στο μενού δεξιού κλικ και επιλέξτε πού θα ανοίγει η εικόνα.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Ανοίξτε την εικόνα με κλικ από μόνη της.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Χρησιμοποιήστε το προβολικό εικόνας στην επέκταση του προγράμματος περιήγησης όταν ανοίγετε μια εικόνα.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Στείλτε την εικόνα με κλικ χρησιμοποιώντας το μενού κοινού του λειτουργικού συστήματος.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Μετατρέψτε εικόνες WebP και AVIF σε PNG για κοινοποίηση.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Επιλέξτε πώς να παρέχετε μια εικόνα από τη γραμμή εργαλείων.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Επιλέξτε το μέρος όπου εμφανίζεται η επιλογή για να αναζητήσετε όλες τις μηχανές.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Χρησιμοποιήστε μια εικόνα από το clipboard όταν ανοίξει η σελίδα φόρτωσης.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Επιλέξτε φωτεινό ή σκούρο θέμα, ή ακολουθήστε τη ρύθμιση του συστήματος.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Η τρέχουσα καρτέλα παραμένει ενεργή όταν ανοίγουν τα αποτελέσματα.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Επιλέξτε σε ποιο στοιχείο θα εστιάζει πρώτα το πλαϊνό πλαίσιο.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Ελέγξτε μια εικόνα από το κουμπί πριν ψάξετε.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Δείξτε τα λογότυπα του παρόχου μαζί με τα ονόματα των μηχανών.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Απενεργοποιήστε αυτή τη ρύθμιση για αποτελέσματα Google από τις ΗΠΑ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Επιλέξτε την έκδοση .com ή .ru του Yandex για αναζήτησης.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Ποικίλες",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Άνοιγμα νέων καρτελών στο παρασκήνιο",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Θέμα",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Προεπιλογή συστήματος",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Φωτεινό",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Σκούρο",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Δείξτε εικονίδια μηχανής αναζήτησης",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Αφήστε την Google να επιλέξει την περιοχή",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Ψάξτε για κοντινές εικόνες",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Βρείτε εναλλακτικές μεγέθους εικόνας",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Εφορτώστε σε κινητήρες που μπορεί να μπλοκάρουν συνδέσεις",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Μετατρέψτε τις κοινές εικόνες",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Πάντα ανοίξτε εικόνες στον προβάδιστη",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Επιβεβαιώστε εικόνες από το clipboard",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Ιστοσελίδα Yandex",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Επιλέξτε εικόνα",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Επιλέξτε εικόνα $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Απαιτείται άδεια",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Επιτρέψτε στο $ENGINE$ να έχει πρόσβαση στα δεδομένα εικόνας καμβάς σας για να αναζητήσει με εικόνα. Η άδεια μπορεί να διαχειριστείται από τη γραμμή διευθύνσεων του προγράμματος περιήγησης.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Επιλέξτε εικόνα",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Επιλέξτε μια περιοχή",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Ακύρωση",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Κλείσιμο",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Επισήμανση",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Επικόλληση",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Χρήση στιγμιότυπου",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Αναζήτηση",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Άνοιγμα εικόνας",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Κοινή χρήση εικόνας",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Μενού",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Τρόπος αναζήτησης",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Ρυθμίσεις",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Πιν στην μπάρα εργαλείων",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Ανοίξτε από τη γραμμή εργαλείων",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Καθαρές εικόνες",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Άνοιγμα πρωτοτύπου",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Αντιγραφή συνδέσμου",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Ο σύνδεσμος εικόνας αντιγράφηκε.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Δεν μπορούσα να αντιγράψω το σύνδεσμο. Σε παρακαλώ, προσπάθησε ξανά.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Δεν υπάρχει διαθέσιμη προεπισκόπηση.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Αναζήτηση…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Αντιγραφή συνδέσμου",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Κλείσιμο",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Ανοίξτε σελίδα",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Επιλέξτε εικόνες",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Στραφήστε εικόνες εδώ",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Ρίξτε εικόνες εδώ",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Μεγάλη εικόνα",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Πιο ευρεία εικόνα",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Τελευταία εικόνα",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Σύνδεσμος εικόνας",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Ρυθμίσεις",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Επισήμανση",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Εικόνα",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Άνοιγμα εικόνας",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Κοινή χρήση εικόνας",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Ρυθμίσεις",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "Η διεύθυνση URL δεν ισχύει.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Η συνεδρίαση έχει λήξει.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Η συνεδρίαση έχει λήξει. Προσπάθησε να ψάξεις ξανά για την εικόνα στο $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Η ανάρτηση είναι πολύ μεγάλη. Το $ENGINE$ δέχεται εικόνες μεγέθους έως $SIZE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "Η URL της εικόνας δεν ισχύει.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Η αναζήτηση εικόνων που φορτώνται από τοπικούς URL αρχείων δεν υποστηρίζεται.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Η αναζήτηση URL εικόνων υποστηρίζεται μόνο από το popup της γραμμής εργαλείων του προγράμματος περιήγησης. Επισκεφτείτε τις επιλογές της επέκτασης για να επιλέξετε διαφορετική λειτουργία αναζήτησης.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Η αναζήτηση URL εικόνων υποστηρίζεται μόνο από το αναδυόμενο μενού του προγράμματος περιήγησης. Επισκεφτείτε τις επιλογές της επέκτασης για να επιλέξετε διαφορετική λειτουργία αναζήτησης.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Τα επιλεγμένα αντικείμενα δεν είναι εικόνες.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Επιλέξτε λιγότερες εικόνες. Μέχρι τρεις εικόνες μπορούν να ανεβαστούν ταυτόχρονα.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Η αναζήτηση εικόνας με $ENGINE$ απέτυχε.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ σας ζητά να επαληθεύσετε την πρόσβαση. Συμπληρώστε το check στην καρτέλα του, και μετά δοκιμάστε ξανά αν χρειαστεί.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Εισαγγελέστε στο $ENGINE$ στην καρτέλα του, και μετά δοκιμάστε ξανά την αναζήτηση εικόνας.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ αρνήθηκε πρόσβαση στην σελίδα αναζήτησης. Ελέγξτε την καρτέλα του πάροχου για λεπτομέρειες.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Ελέγξτε το κούκκι της IKEA. Η αναζήτηση θα αρχίσει αν το εικονίδιο της κάμερας γίνει διαθέσιμο.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Αυτό το κατάστημα της IKEA δεν έδειξε εικόνα φωτογραφικής μηχανής. Η διαθεσιμότητα εξαρτάται από το κατάστημα και τις ρυθμίσεις των cookies.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Η Lexica απαιτεί ενεργή συνδρομή για τις μεταφορές εικόνων. Αν έχεις, συνδεθείτε και ξαναπροσπαθήστε την αναζήτηση.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Τελειώστε την έρευνα στο Πιμ-Εις. Εξετάστε τους όρους και χρησιμοποιήστε την Εφορτώστε τη Φωτογραφία σας στην σελίδα της.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Δεν επιτρέπονται σενάρια περιεχομένου σε αυτή τη σελίδα.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Δεν βρέθηκε εικόνα. Προσπάθησε να ψάξεις ξανά επιλέγοντας μια εικόνα.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Η επιλεγμένη εικόνα δεν μπορεί να μοιραστεί.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Η επιλεγμένη μηχανή αναζήτησης δεν υποστηρίζει τη τρέχουσα μέθοδο αναζήτηση.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Επιλέξτε μια περιοχή σελίδας για να συλλάβετε πριν την αναζήτηση.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Ενεργοποιήστε μια μηχανή αναζήτησης στις ρυθμίσεις για να αρχίσει να αναζητά.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Η μηχανή αναζήτησης είναι απενεργοποιημένη. Επιλέξτε άλλη μηχανή ή ενεργοποιήστε την από τις ρυθμίσεις.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Δεν μπορώ να έχω πρόσβαση στα αποτελέσματα της σελίδας αναζήτησης. Επισκεφτείτε το μενού > Επτάσεις και ενεργοποιήστε την επιλογή \"Αποχωρήστε πρόσβαση στα αποτελέσματα της σελίδας αναζήτησης\" για την επέκταση.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Ξαναπανάστρωσε το πρόγραμμα περιήγησης για αλλαγές που θα τεθούν σε ισχύ.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Δεν μπορώ να πάρω τα δεδομένα από το κουμπί.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Δεν μπορώ να προσθέσω δεδομένα στο κουμπί.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Δεν μπορώ να έχω πρόσβαση στα δεδομένα του καμβά. Προσπάθησε να ψάξεις ξανά και επιτρέψτε στο $ENGINE$ να έχει πρόσβαση στα δεδομένα εικόνας καμβάς.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Κάτι πήγε στραβά. Η ιστοσελίδα δεν μπορούσε να αναλύσει.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Κάτι πήγε στραβά. Ανοίξτε την κονσόλα για περισσότερες λεπτομέρειες.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Ρυθμίσεις"
+  },
+  "ui_retry": {
+    "message": "Δοκιμάστε ξανά"
+  },
+  "panel_newSearch": {
+    "message": "Νέα αναζήτηση"
+  },
+  "panel_pageCapture": {
+    "message": "Καταλήψεις σελίδων"
+  },
+  "panel_chooseImage": {
+    "message": "Επιλέξτε εικόνα"
+  },
+  "panel_chooseFile": {
+    "message": "Επιλογή αρχείου"
+  },
+  "panel_pasteLabel": {
+    "message": "Επικόλληση εικόνας ή συνδέσμου"
+  },
+  "panel_captureArea": {
+    "message": "Λήψη περιοχής"
+  },
+  "panel_dropHint": {
+    "message": "Αποθέστε εικόνες οπουδήποτε σε αυτό το πλαίσιο."
+  },
+  "panel_imageLink": {
+    "message": "Σύνδεσμος εικόνας"
+  },
+  "panel_previewLink": {
+    "message": "Προεπισκόπηση εικόνας"
+  },
+  "panel_linkPrivacy": {
+    "message": "Για την προεπισκόπηση μπορεί να γίνει σύνδεση με τον ιστότοπο που φιλοξενεί την εικόνα."
+  },
+  "panel_selectedImage": {
+    "message": "Επιλεγμένη εικόνα"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Η προεπισκόπηση δεν είναι διαθέσιμη. Μπορείτε να κάνετε αναζήτηση με το αρχείο."
+  },
+  "panel_urlPreview": {
+    "message": "Προεπισκόπηση URL εικόνας"
+  },
+  "panel_loadingPreview": {
+    "message": "Φόρτωση προεπισκόπησης…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Η προεπισκόπηση δεν είναι διαθέσιμη. Μπορείτε να κάνετε αναζήτηση με τον σύνδεσμο."
+  },
+  "panel_imagePreviews": {
+    "message": "Προεπισκόπηση εικόνας"
+  },
+  "panel_chooseEngines": {
+    "message": "Επιλογή μηχανών αναζήτησης"
+  },
+  "panel_enableEngines": {
+    "message": "Ενεργοποίηση μηχανών αναζήτησης"
+  },
+  "panel_openTabs": {
+    "message": "Άνοιγμα καρτελών"
+  },
+  "panel_manageEngines": {
+    "message": "Διαχείριση μηχανών αναζήτησης"
+  },
+  "panel_filterEnabled": {
+    "message": "Φιλτράρισμα ενεργών μηχανών αναζήτησης"
+  },
+  "panel_filterEngines": {
+    "message": "Φιλτράρισμα μηχανών αναζήτησης"
+  },
+  "panel_availableEngines": {
+    "message": "Διαθέσιμες μηχανές αναζήτησης"
+  },
+  "ui_clearFilter": {
+    "message": "Εκκαθάριση φίλτρου"
+  },
+  "ui_openSettings": {
+    "message": "Άνοιγμα ρυθμίσεων"
+  },
+  "panel_uploadOnly": {
+    "message": "Μόνο μεταφόρτωση αρχείου"
+  },
+  "ui_done": {
+    "message": "Τέλος"
+  },
+  "settings_showEnabled": {
+    "message": "Εμφάνιση μόνο των ενεργών"
+  },
+  "settings_addEngines": {
+    "message": "Περισσότερες μηχανές αναζήτησης"
+  },
+  "settings_findEngines": {
+    "message": "Εύρεση μηχανών αναζήτησης"
+  },
+  "settings_searchAllEngines": {
+    "message": "Φιλτράρισμα μηχανών αναζήτησης"
+  },
+  "ui_undo": {
+    "message": "Αναίρεση"
+  },
+  "settings_dragReorder": {
+    "message": "Σύρετε για αλλαγή σειράς"
+  },
+  "settings_moveUp": {
+    "message": "Μετακίνηση πάνω"
+  },
+  "settings_moveDown": {
+    "message": "Μετακίνηση κάτω"
+  },
+  "settings_contextMenu": {
+    "message": "Μενού δεξιού κλικ"
+  },
+  "settings_showOnRightClick": {
+    "message": "Εμφάνιση στο μενού δεξιού κλικ"
+  },
+  "settings_menuLayout": {
+    "message": "Επιλογές μενού"
+  },
+  "ui_off": {
+    "message": "Ανενεργό"
+  },
+  "settings_imageTab": {
+    "message": "Σε ξεχωριστή καρτέλα"
+  },
+  "settings_extensionViewer": {
+    "message": "Προβολή εικόνων"
+  },
+  "settings_advancedMenu": {
+    "message": "Σύνθετες επιλογές μενού"
+  },
+  "settings_imageInput": {
+    "message": "Πηγή εικόνας"
+  },
+  "settings_addOpenImage": {
+    "message": "Προσθέστε μια εντολή για την άνοιξη εικόνων στο μενού"
+  },
+  "settings_addShareImage": {
+    "message": "Προσθέστε μια εντολή για τη διανομή εικόνων στο μενού"
+  },
+  "settings_preferences": {
+    "message": "Προτιμήσεις"
+  },
+  "settings_advanced": {
+    "message": "Σύνθετες ρυθμίσεις"
+  },
+  "settings_startingFocus": {
+    "message": "Αρχική εστίαση στο πλαϊνό πλαίσιο"
+  },
+  "panel_findMatches": {
+    "message": "Βρείτε αντίστοιχες εικόνες"
+  },
+  "panel_yourImage": {
+    "message": "Η εικόνα σας"
+  },
+  "panel_openingCapture": {
+    "message": "Άνοιγμα εργαλείου λήψης…"
+  },
+  "panel_preparingCapture": {
+    "message": "Προετοιμασία στιγμιότυπου…"
+  },
+  "panel_captureInstruction": {
+    "message": "Σύρετε για να επιλέξετε μια περιοχή της σελίδας και πατήστε «Χρήση στιγμιότυπου»."
+  },
+  "panel_linkTooLong": {
+    "message": "Ο σύνδεσμος της εικόνας δεν μπορεί να έχει πάνω από 2.048 χαρακτήρες."
+  },
+  "panel_invalidLink": {
+    "message": "Εισαγάγετε έναν απευθείας σύνδεσμο προς την εικόνα που αρχίζει με http:// ή https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Απαιτείται αρχείο εικόνας"
+  },
+  "panel_preparingImage": {
+    "message": "Προετοιμασία εικόνας…"
+  },
+  "panel_searchImage": {
+    "message": "Αναζήτηση με εικόνα"
+  },
+  "panel_captureNoPage": {
+    "message": "Άνοιξε μια ιστοσελίδα και προσπάθησε να την πιάσεις ξανά."
+  },
+  "panel_captureUnavailable": {
+    "message": "Δεν είναι δυνατή η λήψη στιγμιότυπου σε αυτή τη σελίδα. Δοκιμάστε σε άλλη ιστοσελίδα."
+  },
+  "panel_captureTabChanged": {
+    "message": "Αλλάξατε καρτέλα. Ξεκινήστε νέα λήψη στη σελίδα που θέλετε."
+  },
+  "panel_capturePageChanged": {
+    "message": "Η σελίδα άλλαξε. Ξεκινήστε νέα λήψη."
+  },
+  "panel_captureTabClosed": {
+    "message": "Η καρτέλα από την οποία κάνατε λήψη έκλεισε."
+  },
+  "panel_captureFailed": {
+    "message": "Δεν ήταν δυνατή η λήψη της περιοχής. Ξεκινήστε νέα λήψη και δοκιμάστε ξανά."
+  },
+  "panel_noActiveTab": {
+    "message": "Δεν υπάρχει ενεργή καρτέλα. Ανοίξτε μια καρτέλα και δοκιμάστε ξανά."
+  },
+  "panel_prepareFailed": {
+    "message": "Δεν μπορούσα να προετοιμάσω κάθε εικόνα. Ξεκινήστε μια νέα αναζήτηση και επιλέξτε τις εικόνες ξανά."
+  },
+  "panel_searchFailed": {
+    "message": "Δεν ήταν δυνατή η έναρξη αναζήτησης. Ελέγξτε τις ενεργές μηχανές και δοκιμάστε ξανά."
+  },
+  "panel_searchRequested": {
+    "message": "Το αίτημα αναζήτησης στάλθηκε. Αναζητήστε αποτελέσματα στις ανοιχτές καρτέλες."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Δεν ήταν δυνατή η επιβεβαίωση ότι ξεκίνησε η αναζήτηση. Ελέγξτε τις ανοιχτές καρτέλες πριν δοκιμάσετε ξανά."
+  },
+  "panel_dropFailed": {
+    "message": "Το στοιχείο που αποθέσατε δεν μπορεί να χρησιμοποιηθεί. Επιλέξτε εικόνα ή επικολλήστε τον απευθείας σύνδεσμό της."
+  },
+  "panel_readingClipboard": {
+    "message": "Ανάγνωση από το πρόχειρο…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Δεν ήταν δυνατή η πρόσβαση στο πρόχειρο. Κάντε επικόλληση στο πλαϊνό πλαίσιο μέσω πληκτρολογίου ή επιλέξτε ένα αρχείο."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Αντιγράψτε μια εικόνα ή τον σύνδεσμό της και κάντε επικόλληση εδώ."
+  },
+  "panel_clipboardFailed": {
+    "message": "Δεν ήταν δυνατή η ανάγνωση του προχείρου. Δοκιμάστε να επιλέξετε ένα αρχείο."
+  },
+  "panel_preparingImages": {
+    "message": "Προετοιμασία εικόνων…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Το αρχείο εικόνας δεν μπορεί να υπερβαίνει τα 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Επιλέξτε ένα αρχείο εικόνας και δοκιμάστε ξανά."
+  },
+  "panel_readFilesFailed": {
+    "message": "Δεν ήταν δυνατή η ανάγνωση των αρχείων. Επιλέξτε τα ξανά."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Δεν μπόρεσα να ανοίξω τις ρυθμίσεις. Σε παρακαλώ, προσπάθησε ξανά."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Καμία ενεργή μηχανή δεν ταιριάζει με το φίλτρο."
+  },
+  "panel_noEngines": {
+    "message": "Δεν υπάρχουν ενεργές μηχανές αναζήτησης."
+  },
+  "settings_noMatches": {
+    "message": "Καμία μηχανή δεν ταιριάζει με το φίλτρο."
+  },
+  "settings_enableEngine": {
+    "message": "Επιτρέψτε στην μηχανή να αρχίσει να ψάχνει."
+  },
+  "settings_enableContextEngine": {
+    "message": "Ενεργοποιήστε μια μηχανή αναζήτησης για να προσθέσει μια εντολή αναζήτηση στο μενού."
+  },
+  "settings_saving": {
+    "message": "Αποθήκευση αλλαγών…"
+  },
+  "settings_saveFailed": {
+    "message": "Ορισμένες αλλαγές δεν εφαρμόστηκαν."
+  },
+  "settings_saved": {
+    "message": "Οι αλλαγές αποθηκεύτηκαν."
+  },
+  "panel_filePreview": {
+    "message": "Επίδραση: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Η επιλογή μηχανών αναζήτησης δεν αποθηκεύτηκε."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Απαιτείται αρχείο εικόνας",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Απαιτείται αρχείο εικόνας",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Έναρξη αναζήτησης; Θα ανοίξουν έως $COUNT$ καρτέλες.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Έως $COUNT$ καρτέλες",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Κατά την αναζήτηση, η εικόνα ή ο σύνδεσμός της αποστέλλεται στις επιλεγμένες μηχανές."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ διαθέσιμη",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ επιλεγμένα",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Αναζήτηση με $COUNT$ εικόνες",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ περισσότερες",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Δεν ήταν δυνατή η επιβεβαίωση ότι ξεκίνησε η αναζήτηση με $ENGINES$. Ελέγξτε τις ανοιχτές καρτέλες πριν δοκιμάσετε ξανά.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Άνοιξε $COUNT$ καρτέλα αποτελεσμάτων σε ομάδα.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Άνοιξαν $COUNT$ καρτέλες αποτελεσμάτων σε μία ομάδα.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Άνοιξε $COUNT$ καρτέλα αποτελεσμάτων.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Άνοιξαν $COUNT$ καρτέλες αποτελεσμάτων.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Δεν ήταν δυνατή η επιβεβαίωση ότι ξεκίνησε η αναζήτηση με $ENGINES$. Ελέγξτε τις ανοιχτές καρτέλες πριν δοκιμάσετε ξανά.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Η προηγούμενη επιλογή σας είναι αμετάβλητη."
+  },
+  "panel_maxImages": {
+    "message": "Επιλέξτε έως 3 εικόνες."
+  },
+  "panel_skippedOne": {
+    "message": "Παραλείφθηκε $COUNT$ αρχείο.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Παραλείφθηκαν $COUNT$ αρχεία.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ ενεργοποιηθεί",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Σύρετε ή χρησιμοποιήστε τα βέλη για αλλαγή σειράς"
+  },
+  "settings_engineDisabled": {
+    "message": "Η μηχανή $ENGINE$ απενεργοποιήθηκε.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Μετακίνηση πάνω — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Μετακίνηση κάτω — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Μηχανή αναζήτησης στο μενού: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "Η μηχανή $ENGINE$ βρίσκεται στη θέση $POSITION$ από $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Ανοίγει το πάνελ αναζήτησης..."
+  },
+  "pageStartup_panelError": {
+    "message": "Δεν μπόρεσα να ανοίξω το πάνελ αναζήτησης."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Άνοιξη ρυθμίσεων..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Δεν μπόρεσα να ανοίξω τις ρυθμίσεις."
+  },
+  "ui_reload": {
+    "message": "Επαναφόρτωση"
+  },
+  "localeCode": {
+    "message": "el",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

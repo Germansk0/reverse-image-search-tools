@@ -2,29 +2,29 @@
   <vn-app v-if="dataLoaded" :class="[appClasses, `settings-theme-${theme}`]">
     <main class="options-shell">
     <header class="options-header">
-      <h1 ref="settingsHeading" class="ui-focus" tabindex="-1">Settings</h1>
+      <h1 ref="settingsHeading" class="ui-focus" tabindex="-1">{{ getText('ui_settings') }}</h1>
       <p class="save-status" :class="{'is-error': saveFailures.length}">
         <span role="status">{{ saveStatus }}</span>
-        <button v-if="saveFailures.length" ref="retrySaveButton" type="button" class="ui-button ui-link" :disabled="pendingSaves > 0" @click="retryFailedSaves">Retry</button>
+        <button v-if="saveFailures.length" ref="retrySaveButton" type="button" class="ui-button ui-link" :disabled="pendingSaves > 0" @click="retryFailedSaves">{{ getText('ui_retry') }}</button>
       </p>
     </header>
     <div class="settings-grid">
     <section class="section-engines settings-card" aria-labelledby="engines-heading" aria-describedby="help-engines">
       <div class="card-heading">
-        <h2 id="engines-heading" class="section-title">Search engines</h2>
+        <h2 id="engines-heading" class="section-title">{{ getText('optionSectionTitle_engines') }}</h2>
         <button ref="engineCatalogButton" type="button" class="ui-button ui-link" :aria-expanded="engineCatalogOpen" aria-controls="settings-engine-list" @click="toggleEngineCatalog">
-          {{ engineCatalogOpen ? 'Show enabled only' : enabledEngineCount < availableEngines.length ? 'Add engines' : 'Find engines' }}
+          {{ engineCatalogOpen ? getText('settings_showEnabled') : enabledEngineCount < availableEngines.length ? getText('settings_addEngines') : getText('settings_findEngines') }}
         </button>
       </div>
       <p id="help-engines" class="setting-detail engine-intro">{{ getText('optionHelp_engines') }}</p>
       <div v-if="engineCatalogOpen" class="engine-catalog">
-        <label class="visually-hidden" for="engine-filter">Search all engines</label>
-        <input id="engine-filter" ref="engineFilterInput" v-model.trim="engineFilter" class="ui-input" type="search" placeholder="Search all engines" autocomplete="off" />
+        <label class="visually-hidden" for="engine-filter">{{ getText('settings_searchAllEngines') }}</label>
+        <input id="engine-filter" ref="engineFilterInput" v-model.trim="engineFilter" class="ui-input" type="search" :placeholder="getText('settings_searchAllEngines')" autocomplete="off" />
       </div>
-      <p v-if="visibleEngineCount" class="engine-help">{{ enabledEngineCount }} enabled<span v-if="visibleEngineCount > 1"> · Drag or use arrows to reorder</span></p>
+      <p v-if="visibleEngineCount" class="engine-help">{{ getText('settings_enabledCount', String(enabledEngineCount)) }}<span v-if="visibleEngineCount > 1"> · {{ getText('settings_reorderHint') }}</span></p>
       <div class="engine-undo" :class="{'has-undo': lastDisabledEngine}">
-        <p role="status">{{ lastDisabledEngine ? `${getText(`engineName_${lastDisabledEngine}`)} disabled.` : '' }}</p>
-        <button v-if="lastDisabledEngine" type="button" class="ui-button ui-link" @click="undoEngineDisable">Undo</button>
+        <p role="status">{{ lastDisabledEngine ? getText('settings_engineDisabled', getText(`engineName_${lastDisabledEngine}`)) : '' }}</p>
+        <button v-if="lastDisabledEngine" type="button" class="ui-button ui-link" @click="undoEngineDisable">{{ getText('ui_undo') }}</button>
       </div>
       <v-draggable
         v-show="visibleEngineCount"
@@ -42,7 +42,7 @@
       >
         <template #item="{element}">
           <div class="engine-option" :data-engine="element">
-            <span v-if="visibleEngineCount > 1" class="drag-handle" title="Drag to reorder" aria-hidden="true">
+            <span v-if="visibleEngineCount > 1" class="drag-handle" :title="getText('settings_dragReorder')" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M9 5h.01M15 5h.01M9 12h.01M15 12h.01M9 19h.01M15 19h.01"/></svg>
             </span>
             <label class="engine-toggle">
@@ -50,55 +50,55 @@
               <span>{{ getText(`engineName_${element}`) }}</span>
             </label>
             <div v-if="visibleEngineCount > 1" class="move-actions">
-              <button type="button" class="ui-button ui-quiet ui-icon-button" data-move="-1" title="Move up" :disabled="visibleEngines.indexOf(element) === 0" :aria-label="`Move ${getText(`engineName_${element}`)} up`" @click="moveEngine(element, -1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5m-5 5 5-5 5 5"/></svg></button>
-              <button type="button" class="ui-button ui-quiet ui-icon-button" data-move="1" title="Move down" :disabled="visibleEngines.indexOf(element) === visibleEngines.length - 1" :aria-label="`Move ${getText(`engineName_${element}`)} down`" @click="moveEngine(element, 1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"/></svg></button>
+              <button type="button" class="ui-button ui-quiet ui-icon-button" data-move="-1" :title="getText('settings_moveUp')" :disabled="visibleEngines.indexOf(element) === 0" :aria-label="getText('settings_moveEngineUp', getText(`engineName_${element}`))" @click="moveEngine(element, -1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5m-5 5 5-5 5 5"/></svg></button>
+              <button type="button" class="ui-button ui-quiet ui-icon-button" data-move="1" :title="getText('settings_moveDown')" :disabled="visibleEngines.indexOf(element) === visibleEngines.length - 1" :aria-label="getText('settings_moveEngineDown', getText(`engineName_${element}`))" @click="moveEngine(element, 1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"/></svg></button>
             </div>
           </div>
         </template>
       </v-draggable>
       <div v-if="!visibleEngineCount" class="engine-empty">
-        <p role="status">{{ engineCatalogOpen ? 'No engines match this filter.' : 'Enable an engine to start searching.' }}</p>
-        <button v-if="engineCatalogOpen && engineFilter" type="button" class="ui-button ui-link" @click="clearEngineFilter">Clear filter</button>
+        <p role="status">{{ engineCatalogOpen ? getText('settings_noMatches') : getText('settings_enableEngine') }}</p>
+        <button v-if="engineCatalogOpen && engineFilter" type="button" class="ui-button ui-link" @click="clearEngineFilter">{{ getText('ui_clearFilter') }}</button>
       </div>
       <p class="visually-hidden" role="status">{{ reorderNotice }}</p>
     </section>
 
     <section class="section-context-menu settings-card" v-if="contextMenuEnabled">
-      <h2 class="section-title">Right-click menu</h2>
+      <h2 class="section-title">{{ getText('settings_contextMenu') }}</h2>
       <div class="option-wrap">
         <div v-if="!$env.isChrome || enabledEngineCount <= 1" class="option">
           <vn-switch
-            label="Show on right-click"
+            :label="getText('settings_showOnRightClick')"
             aria-describedby="help-showInContextMenu"
             v-model="options.showInContextMenu"
           ></vn-switch>
           <p id="help-showInContextMenu" class="setting-detail">{{ getText('optionHelp_showInContextMenu') }}</p>
         </div>
         <div class="setting-select" v-if="searchAllEnginesEnabled && enabledEngineCount > 1 && ($env.isChrome || options.showInContextMenu)">
-          <label for="setting-menuLayout">Menu layout</label>
+          <label for="setting-menuLayout">{{ getText('settings_menuLayout') }}</label>
           <select id="setting-menuLayout" class="ui-input" v-model="rightClickLayout" aria-describedby="help-menuLayout">
-            <option v-if="$env.isChrome" value="off">Off</option>
+            <option v-if="$env.isChrome" value="off">{{ getText('ui_off') }}</option>
             <option v-for="item in listItems.searchAllEnginesContextMenu" :key="item.value" :value="item.value">{{ item.title }}</option>
           </select>
           <p id="help-menuLayout" class="setting-detail">{{ getText('optionHelp_menuLayout') }}</p>
         </div>
         <template v-if="options.showInContextMenu">
-        <p v-if="enabledEngineCount === 1" class="setting-detail">Searches with {{ getText(`engineName_${enabledEngines[0]}`) }}.</p>
-        <p v-if="!enabledEngineCount" class="setting-detail">Enable a search engine to add a search command to the menu.</p>
+        <p v-if="enabledEngineCount === 1" class="setting-detail">{{ getText('settings_searchesWith', getText(`engineName_${enabledEngines[0]}`)) }}</p>
+        <p v-if="!enabledEngineCount" class="setting-detail">{{ getText('settings_enableContextEngine') }}</p>
         <div class="setting-select" v-if="$env.isChrome">
           <label for="setting-openImage">{{ getText('menuItemTitle_viewImage') }}</label>
           <select id="setting-openImage" aria-describedby="help-openImage" class="ui-input" v-model="openImageCommand">
-            <option value="off">Off</option>
-            <option value="tab">Image tab</option>
-            <option value="viewer">Extension viewer</option>
+            <option value="off">{{ getText('ui_off') }}</option>
+            <option value="tab">{{ getText('settings_imageTab') }}</option>
+            <option value="viewer">{{ getText('settings_extensionViewer') }}</option>
           </select>
           <p id="help-openImage" class="setting-detail">{{ getText('optionHelp_openImageCommand') }}</p>
         </div>
         <details v-if="!$env.isChrome || enabledEngineCount || options.viewImageContextMenu || shareEnabled" class="advanced-settings">
-        <summary class="ui-focus">Advanced menu options</summary>
+        <summary class="ui-focus">{{ getText('settings_advancedMenu') }}</summary>
         <div class="option-wrap advanced-options">
         <div class="setting-select" v-if="!$env.isChrome || enabledEngineCount">
-          <label for="setting-searchModeContextMenu">Image input</label>
+          <label for="setting-searchModeContextMenu">{{ getText('settings_imageInput') }}</label>
           <select id="setting-searchModeContextMenu" aria-describedby="help-searchModeContextMenu" class="ui-input" v-model="options.searchModeContextMenu">
             <option v-for="item in listItems.searchModeContextMenu" :key="item.value" :value="item.value">{{ item.title }}</option>
           </select>
@@ -120,7 +120,7 @@
         </div>
         <div class="option" v-if="!$env.isChrome">
           <vn-switch
-            label="Add ‘Open image’ to menu"
+            :label="getText('settings_addOpenImage')"
             aria-describedby="help-viewImageContextMenu"
             v-model="options.viewImageContextMenu"
           ></vn-switch>
@@ -128,7 +128,7 @@
         </div>
         <div class="option" v-if="shareEnabled">
           <vn-switch
-            label="Add ‘Share image’ to menu"
+            :label="getText('settings_addShareImage')"
             aria-describedby="help-shareImageContextMenu"
             v-model="options.shareImageContextMenu"
           ></vn-switch>
@@ -149,7 +149,7 @@
     </section>
 
     <section class="section-misc settings-card">
-      <h2 class="section-title">Preferences</h2>
+      <h2 class="section-title">{{ getText('settings_preferences') }}</h2>
       <div class="option-wrap">
         <div class="setting-select">
           <label for="setting-appTheme">{{ getText('optionTitle_appTheme') }}</label>
@@ -168,12 +168,13 @@
           <p id="help-tabInBackgound" class="setting-detail">{{ getText('optionHelp_tabInBackgound') }}</p>
         </div>
         <details class="advanced-settings">
-        <summary class="ui-focus">Advanced settings</summary>
+        <summary class="ui-focus">{{ getText('settings_advanced') }}</summary>
         <div class="option-wrap advanced-options">
         <div class="setting-select">
-          <label for="setting-panelSearchMode">Starting focus in the side panel</label>
+          <label for="setting-panelSearchMode">{{ getText('settings_startingFocus') }}</label>
           <select id="setting-panelSearchMode" aria-describedby="help-panelSearchMode" class="ui-input" v-model="panelSearchMode">
-            <option v-for="item in listItems.searchModeAction" :key="item.value" :value="item.value">{{ item.title }}</option>
+            <option value="browse">{{ getText('panel_chooseFile') }}</option>
+            <option value="url">{{ getText('panel_imageLink') }}</option>
           </select>
           <p id="help-panelSearchMode" class="setting-detail">{{ getText('optionHelp_panelSearchMode') }}</p>
         </div>
@@ -238,6 +239,10 @@
     </section>
 
     </div>
+    <footer v-if="$env.isChrome" class="settings-feedback-links" :aria-label="getText('feedback_helpHeading')">
+        <a class="ui-button ui-link" :href="feedbackUrl" target="_blank" rel="noopener noreferrer">{{ getText('feedback_sendFeedback') }}</a>
+        <a class="ui-button ui-link" :href="reviewUrl" target="_blank" rel="noopener noreferrer">{{ getText('feedback_writeReview') }}</a>
+    </footer>
     </main>
   </vn-app>
 </template>
@@ -258,6 +263,7 @@ import {
 } from 'utils/app';
 import {getText} from 'utils/common';
 import {optionKeys} from 'utils/data';
+import {feedbackUrl, reviewUrl} from 'utils/feedback';
 
 export default {
   emits: ['ready', 'startupError'],
@@ -269,7 +275,6 @@ export default {
 
   data: function () {
     let searchModeContextMenu = ['selectUrl', 'selectImage', 'capture'];
-    const searchModeAction = ['browse', 'url'];
     if (this.$env.isSamsung || (this.$env.isSafari && this.$env.isMobile)) {
       // Samsung Internet 13: tabs.captureVisibleTab fails.
       // Safari 15: captured tab image is padded on mobile.
@@ -280,6 +285,8 @@ export default {
 
     return {
       dataLoaded: false,
+      feedbackUrl,
+      reviewUrl,
       engineCatalogOpen: false,
       engineFilter: '',
       lastDisabledEngine: '',
@@ -305,10 +312,6 @@ export default {
         ...getListItems(
           {searchModeContextMenu},
           {scope: 'optionValue_searchModeContextMenu'}
-        ),
-        ...getListItems(
-          {searchModeAction},
-          {scope: 'optionValue_searchModeAction'}
         ),
         ...getListItems(
           {appTheme: ['auto', 'light', 'dark']},
@@ -464,7 +467,7 @@ export default {
 
     announceEnginePosition: function (engine) {
       const engines = this.visibleEngines;
-      this.reorderNotice = `${this.getText(`engineName_${engine}`)} moved to position ${engines.indexOf(engine) + 1} of ${engines.length}.`;
+      this.reorderNotice = this.getText('settings_enginePosition', [this.getText(`engineName_${engine}`), String(engines.indexOf(engine) + 1), String(engines.length)]);
     },
 
     moveEngine: function (engine, direction) {
@@ -488,7 +491,7 @@ export default {
       const snapshot = raw === undefined ? null : JSON.parse(JSON.stringify(raw));
       const control = document.activeElement;
       this.pendingSaves += 1;
-      this.saveStatus = 'Saving changes…';
+      this.saveStatus = this.getText('settings_saving');
       this.saveQueue = (this.saveQueue || Promise.resolve()).then(async () => {
         try {
           await storage.set({[option]: snapshot});
@@ -501,7 +504,7 @@ export default {
           console.error('Could not save setting', option, err);
         }
         this.pendingSaves -= 1;
-        this.saveStatus = this.pendingSaves ? 'Saving changes…' : (this.saveFailures.length ? 'Some changes could not be applied.' : 'Changes saved.');
+        this.saveStatus = this.pendingSaves ? this.getText('settings_saving') : (this.saveFailures.length ? this.getText('settings_saveFailed') : this.getText('settings_saved'));
       });
     },
 
@@ -548,7 +551,7 @@ export default {
 
   created: async function () {
     document.title = getText('pageTitle', [
-      getText('pageTitle_options'),
+      getText('ui_settings'),
       getText('extensionName')
     ]);
 
@@ -570,10 +573,14 @@ export default {
 }
 .vn-app .v-application__wrap {min-height: 100vh; display: block}
 .options-shell {
+  --settings-card-padding: 20px;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
   max-width: 1050px;
   margin: auto;
-  padding: 40px 28px 60px;
+  padding: 40px 28px 24px;
   font: 14px/1.4 var(--ui-font);
 }
 .options-header {
@@ -605,6 +612,7 @@ export default {
 
 .settings-grid {
   display: grid;
+  flex-shrink: 0;
   grid-template-columns: minmax(300px, 1.12fr) minmax(300px, 1fr);
   gap: 16px;
   align-items: start;
@@ -613,10 +621,12 @@ export default {
   border: 1px solid var(--ui-border);
   border-radius: var(--ui-surface-radius);
   background: var(--ui-surface);
-  padding: 20px;
+  padding: var(--settings-card-padding);
   min-width: 0;
 }
-.section-engines {grid-row: span 3}
+.settings-feedback-links {display: flex; flex-wrap: wrap; justify-content: center; align-items: center; flex-shrink: 0; gap: 4px 24px; margin-top: auto; padding-top: 32px}
+.settings-feedback-links .ui-button {max-width: 100%; text-align: start; font-weight: 400; text-decoration: none}
+.section-engines {grid-row: span 2}
 .card-heading {
   display: flex;
   gap: 4px 8px;
@@ -696,14 +706,13 @@ export default {
 .visually-hidden {position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0}
 
 @media (max-width: 760px) {
-  .options-shell {padding: 24px 16px 48px}
+  .options-shell {padding: 24px 16px}
   .settings-grid {grid-template-columns: minmax(0, 1fr)}
   .section-engines {grid-row: auto}
   .engine-list {max-height: 450px}
 }
 @media (max-width: 380px) {
-  .options-shell {--ui-control-height: 32px}
-  .settings-card {padding: 16px}
+  .options-shell {--ui-control-height: 32px; --settings-card-padding: 16px}
   .engine-option {gap: 3px}
   .drag-handle {width: 24px}
 }

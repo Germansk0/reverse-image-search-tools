@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Értékeld a tapasztalataidat"
+  },
+  "feedback_oneStar": {
+    "message": "Egy csillag"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ csillag",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Értékelési kérés bezárása"
+  },
+  "feedback_openError": {
+    "message": "Az oldal nem nyitható meg. Válassz csillagot az újrapróbálkozáshoz."
+  },
+  "feedback_opening": {
+    "message": "Oldal megnyitása…"
+  },
+  "feedback_saving": {
+    "message": "Választás mentése…"
+  },
+  "feedback_saveError": {
+    "message": "A választást nem sikerült menteni. Próbáld újra."
+  },
+  "feedback_sendFeedback": {
+    "message": "Privát visszajelzés küldése"
+  },
+  "feedback_reportProblem": {
+    "message": "Probléma jelentése"
+  },
+  "feedback_helpHeading": {
+    "message": "Segítség és visszajelzés"
+  },
+  "feedback_writeReview": {
+    "message": "Értékelés írása a Chrome Web Store-ban"
+  },
   "storeDesc": {
-    "message": "Használja ezt a fordított képkereső Chrome-bővítményt egy fotó forrásának nyomon követésére, termék azonosítására egy képernyőkép alapján, vagy vizuális egyezések összehasonlítására. Tekintse meg a kivágás előnézetét a Chrome oldalpaneljén, és küldje el a kiválasztott szolgáltatóknak.\n\n10 keresőmotor, 4 alapértelmezés szerint engedélyezve\n✅ A Google Lens, Bing Visual Search, Yandex Images és TinEye engedélyezve van, és új telepítéskor kiválasztásra kerül.\n✅ Nyissa meg a “Settings”-t, és válassza a “Add engines” lehetőséget, hogy engedélyezze a hat választható szolgáltató bármelyikét az első kereséshez.\n✅ Próbálkozzon a Baidu vagy Sogou használatával egy másik indexben való kereséshez, vagy használja a SauceNAO-t az illusztráció nyomon követéséhez annak forrásáig.\n✅ Ötletekért próbálja ki a Pinterest-t, és nézze meg a SHEIN és a Wildberries olyan termékeket, amelyek úgy néznek ki, mint egy tétel a fotón.\n✅ Kapcsolja be vagy ki a keresőmotorokat, és rendezze át őket a “Settings”-ban. A beállítások a frissítés után is megmaradnak.\n✅ Válasszon egy, több vagy az összes engedélyezett motort. Mindegyik saját lapon nyitja meg az eredményeket, így összehasonlíthatja őket.\n\nKép alapján keresés a jobb egérgombbal\n⚡ Kattintson a jobb gombbal egy képre egy weboldalon, és válasszon egy motort a bővítménymenüből a kereséshez.\n⚡ Válassza a “All enabled engines” lehetőséget, ha ugyanazt a keresést szeretné futtatni az összes engedélyezett szolgáltatóval az almenüből.\n⚡ Válassza a “Open image” lehetőséget, ha egy külön lapon szeretné megvizsgálni a képet, mielőtt lekérdezné.\n⚡ Új telepítéskor a bővítmény megkeresi a közelben lévő képeket és a rákattintott fotó méretét.\n\nKeresés képernyőkép alapján\n✂️ Kattintson a bővítmény ikonra az eszköztáron a Chrome oldalpaneljének megnyitásához az aktuális oldal mellett.\n✂️ Válassza a “Capture area” lehetőséget, és rajzoljon egy téglalapot a látható oldal ellenőrizni kívánt része köré.\n✂️ Hagyja el a feliratokat, menüket és a rendetlenséget, hogy a keresni kívánt elemre összpontosítson.\n✂️ Válassza ki a “Use capture”-t, ellenőrizze a kivágás előnézetét, majd a motorok kiválasztása után kattintson a “Search image” gombra.\n✂️ Ha hiányzik a “Capture area”, illesszen be vagy töltsön fel egy készített képernyőképet, és keressen rá a panelről.\n\nKeresés fotó, vágólap vagy URL alapján\n⬆️ Kattintson a “Choose file” elemre mentett kép vagy képernyőkép hozzáadásához. Ellenőrizze az előnézetet, és válassza ki a használni kívánt szolgáltatókat.\n⬆️ Húzzon akár három fájlt az oldalsó panelen. Kattintson a bélyegképekre, hogy áttekintse azokat, mielőtt keresést indítana.\n⬆️ Illesszen be egy másolt képet vagy közvetlen hivatkozást a vágólapról. A “Paste” gomb hozzáférést kérhet a vágólaphoz.\n⬆️ Írjon be egy közvetlen HTTP- vagy HTTPS-címet a “Image link”-ba, majd válassza a “Preview link” lehetőséget, hogy megerősítse, hogy a megfelelő kép.\n⬆️ Ha a hivatkozás előnézete nem töltődik be, továbbra is kereshet URL alapján olyan szolgáltatónál, amely támogatja az ilyen típusú hivatkozásokat.\n⬆️ Ha egy motoron “Upload only” jelzés van, mentse el a képet, és kattintson a “Choose file” lehetőségre, hogy ellenőrzést hajtson végre ugyanazon szolgáltatónál.\n\nMit kell keresni az eredmények között\n⭐ Keresse meg a kép forrását az oldaldátumok, a feliratok és az ugyanazt a fényképet mutató oldalakon található kreditek ellenőrzésével.\n⭐ Kövesse vissza a jóváírást egy kiadóhoz vagy alkotóhoz, és ellenőrizze, hogyan írják le, dátumozzák és mutatják be a képet.\n⭐ Keressen nagyobb felbontású képet, ha összehasonlítja a másolatok méreteit több egyező oldalon és listán.\n⭐ Keressen hasonló képeket, és vegye figyelembe, hogy az egyezések ugyanazt a témát, alternatív kivágást vagy második nézetet mutatnak-e.\n⭐ Próbáljon ki egy második szolgáltatót, ha az első találati csoport túl kevés egyezést mutat, vagy hiányzik az Önt érdeklő részletek.\n⭐ Használja a termékkeresőt kép alapján, hogy egy elmentett fotón, listán szereplő képen vagy levágott képernyőképen találjon egy tételt.\n⭐ Hasonlítsa össze a termék formáját és mintáját a különböző szállítók között, hogy meg tudja állapítani, hogy a termék pontosan megegyezik a keresett termékkel.\n⭐ Nézze meg, hol használtak fel újra egy képet. Hasonlítsa össze a dátumokat és a feliratokat, és ellenőrizze, hogy az egyes kiadók hogyan mutatták be a képet.\n\nAmit elküldenek a szolgáltatóknak\nℹ️ A kiválasztott szolgáltatók a bemenettől függően megkapják a képet vagy annak URL-címét, amikor keresést végez.\nℹ️ A kiterjesztés átmenetileg tárolhatja a fájlt a böngészőjében, miközben előkészíti a szolgáltató számára.\nℹ️ A közvetlen képhivatkozás előnézete a keresés elindítása előtt kapcsolatba léphet az azt kiszolgáló oldallal.\nℹ️ Minden szolgáltató a saját szabályai szerint kezeli az Ön bevitelét. A fájl elküldése előtt ellenőrizze az előnézetet.\n\nKezdje el a Chrome-ot\n▶️ Válassza a Hozzáadás a Chrome-hoz lehetőséget, és nyissa meg a Bővítmények menüt a bővítmény eszköztárához rögzítéséhez.\n▶️ Nyissa ki az oldalsó panelt, és dobjon be egy mentett képet, hogy kipróbálhassa ezt a bővítményt saját fényképével.\n▶️ Válasszon ki két szolgáltatót, és hasonlítsa össze az eredményeket az első kereséskor megnyíló lapokon."
+    "message": "Használja ezt a fordított képkereső Chrome-bővítményt egy fotó forrásának nyomon követésére, termék azonosítására egy képernyőkép alapján, vagy vizuális egyezések összehasonlítására. Tekintse meg a kivágás előnézetét a Chrome oldalpaneljén, és küldje el a kiválasztott szolgáltatóknak.\n\n10 keresőmotor, 4 alapértelmezés szerint engedélyezve\n✅ A Google Lens, Bing Visual Search, Yandex Images és TinEye engedélyezve van, és új telepítéskor kiválasztásra kerül.\n✅ Nyissa meg a “Settings”-t, és válassza a “További keresőmotorok” lehetőséget, hogy engedélyezze a hat választható szolgáltató bármelyikét az első kereséshez.\n✅ Próbálkozzon a Baidu vagy Sogou használatával egy másik indexben való kereséshez, vagy használja a SauceNAO-t az illusztráció nyomon követéséhez annak forrásáig.\n✅ Ötletekért próbálja ki a Pinterest-t, és nézze meg a SHEIN és a Wildberries olyan termékeket, amelyek úgy néznek ki, mint egy tétel a fotón.\n✅ Kapcsolja be vagy ki a keresőmotorokat, és rendezze át őket a “Settings”-ban. A beállítások a frissítés után is megmaradnak.\n✅ Válasszon egy, több vagy az összes engedélyezett motort. Mindegyik saját lapon nyitja meg az eredményeket, így összehasonlíthatja őket.\n\nKép alapján keresés a jobb egérgombbal\n⚡ Kattintson a jobb gombbal egy képre egy weboldalon, és válasszon egy motort a bővítménymenüből a kereséshez.\n⚡ Válassza a “All enabled engines” lehetőséget, ha ugyanazt a keresést szeretné futtatni az összes engedélyezett szolgáltatóval az almenüből.\n⚡ Válassza a “Open image” lehetőséget, ha egy külön lapon szeretné megvizsgálni a képet, mielőtt lekérdezné.\n⚡ Új telepítéskor a bővítmény megkeresi a közelben lévő képeket és a rákattintott fotó méretét.\n\nKeresés képernyőkép alapján\n✂️ Kattintson a bővítmény ikonra az eszköztáron a Chrome oldalpaneljének megnyitásához az aktuális oldal mellett.\n✂️ Válassza a “Capture area” lehetőséget, és rajzoljon egy téglalapot a látható oldal ellenőrizni kívánt része köré.\n✂️ Hagyja el a feliratokat, menüket és a rendetlenséget, hogy a keresni kívánt elemre összpontosítson.\n✂️ Válassza ki a “Use capture”-t, ellenőrizze a kivágás előnézetét, majd a motorok kiválasztása után kattintson a “Keresés képpel” gombra.\n✂️ Ha hiányzik a “Capture area”, illesszen be vagy töltsön fel egy készített képernyőképet, és keressen rá a panelről.\n\nKeresés fotó, vágólap vagy URL alapján\n⬆️ Kattintson a “Choose file” elemre mentett kép vagy képernyőkép hozzáadásához. Ellenőrizze az előnézetet, és válassza ki a használni kívánt szolgáltatókat.\n⬆️ Húzzon akár három fájlt az oldalsó panelen. Kattintson a bélyegképekre, hogy áttekintse azokat, mielőtt keresést indítana.\n⬆️ Illesszen be egy másolt képet vagy közvetlen hivatkozást a vágólapról. A “Paste” gomb hozzáférést kérhet a vágólaphoz.\n⬆️ Írjon be egy közvetlen HTTP- vagy HTTPS-címet a “Image link”-ba, majd válassza a “Kép előnézete” lehetőséget, hogy megerősítse, hogy a megfelelő kép.\n⬆️ Ha a hivatkozás előnézete nem töltődik be, továbbra is kereshet URL alapján olyan szolgáltatónál, amely támogatja az ilyen típusú hivatkozásokat.\n⬆️ Ha egy motoron “Upload only” jelzés van, mentse el a képet, és kattintson a “Choose file” lehetőségre, hogy ellenőrzést hajtson végre ugyanazon szolgáltatónál.\n\nMit kell keresni az eredmények között\n⭐ Keresse meg a kép forrását az oldaldátumok, a feliratok és az ugyanazt a fényképet mutató oldalakon található kreditek ellenőrzésével.\n⭐ Kövesse vissza a jóváírást egy kiadóhoz vagy alkotóhoz, és ellenőrizze, hogyan írják le, dátumozzák és mutatják be a képet.\n⭐ Keressen nagyobb felbontású képet, ha összehasonlítja a másolatok méreteit több egyező oldalon és listán.\n⭐ Keressen hasonló képeket, és vegye figyelembe, hogy az egyezések ugyanazt a témát, alternatív kivágást vagy második nézetet mutatnak-e.\n⭐ Próbáljon ki egy második szolgáltatót, ha az első találati csoport túl kevés egyezést mutat, vagy hiányzik az Önt érdeklő részletek.\n⭐ Használja a termékkeresőt kép alapján, hogy egy elmentett fotón, listán szereplő képen vagy levágott képernyőképen találjon egy tételt.\n⭐ Hasonlítsa össze a termék formáját és mintáját a különböző szállítók között, hogy meg tudja állapítani, hogy a termék pontosan megegyezik a keresett termékkel.\n⭐ Nézze meg, hol használtak fel újra egy képet. Hasonlítsa össze a dátumokat és a feliratokat, és ellenőrizze, hogy az egyes kiadók hogyan mutatták be a képet.\n\nAmit elküldenek a szolgáltatóknak\nℹ️ A kiválasztott szolgáltatók a bemenettől függően megkapják a képet vagy annak URL-címét, amikor keresést végez.\nℹ️ A kiterjesztés átmenetileg tárolhatja a fájlt a böngészőjében, miközben előkészíti a szolgáltató számára.\nℹ️ A közvetlen képhivatkozás előnézete a keresés elindítása előtt kapcsolatba léphet az azt kiszolgáló oldallal.\nℹ️ Minden szolgáltató a saját szabályai szerint kezeli az Ön bevitelét. A fájl elküldése előtt ellenőrizze az előnézetet.\n\nKezdje el a Chrome-ot\n▶️ Válassza a Hozzáadás a Chrome-hoz lehetőséget, és nyissa meg a Bővítmények menüt a bővítmény eszköztárához rögzítéséhez.\n▶️ Nyissa ki az oldalsó panelt, és dobjon be egy mentett képet, hogy kipróbálhassa ezt a bővítményt saját fényképével.\n▶️ Válasszon ki két szolgáltatót, és hasonlítsa össze az eredményeket az első kereséskor megnyíló lapokon."
   },
   "extensionName": {
-    "message": "Keresés kép alapján"
+    "message": "Keresés kép alapján",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Keress képpel a Chrome-ban jobb kattintással vagy képernyőképpel. Hasonlíts össze hasonló képeket 10 kereső találatai között."
+    "message": "Keress képpel a Chrome-ban jobb kattintással vagy képernyőképpel. Hasonlíts össze hasonló képeket 10 kereső találatai között.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "minden keresőmotor",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Kép keresése az összes keresőmotorral",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Kép keresése ezzel: $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Kép keresése az összes keresőmotorral",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Kép megnyitása",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Kép megosztása",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Kép keresése az összes keresőmotorral",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Kép keresése ezzel: $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Keresőmotorok",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "A keresőmotorok kivonása és a rendelésük (húzza és dobja)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest-találatok: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "További találatok betöltése",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "További találatok betöltése…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Nem sikerült további találatokat betölteni. Próbáld újra.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "A Pinterest nem talált egyezést ehhez a képhez.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Keresési mód",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Kép keresése az összes keresőmotorral",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Jobb gombos menü",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Minden bekapcsolt keresőmotor",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Csak az összes egyszerre",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Az összes egyszerre vagy külön-külön",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Az összes egyszerre vagy külön-külön",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Csak külön-külön",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Csak külön-külön",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Megjelenítés a jobb gombos menüben",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "A kijelölt kép hivatkozásának használata",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "A kijelölt kép feltöltése",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Terület kiválasztása",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Nyitott képek",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "A képek megosztása",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "A böngésző eszköztár",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Browser menüje",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "A böngésző eszköztárából",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "A böngésző eszköztárból",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "A funkciókat le kell állítani.",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "A böngésző menüjéből",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "A böngésző menüjéből",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "A funkciókat le kell állítani.",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Válassza ki az URL-t",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Válassza ki a képet",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "A fogás",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "A böngészés",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Válassza ki az URL-t",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Válassza ki a képet",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "A fogás",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Kép feltöltése",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Kép hivatkozása",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "A pincérből készült képek felderítése",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "A bekapcsolt keresőmotorok az oldalsávon és a jobb gombos menüben érhetők el.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Kezdje a keresést a weboldal képet jobb kattintással.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Válaszd ki a megjelenítendő keresési parancsokat. A „Kikapcsolva” elrejti a bővítmény menüjét.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Válaszd ki, hogyan szerzi meg a bővítmény a képet, amikor a jobb gombos menüből keresel.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Azokra a képekre is rákeres, amelyek átfedik a kijelölt képet, vagy a közelében vannak.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Az oldalon lévő kép más változatait is megkeresi.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "A képfájlt küldi azoknak a keresőmotoroknak, amelyek letilthatják a kép hivatkozását.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Jelenítsd meg a „Kép megnyitása” parancsot a jobb gombos menüben, és válaszd ki, hol nyíljon meg a kép.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Nyissa ki a kattintott képet.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Használd a képet nézőt a böngésző kiterjesztésében egy képet megnyitásakor.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Küldje el a kattintott képet az operációs rendszer megosztási menüjével.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Convert WebP és AVIF képeket PNG megosztásra.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Válassza ki, hogyan adjon képet az eszközfolyóból.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Válassza ki, hol a keresési lehetőség jelenik meg.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Használjon egy képet a lemezlapból, amikor megnyitja a feltöltő oldalt.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Válassz világos vagy sötét témát, vagy kövesd a rendszerbeállítást.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "A találatok megnyitásakor az aktuális lap marad aktív.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Válaszd ki, melyik elem kapja meg először a fókuszt az oldalsávon.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Ellenőrizze a feltöltőtáblát, mielőtt keres.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "A szolgáltató logóit mutassák a motor nevek mellett.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Kapcsold ki ezt a beállítást az egyesült államokbeli Google-találatokhoz.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Válassza a Yandex .com vagy .ru verzióját a keresésekhez.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Számos",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Új lapok megnyitása a háttérben",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Téma",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Rendszer alapértelmezése",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Világos",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Sötét",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "A keresőmotor ikonjai",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "A Google válasszon a régiót",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Keresd a közelben lévő képeket",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Keresd a kép méretét",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Felhelyezni a linkek blokkolására alkalmas motorokra",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Convert megosztott képek",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Mindig nyissa ki a képeket a nézőben",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "A rögzítőlapból származó képeket erősítse meg",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Yandex weboldal",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Válassza ki a képet",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Válassza ki a $1 képet",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Engedélyre van szükség",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Engedje meg, hogy a $ENGINE$ hozzáférjen a képernyőkép adataihoz egy kép segítségével. A jogosultságot a böngésző címpárából lehet kezelni.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Válassza ki a képet",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Terület kiválasztása",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Mégse",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Bezárás",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "A böngészés",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Beillesztés",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Képernyőkép használata",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Keresés",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Kép megnyitása",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Kép megosztása",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Menü",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Keresési mód",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Beállítások",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Részletesebben",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Készítőkártyából",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Világos képek",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Eredeti megnyitása",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Hivatkozás másolása",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "A kép hivatkozása a vágólapra került.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Nem tudták másolatolni a linket. Kérem, próbáld meg újra.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Nincs elérhető előnézet.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Keresés…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Hivatkozás másolása",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Bezárás",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Nyitott oldal",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Válassza ki a képeket",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Vidd ide a képeket",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Itt dobd le a képeket",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "A legnagyobb kép",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "A legszélesebb kép",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Legmagasabb kép",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Kép hivatkozása",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Beállítások",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "A böngészés",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Kép",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Kép megnyitása",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Kép megosztása",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Beállítások",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "A weboldal URL nem érvényes.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "A tárgyalás lejárt.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "A tárgyalás lejárt. Próbálj megint keresni a képet a $ENGINE$-en.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "A feltöltött kép túl nagy. A $ENGINE$ $SIZE$ méretű képeket fogad el.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "Az URL nem érvényes.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "A helyi fájl URL-kből feltöltött képek keresése nem támogatott.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "A képek URL-i keresése csak a böngésző eszköztárban található megjelenítő oldalon támogatott. A bővítés lehetőségét megnézze, hogy válassza ki a keresési módját.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "A képek URL-jeinek keresése csak a böngésző menüjében található. A bővítés lehetőségét megnézze, hogy válassza ki a keresési módját.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "A kiválasztott elemek nem képek.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Válassza ki kevesebb képet. Három kép lehet egyszerre feltölteni.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Nem sikerült a képkeresés ezzel: $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ kér, hogy ellenőrizd a hozzáférést. Töltse be a jegyzékben a vizsgálatot, majd ha szükséges, próbáld meg újra.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Jelentkezzen a $ENGINE$-re a táblázatban, majd próbáld meg újra a képkeresést.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ nem engedett hozzáférést a keresési oldalához. A szolgáltató lapja részletei.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Ellenőrizd az IKEA süti kérelmet. A keresés akkor kezdődik, ha a kamera ikonja elérhető lesz.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Az IKEA üzlet előtt nem volt kamerák. A rendelkezésre állás a bolt és a sütik beállításaitól függ.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "A Lexica aktív előfizetést igényel a képfelhelyezkedéshez. Ha van, jelentkezzen és próbáljon meg újra.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Készítsük a keresést a PimEyesben. Ellenőrizd a feltételeket, és használd Felhelyezd a fotót a weboldalon.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "A tartalom szkriptjeit nem engedhetjük meg ezen a oldalon.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Nincs kép. Próbálj újra keresni egy kép kiválasztásával.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "A kiválasztott képet nem lehet megosztani.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "A kiválasztott keresőmotor nem támogatja a jelenlegi keresési módszert.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Válassza ki a keresés előtt a felfoglalandó oldalt.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "A keresőmotor beállításai között engedélyezze a keresést.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Ez a keresőmotor kikapcsolt. Válassza ki egy másik motorot, vagy engedélyezze a beállításokban.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Nem lehet elérni a keresési oldalon a eredményeket. Látogasson el Menü > Tájékoztatókhoz, és engedélyezze a \"A keresési oldalak eredményeihez való hozzáférés engedélyezése\" lehetőséget a tájékoztatóhoz.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Újra indítsa a böngészőt, hogy a módosítások hatályba lépjenek.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Nem kaphatom az adatot a pincérből.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Nem tudunk adatokat hozzáadni a pincérre.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Nem lehet hozzáférni a képernyő adathoz. Próbáld meg újra keresni, és engedd meg $ENGINE$-nek, hogy hozzáférjen a képernyőképedhez.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Valami rosszul ment. A weboldalt nem lehetett átvizsgálni.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Valami rosszul ment. Nyissa ki a böngészőkonzolot a további részletekért.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Beállítások"
+  },
+  "ui_retry": {
+    "message": "Újrapróbálkozás"
+  },
+  "panel_newSearch": {
+    "message": "Új keresés"
+  },
+  "panel_pageCapture": {
+    "message": "Oldalak rögzítése"
+  },
+  "panel_chooseImage": {
+    "message": "Válassza ki a képet"
+  },
+  "panel_chooseFile": {
+    "message": "Fájl kiválasztása"
+  },
+  "panel_pasteLabel": {
+    "message": "Kép vagy hivatkozás beillesztése"
+  },
+  "panel_captureArea": {
+    "message": "Terület rögzítése"
+  },
+  "panel_dropHint": {
+    "message": "Húzd a képeket a panel bármely részére."
+  },
+  "panel_imageLink": {
+    "message": "Kép hivatkozása"
+  },
+  "panel_previewLink": {
+    "message": "Kép előnézete"
+  },
+  "panel_linkPrivacy": {
+    "message": "Az előnézet betöltése kapcsolatot létesíthet a képet tároló webhellyel."
+  },
+  "panel_selectedImage": {
+    "message": "Választott kép"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Nincs előnézet. A fájl ettől még használható a kereséshez."
+  },
+  "panel_urlPreview": {
+    "message": "A kép URL előképezés"
+  },
+  "panel_loadingPreview": {
+    "message": "Előnézet betöltése…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Nincs előnézet. A hivatkozás ettől még használható a kereséshez."
+  },
+  "panel_imagePreviews": {
+    "message": "Előzetes képek"
+  },
+  "panel_chooseEngines": {
+    "message": "Keresőmotorok kiválasztása"
+  },
+  "panel_enableEngines": {
+    "message": "Keresőmotorok bekapcsolása"
+  },
+  "panel_openTabs": {
+    "message": "Lapok megnyitása"
+  },
+  "panel_manageEngines": {
+    "message": "Keresőmotorok kezelése"
+  },
+  "panel_filterEnabled": {
+    "message": "Bekapcsolt keresőmotorok szűrése"
+  },
+  "panel_filterEngines": {
+    "message": "Keresőmotorok szűrése"
+  },
+  "panel_availableEngines": {
+    "message": "Elérhető keresőmotorok"
+  },
+  "ui_clearFilter": {
+    "message": "Szűrő törlése"
+  },
+  "ui_openSettings": {
+    "message": "Beállítások megnyitása"
+  },
+  "panel_uploadOnly": {
+    "message": "Csak képfájl"
+  },
+  "ui_done": {
+    "message": "Kész"
+  },
+  "settings_showEnabled": {
+    "message": "Csak a bekapcsoltak"
+  },
+  "settings_addEngines": {
+    "message": "További keresőmotorok"
+  },
+  "settings_findEngines": {
+    "message": "Keresőmotorok keresése"
+  },
+  "settings_searchAllEngines": {
+    "message": "Keresőmotorok szűrése"
+  },
+  "ui_undo": {
+    "message": "Visszavonás"
+  },
+  "settings_dragReorder": {
+    "message": "Húzással átrendezhető"
+  },
+  "settings_moveUp": {
+    "message": "Mozgatás felfelé"
+  },
+  "settings_moveDown": {
+    "message": "Mozgatás lefelé"
+  },
+  "settings_contextMenu": {
+    "message": "Jobb gombos menü"
+  },
+  "settings_showOnRightClick": {
+    "message": "Megjelenítés a jobb gombos menüben"
+  },
+  "settings_menuLayout": {
+    "message": "Menüpontok"
+  },
+  "ui_off": {
+    "message": "Kikapcsolva"
+  },
+  "settings_imageTab": {
+    "message": "Külön lapon"
+  },
+  "settings_extensionViewer": {
+    "message": "Képnézegető"
+  },
+  "settings_advancedMenu": {
+    "message": "Speciális menübeállítások"
+  },
+  "settings_imageInput": {
+    "message": "Kép forrása"
+  },
+  "settings_addOpenImage": {
+    "message": "Adjon be egy képet nyitó parancsot a menübe"
+  },
+  "settings_addShareImage": {
+    "message": "Adjon be képet megosztó parancsot a menübe"
+  },
+  "settings_preferences": {
+    "message": "Általános"
+  },
+  "settings_advanced": {
+    "message": "Speciális beállítások"
+  },
+  "settings_startingFocus": {
+    "message": "Kezdő fókusz az oldalsávon"
+  },
+  "panel_findMatches": {
+    "message": "Egyező képek keresése"
+  },
+  "panel_yourImage": {
+    "message": "A képed"
+  },
+  "panel_openingCapture": {
+    "message": "Képernyőkép-készítő megnyitása…"
+  },
+  "panel_preparingCapture": {
+    "message": "Képernyőkép előkészítése…"
+  },
+  "panel_captureInstruction": {
+    "message": "Húzással jelölj ki egy területet az oldalon, majd kattints a „Képernyőkép használata” gombra."
+  },
+  "panel_linkTooLong": {
+    "message": "A kép hivatkozása legfeljebb 2048 karakter hosszú lehet."
+  },
+  "panel_invalidLink": {
+    "message": "Add meg a kép közvetlen hivatkozását, amely http:// vagy https:// előtaggal kezdődik."
+  },
+  "panel_uploadNeeded": {
+    "message": "Képfájl szükséges"
+  },
+  "panel_preparingImage": {
+    "message": "Kép előkészítése…"
+  },
+  "panel_searchImage": {
+    "message": "Keresés képpel"
+  },
+  "panel_captureNoPage": {
+    "message": "Nyissa meg egy weboldalt és próbáld meg újra felvenni."
+  },
+  "panel_captureUnavailable": {
+    "message": "Erről az oldalról nem készíthető képernyőkép. Próbáld meg egy másik weboldalon."
+  },
+  "panel_captureTabChanged": {
+    "message": "Másik lapra váltottál. Indíts új képernyőfelvételt a kívánt oldalon."
+  },
+  "panel_capturePageChanged": {
+    "message": "Az oldal megváltozott. Indíts új képernyőképrögzítést."
+  },
+  "panel_captureTabClosed": {
+    "message": "Bezárult a lap, amelyről a képernyőkép készült."
+  },
+  "panel_captureFailed": {
+    "message": "Nem sikerült rögzíteni a kijelölt területet. Kezdj új képernyőkép-rögzítést."
+  },
+  "panel_noActiveTab": {
+    "message": "Nincs aktív böngészőlap. Nyiss meg egy lapot, majd próbáld újra."
+  },
+  "panel_prepareFailed": {
+    "message": "Nem tudtam elkészíteni minden képet. Kezdje meg egy új keresést, és válassza ki újra a képeket."
+  },
+  "panel_searchFailed": {
+    "message": "A keresést nem sikerült elindítani. Ellenőrizd a bekapcsolt keresőmotorokat, majd próbáld újra."
+  },
+  "panel_searchRequested": {
+    "message": "A keresési kérés elküldve. Keresd a találatokat a megnyitott lapokon."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Nem sikerült ellenőrizni, hogy elindult-e a keresés. Újrapróbálkozás előtt nézd meg a megnyitott lapokat."
+  },
+  "panel_dropFailed": {
+    "message": "A behúzott elem nem használható. Válassz képet, vagy illeszd be a közvetlen hivatkozását."
+  },
+  "panel_readingClipboard": {
+    "message": "Vágólap olvasása…"
+  },
+  "panel_clipboardDenied": {
+    "message": "A vágólap nem érhető el. Illeszd be a tartalmat az oldalsávba billentyűparanccsal, vagy válassz fájlt."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Másolj egy képet vagy a hivatkozását, és illeszd be ide."
+  },
+  "panel_clipboardFailed": {
+    "message": "A vágólap nem olvasható. Próbálj meg fájlt választani."
+  },
+  "panel_preparingImages": {
+    "message": "Képek előkészítése…"
+  },
+  "panel_imageTooLarge": {
+    "message": "A képfájl legfeljebb 300 MB méretű lehet."
+  },
+  "panel_invalidFile": {
+    "message": "Válassza ki egy képfájlt és próbáljon meg újra."
+  },
+  "panel_readFilesFailed": {
+    "message": "A fájlokat nem sikerült beolvasni. Válaszd ki őket újra."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Nem nyithattam be a beállításokba. Kérem, próbáld meg újra."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Egyik bekapcsolt keresőmotor sem felel meg a szűrőnek."
+  },
+  "panel_noEngines": {
+    "message": "Nincs bekapcsolt keresőmotor."
+  },
+  "settings_noMatches": {
+    "message": "Egyik keresőmotor sem felel meg a szűrőnek."
+  },
+  "settings_enableEngine": {
+    "message": "Engedd meg a keresést."
+  },
+  "settings_enableContextEngine": {
+    "message": "A keresőmotor beállítsa a menübe egy keresési parancsot."
+  },
+  "settings_saving": {
+    "message": "Változtatások mentése…"
+  },
+  "settings_saveFailed": {
+    "message": "Néhány módosítást nem sikerült alkalmazni."
+  },
+  "settings_saved": {
+    "message": "A változtatások mentve."
+  },
+  "panel_filePreview": {
+    "message": "Előzetes: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "A keresőmotorok kiválasztása nem lett mentve."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Képfájl szükséges",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Képfájl szükséges",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Elindítod a keresést? Legfeljebb $COUNT$ lap nyílik meg.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Legfeljebb $COUNT$ lap",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Kereséskor a kép vagy a hivatkozása eljut a kiválasztott keresőmotorokhoz."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ rendelkezésre álló",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ kiválasztott",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Keresés $COUNT$ kép alapján",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ több",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Nem sikerült ellenőrizni, hogy elindult-e a keresés ezekkel: $ENGINES$. Újrapróbálkozás előtt nézd meg a megnyitott lapokat.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "$COUNT$ találati lap nyílt meg egy csoportban.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "$COUNT$ találati lap nyílt meg egy csoportban.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "$COUNT$ találati lap nyílt meg.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "$COUNT$ találati lap nyílt meg.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Nem sikerült ellenőrizni, hogy elindult-e a keresés ezekkel: $ENGINES$. Újrapróbálkozás előtt nézd meg a megnyitott lapokat.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "A korábbi választásod nem változott."
+  },
+  "panel_maxImages": {
+    "message": "Legfeljebb 3 képet válassz."
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ fájl kimaradt.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ fájl kimaradt.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ engedélyezett",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "A sorrendet húzással vagy a nyilakkal módosíthatod"
+  },
+  "settings_engineDisabled": {
+    "message": "A(z) $ENGINE$ ki van kapcsolva.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Mozgatás felfelé — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Mozgatás lefelé — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "A menü a következővel keres: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$: $POSITION$. hely, összesen $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Nyitja a keresési panelet..."
+  },
+  "pageStartup_panelError": {
+    "message": "Nem nyithattam a keresési panelet."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Nyitási beállítások..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Nem nyithattam be a beállításokra."
+  },
+  "ui_reload": {
+    "message": "Újratöltés"
+  },
+  "localeCode": {
+    "message": "hu",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }
