@@ -1,53 +1,53 @@
 <template>
   <vn-app v-show="dataLoaded" :class="`theme-${theme}`">
-    <main v-show="!selectorOpen" class="sidebar-prototype" aria-label="Reverse Image Search Tools" @dragover.prevent="onSidebarDragOver" @dragleave="onSidebarDragLeave" @drop.prevent="onSidebarDrop" @keydown.esc="onCaptureEscape">
+    <main v-show="!selectorOpen" class="sidebar-prototype" :aria-label="getText('extensionName')" @dragover.prevent="onSidebarDragOver" @dragleave="onSidebarDragLeave" @drop.prevent="onSidebarDrop" @keydown.esc="onCaptureEscape">
       <header class="panel-header">
         <h1 :class="{'source-heading': hasSource}" :title="hasSource ? panelTitle : undefined">{{ panelTitle }}</h1>
-        <button v-if="panelCapture" ref="captureCancelButton" type="button" class="ui-button ui-quiet" @click="cancelPanelCapture()">Cancel</button>
-        <button v-else-if="hasSource" ref="newSearchButton" type="button" class="ui-button new-search-button" :class="searchComplete ? 'ui-primary' : 'ui-quiet'" :disabled="processing" @click="clearCurrentSource">New search</button>
-        <button v-else type="button" class="ui-button ui-quiet ui-icon-button sidebar-settings" @click="showOptions" aria-label="Settings" title="Settings">
+        <button v-if="panelCapture" ref="captureCancelButton" type="button" class="ui-button ui-quiet" @click="cancelPanelCapture()">{{ getText('buttonLabel_cancel') }}</button>
+        <button v-else-if="hasSource" ref="newSearchButton" type="button" class="ui-button new-search-button" :class="searchComplete ? 'ui-primary' : 'ui-quiet'" :disabled="processing" @click="clearCurrentSource">{{ getText('panel_newSearch') }}</button>
+        <button v-else type="button" class="ui-button ui-quiet ui-icon-button sidebar-settings" @click="showOptions" :aria-label="getText('ui_settings')" :title="getText('ui_settings')">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
         </button>
       </header>
 
       <input ref="browseInput" type="file" accept="image/*" multiple class="sidebar-file" @change="onBrowseInputChange" />
-      <section v-if="panelCapture" class="capture-step" aria-label="Page capture">
+      <section v-if="panelCapture" class="capture-step" :aria-label="getText('panel_pageCapture')">
         <p role="status">{{ captureStatus }}</p>
       </section>
-      <section v-show="!hasSource && !panelCapture" class="source-editor" :class="{'is-dragging': isDragging}" aria-label="Choose image">
+      <section v-show="!hasSource && !panelCapture" class="source-editor" :class="{'is-dragging': isDragging}" :aria-label="getText('panel_chooseImage')">
         <div class="source-shortcuts">
-          <button ref="chooseImageButton" type="button" class="ui-button" :disabled="processing" aria-describedby="drop-hint" @click="onBrowseButtonClick">Choose file</button>
-          <button v-if="pasteEnabled" ref="pasteButton" type="button" class="ui-button" :disabled="processing" aria-label="Paste image or link" @click="onPasteButtonClick">Paste</button>
-          <button v-if="captureEnabled" ref="captureSourceButton" type="button" class="ui-button" :disabled="processing" @click="startPanelCapture">Capture area</button>
+          <button ref="chooseImageButton" type="button" class="ui-button" :disabled="processing" aria-describedby="drop-hint" @click="onBrowseButtonClick">{{ getText('panel_chooseFile') }}</button>
+          <button v-if="pasteEnabled" ref="pasteButton" type="button" class="ui-button" :disabled="processing" :aria-label="getText('panel_pasteLabel')" @click="onPasteButtonClick">{{ getText('buttonLabel_paste') }}</button>
+          <button v-if="captureEnabled" ref="captureSourceButton" type="button" class="ui-button" :disabled="processing" @click="startPanelCapture">{{ getText('panel_captureArea') }}</button>
         </div>
-        <p id="drop-hint" class="sidebar-privacy">Drop images anywhere in this panel.</p>
+        <p id="drop-hint" class="sidebar-privacy">{{ getText('panel_dropHint') }}</p>
 
         <p v-if="!hasSource" :class="sourceStatusClass" role="status">{{ sourceProgress || selectionNotice }}</p>
 
         <form class="image-link-form" @submit.prevent="submitImageUrl">
-          <label for="sidebar-image-url">Image link</label>
+          <label for="sidebar-image-url">{{ getText('panel_imageLink') }}</label>
           <div class="image-link-entry">
             <input id="sidebar-image-url" ref="imageUrlInput" v-model="urlDraft" class="ui-input" :readonly="processing" :aria-invalid="urlDraftError ? 'true' : undefined" type="text" inputmode="url" placeholder="https://…" autocomplete="off" spellcheck="false" :aria-describedby="hasNewLinkDraft ? 'link-hint' : undefined" @blur="linkValidationRequested = Boolean(urlDraft.trim())" />
-            <button v-if="hasNewLinkDraft" type="submit" class="ui-button link-submit" :disabled="processing">Preview link</button>
+            <button v-if="hasNewLinkDraft" type="submit" class="ui-button link-submit" :disabled="processing">{{ getText('panel_previewLink') }}</button>
           </div>
           <p v-if="urlDraftError" id="link-hint" class="selection-notice" role="status">{{ urlDraftError }}</p>
-          <p v-else-if="hasNewLinkDraft" id="link-hint" class="sidebar-privacy">Link previews may contact the site.</p>
+          <p v-else-if="hasNewLinkDraft" id="link-hint" class="sidebar-privacy">{{ getText('panel_linkPrivacy') }}</p>
         </form>
       </section>
 
-      <section v-show="hasSource" class="sidebar-source" aria-label="Selected image">
+      <section v-show="hasSource" class="sidebar-source" :aria-label="getText('panel_selectedImage')">
         <div class="preview-frame" :class="{'is-dragging': isDragging}">
           <template v-if="filesActive">
-            <img v-show="!previewImages[previewIndex].previewFailed" :key="previewImages[previewIndex].objectUrl" class="preview-image" :src="previewImages[previewIndex].objectUrl" :data-preview-src="previewImages[previewIndex].objectUrl" :alt="`Preview: ${previewImages[previewIndex].image.name}`" @error="onFilePreviewError" />
-            <p v-if="previewImages[previewIndex].previewFailed" class="preview-message" role="status">Preview unavailable. You can still search this file.</p>
+            <img v-show="!previewImages[previewIndex].previewFailed" :key="previewImages[previewIndex].objectUrl" class="preview-image" :src="previewImages[previewIndex].objectUrl" :data-preview-src="previewImages[previewIndex].objectUrl" :alt="getText('panel_filePreview', previewImages[previewIndex].image.name)" @error="onFilePreviewError" />
+            <p v-if="previewImages[previewIndex].previewFailed" class="preview-message" role="status">{{ getText('panel_filePreviewUnavailable') }}</p>
           </template>
           <template v-else-if="linkActive">
-            <img v-if="urlPreviewSrc" v-show="urlPreviewState === 'ready'" :key="urlPreviewSrc" class="preview-image url-preview-image" :src="urlPreviewSrc" :data-preview-src="urlPreviewSrc" alt="Image URL preview" referrerpolicy="no-referrer" @load="onUrlPreviewResult($event, 'ready')" @error="onUrlPreviewResult($event, 'unavailable')" />
-            <p v-if="urlPreviewState === 'loading'" class="preview-message" role="status">Loading preview…</p>
-            <p v-else-if="urlPreviewState === 'unavailable'" class="preview-message" role="status">Preview unavailable. You can still search this link.</p>
+            <img v-if="urlPreviewSrc" v-show="urlPreviewState === 'ready'" :key="urlPreviewSrc" class="preview-image url-preview-image" :src="urlPreviewSrc" :data-preview-src="urlPreviewSrc" :alt="getText('panel_urlPreview')" referrerpolicy="no-referrer" @load="onUrlPreviewResult($event, 'ready')" @error="onUrlPreviewResult($event, 'unavailable')" />
+            <p v-if="urlPreviewState === 'loading'" class="preview-message" role="status">{{ getText('panel_loadingPreview') }}</p>
+            <p v-else-if="urlPreviewState === 'unavailable'" class="preview-message" role="status">{{ getText('panel_linkPreviewUnavailable') }}</p>
           </template>
         </div>
-        <div v-if="filesActive && previewImages.length > 1" class="preview-thumbnails" role="group" aria-label="Image previews">
+        <div v-if="filesActive && previewImages.length > 1" class="preview-thumbnails" role="group" :aria-label="getText('panel_imagePreviews')">
           <button v-for="(item, index) in previewImages" :key="item.objectUrl" type="button" class="ui-button preview-thumbnail" :aria-label="item.image.name" :title="item.image.name" :aria-pressed="previewIndex === index" @click="previewIndex = index">
             <img v-if="!item.previewFailed" :src="item.objectUrl" :data-preview-src="item.objectUrl" alt="" decoding="async" draggable="false" @error="onFilePreviewError" />
             <span v-else>{{ item.image.name }}</span>
@@ -59,49 +59,54 @@
       <p v-if="settingsError" class="selection-notice" role="status">{{ settingsError }}</p>
       <div v-show="hasSource" class="sidebar-controls">
         <button v-if="engines.length" id="engine-selector-button" ref="selectorButton" type="button" class="ui-button engine-selector-button" :class="{'ui-primary recovery-button': !searchableEngines.length && !uploadInstead}" :disabled="processing" aria-haspopup="dialog" @click="openSelector">
-          <span v-if="!selectedEngines.length">Choose search engines</span>
+          <span v-if="!selectedEngines.length">{{ getText('panel_chooseEngines') }}</span>
           <span v-else class="engine-summary">
-            <span>Search engines</span>
+            <span>{{ getText('optionSectionTitle_engines') }}</span>
             <strong class="engine-summary-names" :title="engineSummary.names">{{ engineSummary.names }}</strong>
             <strong v-if="engineSummary.extra">+{{ engineSummary.extra }}</strong>
           </span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
         </button>
-        <button v-else ref="enableEnginesButton" type="button" class="ui-button ui-primary recovery-button" @click="showOptions">Enable search engines</button>
-        <p v-if="selectionSaveFailed" class="selection-save-error" role="status">Engine selection was not saved. <button type="button" class="ui-button ui-link" @click="retrySelection">Retry</button></p>
-        <p v-if="unavailableUrlEngines.length" id="engine-compatibility" class="engine-compatibility" role="status">{{ unavailableUrlLabel }} {{ unavailableUrlEngines.length === 1 ? 'requires' : 'require' }} a file upload.</p>
-        <button v-if="uploadInstead" ref="uploadInsteadButton" type="button" class="ui-button ui-primary recovery-button" :disabled="processing" aria-describedby="engine-compatibility" @click="onBrowseButtonClick">Upload image</button>
+        <button v-else ref="enableEnginesButton" type="button" class="ui-button ui-primary recovery-button" @click="showOptions">{{ getText('panel_enableEngines') }}</button>
+        <p v-if="selectionSaveFailed" class="selection-save-error" role="status">{{ getText('panel_selectionNotSaved') }} <button type="button" class="ui-button ui-link" @click="retrySelection">{{ getText('ui_retry') }}</button></p>
+        <p v-if="unavailableUrlEngines.length" id="engine-compatibility" class="engine-compatibility" role="status">{{ getText(unavailableUrlEngines.length === 1 ? 'panel_requiresUpload' : 'panel_requireUpload', unavailableUrlLabel) }}</p>
+        <button v-if="uploadInstead" ref="uploadInsteadButton" type="button" class="ui-button ui-primary recovery-button" :disabled="processing" aria-describedby="engine-compatibility" @click="onBrowseButtonClick">{{ getText('optionValue_searchModeAction_browse') }}</button>
       </div>
-      <section v-if="hasSource && (searchableEngines.length || searchFeedback)" class="search-controls" aria-label="Search">
+      <section v-if="hasSource && (searchableEngines.length || searchFeedback)" class="search-controls" :aria-label="getText('buttonLabel_search')">
         <button v-if="!bulkConfirmOpen && searchableEngines.length && !searchComplete" ref="searchButton" type="button" class="ui-button ui-primary sidebar-all" :disabled="!sidebarReady" aria-describedby="sidebar-privacy" @click="onEngineClick">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5"/></svg>
             {{ searchButtonLabel }}
         </button>
         <div v-if="bulkConfirmOpen" class="bulk-confirm" role="group" aria-labelledby="bulk-confirm-title" @keydown.esc.stop.prevent="cancelBulkSearch">
-          <p id="bulk-confirm-title" role="status">Send to engines? Up to {{ maxSearchTabs }} tabs.</p>
-          <div><button type="button" class="ui-button ui-quiet" @click="cancelBulkSearch">Cancel</button><button ref="confirmBulkButton" type="button" class="ui-button ui-primary" @click="startSearch">Open tabs</button></div>
+          <p id="bulk-confirm-title" role="status">{{ getText('panel_confirmTabs', String(maxSearchTabs)) }}</p>
+          <div><button type="button" class="ui-button ui-quiet" @click="cancelBulkSearch">{{ getText('buttonLabel_cancel') }}</button><button ref="confirmBulkButton" type="button" class="ui-button ui-primary" @click="startSearch">{{ getText('panel_openTabs') }}</button></div>
         </div>
-        <p class="search-feedback" :class="{'is-error': searchFeedbackIsError, 'visually-hidden': !searchFeedback}" role="status">{{ searchFeedback || (searchInProgress ? 'Searching…' : '') }}</p>
+        <p class="search-feedback" :class="{'is-error': searchFeedbackIsError, 'visually-hidden': !searchFeedback}" role="status">{{ searchFeedback || (searchInProgress ? getText('status_searchingImages') : '') }}</p>
+        <a v-if="$env.isChrome && searchFeedbackIsError" class="ui-button ui-link report-problem" :href="feedbackUrl" target="_blank" rel="noopener noreferrer">{{ getText('feedback_reportProblem') }}</a>
         <p v-if="searchableEngines.length && !searchComplete && !bulkConfirmOpen" id="sidebar-privacy" class="sidebar-privacy">
-          <span v-if="maxSearchTabs > 1">Up to {{ maxSearchTabs }} tabs · </span>Sent to engines on search
+          <span v-if="maxSearchTabs > 1">{{ getText('panel_upToTabs', String(maxSearchTabs)) }} · </span>{{ getText('panel_searchPrivacy') }}
         </p>
       </section>
+      <feedback-prompt v-if="$env.isChrome && feedbackPromptReady" @dismissed="onFeedbackDismissed" />
+      <footer v-if="$env.isChrome && !panelCapture && !(hasSource && searchFeedbackIsError)" class="panel-feedback-footer">
+        <a class="ui-button ui-link" :href="feedbackUrl" target="_blank" rel="noopener noreferrer">{{ getText('feedback_sendFeedback') }}</a>
+      </footer>
     </main>
     <section v-if="selectorOpen" class="engine-dialog" role="dialog" aria-modal="true" aria-labelledby="engine-dialog-title" @keydown="onSelectorKeydown">
       <header class="engine-dialog-header">
-        <h2 id="engine-dialog-title" class="dialog-heading">Search engines</h2>
-        <button v-if="engines.length" type="button" class="ui-button ui-link manage-engines" @click="showOptions">Manage engines</button>
+        <h2 id="engine-dialog-title" class="dialog-heading">{{ getText('optionSectionTitle_engines') }}</h2>
+        <button v-if="engines.length" type="button" class="ui-button ui-link manage-engines" @click="showOptions">{{ getText('panel_manageEngines') }}</button>
       </header>
-      <label v-if="engineSearchVisible" for="engine-search" class="visually-hidden">Filter enabled search engines</label>
-      <input v-if="engineSearchVisible" id="engine-search" ref="engineSearch" v-model="engineQuery" class="ui-input engine-search" type="search" placeholder="Filter engines" autocomplete="off" @input="$refs.engineChoices.scrollTop = 0" />
-      <p v-if="selectionSaveFailed" class="selection-save-error" role="status">Engine selection was not saved. <button type="button" class="ui-button ui-link" @click="retrySelection">Retry</button></p>
+      <label v-if="engineSearchVisible" for="engine-search" class="visually-hidden">{{ getText('panel_filterEnabled') }}</label>
+      <input v-if="engineSearchVisible" id="engine-search" ref="engineSearch" v-model="engineQuery" class="ui-input engine-search" type="search" :placeholder="getText('panel_filterEngines')" autocomplete="off" @input="$refs.engineChoices.scrollTop = 0" />
+      <p v-if="selectionSaveFailed" class="selection-save-error" role="status">{{ getText('panel_selectionNotSaved') }} <button type="button" class="ui-button ui-link" @click="retrySelection">{{ getText('ui_retry') }}</button></p>
       <p v-if="settingsError" class="selection-save-error" role="status">{{ settingsError }}</p>
-      <label v-if="engines.length > 1" class="engine-row select-all"><input ref="allEnginesControl" class="ui-check" type="checkbox" :checked="allSelected" :indeterminate.prop="someSelected" @change="setAllEngines($event.target.checked)" /><span>All enabled engines</span><span v-if="engineQuery.trim()" class="row-count">{{ engines.length }}</span></label>
-      <div ref="engineChoices" class="engine-choices" role="group" aria-label="Available engines">
+      <label v-if="engines.length > 1" class="engine-row select-all"><input ref="allEnginesControl" class="ui-check" type="checkbox" :checked="allSelected" :indeterminate.prop="someSelected" @change="setAllEngines($event.target.checked)" /><span>{{ getText('optionValue_searchAllEnginesContextMenu_main') }}</span><span v-if="engineQuery.trim()" class="row-count">{{ engines.length }}</span></label>
+      <div ref="engineChoices" class="engine-choices" role="group" :aria-label="getText('panel_availableEngines')">
         <div v-if="!visibleEngines.length" class="engine-no-results">
-          <p role="status">{{ engines.length ? 'No enabled engines match this filter.' : 'No engines enabled.' }}</p>
-          <button v-if="engines.length" type="button" class="ui-button ui-link" @click="clearEngineFilter">Clear filter</button>
-          <button v-else type="button" class="ui-button ui-link" @click="showOptions">Open Settings</button>
+          <p role="status">{{ engines.length ? getText('panel_noMatchingEngines') : getText('panel_noEngines') }}</p>
+          <button v-if="engines.length" type="button" class="ui-button ui-link" @click="clearEngineFilter">{{ getText('ui_clearFilter') }}</button>
+          <button v-else type="button" class="ui-button ui-link" @click="showOptions">{{ getText('ui_openSettings') }}</button>
         </div>
         <div ref="engineChoiceGrid" class="engine-choice-grid" :class="{'single-choice': visibleEngines.length === 1}">
           <label v-for="engine in visibleEngines" :key="engine" class="engine-row" :title="getText(`menuItemTitle_${engine}`)">
@@ -109,12 +114,12 @@
             <img :src="getEngineIcon(engine, {variant:theme})" alt="" @error="$event.target.hidden = true" />
             <span class="engine-label">
               <span class="engine-name">{{ getText(`menuItemTitle_${engine}`) }}</span>
-              <small v-if="unavailableLinkEngines.includes(engine)" :id="`link-requirement-${engine}`" class="engine-requirement" aria-hidden="true">Upload only</small>
+              <small v-if="unavailableLinkEngines.includes(engine)" :id="`link-requirement-${engine}`" class="engine-requirement" aria-hidden="true">{{ getText('panel_uploadOnly') }}</small>
             </span>
           </label>
         </div>
       </div>
-      <button ref="selectorDone" type="button" class="ui-button ui-primary dialog-done" @click="closeSelector">Done<span v-if="engineSelectionStatus"> · {{ engineSelectionStatus }}</span></button>
+      <button ref="selectorDone" type="button" class="ui-button ui-primary dialog-done" @click="closeSelector">{{ getText('ui_done') }}<span v-if="engineSelectionStatus"> · {{ engineSelectionStatus }}</span></button>
     </section>
   </vn-app>
 </template>
@@ -151,16 +156,21 @@ import {resolveSelection, selectionForSave} from './engineSelection';
 import {consumeSelectedFiles} from './fileInput';
 import {createUrlPreviewController, isValidWebUrl, MAX_IMAGE_URL_LENGTH} from './urlPreview';
 import {getDroppedWebUrl} from './dropInput';
+import FeedbackPrompt from './FeedbackPrompt';
+import {feedbackUrl} from 'utils/feedback';
 
 export default {
   emits: ['ready', 'startupError'],
   components: {
+    FeedbackPrompt,
     [App.name]: App
   },
 
   data: function () {
     return {
       dataLoaded: false,
+      feedbackUrl,
+      feedbackInvitationAllowed: true,
       processing: false,
       searchInProgress: false,
       panelCapture: null,
@@ -205,6 +215,12 @@ export default {
   },
 
   computed: {
+    feedbackPromptReady: function () {
+      return this.dataLoaded && this.feedbackInvitationAllowed &&
+        !this.hasSource && !this.urlDraft.trim() && !this.processing &&
+        !this.panelCapture && !this.selectorOpen && !this.searchFeedbackIsError &&
+        !this.selectionNotice && !this.settingsError;
+    },
     imageCount: function () {
       return this.searchModeAction === 'browse' ? (this.previewImages?.length || 0) : (isValidWebUrl(this.imageUrl) ? 1 : 0);
     },
@@ -217,15 +233,15 @@ export default {
     },
     hasSource: function () { return this.filesActive || this.linkActive; },
     panelTitle: function () {
-      if (this.panelCapture) return 'Capture area';
-      if (!this.hasSource) return 'Find image matches';
-      if (this.filesActive) return this.previewImages[this.previewIndex]?.image.name || 'Your image';
+      if (this.panelCapture) return this.getText('panel_captureArea');
+      if (!this.hasSource) return this.getText('panel_findMatches');
+      if (this.filesActive) return this.previewImages[this.previewIndex]?.image.name || this.getText('panel_yourImage');
       return new URL(this.imageUrl).hostname;
     },
     captureStatus: function () {
-      if (this.panelCapture?.stage === 'opening') return 'Opening capture…';
-      if (this.panelCapture?.stage === 'preparing') return 'Preparing capture…';
-      return 'Drag a box on the page, then click Use capture.';
+      if (this.panelCapture?.stage === 'opening') return this.getText('panel_openingCapture');
+      if (this.panelCapture?.stage === 'preparing') return this.getText('panel_preparingCapture');
+      return this.getText('panel_captureInstruction');
     },
     validUrlDraft: function () { return isValidWebUrl(this.urlDraft.trim()); },
     hasNewLinkDraft: function () { return Boolean(this.urlDraft.trim()); },
@@ -233,8 +249,8 @@ export default {
       const draft = this.urlDraft.trim();
       if (!this.linkValidationRequested || !draft || this.validUrlDraft) return '';
       return draft.length > MAX_IMAGE_URL_LENGTH
-        ? 'Use an image link with 2,048 characters or fewer.'
-        : 'Enter a direct image link that starts with http or https.';
+        ? this.getText('panel_linkTooLong')
+        : this.getText('panel_invalidLink');
     },
     linkCompatibleEngines: function () {
       return this.engines.filter(engine => engineDefinitions[engine]?.url);
@@ -270,7 +286,7 @@ export default {
     },
     unavailableUrlLabel: function () {
       const names = this.unavailableUrlEngines.map(engine => this.getText(`engineName_${engine}`));
-      return names.length > 2 ? `${names.slice(0, 2).join(', ')} and ${names.length - 2} more` : names.join(' and ');
+      return names.length > 2 ? this.formatEngineList([...names.slice(0, 2), this.getText('ui_moreCount', String(names.length - 2))]) : this.formatEngineList(names);
     },
     allSelected: function () {
       return this.engines.length > 0 && this.selectedEngines.length === this.engines.length;
@@ -288,9 +304,9 @@ export default {
     },
     engineSelectionStatus: function () {
       if (this.unavailableUrlEngines.length) {
-        return this.searchableEngines.length ? `${this.searchableEngines.length} available` : 'Upload needed';
+        return this.searchableEngines.length ? this.getText('panel_availableCount', String(this.searchableEngines.length)) : this.getText('panel_uploadNeeded');
       }
-      return this.selectedEngines.length ? `${this.selectedEngines.length} selected` : '';
+      return this.selectedEngines.length ? this.getText('panel_selectedCount', String(this.selectedEngines.length)) : '';
     },
     sourceStatusClass: function () {
       if (this.sourceProgress) return 'source-progress';
@@ -302,9 +318,9 @@ export default {
         this.lastSearchEngines.every(engine => this.searchableEngines.includes(engine));
     },
     searchButtonLabel: function () {
-      if (this.searchInProgress) return 'Searching…';
-      if (this.processing) return 'Preparing image…';
-      return this.imageCount > 1 ? `Search ${this.imageCount} images` : 'Search image';
+      if (this.searchInProgress) return this.getText('status_searchingImages');
+      if (this.processing) return this.getText('panel_preparingImage');
+      return this.imageCount > 1 ? this.getText('panel_searchImages', String(this.imageCount)) : this.getText('panel_searchImage');
     },
     sidebarReady: function () {
       return !this.processing && this.imageCount > 0 && !this.searchComplete;
@@ -316,6 +332,10 @@ export default {
 
     getEngineIcon,
 
+    formatEngineList(names) {
+      return new Intl.ListFormat(document.documentElement.lang, {type: 'conjunction'}).format(names);
+    },
+
     startPanelCapture: async function () {
       if (!this.startProcessing()) return;
       const id = crypto.randomUUID();
@@ -326,7 +346,7 @@ export default {
       const tab = await getActiveTab({currentWindow: true}).catch(() => null);
       if (this.panelCapture?.id !== id) return;
       if (!Number.isInteger(tab?.id) || tab.id < 0) {
-        this.finishPanelCapture(id, 'Open a webpage and try capturing again.');
+        this.finishPanelCapture(id, this.getText('panel_captureNoPage'));
         return;
       }
       this.panelCapture.tabId = tab.id;
@@ -340,7 +360,7 @@ export default {
         return;
       }
       if (!opened) {
-        this.finishPanelCapture(id, 'Capture is unavailable on this page. Try a regular webpage.');
+        this.finishPanelCapture(id, this.getText('panel_captureUnavailable'));
         return;
       }
       if (this.panelCapture.stage === 'opening') this.panelCapture.stage = 'selecting';
@@ -371,18 +391,18 @@ export default {
     onCaptureTabActivated: function ({tabId, windowId}) {
       const capture = this.panelCapture;
       if (capture && capture.windowId === windowId && capture.tabId !== tabId) {
-        this.cancelPanelCapture('The active tab changed. Start a new capture on the page you want.');
+        this.cancelPanelCapture(this.getText('panel_captureTabChanged'));
       }
     },
 
     onCaptureTabUpdated: function (tabId, changes) {
       if (this.panelCapture?.tabId === tabId && (changes.url || changes.status === 'loading')) {
-        this.cancelPanelCapture('The page changed. Start a new capture.');
+        this.cancelPanelCapture(this.getText('panel_capturePageChanged'));
       }
     },
 
     onCaptureTabRemoved: function (tabId) {
-      if (this.panelCapture?.tabId === tabId) this.cancelPanelCapture('The capture tab was closed.');
+      if (this.panelCapture?.tabId === tabId) this.cancelPanelCapture(this.getText('panel_captureTabClosed'));
     },
 
     onCapturePageHide: function () {
@@ -411,10 +431,10 @@ export default {
         if (!image?.imageDataUrl) throw new Error('Capture preview expired');
         const blob = dataUrlToBlob(image.imageDataUrl);
         this.finishPanelCapture(id);
-        this.showPreviewImages([new File([blob], 'Page capture.png', {type: blob.type})]);
+        this.showPreviewImages([new File([blob], `${this.getText('panel_pageCapture')}.png`, {type: blob.type})]);
         this.$nextTick(this.focusReadyAction);
       } catch {
-        this.finishPanelCapture(id, 'Could not capture that area. Start a new capture and try again.');
+        this.finishPanelCapture(id, this.getText('panel_captureFailed'));
       }
     },
 
@@ -433,7 +453,7 @@ export default {
         const tab = await getActiveTab({currentWindow: true}).catch(() => null);
         if (!Number.isInteger(tab?.id) || tab.id < 0) {
           this.searchFeedbackIsError = true;
-          this.searchFeedback = 'Could not find an active browser tab. Open a tab and try again.';
+          this.searchFeedback = this.getText('panel_noActiveTab');
           return;
         }
         const sourceTabId = tab.id;
@@ -451,7 +471,7 @@ export default {
             images = await processImages(files);
             if (!images || images.length !== files.length) {
               this.searchFeedbackIsError = true;
-              this.searchFeedback = 'Could not prepare every image. Start a new search and choose the images again.';
+              this.searchFeedback = this.getText('panel_prepareFailed');
               return;
             }
           }
@@ -471,30 +491,30 @@ export default {
 
         const incomplete = [...new Set([...(result?.failed || []), ...(result?.unsupported || [])])];
         const names = incomplete.map(item => this.getText(`engineName_${item}`));
-        const incompleteLabel = names.length > 2 ? `${names.slice(0, 2).join(', ')} and ${names.length - 2} more` : names.join(' and ');
+        const incompleteLabel = names.length > 2 ? this.formatEngineList([...names.slice(0, 2), this.getText('ui_moreCount', String(names.length - 2))]) : this.formatEngineList(names);
         if (result?.accepted === false) {
           this.searchFeedbackIsError = true;
           this.searchFeedback = incompleteLabel
-            ? `Could not confirm ${incompleteLabel}. Check your tabs before trying again.`
-            : 'Could not start the search. Check your enabled engines and try again.';
+            ? this.getText('panel_enginesUnconfirmed', incompleteLabel)
+            : this.getText('panel_searchFailed');
           return;
         }
         if (typeof result?.openedCount === 'number') {
           const count = result.openedCount;
           if (count > 0) this.lastSearchEngines = [...engine];
-          const opened = `Opened ${count} search ${count === 1 ? 'tab' : 'tabs'}${result.grouped ? ' in a group' : ''}.`;
+          const opened = this.getText(result.grouped ? (count === 1 ? 'panel_openedOneGrouped' : 'panel_openedGrouped') : (count === 1 ? 'panel_openedOne' : 'panel_openedTabs'), String(count));
           if (incompleteLabel) {
             this.searchFeedbackIsError = true;
-            this.searchFeedback = `${opened} Could not confirm ${incompleteLabel}. Check your tabs.`;
+            this.searchFeedback = this.getText('panel_partialResults', [opened, incompleteLabel]);
           } else {
             this.searchFeedback = opened;
           }
         } else {
-          this.searchFeedback = 'Search requested. Check your tabs for results.';
+          this.searchFeedback = this.getText('panel_searchRequested');
         }
       } catch (err) {
         this.searchFeedbackIsError = true;
-        this.searchFeedback = 'Could not confirm the search. Check your tabs before trying again.';
+        this.searchFeedback = this.getText('panel_searchUnconfirmed');
         console.error('Could not send search', err);
       }
     },
@@ -540,7 +560,7 @@ export default {
       if (url) {
         this.acceptImageUrl(url);
       } else {
-        this.selectionNotice = 'Could not use that drop. Choose an image or paste its direct link.';
+        this.selectionNotice = this.getText('panel_dropFailed');
       }
     },
 
@@ -574,21 +594,21 @@ export default {
     },
 
     onPasteButtonClick: async function () {
-      if (!this.startProcessing('Reading clipboard…')) return;
+      if (!this.startProcessing(this.getText('panel_readingClipboard'))) return;
       let content;
       this.selectionNotice = '';
       try {
         if (!(await requestClipboardReadPermission())) {
-          this.selectionNotice = 'Clipboard access was not granted. Paste into the panel with your keyboard or choose a file.';
+          this.selectionNotice = this.getText('panel_clipboardDenied');
           return;
         }
         // Read one extra file so an oversized batch can be reported.
         content = await getClipboardContent({maxFiles: 4, includeText: true});
         if (!content?.files.length && !isValidWebUrl(content?.text)) {
-          this.selectionNotice = 'Copy an image or its link, then try pasting again.';
+          this.selectionNotice = this.getText('panel_clipboardEmpty');
         }
       } catch {
-        this.selectionNotice = 'Could not read the clipboard. Try choosing a file.';
+        this.selectionNotice = this.getText('panel_clipboardFailed');
       } finally {
         this.stopProcessing();
         if (this.selectionNotice && document.activeElement === document.body) {
@@ -760,7 +780,7 @@ export default {
     },
 
     acceptFiles: async function (files) {
-      if (!files.length || !this.startProcessing('Preparing images…')) return;
+      if (!files.length || !this.startProcessing(this.getText('panel_preparingImages'))) return;
       const previous = this.previewImages;
       const uploadButton = this.$refs.uploadInsteadButton;
       const usingUploadButton = document.activeElement === uploadButton;
@@ -781,9 +801,9 @@ export default {
         if (!files.length) return;
         this.bulkConfirmOpen = false;
         this.selectionNotice = '';
-        const previousSelection = this.hasSource ? ' Your previous selection is unchanged.' : '';
+        const previousSelection = this.hasSource ? ` ${this.getText('panel_previousSelection')}` : '';
         if (files.length > 3) {
-          this.selectionNotice = `Choose up to 3 images.${previousSelection}`;
+          this.selectionNotice = this.getText('panel_maxImages') + previousSelection;
           return;
         }
 
@@ -792,17 +812,17 @@ export default {
 
         if (images && images.length < files.length) {
           const skipped = files.length - images.length;
-          this.selectionNotice = `${skipped} ${skipped === 1 ? 'file was' : 'files were'} not usable and skipped.`;
+          this.selectionNotice = this.getText(skipped === 1 ? 'panel_skippedOne' : 'panel_skippedFiles', String(skipped));
         }
 
         if (!images) {
           const message = [...files].some(file => file.size > 300 * 1024 * 1024)
-            ? 'Images must be 300 MB or smaller.'
-            : 'Choose an image file and try again.';
+            ? this.getText('panel_imageTooLarge')
+            : this.getText('panel_invalidFile');
           this.selectionNotice = message + previousSelection;
         }
       } catch (err) {
-        this.selectionNotice = 'Could not read those files. Please try choosing them again.';
+        this.selectionNotice = this.getText('panel_readFilesFailed');
       }
     },
 
@@ -813,7 +833,7 @@ export default {
       try {
         await showOptionsPage({reuseTab: true});
       } catch (error) {
-        this.settingsError = 'Could not open Settings. Try again.';
+        this.settingsError = this.getText('panel_openSettingsFailed');
         console.error('Could not open Settings', error);
       } finally {
         this.settingsOpening = false;
@@ -900,6 +920,7 @@ export default {
 
     clearCurrentSource: function () {
       if (this.processing) return;
+      this.feedbackInvitationAllowed = this.searchComplete && !this.searchFeedbackIsError;
       const clearingLink = this.linkActive;
       this.imageUrl = '';
       this.removePreviewImages();
@@ -917,6 +938,10 @@ export default {
 
     focusImageUrlInput: function () {
       this.$refs.imageUrlInput?.focus();
+    },
+
+    onFeedbackDismissed: function () {
+      this.$nextTick(this.focusInitialControl);
     },
 
     focusInitialControl: function () {
@@ -999,6 +1024,7 @@ export default {
   },
 
   created: function () {
+    document.title = getText('extensionName');
     this.urlPreviewController = markRaw(createUrlPreviewController({
       onState: ({src, status}) => {
         this.urlPreviewSrc = src;
@@ -1104,6 +1130,9 @@ html, body {
 }
 
 .sidebar-prototype > * {flex-shrink: 0}
+.panel-feedback-footer {display: flex; justify-content: center; margin-top: auto; padding-top: 4px}
+.panel-feedback-footer .ui-button {font-weight: 400; text-decoration: none}
+.report-problem {justify-self: start}
 .panel-header,
 .engine-dialog-header {
   display: flex;
@@ -1111,6 +1140,7 @@ html, body {
   justify-content: space-between;
   gap: 8px;
 }
+.engine-dialog-header {flex-wrap: wrap}
 .panel-header h1,
 .dialog-heading {
   margin: 0;
@@ -1156,15 +1186,15 @@ html, body {
 .capture-step {padding: 12px; border-radius: var(--ui-surface-radius); background: var(--ui-subtle)}
 .capture-step p {margin: 0}
 
-.source-shortcuts {display: flex; gap: 6px}
-.source-shortcuts .ui-button {flex: 1 1 0; min-width: max-content; padding-inline: 6px}
+.source-shortcuts {display: flex; flex-wrap: wrap; gap: 6px}
+.source-shortcuts .ui-button {flex: 1 1 0; min-width: min-content; max-width: 100%; padding-inline: 6px; overflow-wrap: break-word}
 .sidebar-file {display: none}
 
 .image-link-form {display: grid; gap: 5px; min-width: 0}
 .image-link-form label {font-size: 13px; font-weight: 650}
 .image-link-entry {display: flex; align-items: stretch; gap: 6px; min-width: 0}
 .image-link-entry input {width: 0; flex: 1}
-.link-submit {white-space: nowrap}
+.link-submit {flex: 0 1 45%; overflow-wrap: anywhere}
 
 .preview-frame {
   box-sizing: border-box;
@@ -1328,13 +1358,27 @@ html, body {
   .engine-choices {min-height: min(80px, 28vh)}
 }
 @media (max-height: 280px) {
-  .sidebar-prototype {padding: 4px 8px; gap: 4px}
+  .sidebar-prototype {padding-block: 4px; gap: 4px}
   .sidebar-prototype > .sidebar-source {--preview-min-height: 40px}
-  .bulk-confirm p {font-size: 13px}
+  .sidebar-prototype > .sidebar-source:has(.preview-thumbnails) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    min-height: var(--preview-min-height);
+  }
+  .sidebar-source:has(.preview-thumbnails) .preview-frame {height: var(--preview-min-height)}
+  .panel-feedback-footer {padding-top: 0}
 }
 @media (max-width: 320px) {
   .panel-header h1,
   .dialog-heading {font-size: 16px}
+  .source-shortcuts {flex-wrap: nowrap; gap: 4px}
+  .source-shortcuts .ui-button {
+    flex-basis: max-content;
+    min-width: 0;
+    padding-inline: 4px;
+    overflow-wrap: anywhere;
+  }
   .engine-choice-grid .engine-row {gap: 6px; padding-inline: 6px}
   .engine-choice-grid .engine-row img {display: none}
 }

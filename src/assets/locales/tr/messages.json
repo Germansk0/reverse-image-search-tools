@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Deneyiminizi değerlendirin"
+  },
+  "feedback_oneStar": {
+    "message": "Bir yıldız."
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ yıldız",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Puanlama isteğini kapat"
+  },
+  "feedback_openError": {
+    "message": "Sayfa açılamadı. Tekrar denemek için bir yıldız seçin."
+  },
+  "feedback_opening": {
+    "message": "Sayfa açılıyor…"
+  },
+  "feedback_saving": {
+    "message": "Seçiminiz kaydediliyor…"
+  },
+  "feedback_saveError": {
+    "message": "Seçiminiz kaydedilemedi. Tekrar deneyin."
+  },
+  "feedback_sendFeedback": {
+    "message": "Özel geri bildirim gönder"
+  },
+  "feedback_reportProblem": {
+    "message": "Sorun bildir"
+  },
+  "feedback_helpHeading": {
+    "message": "Yardım ve geri bildirim"
+  },
+  "feedback_writeReview": {
+    "message": "Chrome Web Store'da yorum yaz"
+  },
   "storeDesc": {
-    "message": "Bu Chrome uzantısıyla görselle arama yaparak bir fotoğrafın kaynağını bulabilir, ekran görüntüsündeki bir ürünü tanıyabilir veya benzer görselleri karşılaştırabilirsiniz. Kırptığınız alanı Chrome yan panelinde önizleyip seçtiğiniz arama hizmetlerine gönderin.\n\n10 arama motoru, 4'ü varsayılan olarak etkindir\n✅ Google Lens, Bing Visual Search, Yandex Images ve TinEye yeni kurulumda etkinleştirilir ve seçilir.\n✅ “Settings”'yu açın ve ilk aramanız için altı isteğe bağlı sağlayıcıdan herhangi birini etkinleştirmek için “Add engines”'yu seçin.\n✅ Farklı bir dizinde arama yapmak için Baidu veya Sogou'yu deneyin veya bir çizimi kaynağına kadar izlemek için SauceNAO'yu kullanın.\n✅ Fikir almak için Pinterest'yu deneyin ve fotoğraftaki bir öğeye benzeyen ürünler için SHEIN ve Wildberries'yu kontrol edin.\n✅ Arama motorlarını açın veya kapatın ve “Settings”'da yeniden sıralayın. Tercihleriniz güncelleme sonrasında da taşınır.\n✅ Etkinleştirilen motorlardan birini, birkaçını veya tümünü seçin. Her biri sonuçları kendi sekmesinde açar, böylece karşılaştırabilirsiniz.\n\nSağ tıklayarak görselle arama\n⚡ Bir web sayfasındaki bir görsele sağ tıklayın ve arama yapmak için uzantı menüsünden bir motor seçin.\n⚡ Aynı aramayı tüm etkin sağlayıcılarla çalıştırmak için alt menüden “All enabled engines”'yu seçin.\n⚡ Aramayı çalıştırmadan önce resmi ayrı bir sekmede tek başına incelemek için “Open image”'yu seçin.\n⚡ Yeni yüklemede uzantı, tıkladığınız fotoğrafın yakınındaki görselleri ve boyutlarını arar.\n\nEkran görüntüsüyle görsel arama\n✂️ Geçerli sayfanın yanındaki Chrome yan panelini açmak için araç çubuğundaki uzantı simgesine tıklayın.\n✂️ “Capture area”'yu seçin ve görünür sayfanın kontrol etmek istediğiniz kısmının çevresine bir dikdörtgen çizin.\n✂️ Kırpmanın aramak istediğiniz öğeye odaklanmasını sağlamak için başlıkları, menüleri ve dağınıklığı dışarıda bırakın.\n✂️ “Use capture”'yu seçin, kırpma önizlemesini kontrol edin ve motorlarınızı seçtikten sonra “Search image”'ya tıklayın.\n✂️ “Capture area” eksikse çektiğiniz ekran görüntüsünü yapıştırın veya yükleyin ve panelden arayın.\n\nFotoğrafa, panoya veya URL'ye göre arayın\n⬆️ Kaydedilmiş bir resim veya ekran görüntüsünü eklemek için “Choose file”'ya tıklayın. Önizlemeyi kontrol edin ve kullanmak istediğiniz sağlayıcıları seçin.\n⬆️ Yan panelde en fazla üç dosyayı sürükleyip bırakın. Bir arama yapmadan önce incelemek için küçük resimlere tıklayın.\n⬆️ Kopyalanan bir resmi veya doğrudan bağlantıyı panonuzdan yapıştırın. “Paste” düğmesi panonuza erişim isteyebilir.\n⬆️ “Image link”'ya doğrudan bir HTTP veya HTTPS adresi girin, ardından doğru resim olduğunu onaylamak için “Preview link”'yu seçin.\n⬆️ Bağlantı önizlemesi yüklenemezse, bu tür bağlantıları destekleyen bir sağlayıcıyla URL'ye göre arama yapmaya devam edebilirsiniz.\n⬆️ Bir motor “Upload only” olarak işaretlenmişse görüntüyü kaydedin ve aynı sağlayıcıyla kontrol yapmak için “Choose file” seçeneğine tıklayın.\n\nSonuçlarda nelere dikkat edilmeli?\n⭐ Aynı fotoğrafı yayımlayan sayfalardaki tarihleri, fotoğraf açıklamalarını ve kaynak bilgilerini inceleyerek görselin nereden geldiğini öğrenin.\n⭐ Bir yayıncıya veya yaratıcıya verilen krediyi takip edin ve resmi nasıl tanımladıklarını, tarihlediklerini ve sunduklarını kontrol edin.\n⭐ Eşleşen birkaç sayfa ve listedeki kopyaların boyutlarını karşılaştırarak daha yüksek çözünürlüklü bir görsel bulun.\n⭐ Benzer görselleri bulun ve eşleşmelerin aynı konuyu mu, alternatif bir kırpmayı mı yoksa ikinci bir görünümü mü gösterdiğini not edin.\n⭐ İlk sonuç kümesinde çok az eşleşme görünüyorsa veya ilginizi çeken ayrıntılar kaçırılıyorsa ikinci bir sağlayıcıyı deneyin.\n⭐ Kaydedilmiş bir fotoğraftan, bir liste resminden veya kırpılmış bir ekran görüntüsünden bir öğeyi eşleştirmek için görsele göre ürün aramayı kullanın.\n⭐ Aradığınız ürünle yakın bir eşleşme olduğunu anlamak için bir ürünün şeklini ve desenini satıcılar arasında karşılaştırın.\n⭐ Bir görselin nerede yeniden kullanıldığını görün. Her yayıncının resmi nasıl sunduğunu kontrol etmek için tarihleri ​​ve altyazıları karşılaştırın.\n\nSağlayıcılara neler gönderilir?\nℹ️ Seçtiğiniz sağlayıcılar, bir arama yaptığınızda girişe bağlı olarak görseli veya görselin URL'sini alır.\nℹ️ Uzantı, dosyayı sağlayıcı için hazırlarken geçici olarak tarayıcınızda saklayabilir.\nℹ️ Doğrudan görsel bağlantısını önizleyerek, aramanızı başlatmadan önce onu sunan siteyle iletişime geçebilirsiniz.\nℹ️ Her sağlayıcı girişinizi kendi kurallarına göre yönetir. Dosyayı göndermeden önce önizlemeyi kontrol edin.\n\nChrome'u kullanmaya başlayın\n▶️ Bu uzantıyı araç çubuğunuza sabitlemek için Chrome'a Ekle'yi seçin ve Uzantılar menüsünü açın.\n▶️ Bu uzantıyı kendi fotoğrafınızla denemek için yan paneli açın ve kayıtlı bir görseli bırakın.\n▶️ İki sağlayıcı seçin ve ilk aramanızda açılan sekmelerdeki sonuçları karşılaştırın."
+    "message": "Bu Chrome uzantısıyla görselle arama yaparak bir fotoğrafın kaynağını bulabilir, ekran görüntüsündeki bir ürünü tanıyabilir veya benzer görselleri karşılaştırabilirsiniz. Kırptığınız alanı Chrome yan panelinde önizleyip seçtiğiniz arama hizmetlerine gönderin.\n\n10 arama motoru, 4'ü varsayılan olarak etkindir\n✅ Google Lens, Bing Visual Search, Yandex Images ve TinEye yeni kurulumda etkinleştirilir ve seçilir.\n✅ “Settings”'yu açın ve ilk aramanız için altı isteğe bağlı sağlayıcıdan herhangi birini etkinleştirmek için “Diğer arama motorları”'yu seçin.\n✅ Farklı bir dizinde arama yapmak için Baidu veya Sogou'yu deneyin veya bir çizimi kaynağına kadar izlemek için SauceNAO'yu kullanın.\n✅ Fikir almak için Pinterest'yu deneyin ve fotoğraftaki bir öğeye benzeyen ürünler için SHEIN ve Wildberries'yu kontrol edin.\n✅ Arama motorlarını açın veya kapatın ve “Settings”'da yeniden sıralayın. Tercihleriniz güncelleme sonrasında da taşınır.\n✅ Etkinleştirilen motorlardan birini, birkaçını veya tümünü seçin. Her biri sonuçları kendi sekmesinde açar, böylece karşılaştırabilirsiniz.\n\nSağ tıklayarak görselle arama\n⚡ Bir web sayfasındaki bir görsele sağ tıklayın ve arama yapmak için uzantı menüsünden bir motor seçin.\n⚡ Aynı aramayı tüm etkin sağlayıcılarla çalıştırmak için alt menüden “All enabled engines”'yu seçin.\n⚡ Aramayı çalıştırmadan önce resmi ayrı bir sekmede tek başına incelemek için “Open image”'yu seçin.\n⚡ Yeni yüklemede uzantı, tıkladığınız fotoğrafın yakınındaki görselleri ve boyutlarını arar.\n\nEkran görüntüsüyle görsel arama\n✂️ Geçerli sayfanın yanındaki Chrome yan panelini açmak için araç çubuğundaki uzantı simgesine tıklayın.\n✂️ “Capture area”'yu seçin ve görünür sayfanın kontrol etmek istediğiniz kısmının çevresine bir dikdörtgen çizin.\n✂️ Kırpmanın aramak istediğiniz öğeye odaklanmasını sağlamak için başlıkları, menüleri ve dağınıklığı dışarıda bırakın.\n✂️ “Use capture”'yu seçin, kırpma önizlemesini kontrol edin ve motorlarınızı seçtikten sonra “Görselle ara”'ya tıklayın.\n✂️ “Capture area” eksikse çektiğiniz ekran görüntüsünü yapıştırın veya yükleyin ve panelden arayın.\n\nFotoğrafa, panoya veya URL'ye göre arayın\n⬆️ Kaydedilmiş bir resim veya ekran görüntüsünü eklemek için “Choose file”'ya tıklayın. Önizlemeyi kontrol edin ve kullanmak istediğiniz sağlayıcıları seçin.\n⬆️ Yan panelde en fazla üç dosyayı sürükleyip bırakın. Bir arama yapmadan önce incelemek için küçük resimlere tıklayın.\n⬆️ Kopyalanan bir resmi veya doğrudan bağlantıyı panonuzdan yapıştırın. “Paste” düğmesi panonuza erişim isteyebilir.\n⬆️ “Image link”'ya doğrudan bir HTTP veya HTTPS adresi girin, ardından doğru resim olduğunu onaylamak için “Görseli önizle”'yu seçin.\n⬆️ Bağlantı önizlemesi yüklenemezse, bu tür bağlantıları destekleyen bir sağlayıcıyla URL'ye göre arama yapmaya devam edebilirsiniz.\n⬆️ Bir motor “Upload only” olarak işaretlenmişse görüntüyü kaydedin ve aynı sağlayıcıyla kontrol yapmak için “Choose file” seçeneğine tıklayın.\n\nSonuçlarda nelere dikkat edilmeli?\n⭐ Aynı fotoğrafı yayımlayan sayfalardaki tarihleri, fotoğraf açıklamalarını ve kaynak bilgilerini inceleyerek görselin nereden geldiğini öğrenin.\n⭐ Bir yayıncıya veya yaratıcıya verilen krediyi takip edin ve resmi nasıl tanımladıklarını, tarihlediklerini ve sunduklarını kontrol edin.\n⭐ Eşleşen birkaç sayfa ve listedeki kopyaların boyutlarını karşılaştırarak daha yüksek çözünürlüklü bir görsel bulun.\n⭐ Benzer görselleri bulun ve eşleşmelerin aynı konuyu mu, alternatif bir kırpmayı mı yoksa ikinci bir görünümü mü gösterdiğini not edin.\n⭐ İlk sonuç kümesinde çok az eşleşme görünüyorsa veya ilginizi çeken ayrıntılar kaçırılıyorsa ikinci bir sağlayıcıyı deneyin.\n⭐ Kaydedilmiş bir fotoğraftan, bir liste resminden veya kırpılmış bir ekran görüntüsünden bir öğeyi eşleştirmek için görsele göre ürün aramayı kullanın.\n⭐ Aradığınız ürünle yakın bir eşleşme olduğunu anlamak için bir ürünün şeklini ve desenini satıcılar arasında karşılaştırın.\n⭐ Bir görselin nerede yeniden kullanıldığını görün. Her yayıncının resmi nasıl sunduğunu kontrol etmek için tarihleri ​​ve altyazıları karşılaştırın.\n\nSağlayıcılara neler gönderilir?\nℹ️ Seçtiğiniz sağlayıcılar, bir arama yaptığınızda girişe bağlı olarak görseli veya görselin URL'sini alır.\nℹ️ Uzantı, dosyayı sağlayıcı için hazırlarken geçici olarak tarayıcınızda saklayabilir.\nℹ️ Doğrudan görsel bağlantısını önizleyerek, aramanızı başlatmadan önce onu sunan siteyle iletişime geçebilirsiniz.\nℹ️ Her sağlayıcı girişinizi kendi kurallarına göre yönetir. Dosyayı göndermeden önce önizlemeyi kontrol edin.\n\nChrome'u kullanmaya başlayın\n▶️ Bu uzantıyı araç çubuğunuza sabitlemek için Chrome'a Ekle'yi seçin ve Uzantılar menüsünü açın.\n▶️ Bu uzantıyı kendi fotoğrafınızla denemek için yan paneli açın ve kayıtlı bir görseli bırakın.\n▶️ İki sağlayıcı seçin ve ilk aramanızda açılan sekmelerdeki sonuçları karşılaştırın."
   },
   "extensionName": {
-    "message": "Görselle Arama"
+    "message": "Görselle Arama",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Chrome’da fotoğrafla arama yapın. Sağ tıklayın veya ekran görüntüsü kullanın, 10 arama motorunda benzer görselleri karşılaştırın."
+    "message": "Chrome’da fotoğrafla arama yapın. Sağ tıklayın veya ekran görüntüsü kullanın, 10 arama motorunda benzer görselleri karşılaştırın.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "Tüm arama motorları",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Görseli tüm arama motorlarında ara",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Görseli $ENGINE$ ile ara",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Görseli tüm arama motorlarında ara",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Görseli aç",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Görseli paylaş",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Görseli tüm arama motorlarında ara",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Görseli $ENGINE$ ile ara",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Arama motorları",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Arama motorlarını değiştir ve siparişlerini özelleştir (çekir ve bırak)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest sonuçları: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Daha fazla sonuç yükle",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Daha fazla sonuç yükleniyor…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Daha fazla sonuç yüklenemedi. Tekrar deneyin.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest bu görselle eşleşen sonuç bulamadı.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Arama modusu",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Görseli tüm arama motorlarında ara",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Sağ tıklama menüsü",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Etkin tüm arama motorları",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Yalnızca tümü birden",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Tümü birden veya tek tek",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Tümü birden veya tek tek",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Yalnızca tek tek",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Yalnızca tek tek",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Sağ tıklama menüsünde göster",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Seçilen görselin bağlantısını kullan",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Seçilen görseli yükle",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Bir alan seçin",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Açık görüntüler",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Görüntü paylaşım",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Tarayıcı Araç Çubuğu",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Tarayıcı menüsü",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Tarayıcı Araç Çubuğu",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Tarayıcı Araç Çubuğu Popup",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Deaktiv edin",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Tarayıcı menüsünden",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Tarayıcı menüsündeki açılış",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Deaktiv edin",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL seç",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Resim seç",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Yakalama",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Arama",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL seç",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Resim seç",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Yakalama",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Görsel yükle",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Görsel bağlantısı",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Çubuğu kaydet",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Etkin arama motorlarını yan panelden ve sağ tıklama menüsünden kullanabilirsiniz.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Bir web sayfası resmini sağ tıklayarak arama başlatın.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Gösterilecek arama komutlarını seçin. Kapalı seçeneği uzantının menüsünü gizler.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Sağ tıklama menüsünden aradığınızda uzantının görseli nasıl alacağını seçin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Tıkladığınız görselle örtüşen veya yakınındaki görselleri de arar.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Görselin sayfadaki diğer sürümlerini de arar.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Görsel bağlantısını engelleyebilecek arama motorlarına görsel dosyasını gönderir.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Sağ tıklama menüsünde “Görseli aç” komutunu gösterin ve görselin nerede açılacağını seçin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Tıkladığınız resmi kendiliğinden açın.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Bir görüntü açılırken tarayıcı uzantısında görüntü görüntüleyicisini kullanın.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Eklenen resmi işletim sisteminizin paylaşım menüsünü kullanarak gönderin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Paylaşım için WebP ve AVIF resimlerini PNG'ye dönüştürün.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Araç çubuğundan bir görüntü nasıl sağlanacağını seçin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Tüm arama motorlarının seçeneğini seçin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Yükleme sayfası açıldığında çubuğundan bir görüntü kullanın.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Açık veya koyu temayı seçin ya da sistem ayarını kullanın.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Arama sonuçları açıldığında geçerli sekme etkin kalır.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Yan panele geçtiğinizde ilk odaklanılacak öğeyi seçin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Arama yapmadan önce bir kart resimini gözden geçirin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Motor isimlerinin yanında tedarikçi logosunu göster.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "ABD için Google sonuçlarını almak üzere bu seçeneği kapatın.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Aramalar için Yandex'in .com veya .ru sürümünü seçin.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Çeşitli",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Yeni sekmeleri arka planda aç",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Tema",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Sistem varsayılanı",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Açık",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Koyu",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Arama motoru simgeleri göster",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Google'ın bölgeyi seçmesine izin verin",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Yakın görüntüleri arayın",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Alternatif görüntü boyutlarını bul",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Bağlantıları engelleyebilecek motorlara yükle",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Paylaşılan görüntüleri dönüştür",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Görüntücüde her zaman görüntü aç",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Çubuğu tablosundan görüntüleri doğrulay",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Yandex sitesi",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Resim seç",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Resim $1 seçin",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "İzin gerekebilir",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "$ENGINE$'in bir görüntü ile arama için kanvas görüntü verilerine erişmesine izin verin. İzin, tarayıcı adres çubuğundan yönetilebilir.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Resim seç",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Bir alan seçin",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "İptal",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Kapat",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Arama",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Yapıştır",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Ekran görüntüsünü kullan",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Ara",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Görseli aç",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Görseli paylaş",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Menü",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Arama modusu",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Ayarlar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Araç çubuğuna çit",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Araç çubuğundan çıkart",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Açık görüntüler",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Orijinali aç",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Bağlantıyı kopyala",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Görsel bağlantısı kopyalandı.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Bağlantıyı kopyalayamadım. Lütfen tekrar deneyin.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Önizleme kullanılamıyor.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Aranıyor…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Bağlantıyı kopyala",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Kapat",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Açık sayfa",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Resimleri seç",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Resimleri buraya çek",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Resimleri buraya bırak",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "En büyük görüntü",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "En geniş görüntü",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "En yüksek görüntü",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Görsel bağlantısı",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Ayarlar",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Arama",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Görüntü",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Görseli aç",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Görseli paylaş",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Ayarlar",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "Sayfa URL geçerli değil.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Oturum sona erdi.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Oturum sona erdi. $ENGINE$'deki görüntüyü tekrar aramaya çalış.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Yüklenen görüntü çok büyük. $ENGINE$'in $SIZE$'a kadar büyüklükte görüntüler kabul edilir.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "Resim URL geçerli değil.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Yerel dosya URL'lerinden yüklenen görüntülerin araması desteklenmiyor.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Resim URL'lerini aramak yalnızca tarayıcı araç çubuğu popup'undan desteklenir. Başka bir arama modunu seçmek için uzantı seçeneklerini ziyaret edin.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Resim URL'lerini aramak yalnızca tarayıcı menüsündeki popup'dan desteklenir. Başka bir arama modunu seçmek için uzantı seçeneklerini ziyaret edin.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Seçilen öğeler resim değil.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Daha az görüntü seçin. Bir seferde üç görüntüye kadar yüklenebilir.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "$ENGINE$ ile görsel aranamadı.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ erişimini doğrulamalarını istiyor. Tab'daki kontrolü tamamlayın ve gerekirse tekrar deneyin.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Tab'ında $ENGINE$'e giriş yapın, sonra görüntü aramalarını tekrar deneyin.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ arama sayfasına erişimini reddetti. Detaylar için sağlayıcı sekmesine bak.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "IKEA kurabiyesi sorusunu gözden geçirin. Arama kamera simgesi kullanılabilir olduğunda başlayacak.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Bu IKEA mağazasındaki kamera simgesi yoktu. Kullanılabilirlik mağazanın önüne ve çerez ayarlarına bağlıdır.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica, görüntü yüklemeleri için aktif bir abonelik gerektirir. Eğer varsa, giriş yapıp tekrar arama yapmaya çalış.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "PimEyes'te aramaları bitir. Şartlarını gözden geçirin ve Fotoğrafınızı sayfaya yükleyin.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Bu sayfada içerik senaryoları izin verilmez.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Hiçbir görüntü bulunamadı. Bir görüntü seçerek tekrar arama deneyin.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Seçilen görüntü paylaşılamaz.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Seçilen arama motoru mevcut arama yöntemini desteklemiyor.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Arama yapmadan önce bir sayfa alanını seçin.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Arama başlatmak için Ayarlar'da bir arama motoru etkinleştirin.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Bu arama motoru devre dışı. Başka bir motor seçin veya Ayarlar'da etkinleştirin.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Arama sayfasının sonuçlarına erişemiyorum. Menü > Uzantıları ziyaret edin ve uzantı için \"Arama sayfası sonuçlarına erişimi izin verin\" seçeneğini etkinleştirin.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Değişikliklerin yürürlüğe girmesi için tarayıcıyı yeniden başlat.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Kayıttan veriler alamıyorum.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Bilgi ekleyemiyorum.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Kanvas verilerine erişemiyorum. Tekrar arama yapıp $ENGINE$'in kanvas görüntü verilerine erişmesine izin ver.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Bir şey ters gitti. Web sayfası analiz edilemedi.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Bir şey ters gitti. Daha fazla ayrıntı için tarayıcı konsolu açın.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Ayarlar"
+  },
+  "ui_retry": {
+    "message": "Tekrar dene"
+  },
+  "panel_newSearch": {
+    "message": "Yeni arama"
+  },
+  "panel_pageCapture": {
+    "message": "Sayfa Kaydı"
+  },
+  "panel_chooseImage": {
+    "message": "Resim seç"
+  },
+  "panel_chooseFile": {
+    "message": "Dosya seç"
+  },
+  "panel_pasteLabel": {
+    "message": "Görsel veya bağlantı yapıştır"
+  },
+  "panel_captureArea": {
+    "message": "Alan yakala"
+  },
+  "panel_dropHint": {
+    "message": "Görselleri bu panelin herhangi bir yerine bırakın."
+  },
+  "panel_imageLink": {
+    "message": "Görsel bağlantısı"
+  },
+  "panel_previewLink": {
+    "message": "Görseli önizle"
+  },
+  "panel_linkPrivacy": {
+    "message": "Önizleme için görseli barındıran siteye bağlanılabilir."
+  },
+  "panel_selectedImage": {
+    "message": "Seçili görüntü"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Önizleme kullanılamıyor. Yine de dosyayla arama yapabilirsiniz."
+  },
+  "panel_urlPreview": {
+    "message": "Resim URL ön görüntüsü"
+  },
+  "panel_loadingPreview": {
+    "message": "Önizleme yükleniyor…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Önizleme kullanılamıyor. Yine de bağlantıyla arama yapabilirsiniz."
+  },
+  "panel_imagePreviews": {
+    "message": "Resim ön görüntüleri"
+  },
+  "panel_chooseEngines": {
+    "message": "Arama motorlarını seç"
+  },
+  "panel_enableEngines": {
+    "message": "Arama motorlarını etkinleştir"
+  },
+  "panel_openTabs": {
+    "message": "Sekmeleri aç"
+  },
+  "panel_manageEngines": {
+    "message": "Arama motorlarını yönet"
+  },
+  "panel_filterEnabled": {
+    "message": "Etkin arama motorlarını filtrele"
+  },
+  "panel_filterEngines": {
+    "message": "Arama motorlarını filtrele"
+  },
+  "panel_availableEngines": {
+    "message": "Kullanılabilir arama motorları"
+  },
+  "ui_clearFilter": {
+    "message": "Filtreyi temizle"
+  },
+  "ui_openSettings": {
+    "message": "Ayarları aç"
+  },
+  "panel_uploadOnly": {
+    "message": "Yalnızca dosya yükleme"
+  },
+  "ui_done": {
+    "message": "Bitti"
+  },
+  "settings_showEnabled": {
+    "message": "Yalnızca etkin olanları göster"
+  },
+  "settings_addEngines": {
+    "message": "Diğer arama motorları"
+  },
+  "settings_findEngines": {
+    "message": "Arama motorlarını bul"
+  },
+  "settings_searchAllEngines": {
+    "message": "Arama motorlarını filtrele"
+  },
+  "ui_undo": {
+    "message": "Geri al"
+  },
+  "settings_dragReorder": {
+    "message": "Sıralamak için sürükle"
+  },
+  "settings_moveUp": {
+    "message": "Yukarı taşı"
+  },
+  "settings_moveDown": {
+    "message": "Aşağı taşı"
+  },
+  "settings_contextMenu": {
+    "message": "Sağ tıklama menüsü"
+  },
+  "settings_showOnRightClick": {
+    "message": "Sağ tıklama menüsünde göster"
+  },
+  "settings_menuLayout": {
+    "message": "Menü seçenekleri"
+  },
+  "ui_off": {
+    "message": "Kapalı"
+  },
+  "settings_imageTab": {
+    "message": "Ayrı sekmede"
+  },
+  "settings_extensionViewer": {
+    "message": "Görsel görüntüleyici"
+  },
+  "settings_advancedMenu": {
+    "message": "Gelişmiş menü seçenekleri"
+  },
+  "settings_imageInput": {
+    "message": "Görsel kaynağı"
+  },
+  "settings_addOpenImage": {
+    "message": "Menüye görüntü açma komutunu ekle"
+  },
+  "settings_addShareImage": {
+    "message": "Menüye resim paylaşım komutu ekle"
+  },
+  "settings_preferences": {
+    "message": "Tercihler"
+  },
+  "settings_advanced": {
+    "message": "Gelişmiş ayarlar"
+  },
+  "settings_startingFocus": {
+    "message": "Yan panelde başlangıç odağı"
+  },
+  "panel_findMatches": {
+    "message": "Eşleşen görselleri bul"
+  },
+  "panel_yourImage": {
+    "message": "Görseliniz"
+  },
+  "panel_openingCapture": {
+    "message": "Ekran görüntüsü aracı açılıyor…"
+  },
+  "panel_preparingCapture": {
+    "message": "Ekran görüntüsü hazırlanıyor…"
+  },
+  "panel_captureInstruction": {
+    "message": "Sayfada sürükleyerek bir alan seçin, ardından “Ekran görüntüsünü kullan”ı tıklayın."
+  },
+  "panel_linkTooLong": {
+    "message": "Görsel bağlantısı 2.048 karakterden uzun olamaz."
+  },
+  "panel_invalidLink": {
+    "message": "http:// veya https:// ile başlayan doğrudan bir görsel bağlantısı girin."
+  },
+  "panel_uploadNeeded": {
+    "message": "Görsel dosyası gerekli"
+  },
+  "panel_preparingImage": {
+    "message": "Görsel hazırlanıyor…"
+  },
+  "panel_searchImage": {
+    "message": "Görselle ara"
+  },
+  "panel_captureNoPage": {
+    "message": "Bir web sayfasını aç ve tekrar yakalamaya çalış."
+  },
+  "panel_captureUnavailable": {
+    "message": "Bu sayfada ekran görüntüsü alınamıyor. Başka bir web sayfasında deneyin."
+  },
+  "panel_captureTabChanged": {
+    "message": "Sekme değiştirdiniz. İstediğiniz sayfada yeni bir ekran görüntüsü alın."
+  },
+  "panel_capturePageChanged": {
+    "message": "Sayfa değişti. Yeni bir ekran görüntüsü alın."
+  },
+  "panel_captureTabClosed": {
+    "message": "Ekran görüntüsü aldığınız sekme kapatıldı."
+  },
+  "panel_captureFailed": {
+    "message": "Bu alanın ekran görüntüsü alınamadı. Yeni bir ekran görüntüsü almayı deneyin."
+  },
+  "panel_noActiveTab": {
+    "message": "Etkin tarayıcı sekmesi yok. Bir sekme açıp tekrar deneyin."
+  },
+  "panel_prepareFailed": {
+    "message": "Her resmini hazırlayamadım. Yeni bir arama başlatın ve resimler yeniden seçin."
+  },
+  "panel_searchFailed": {
+    "message": "Arama başlatılamadı. Etkin arama motorlarını kontrol edip tekrar deneyin."
+  },
+  "panel_searchRequested": {
+    "message": "Arama isteği gönderildi. Sonuçlar için açık sekmelere bakın."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Aramanın başlayıp başlamadığı doğrulanamadı. Tekrar denemeden önce açık sekmeleri kontrol edin."
+  },
+  "panel_dropFailed": {
+    "message": "Bıraktığınız öğe kullanılamadı. Bir görsel seçin veya doğrudan bağlantısını yapıştırın."
+  },
+  "panel_readingClipboard": {
+    "message": "Pano okunuyor…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Panoya erişilemedi. Klavye kısayoluyla panele yapıştırın veya bir dosya seçin."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Bir görseli ya da bağlantısını kopyalayıp buraya yapıştırın."
+  },
+  "panel_clipboardFailed": {
+    "message": "Pano okunamadı. Bir dosya seçmeyi deneyin."
+  },
+  "panel_preparingImages": {
+    "message": "Görseller hazırlanıyor…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Görsel dosyası 300 MB’tan büyük olamaz."
+  },
+  "panel_invalidFile": {
+    "message": "Bir görüntü dosyası seçin ve tekrar deneyin."
+  },
+  "panel_readFilesFailed": {
+    "message": "Dosyalar okunamadı. Dosyaları yeniden seçin."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Ayarları açamadım. Lütfen tekrar deneyin."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Filtreye uyan etkin arama motoru yok."
+  },
+  "panel_noEngines": {
+    "message": "Etkin arama motoru yok."
+  },
+  "settings_noMatches": {
+    "message": "Filtreye uyan arama motoru yok."
+  },
+  "settings_enableEngine": {
+    "message": "Bir motorun arama yapmaya başlamasını sağla."
+  },
+  "settings_enableContextEngine": {
+    "message": "Bir arama motoru menüye bir arama komutunu eklemeyi etkinleştir."
+  },
+  "settings_saving": {
+    "message": "Değişiklikler kaydediliyor…"
+  },
+  "settings_saveFailed": {
+    "message": "Bazı değişiklikler uygulanamadı."
+  },
+  "settings_saved": {
+    "message": "Değişiklikler kaydedildi."
+  },
+  "panel_filePreview": {
+    "message": "Ön görünüm: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Arama motoru seçimi kaydedilmedi."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Görsel dosyası gerekli",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Görsel dosyası gerekli",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Arama başlatılsın mı? En fazla $COUNT$ sekme açılacak.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "En fazla $COUNT$ sekme",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Arama sırasında görsel veya bağlantısı seçilen arama motorlarına gönderilir."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ mevcut",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ seçili",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "$COUNT$ görselle ara",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ daha",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "$ENGINES$ ile aramanın başlayıp başlamadığı doğrulanamadı. Tekrar denemeden önce açık sekmeleri kontrol edin.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "$COUNT$ sonuç sekmesi bir grupta açıldı.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "$COUNT$ sonuç sekmesi bir grupta açıldı.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "$COUNT$ sonuç sekmesi açıldı.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "$COUNT$ sonuç sekmesi açıldı.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ $ENGINES$ ile aramanın başlayıp başlamadığı doğrulanamadı. Tekrar denemeden önce açık sekmeleri kontrol edin.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Önceki seçiminiz değişmedi."
+  },
+  "panel_maxImages": {
+    "message": "En fazla 3 görsel seçin."
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ dosya atlandı.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ dosya atlandı.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ etkinleştirilmiş",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Sıralamak için sürükleyin veya okları kullanın"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ devre dışı bırakıldı.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Yukarı taşı — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Aşağı taşı — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Menüde kullanılan arama motoru: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ şimdi $TOTAL$ öğe içinde $POSITION$. sırada.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Arama paneli açılıyor..."
+  },
+  "pageStartup_panelError": {
+    "message": "Arama paneli açılamadı."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Açma ayarları..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Ayarları açamadım."
+  },
+  "ui_reload": {
+    "message": "Yeniden yükle"
+  },
+  "localeCode": {
+    "message": "tr",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

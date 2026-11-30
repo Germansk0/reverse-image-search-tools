@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Ohodnoťte svoju skúsenosť"
+  },
+  "feedback_oneStar": {
+    "message": "Jedna hviezda"
+  },
+  "feedback_stars": {
+    "message": "Hodnotenie $COUNT$ z 5",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Zavrieť výzvu na hodnotenie"
+  },
+  "feedback_openError": {
+    "message": "Stránku sa nepodarilo otvoriť. Výberom hviezdičky to skúste znova."
+  },
+  "feedback_opening": {
+    "message": "Otvára sa stránka…"
+  },
+  "feedback_saving": {
+    "message": "Ukladá sa výber…"
+  },
+  "feedback_saveError": {
+    "message": "Výber sa nepodarilo uložiť. Skúste to znova."
+  },
+  "feedback_sendFeedback": {
+    "message": "Poslať súkromnú spätnú väzbu"
+  },
+  "feedback_reportProblem": {
+    "message": "Nahlásiť problém"
+  },
+  "feedback_helpHeading": {
+    "message": "Pomoc a spätná väzba"
+  },
+  "feedback_writeReview": {
+    "message": "Napísať recenziu v Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Použite toto rozšírenie prehliadača Chrome na spätné vyhľadávanie obrázkov na sledovanie fotografie k jej zdroju, identifikáciu produktu zo snímky obrazovky alebo porovnanie vizuálnych zhôd. Ukážte orezanie na bočnom paneli prehliadača Chrome a odošlite ho poskytovateľom, ktorých si vyberiete.\n\n10 vyhľadávacích nástrojov, 4 predvolene povolené\n✅ Google Lens, Bing Visual Search, Yandex Images a TinEye sú povolené a vybrané pri novej inštalácii.\n✅ Otvorte “Settings” a vyberte “Add engines”, aby ste povolili ktoréhokoľvek zo šiestich voliteľných poskytovateľov pre vaše prvé vyhľadávanie.\n✅ Vyskúšajte Baidu alebo Sogou na vyhľadávanie v inom indexe alebo použite SauceNAO na sledovanie ilustrácie k jej zdroju.\n✅ Vyskúšajte Pinterest pre nápady a skontrolujte SHEIN a Wildberries pre produkty, ktoré vyzerajú ako položka na fotografii.\n✅ Zapnite alebo vypnite vyhľadávače a zmeňte ich poradie v “Settings”. Vaše preferencie sa prenesú po aktualizácii.\n✅ Vyberte si jeden, niekoľko alebo všetky povolené motory. Každý otvorí výsledky na svojej vlastnej karte, takže ich môžete porovnať.\n\nVyhľadávanie podľa obrázka pravým tlačidlom\n⚡ Kliknite pravým tlačidlom myši na obrázok na webovej stránke a v ponuke rozšírení vyberte nástroj, ktorý chcete vyhľadať.\n⚡ Ak chcete spustiť rovnaké vyhľadávanie so všetkými povolenými poskytovateľmi z podponuky, vyberte “All enabled engines”.\n⚡ Zvoľte “Open image”, aby ste si pred spustením vyhľadávania prezreli samotný obrázok na samostatnej karte.\n⚡ Pri novej inštalácii rozšírenie vyhľadá obrázky v okolí a veľkosti fotografie, na ktorú ste klikli.\n\nVyhľadávanie pomocou snímky obrazovky\n✂️ Kliknutím na ikonu rozšírenia na paneli s nástrojmi otvoríte bočný panel prehliadača Chrome vedľa aktuálnej stránky.\n✂️ Vyberte “Capture area” a nakreslite obdĺžnik okolo časti viditeľnej strany, ktorú chcete skontrolovať.\n✂️ Vynechajte titulky, ponuky a neporiadok, aby sa výrez zameral na položku, ktorú chcete vyhľadať.\n✂️ Vyberte “Use capture”, skontrolujte náhľad orezania a po výbere motorov kliknite na “Search image”.\n✂️ Ak “Capture area” chýba, prilepte alebo nahrajte snímku obrazovky, ktorú ste urobili, a vyhľadajte ju na paneli.\n\nVyhľadávajte podľa fotografie, schránky alebo adresy URL\n⬆️ Kliknutím na “Choose file” pridáte uložený obrázok alebo snímku obrazovky. Skontrolujte ukážku a vyberte poskytovateľov, ktorých chcete použiť.\n⬆️ Presuňte myšou až tri súbory na bočný panel. Pred spustením vyhľadávania kliknite na miniatúry a skontrolujte ich.\n⬆️ Prilepte skopírovaný obrázok alebo priamy odkaz zo schránky. Tlačidlo “Paste” môže požiadať o prístup do vašej schránky.\n⬆️ Zadajte priamu adresu HTTP alebo HTTPS do “Image link”, potom vyberte “Preview link”, aby ste potvrdili, že ide o správny obrázok.\n⬆️ Ak sa nepodarí načítať ukážku odkazu, stále môžete hľadať podľa URL u poskytovateľa, ktorý podporuje tento typ odkazu.\n⬆️ Ak je motor označený “Upload only”, uložte obrázok a kliknutím na “Choose file” spustite kontrolu u rovnakého poskytovateľa.\n\nČo treba hľadať vo výsledkoch\n⭐ Nájdite zdroj obrázka tak, že skontrolujete dátumy stránok, titulky a titulky na stránkach, ktoré zobrazujú rovnakú fotografiu.\n⭐ Vráťte sa za kredit vydavateľovi alebo tvorcovi a skontrolujte, ako obrázok popisujú, datujú a prezentujú.\n⭐ Nájdite obrázok vo vyššom rozlíšení porovnaním rozmerov kópií na niekoľkých zodpovedajúcich stránkach a zoznamoch.\n⭐ Nájdite podobné obrázky a všimnite si, či zhody zobrazujú rovnaký predmet, alternatívne orezanie alebo druhý pohľad.\n⭐ Ak prvá sada výsledkov zobrazuje príliš málo zhôd alebo chýbajú podrobnosti, ktoré vás zaujímajú, skúste druhého poskytovateľa.\n⭐ Pomocou vyhľadávania produktov podľa obrázka môžete nájsť zhodu s položkou z uloženej fotografie, obrázka v zozname alebo orezanej snímky obrazovky.\n⭐ Porovnajte tvar a vzor produktu medzi dodávateľmi, aby ste zistili tesnú zhodu s presnou položkou, ktorú hľadáte.\n⭐ Pozrite sa, kde bol obrázok opätovne použitý. Porovnajte dátumy a titulky, aby ste zistili, ako každý vydavateľ prezentoval obrázok.\n\nČo sa odosiela poskytovateľom\nℹ️ Vami vybraní poskytovatelia dostanú obrázok alebo jeho URL, keď spustíte vyhľadávanie, v závislosti od vstupu.\nℹ️ Rozšírenie môže dočasne uložiť súbor vo vašom prehliadači počas jeho prípravy pre poskytovateľa.\nℹ️ Zobrazenie ukážky priameho odkazu na obrázok môže pred spustením vyhľadávania kontaktovať stránku, ktorá ho zobrazuje.\nℹ️ Každý poskytovateľ spracuje váš vstup podľa vlastných pravidiel. Pred odoslaním súboru skontrolujte náhľad.\n\nZačnite v prehliadači Chrome\n▶️ Vyberte položku Pridať do prehliadača Chrome a otvorte ponuku Rozšírenia a pripnite toto rozšírenie na svoj panel s nástrojmi.\n▶️ Otvorte bočný panel a vložte uložený obrázok a vyskúšajte toto rozšírenie s vlastnou fotografiou.\n▶️ Vyberte si dvoch poskytovateľov a porovnajte výsledky na kartách, ktoré sa otvoria pri prvom vyhľadávaní."
+    "message": "Použite toto rozšírenie prehliadača Chrome na spätné vyhľadávanie obrázkov na sledovanie fotografie k jej zdroju, identifikáciu produktu zo snímky obrazovky alebo porovnanie vizuálnych zhôd. Ukážte orezanie na bočnom paneli prehliadača Chrome a odošlite ho poskytovateľom, ktorých si vyberiete.\n\n10 vyhľadávacích nástrojov, 4 predvolene povolené\n✅ Google Lens, Bing Visual Search, Yandex Images a TinEye sú povolené a vybrané pri novej inštalácii.\n✅ Otvorte “Settings” a vyberte “Ďalšie vyhľadávače”, aby ste povolili ktoréhokoľvek zo šiestich voliteľných poskytovateľov pre vaše prvé vyhľadávanie.\n✅ Vyskúšajte Baidu alebo Sogou na vyhľadávanie v inom indexe alebo použite SauceNAO na sledovanie ilustrácie k jej zdroju.\n✅ Vyskúšajte Pinterest pre nápady a skontrolujte SHEIN a Wildberries pre produkty, ktoré vyzerajú ako položka na fotografii.\n✅ Zapnite alebo vypnite vyhľadávače a zmeňte ich poradie v “Settings”. Vaše preferencie sa prenesú po aktualizácii.\n✅ Vyberte si jeden, niekoľko alebo všetky povolené motory. Každý otvorí výsledky na svojej vlastnej karte, takže ich môžete porovnať.\n\nVyhľadávanie podľa obrázka pravým tlačidlom\n⚡ Kliknite pravým tlačidlom myši na obrázok na webovej stránke a v ponuke rozšírení vyberte nástroj, ktorý chcete vyhľadať.\n⚡ Ak chcete spustiť rovnaké vyhľadávanie so všetkými povolenými poskytovateľmi z podponuky, vyberte “All enabled engines”.\n⚡ Zvoľte “Open image”, aby ste si pred spustením vyhľadávania prezreli samotný obrázok na samostatnej karte.\n⚡ Pri novej inštalácii rozšírenie vyhľadá obrázky v okolí a veľkosti fotografie, na ktorú ste klikli.\n\nVyhľadávanie pomocou snímky obrazovky\n✂️ Kliknutím na ikonu rozšírenia na paneli s nástrojmi otvoríte bočný panel prehliadača Chrome vedľa aktuálnej stránky.\n✂️ Vyberte “Capture area” a nakreslite obdĺžnik okolo časti viditeľnej strany, ktorú chcete skontrolovať.\n✂️ Vynechajte titulky, ponuky a neporiadok, aby sa výrez zameral na položku, ktorú chcete vyhľadať.\n✂️ Vyberte “Use capture”, skontrolujte náhľad orezania a po výbere motorov kliknite na “Hľadať podľa obrázka”.\n✂️ Ak “Capture area” chýba, prilepte alebo nahrajte snímku obrazovky, ktorú ste urobili, a vyhľadajte ju na paneli.\n\nVyhľadávajte podľa fotografie, schránky alebo adresy URL\n⬆️ Kliknutím na “Choose file” pridáte uložený obrázok alebo snímku obrazovky. Skontrolujte ukážku a vyberte poskytovateľov, ktorých chcete použiť.\n⬆️ Presuňte myšou až tri súbory na bočný panel. Pred spustením vyhľadávania kliknite na miniatúry a skontrolujte ich.\n⬆️ Prilepte skopírovaný obrázok alebo priamy odkaz zo schránky. Tlačidlo “Paste” môže požiadať o prístup do vašej schránky.\n⬆️ Zadajte priamu adresu HTTP alebo HTTPS do “Image link”, potom vyberte “Zobraziť ukážku”, aby ste potvrdili, že ide o správny obrázok.\n⬆️ Ak sa nepodarí načítať ukážku odkazu, stále môžete hľadať podľa URL u poskytovateľa, ktorý podporuje tento typ odkazu.\n⬆️ Ak je motor označený “Upload only”, uložte obrázok a kliknutím na “Choose file” spustite kontrolu u rovnakého poskytovateľa.\n\nČo treba hľadať vo výsledkoch\n⭐ Nájdite zdroj obrázka tak, že skontrolujete dátumy stránok, titulky a titulky na stránkach, ktoré zobrazujú rovnakú fotografiu.\n⭐ Vráťte sa za kredit vydavateľovi alebo tvorcovi a skontrolujte, ako obrázok popisujú, datujú a prezentujú.\n⭐ Nájdite obrázok vo vyššom rozlíšení porovnaním rozmerov kópií na niekoľkých zodpovedajúcich stránkach a zoznamoch.\n⭐ Nájdite podobné obrázky a všimnite si, či zhody zobrazujú rovnaký predmet, alternatívne orezanie alebo druhý pohľad.\n⭐ Ak prvá sada výsledkov zobrazuje príliš málo zhôd alebo chýbajú podrobnosti, ktoré vás zaujímajú, skúste druhého poskytovateľa.\n⭐ Pomocou vyhľadávania produktov podľa obrázka môžete nájsť zhodu s položkou z uloženej fotografie, obrázka v zozname alebo orezanej snímky obrazovky.\n⭐ Porovnajte tvar a vzor produktu medzi dodávateľmi, aby ste zistili tesnú zhodu s presnou položkou, ktorú hľadáte.\n⭐ Pozrite sa, kde bol obrázok opätovne použitý. Porovnajte dátumy a titulky, aby ste zistili, ako každý vydavateľ prezentoval obrázok.\n\nČo sa odosiela poskytovateľom\nℹ️ Vami vybraní poskytovatelia dostanú obrázok alebo jeho URL, keď spustíte vyhľadávanie, v závislosti od vstupu.\nℹ️ Rozšírenie môže dočasne uložiť súbor vo vašom prehliadači počas jeho prípravy pre poskytovateľa.\nℹ️ Zobrazenie ukážky priameho odkazu na obrázok môže pred spustením vyhľadávania kontaktovať stránku, ktorá ho zobrazuje.\nℹ️ Každý poskytovateľ spracuje váš vstup podľa vlastných pravidiel. Pred odoslaním súboru skontrolujte náhľad.\n\nZačnite v prehliadači Chrome\n▶️ Vyberte položku Pridať do prehliadača Chrome a otvorte ponuku Rozšírenia a pripnite toto rozšírenie na svoj panel s nástrojmi.\n▶️ Otvorte bočný panel a vložte uložený obrázok a vyskúšajte toto rozšírenie s vlastnou fotografiou.\n▶️ Vyberte si dvoch poskytovateľov a porovnajte výsledky na kartách, ktoré sa otvoria pri prvom vyhľadávaní."
   },
   "extensionName": {
-    "message": "Vyhľadávanie podľa fotky"
+    "message": "Vyhľadávanie podľa fotky",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Hľadajte podľa obrázka v Chrome cez pravé tlačidlo alebo zo snímky obrazovky. Porovnajte podobné fotky v 10 vyhľadávačoch."
+    "message": "Hľadajte podľa obrázka v Chrome cez pravé tlačidlo alebo zo snímky obrazovky. Porovnajte podobné fotky v 10 vyhľadávačoch.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "všetky vyhľadávače",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Hľadať obrázok vo všetkých vyhľadávačoch",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Hľadať obrázok pomocou $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Hľadať obrázok vo všetkých vyhľadávačoch",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Otvoriť obrázok",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Zdieľať obrázok",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Hľadať obrázok vo všetkých vyhľadávačoch",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Hľadať obrázok pomocou $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Vyhľadávače",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Presunť vyhľadávače a prispôsobiť ich objednávku (vytiahnuť a odísť)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Výsledky z Pinterestu: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Načítať ďalšie výsledky",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Načítavajú sa ďalšie výsledky…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Ďalšie výsledky sa nepodarilo načítať. Skúste to znova.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest nenašiel žiadne výsledky zodpovedajúce tomuto obrázku.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Režim vyhľadávania",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Hľadať obrázok vo všetkých vyhľadávačoch",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Ponuka po kliknutí pravým tlačidlom",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Všetky zapnuté vyhľadávače",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Iba všetky naraz",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Všetky naraz aj jednotlivo",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Všetky naraz aj jednotlivo",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Iba jednotlivo",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Iba jednotlivo",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Zobrazovať v ponuke po kliknutí pravým tlačidlom",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Použiť odkaz na vybraný obrázok",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Nahrať vybraný obrázok",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Vyberte oblasť",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Otvorené obrázky",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Zdieľajte obrázky",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Použitie v prehliadači",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Menu prehliadača",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Z reťazca nástrojov prehliadača",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Z zobrazenia v nástrojovej priečinkovej časti prehliadača",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Zneškodniť",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Z menu prehliadača",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Z vyzavrteľného menu prehliadača",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Zneškodniť",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Vyberte URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Vyberte obrázok",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Získať",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Prehľadávanie",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Vyberte URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Vyberte obrázok",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Získať",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Nahrať obrázok",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Odkaz na obrázok",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Detekciu obrázkov z klipu",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Zapnuté vyhľadávače sú dostupné na bočnom paneli a v ponuke po kliknutí pravým tlačidlom.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Začať vyhľadávanie kliknutím na obrázok webovej stránky.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Vyberte príkazy vyhľadávania, ktoré sa majú zobrazovať. Možnosť „Vypnuté“ skryje ponuku rozšírenia.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Vyberte, ako rozšírenie získa obrázok pri vyhľadávaní z ponuky po kliknutí pravým tlačidlom.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Hľadá aj obrázky, ktoré sa prekrývajú s vybraným obrázkom alebo sú v jeho blízkosti.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Hľadá aj ďalšie verzie obrázka dostupné na stránke.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Odošle súbor obrázka vyhľadávačom, ktoré môžu blokovať jeho odkaz.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Pridajte do ponuky po kliknutí pravým tlačidlom položku „Otvoriť obrázok“ a vyberte, kde sa otvorí.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Otvorte kliknuté obrázok na seba.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Použite zobrazovač obrázkov v rozšírení prehliadača pri otvorení obrázka.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Posielajte kliknuté obrázok pomocou menú zdieľania operačného systému.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Konvertovať obrázky WebP a AVIF na PNG na zdieľanie.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Vyberte, ako zobraziť obrázok z reťazca nástrojov.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Vyberte si možnosť vyhľadávať všetky motory.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Použite obrázok z desky, keď sa otvorí stránka s nahrazením.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Vyberte svetlý alebo tmavý motív alebo použite nastavenie systému.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Pri otvorení výsledkov zostane aktuálna karta aktívna.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Vyberte, ktorý ovládací prvok bude na bočnom paneli vybraný ako prvý.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Pred vyhľadávaním prejdite obrázok na štítku.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Ukážte logo poskytovateľa spolu s názvami motora.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Vypnutím tejto možnosti získate výsledky vyhľadávania Google pre USA.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Vyberte verziu Yandex .com alebo .ru pre vyhľadávanie.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Rozdielné",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Otvárať nové karty na pozadí",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Motív",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Podľa systému",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Svetlý",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Tmavý",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Ukážte ikony vyhľadávača",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Nechajte Google vybrať región",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Hľadajte obrázky v blízkosti",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Nájsť alternatívne veľkosti obrázkov",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Náslad na motory, ktoré môžu blokovať prepojenia",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Konvertuje zdieľané obrázky",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Vždy otvorte obrázky v zobrazovači",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Potvrďte obrázky z klipu",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Yandexová stránka",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Vyberte obrázok",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Vyber obrázok $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Povolenie potrebné",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Povolte $ENGINE$ získať prístup k údajom o obrazovke plátna na vyhľadávanie s obrázkom. Povolenie sa môže spravovať z adresárneho riadku prehliadača.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Vyberte obrázok",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Vyberte oblasť",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Zrušiť",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Zavrieť",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Prehľadávanie",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Prilepiť",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Použiť snímku",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Hľadať",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Otvoriť obrázok",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Zdieľať obrázok",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Ponuka",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Režim vyhľadávania",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Nastavenia",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Zopäť na nástrojový list",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Odstaviť od nástrojného páska",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Jasné obrázky",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Otvoriť originál",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Skopírovať odkaz",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Odkaz na obrázok bol skopírovaný.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Nedokázal kopírovať odkaz. Skúste to znova.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Ukážka nie je dostupná.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Prebieha vyhľadávanie…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Skopírovať odkaz",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Zavrieť",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Otvorená stránka",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Vyberte obrázky",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Presúvajte obrázky sem",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Odložte obrázky tu",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Najväčší obraz",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Najširšie obrázok",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Najvyššie obrázok",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Odkaz na obrázok",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Nastavenia",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Prehľadávanie",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Obrázok",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Otvoriť obrázok",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Zdieľať obrázok",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Nastavenia",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "URL stránky nie je platná.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Sedenie skončilo.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Sedenie skončilo. Skúste znova hľadať obrázok na $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Naťahované obrázky sú príliš veľké. $ENGINE$ prijíma obrázky vo veľkosti až $SIZE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "URL obrázka nie je platná.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Hľadanie obrázkov naložených z lokálnych súborových URL nie je podporované.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Vyhľadávanie URL obrázkov je podporované iba z vyzaľovacieho nástroja v priečinku prehliadača. Prečítajte si možnosť rozšírenia, aby ste si vybrali iný režim vyhľadávania.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Vyhľadávanie URL obrázkov je podporované len z vyzavrtej meny prehliadača. Prečítajte si možnosť rozšírenia, aby ste si vybrali iný režim vyhľadávania.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Vybrané položky nie sú obrázky.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Vyberte menej obrázkov. Dokonca tri obrázky sa môžu nahrať naraz.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Obrázok sa nepodarilo vyhľadať pomocou $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ vás požaduje, aby ste overili prístup. Vyplňte kontrolu v jeho tabuľke, potom sa v prípade potreby pokúste znova.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Zapíšte sa na $ENGINE$ v jeho odkaze, potom skúste znova vyhľadávanie obrazu.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ odmietol prístup na jej vyhľadávaciu stránku. Pre podrobnosti skontrolujte tabuľku poskytovateľ.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Prečítajte si žiadosť o sušienky IKEA. Vyhľadávanie sa začne, ak bude dostupná ikona fotoaparátu.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Táto IKEA prednáška neukázala ikonu fotoaparátu. Dostupnosť závisí od predajného miesta a nastavenia súborov cookie.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica vyžaduje aktívny predplatný pre nahrávanie obrázkov. Ak máte, prihláste sa a skúste znovu hľadať.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Dokončiť vyhľadávanie v PimEyes. Prečítajte si jeho podmienky a použite na jeho stránke Upload Your Photo.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "V tejto stránke nie sú povolené skripty obsahu.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Žiadne obrázky. Skúste znova vyberať obrázok.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Vybrané obrázok sa nemôže zdieľať.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Vybraný vyhľadávač nepodporuje súčasnú metódu vyhľadávania.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Vyberte oblasť stránky, ktorú chcete zachytiť pred vyhľadávaním.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Vypnite vyhľadávač v Nastavbách, aby začal vyhľadávať.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Tento vyhľadávač je vypnutý. Vyberte si iný motor alebo ho zapnite v nastavení.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Nemôžem získať prístup k výsledkom vyhľadávania. Navštívte menu > Rozšírenia a zapnite možnosť \"Zákaz prístupu k výsledkom vyhľadávacích stránok\" pre rozšírenie.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Pre zmenu sa prebehne prehliadač.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Nemôžem získať údaje z klipu.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Nemôžem pridať údaje do klipu.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Nemôžem získať prístup k dátám plátna. Skúste znova vyhľadať a umožniť $ENGINE$ prístup k vašim obrázkom.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Niečo sa pokazilo. Stránku sa nedalo analyzovať.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Niečo sa pokazilo. Otvorte konzolu pre viac detailov.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Nastavenia"
+  },
+  "ui_retry": {
+    "message": "Skúsiť znova"
+  },
+  "panel_newSearch": {
+    "message": "Nové vyhľadávanie"
+  },
+  "panel_pageCapture": {
+    "message": "Zobrazenie stránok"
+  },
+  "panel_chooseImage": {
+    "message": "Vyberte obrázok"
+  },
+  "panel_chooseFile": {
+    "message": "Vybrať súbor"
+  },
+  "panel_pasteLabel": {
+    "message": "Prilepiť obrázok alebo odkaz"
+  },
+  "panel_captureArea": {
+    "message": "Zachytiť oblasť"
+  },
+  "panel_dropHint": {
+    "message": "Presuňte obrázky kamkoľvek na tento panel."
+  },
+  "panel_imageLink": {
+    "message": "Odkaz na obrázok"
+  },
+  "panel_previewLink": {
+    "message": "Zobraziť ukážku"
+  },
+  "panel_linkPrivacy": {
+    "message": "Načítanie ukážky sa môže pripojiť k webu, na ktorom je obrázok uložený."
+  },
+  "panel_selectedImage": {
+    "message": "Vybrané obrázky"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Ukážka nie je dostupná. Stále môžete vyhľadávať pomocou súboru."
+  },
+  "panel_urlPreview": {
+    "message": "Predbežný zobrazenie URL obrázkov"
+  },
+  "panel_loadingPreview": {
+    "message": "Načítava sa ukážka…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Ukážka nie je dostupná. Stále môžete vyhľadávať pomocou odkazu."
+  },
+  "panel_imagePreviews": {
+    "message": "Predbežné zobrazenie obrázkov"
+  },
+  "panel_chooseEngines": {
+    "message": "Vybrať vyhľadávače"
+  },
+  "panel_enableEngines": {
+    "message": "Zapnúť vyhľadávače"
+  },
+  "panel_openTabs": {
+    "message": "Otvoriť karty"
+  },
+  "panel_manageEngines": {
+    "message": "Spravovať vyhľadávače"
+  },
+  "panel_filterEnabled": {
+    "message": "Filtrovať zapnuté vyhľadávače"
+  },
+  "panel_filterEngines": {
+    "message": "Filtrovať vyhľadávače"
+  },
+  "panel_availableEngines": {
+    "message": "Dostupné vyhľadávače"
+  },
+  "ui_clearFilter": {
+    "message": "Zrušiť filter"
+  },
+  "ui_openSettings": {
+    "message": "Otvoriť nastavenia"
+  },
+  "panel_uploadOnly": {
+    "message": "Len nahratie súboru"
+  },
+  "ui_done": {
+    "message": "Hotovo"
+  },
+  "settings_showEnabled": {
+    "message": "Zobraziť iba zapnuté"
+  },
+  "settings_addEngines": {
+    "message": "Ďalšie vyhľadávače"
+  },
+  "settings_findEngines": {
+    "message": "Nájsť vyhľadávače"
+  },
+  "settings_searchAllEngines": {
+    "message": "Filtrovať vyhľadávače"
+  },
+  "ui_undo": {
+    "message": "Vrátiť späť"
+  },
+  "settings_dragReorder": {
+    "message": "Poradie zmeníte potiahnutím"
+  },
+  "settings_moveUp": {
+    "message": "Presunúť nahor"
+  },
+  "settings_moveDown": {
+    "message": "Presunúť nadol"
+  },
+  "settings_contextMenu": {
+    "message": "Ponuka po kliknutí pravým tlačidlom"
+  },
+  "settings_showOnRightClick": {
+    "message": "Zobrazovať v ponuke po kliknutí pravým tlačidlom"
+  },
+  "settings_menuLayout": {
+    "message": "Položky ponuky"
+  },
+  "ui_off": {
+    "message": "Vypnuté"
+  },
+  "settings_imageTab": {
+    "message": "Na samostatnej karte"
+  },
+  "settings_extensionViewer": {
+    "message": "Prehliadač obrázkov"
+  },
+  "settings_advancedMenu": {
+    "message": "Rozšírené možnosti ponuky"
+  },
+  "settings_imageInput": {
+    "message": "Zdroj obrázka"
+  },
+  "settings_addOpenImage": {
+    "message": "Pridajte príkaz na otvorenie obrázkov do menu"
+  },
+  "settings_addShareImage": {
+    "message": "Pridať príkaz na zdieľanie obrázkov do menu"
+  },
+  "settings_preferences": {
+    "message": "Predvoľby"
+  },
+  "settings_advanced": {
+    "message": "Rozšírené nastavenia"
+  },
+  "settings_startingFocus": {
+    "message": "Počiatočné zameranie na bočnom paneli"
+  },
+  "panel_findMatches": {
+    "message": "Nájdite zhodné obrázky"
+  },
+  "panel_yourImage": {
+    "message": "Váš obrázok"
+  },
+  "panel_openingCapture": {
+    "message": "Otvára sa nástroj na snímanie…"
+  },
+  "panel_preparingCapture": {
+    "message": "Pripravuje sa snímka…"
+  },
+  "panel_captureInstruction": {
+    "message": "Potiahnutím vyznačte oblasť na stránke a kliknite na „Použiť snímku“."
+  },
+  "panel_linkTooLong": {
+    "message": "Odkaz na obrázok môže mať najviac 2 048 znakov."
+  },
+  "panel_invalidLink": {
+    "message": "Zadajte priamy odkaz na obrázok začínajúci na http:// alebo https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Treba nahrať súbor"
+  },
+  "panel_preparingImage": {
+    "message": "Pripravuje sa obrázok…"
+  },
+  "panel_searchImage": {
+    "message": "Hľadať podľa obrázka"
+  },
+  "panel_captureNoPage": {
+    "message": "Otvorte webovú stránku a skúste znovu zachytávať."
+  },
+  "panel_captureUnavailable": {
+    "message": "Na tejto stránke sa nedá vytvoriť snímka. Skúste inú webovú stránku."
+  },
+  "panel_captureTabChanged": {
+    "message": "Prepli ste na inú kartu. Začnite snímať znova na požadovanej stránke."
+  },
+  "panel_capturePageChanged": {
+    "message": "Stránka sa zmenila. Začnite vytvárať novú snímku."
+  },
+  "panel_captureTabClosed": {
+    "message": "Karta, z ktorej ste snímali obrazovku, sa zavrela."
+  },
+  "panel_captureFailed": {
+    "message": "Túto oblasť sa nepodarilo zachytiť. Skúste vytvoriť novú snímku."
+  },
+  "panel_noActiveTab": {
+    "message": "Nie je aktívna žiadna karta. Otvorte kartu a skúste to znova."
+  },
+  "panel_prepareFailed": {
+    "message": "Nevedel som pripraviť všetky obrázky. Začnite nový vyhľadávanie a vyberte obrázky znova."
+  },
+  "panel_searchFailed": {
+    "message": "Vyhľadávanie sa nepodarilo spustiť. Skontrolujte zapnuté vyhľadávače a skúste to znova."
+  },
+  "panel_searchRequested": {
+    "message": "Požiadavka na vyhľadávanie bola odoslaná. Výsledky hľadajte na otvorených kartách."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Nepodarilo sa overiť spustenie vyhľadávania. Pred ďalším pokusom skontrolujte otvorené karty."
+  },
+  "panel_dropFailed": {
+    "message": "Presunutú položku nemožno použiť. Vyberte obrázok alebo vložte jeho priamy odkaz."
+  },
+  "panel_readingClipboard": {
+    "message": "Čítanie zo schránky…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Prístup do schránky sa nepodaril. Vložte obsah do panela klávesovou skratkou alebo vyberte súbor."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Skopírujte obrázok alebo jeho odkaz a vložte ho sem."
+  },
+  "panel_clipboardFailed": {
+    "message": "Schránku sa nepodarilo prečítať. Skúste vybrať súbor."
+  },
+  "panel_preparingImages": {
+    "message": "Pripravujú sa obrázky…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Súbor obrázka nesmie byť väčší ako 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Vyberte súbor obrázkov a skúste znova."
+  },
+  "panel_readFilesFailed": {
+    "message": "Súbory sa nepodarilo prečítať. Vyberte ich znova."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Nešlo otvoriť nastavenia. Skúste to znova."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Filtru nezodpovedá žiadny zapnutý vyhľadávač."
+  },
+  "panel_noEngines": {
+    "message": "Nie sú zapnuté žiadne vyhľadávače."
+  },
+  "settings_noMatches": {
+    "message": "Filtru nezodpovedá žiadny vyhľadávač."
+  },
+  "settings_enableEngine": {
+    "message": "Umožnite motoru začať hľadať."
+  },
+  "settings_enableContextEngine": {
+    "message": "Umožnite vyhľadávačovi pridať do menu príkaz na vyhľadávanie."
+  },
+  "settings_saving": {
+    "message": "Ukladanie zmien…"
+  },
+  "settings_saveFailed": {
+    "message": "Niektoré zmeny sa nepodarilo použiť."
+  },
+  "settings_saved": {
+    "message": "Zmeny boli uložené."
+  },
+  "panel_filePreview": {
+    "message": "Prehľad: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Výber vyhľadávačov nebol uložený."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Treba nahrať súbor",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Treba nahrať súbor",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Spustiť vyhľadávanie? Otvorí sa najviac $COUNT$ kariet.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Najviac $COUNT$ kariet",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Pri vyhľadávaní sa obrázok alebo jeho odkaz odošle vybraným vyhľadávačom."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ dostupný",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ vybrané",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Hľadať podľa $COUNT$ obrázkov",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ ďalších",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Nepodarilo sa overiť spustenie vyhľadávania pomocou $ENGINES$. Pred ďalším pokusom skontrolujte otvorené karty.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "V skupine sa otvorila $COUNT$ karta s výsledkami.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Počet kariet s výsledkami otvorených v skupine: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Otvorila sa $COUNT$ karta s výsledkami.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Počet otvorených kariet s výsledkami: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Nepodarilo sa overiť spustenie vyhľadávania pomocou $ENGINES$. Pred ďalším pokusom skontrolujte otvorené karty.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Váš predchádzajúci výber sa nezmenil."
+  },
+  "panel_maxImages": {
+    "message": "Vyberte najviac 3 obrázky."
+  },
+  "panel_skippedOne": {
+    "message": "Preskočený súbor: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Preskočené súbory: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ povolené",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Poradie zmeníte potiahnutím alebo šípkami"
+  },
+  "settings_engineDisabled": {
+    "message": "Vyhľadávač $ENGINE$ bol vypnutý.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Presunúť nahor — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Presunúť nadol — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Vyhľadávač v ponuke: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ je na pozícii $POSITION$ z $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Otvorenie panel..."
+  },
+  "pageStartup_panelError": {
+    "message": "Nešlo otvoriť panel vyhľadávania."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Otvorenie nastavenia..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Nešlo otvoriť Nastavenia."
+  },
+  "ui_reload": {
+    "message": "Načítať znova"
+  },
+  "localeCode": {
+    "message": "sk",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

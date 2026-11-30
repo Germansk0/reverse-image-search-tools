@@ -53,6 +53,7 @@ import {
   maxImageUploadSize
 } from 'utils/data';
 import {releaseEngines} from 'utils/releaseEngines';
+import {configureDocumentLocale} from 'utils/localization';
 
 function getAvailableEngines(orderedEngines) {
   return releaseBuild
@@ -183,6 +184,10 @@ async function createSession(data) {
   }
 
   Object.assign(session, data);
+
+  if (targetEnv === 'chrome' && session.sessionType === 'search') {
+    session.feedbackSubmissionId = uuidv4();
+  }
 
   if (session.sessionType === 'search' && !session.searchMode) {
     session.searchMode =
@@ -320,6 +325,7 @@ async function loadFonts(fonts) {
 }
 
 async function configApp(app) {
+  configureDocumentLocale(document);
   const platform = await getPlatform();
 
   const classes = [platform.targetEnv, platform.os];

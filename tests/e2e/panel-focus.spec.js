@@ -6,7 +6,7 @@ test('keyboard input reaches the preferred field in the native side panel', asyn
   const panel = await openNativePanel(extension);
   await expect.poll(() => panel.evaluate(() => ({
     focused: document.hasFocus(),
-    control: document.activeElement.id
+    control: document.activeElement?.id
   }))).toEqual({focused: true, control: 'sidebar-image-url'});
   await panel.insertText('https://example.test/image.png');
   await expect.poll(() => panel.evaluate(() => document.querySelector('#sidebar-image-url').value))

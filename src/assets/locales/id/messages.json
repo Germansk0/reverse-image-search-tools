@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Nilai pengalaman Anda"
+  },
+  "feedback_oneStar": {
+    "message": "Satu bintang"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ bintang",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Tutup permintaan penilaian"
+  },
+  "feedback_openError": {
+    "message": "Halaman tidak dapat dibuka. Pilih bintang untuk mencoba lagi."
+  },
+  "feedback_opening": {
+    "message": "Membuka halaman…"
+  },
+  "feedback_saving": {
+    "message": "Menyimpan pilihan…"
+  },
+  "feedback_saveError": {
+    "message": "Pilihan Anda tidak dapat disimpan. Coba lagi."
+  },
+  "feedback_sendFeedback": {
+    "message": "Kirim masukan pribadi"
+  },
+  "feedback_reportProblem": {
+    "message": "Laporkan masalah"
+  },
+  "feedback_helpHeading": {
+    "message": "Bantuan & umpan balik"
+  },
+  "feedback_writeReview": {
+    "message": "Tulis ulasan di Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Dengan ekstensi Chrome ini, Anda bisa mencari sumber foto, mengenali produk dari tangkapan layar, atau membandingkan gambar serupa. Lihat pratinjau bagian yang dipotong di panel samping Chrome, lalu kirim ke layanan pencarian yang Anda pilih.\n\n10 mesin pencari, 4 diaktifkan secara default\n✅ Google Lens, Bing Visual Search, Yandex Images, dan TinEye diaktifkan dan dipilih pada instalasi baru.\n✅ Buka “Settings” dan pilih “Add engines” untuk mengaktifkan salah satu dari enam penyedia opsional untuk pencarian pertama Anda.\n✅ Coba Baidu atau Sogou untuk mencari indeks lain, atau gunakan SauceNAO untuk menelusuri ilustrasi ke sumbernya.\n✅ Coba Pinterest untuk mendapatkan ide dan periksa SHEIN dan Wildberries untuk produk yang terlihat seperti barang di foto.\n✅ Menghidupkan atau mematikan mesin pencari dan menyusun ulang di “Settings”. Preferensi Anda terbawa setelah pembaruan.\n✅ Pilih satu, beberapa, atau semua mesin yang diaktifkan. Masing-masing membuka hasil di tabnya sendiri sehingga Anda dapat membandingkannya.\n\nCari dengan gambar lewat klik kanan\n⚡ Klik kanan gambar di halaman web dan pilih mesin dari menu ekstensi untuk mencarinya.\n⚡ Pilih “All enabled engines” untuk menjalankan pencarian yang sama dengan semua penyedia yang diaktifkan dari submenu.\n⚡ Pilih “Open image” untuk memeriksa gambar itu sendiri di tab terpisah sebelum menjalankan pencarian.\n⚡ Saat pemasangan baru, ekstensi mencari gambar terdekat dan ukuran foto yang Anda klik.\n\nCari dengan tangkapan layar\n✂️ Klik ikon ekstensi di toolbar untuk membuka panel samping Chrome di sebelah halaman saat ini.\n✂️ Pilih “Capture area” dan gambar persegi panjang di sekitar bagian halaman terlihat yang ingin Anda periksa.\n✂️ Hilangkan keterangan, menu, dan kekacauan agar pemotongan tetap fokus pada item yang ingin Anda cari.\n✂️ Pilih “Use capture”, periksa pratinjau krop, dan klik “Search image” setelah memilih mesin Anda.\n✂️ Jika “Capture area” hilang, tempel atau unggah tangkapan layar yang Anda ambil dan cari dari panel.\n\nTelusuri berdasarkan foto, papan klip, atau URL\n⬆️ Klik “Choose file” untuk menambahkan gambar atau tangkapan layar yang disimpan. Periksa pratinjau dan pilih penyedia yang ingin Anda gunakan.\n⬆️ Seret dan lepas hingga tiga file di panel samping. Klik thumbnail untuk meninjaunya sebelum Anda melakukan pencarian.\n⬆️ Tempelkan gambar yang disalin atau tautan langsung dari papan klip Anda. Tombol “Paste” mungkin meminta akses ke clipboard Anda.\n⬆️ Masukkan alamat HTTP atau HTTPS langsung di “Image link”, lalu pilih “Preview link” untuk mengonfirmasi bahwa itu gambar yang benar.\n⬆️ Jika pratinjau tautan gagal dimuat, Anda masih dapat mencari berdasarkan URL dengan penyedia yang mendukung jenis tautan ini.\n⬆️ Jika mesin bertanda “Upload only”, simpan gambar dan klik “Choose file” untuk menjalankan pemeriksaan dengan penyedia yang sama.\n\nApa yang harus dicari dalam hasilnya\n⭐ Temukan sumber gambar dengan memeriksa tanggal halaman, keterangan, dan kredit pada halaman yang menampilkan foto yang sama.\n⭐ Ikuti kredit kembali ke penerbit atau pencipta dan periksa bagaimana mereka mendeskripsikan, memberi tanggal, dan menyajikan gambar tersebut.\n⭐ Temukan gambar beresolusi lebih tinggi dengan membandingkan dimensi salinan pada beberapa halaman dan daftar yang cocok.\n⭐ Temukan gambar serupa dan catat apakah kecocokannya menunjukkan subjek yang sama, potongan alternatif, atau tampilan kedua.\n⭐ Coba penyedia kedua jika rangkaian hasil pertama menunjukkan terlalu sedikit kecocokan atau ada detail yang Anda minati.\n⭐ Gunakan pencarian produk berdasarkan gambar untuk mencocokkan item dari foto yang disimpan, gambar daftar, atau tangkapan layar yang dipotong.\n⭐ Bandingkan bentuk dan pola produk antar vendor untuk mengetahui kecocokan yang mirip dengan barang yang Anda cari.\n⭐ Lihat di mana gambar digunakan kembali. Bandingkan tanggal dan keterangan untuk memeriksa bagaimana masing-masing penerbit menyajikan gambar tersebut.\n\nApa yang dikirim ke penyedia\nℹ️ Penyedia pilihan Anda menerima gambar atau URL-nya saat Anda menjalankan pencarian, bergantung pada masukan.\nℹ️ Ekstensi mungkin menyimpan file untuk sementara di browser Anda sambil mempersiapkannya untuk penyedia.\nℹ️ Pratinjau tautan gambar langsung dapat menghubungi situs yang menyajikannya sebelum Anda meluncurkan pencarian.\nℹ️ Setiap penyedia menangani masukan Anda berdasarkan aturannya sendiri. Periksa pratinjau sebelum Anda mengirim file.\n\nMemulai di Chrome\n▶️ Pilih Tambahkan ke Chrome dan buka menu Ekstensi untuk menyematkan ekstensi ini ke toolbar Anda.\n▶️ Buka panel samping dan masukkan gambar yang disimpan untuk mencoba ekstensi ini dengan foto Anda sendiri.\n▶️ Pilih dua penyedia dan bandingkan hasilnya di tab yang terbuka dari pencarian pertama Anda."
+    "message": "Dengan ekstensi Chrome ini, Anda bisa mencari sumber foto, mengenali produk dari tangkapan layar, atau membandingkan gambar serupa. Lihat pratinjau bagian yang dipotong di panel samping Chrome, lalu kirim ke layanan pencarian yang Anda pilih.\n\n10 mesin pencari, 4 diaktifkan secara default\n✅ Google Lens, Bing Visual Search, Yandex Images, dan TinEye diaktifkan dan dipilih pada instalasi baru.\n✅ Buka “Settings” dan pilih “Mesin telusur lainnya” untuk mengaktifkan salah satu dari enam penyedia opsional untuk pencarian pertama Anda.\n✅ Coba Baidu atau Sogou untuk mencari indeks lain, atau gunakan SauceNAO untuk menelusuri ilustrasi ke sumbernya.\n✅ Coba Pinterest untuk mendapatkan ide dan periksa SHEIN dan Wildberries untuk produk yang terlihat seperti barang di foto.\n✅ Menghidupkan atau mematikan mesin pencari dan menyusun ulang di “Settings”. Preferensi Anda terbawa setelah pembaruan.\n✅ Pilih satu, beberapa, atau semua mesin yang diaktifkan. Masing-masing membuka hasil di tabnya sendiri sehingga Anda dapat membandingkannya.\n\nCari dengan gambar lewat klik kanan\n⚡ Klik kanan gambar di halaman web dan pilih mesin dari menu ekstensi untuk mencarinya.\n⚡ Pilih “All enabled engines” untuk menjalankan pencarian yang sama dengan semua penyedia yang diaktifkan dari submenu.\n⚡ Pilih “Open image” untuk memeriksa gambar itu sendiri di tab terpisah sebelum menjalankan pencarian.\n⚡ Saat pemasangan baru, ekstensi mencari gambar terdekat dan ukuran foto yang Anda klik.\n\nCari dengan tangkapan layar\n✂️ Klik ikon ekstensi di toolbar untuk membuka panel samping Chrome di sebelah halaman saat ini.\n✂️ Pilih “Capture area” dan gambar persegi panjang di sekitar bagian halaman terlihat yang ingin Anda periksa.\n✂️ Hilangkan keterangan, menu, dan kekacauan agar pemotongan tetap fokus pada item yang ingin Anda cari.\n✂️ Pilih “Use capture”, periksa pratinjau krop, dan klik “Telusuri dengan gambar” setelah memilih mesin Anda.\n✂️ Jika “Capture area” hilang, tempel atau unggah tangkapan layar yang Anda ambil dan cari dari panel.\n\nTelusuri berdasarkan foto, papan klip, atau URL\n⬆️ Klik “Choose file” untuk menambahkan gambar atau tangkapan layar yang disimpan. Periksa pratinjau dan pilih penyedia yang ingin Anda gunakan.\n⬆️ Seret dan lepas hingga tiga file di panel samping. Klik thumbnail untuk meninjaunya sebelum Anda melakukan pencarian.\n⬆️ Tempelkan gambar yang disalin atau tautan langsung dari papan klip Anda. Tombol “Paste” mungkin meminta akses ke clipboard Anda.\n⬆️ Masukkan alamat HTTP atau HTTPS langsung di “Image link”, lalu pilih “Pratinjau gambar” untuk mengonfirmasi bahwa itu gambar yang benar.\n⬆️ Jika pratinjau tautan gagal dimuat, Anda masih dapat mencari berdasarkan URL dengan penyedia yang mendukung jenis tautan ini.\n⬆️ Jika mesin bertanda “Upload only”, simpan gambar dan klik “Choose file” untuk menjalankan pemeriksaan dengan penyedia yang sama.\n\nApa yang harus dicari dalam hasilnya\n⭐ Temukan sumber gambar dengan memeriksa tanggal halaman, keterangan, dan kredit pada halaman yang menampilkan foto yang sama.\n⭐ Ikuti kredit kembali ke penerbit atau pencipta dan periksa bagaimana mereka mendeskripsikan, memberi tanggal, dan menyajikan gambar tersebut.\n⭐ Temukan gambar beresolusi lebih tinggi dengan membandingkan dimensi salinan pada beberapa halaman dan daftar yang cocok.\n⭐ Temukan gambar serupa dan catat apakah kecocokannya menunjukkan subjek yang sama, potongan alternatif, atau tampilan kedua.\n⭐ Coba penyedia kedua jika rangkaian hasil pertama menunjukkan terlalu sedikit kecocokan atau ada detail yang Anda minati.\n⭐ Gunakan pencarian produk berdasarkan gambar untuk mencocokkan item dari foto yang disimpan, gambar daftar, atau tangkapan layar yang dipotong.\n⭐ Bandingkan bentuk dan pola produk antar vendor untuk mengetahui kecocokan yang mirip dengan barang yang Anda cari.\n⭐ Lihat di mana gambar digunakan kembali. Bandingkan tanggal dan keterangan untuk memeriksa bagaimana masing-masing penerbit menyajikan gambar tersebut.\n\nApa yang dikirim ke penyedia\nℹ️ Penyedia pilihan Anda menerima gambar atau URL-nya saat Anda menjalankan pencarian, bergantung pada masukan.\nℹ️ Ekstensi mungkin menyimpan file untuk sementara di browser Anda sambil mempersiapkannya untuk penyedia.\nℹ️ Pratinjau tautan gambar langsung dapat menghubungi situs yang menyajikannya sebelum Anda meluncurkan pencarian.\nℹ️ Setiap penyedia menangani masukan Anda berdasarkan aturannya sendiri. Periksa pratinjau sebelum Anda mengirim file.\n\nMemulai di Chrome\n▶️ Pilih Tambahkan ke Chrome dan buka menu Ekstensi untuk menyematkan ekstensi ini ke toolbar Anda.\n▶️ Buka panel samping dan masukkan gambar yang disimpan untuk mencoba ekstensi ini dengan foto Anda sendiri.\n▶️ Pilih dua penyedia dan bandingkan hasilnya di tab yang terbuka dari pencarian pertama Anda."
   },
   "extensionName": {
-    "message": "Cari Gambar Serupa"
+    "message": "Cari Gambar Serupa",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Cari gambar dengan foto di Chrome. Klik kanan atau gunakan tangkapan layar untuk membandingkan hasil dari 10 mesin pencari."
+    "message": "Cari gambar dengan foto di Chrome. Klik kanan atau gunakan tangkapan layar untuk membandingkan hasil dari 10 mesin pencari.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "semua mesin pencari",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Telusuri gambar dengan semua mesin telusur",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Telusuri gambar dengan $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Telusuri gambar dengan semua mesin telusur",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Buka gambar",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Bagikan gambar",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Telusuri gambar dengan semua mesin telusur",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Telusuri gambar dengan $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Mesin telusur",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Mengontrol mesin pencari dan menyesuaikan pesanan mereka (seret dan lepas)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Hasil dari Pinterest: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Muat lebih banyak hasil",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Memuat lebih banyak hasil…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Tidak dapat memuat lebih banyak hasil. Coba lagi.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest tidak menemukan hasil yang cocok dengan gambar ini.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Mode pencarian",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Telusuri gambar dengan semua mesin telusur",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Menu klik kanan",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Semua mesin telusur aktif",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Hanya semua sekaligus",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Semua sekaligus atau satu per satu",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Semua sekaligus atau satu per satu",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Hanya satu per satu",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Hanya satu per satu",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Tampilkan di menu klik kanan",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Gunakan tautan gambar yang dipilih",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Unggah gambar yang dipilih",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Pilih area",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Gambar terbuka",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Bagikan gambar",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Bar alat browser",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Menu browser",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Dari toolbar browser",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Dari popup toolbar browser",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Menonaktifkan",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Dari menu browser",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Dari menu popup browser",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Menonaktifkan",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Pilih URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Pilih gambar",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Penangkapan",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Periksa",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Pilih URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Pilih gambar",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Penangkapan",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Unggah gambar",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Tautan gambar",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Mengidentifikasi gambar dari clipboard",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Mesin telusur aktif tersedia di panel samping dan menu klik kanan.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Mulai pencarian dengan mengklik kanan gambar halaman web.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Pilih perintah penelusuran yang ditampilkan. Opsi Nonaktif menyembunyikan menu ekstensi.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Pilih cara ekstensi mengambil gambar ketika Anda menelusuri dari menu klik kanan.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Cari juga gambar yang bertumpuk dengan atau berada di dekat gambar yang diklik.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Cari juga versi lain dari gambar yang tersedia di halaman.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Mengirim file gambar ke mesin telusur yang mungkin memblokir tautannya.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Tampilkan “Buka gambar” di menu klik kanan dan pilih tempat gambar dibuka.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Buka gambar yang diklik sendiri.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Gunakan pemirsa gambar di ekstensi browser saat membuka gambar.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Kirim gambar yang diklik menggunakan menu berbagi sistem operasi Anda.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Mengubah gambar WebP dan AVIF ke PNG untuk berbagi.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Pilih cara untuk memberikan gambar dari toolbar.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Pilih di mana opsi untuk mencari semua mesin muncul.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Gunakan gambar dari papan klip saat halaman upload dibuka.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Pilih tema terang atau gelap, atau ikuti setelan sistem.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Tab saat ini tetap aktif saat hasil penelusuran dibuka.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Pilih kontrol yang pertama kali menerima fokus saat beralih ke panel samping.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Periksa gambar papan klip sebelum mencari.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Tampilkan logo penyedia bersama nama mesin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Nonaktifkan opsi ini untuk mendapatkan hasil Google untuk Amerika Serikat.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Pilih versi .com atau .ru dari Yandex untuk pencarian.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Berbagai",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Buka tab baru di latar belakang",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Tema",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Default sistem",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Terang",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Gelap",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Tampilkan ikon mesin pencari",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Biarkan Google memilih wilayah",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Cari gambar di dekatnya",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Temukan ukuran gambar alternatif",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Upload ke mesin yang mungkin memblokir tautan",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Mengubah gambar yang dibagikan",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Selalu buka gambar di pemirsa",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Konfirmasi gambar dari clipboard",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Situs Yandex",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Pilih gambar",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Pilih gambar $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Permit diperlukan",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Izinkan $ENGINE$ untuk mengakses data gambar kanvas Anda untuk mencari dengan gambar. Izin dapat dikelola dari alamat bar browser.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Pilih gambar",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Pilih area",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Batal",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Tutup",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Periksa",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Tempel",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Gunakan tangkapan layar",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Telusuri",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Buka gambar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Bagikan gambar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Menu",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Mode pencarian",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Setelan",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Pin ke toolbar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Unpin dari toolbar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Gambar yang jelas",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Buka gambar asli",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Salin tautan",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Tautan gambar disalin.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Tidak bisa menyalin linknya. Coba lagi.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Pratinjau tidak tersedia.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Menelusuri…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Salin tautan",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Tutup",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Halaman terbuka",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Pilih gambar",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Tarik gambar di sini",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Turunkan gambar di sini",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Gambar terbesar",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Gambar yang paling luas",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Gambar tertinggi",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Tautan gambar",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Setelan",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Periksa",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Gambar",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Buka gambar",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Bagikan gambar",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Setelan",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "URL halaman tidak valid.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Sidang telah berakhir.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Sidang telah berakhir. Coba cari lagi gambar di $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Gambar yang diunggah terlalu besar. $ENGINE$ menerima gambar hingga $SIZE$ dalam ukuran.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "URL gambar tidak valid.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Pencarian gambar yang dimuat dari URL file lokal tidak didukung.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Pencarian URL gambar hanya didukung dari popup toolbar browser. Kunjungi opsi ekstensi untuk memilih mode pencarian yang berbeda.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Pencarian URL gambar hanya didukung dari menu popup browser. Kunjungi opsi ekstensi untuk memilih mode pencarian yang berbeda.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Barang-barang yang dipilih bukan gambar.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Pilih gambar yang lebih sedikit. Sampai tiga gambar dapat diunggah sekaligus.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Penelusuran gambar dengan $ENGINE$ gagal.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ meminta Anda untuk memverifikasi akses. Lengkapkan cek di tabnya, lalu coba lagi jika perlu.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Masuk ke $ENGINE$ di tabnya, lalu coba lagi cari gambar.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ menolak akses ke halaman pencarian. Periksa tab penyedia untuk rincian.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Lihatlah permintaan cookie IKEA. Pencarian akan dimulai jika ikon kamera tersedia.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Toko IKEA ini tidak menunjukkan ikon kamera. Ketersediaan tergantung pada toko dan pengaturan cookie.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica membutuhkan langganan aktif untuk upload gambar. Jika Anda memiliki satu, masuk dan coba lagi pencarian.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Selesai pencarian di PimEyes. Ulasan syarat dan gunakan Upload Your Photo di halaman.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Aksara konten tidak diizinkan di halaman ini.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Tidak ada gambar yang ditemukan. Coba cari lagi dengan memilih gambar.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Gambar yang dipilih tidak dapat dibagikan.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Mesin pencari yang dipilih tidak mendukung metode pencarian saat ini.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Pilih area halaman untuk diambil sebelum mencari.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Aktifkan mesin pencari di Settings untuk mulai mencari.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Mesin pencari ini tidak aktif. Pilih mesin lain atau aktifkan di Setelan.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Tidak dapat mengakses hasil halaman pencarian. Kunjungi Menu > Ekstensi dan aktifkan opsi \"Memungkinkan akses ke hasil halaman pencarian\" untuk ekstensi.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Mulai ulang browser untuk perubahan yang akan berlaku.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Tidak bisa mendapatkan data dari papan klip.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Tidak bisa menambahkan data ke papan klip.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Tidak bisa mengakses data kanvas. Coba cari lagi dan biarkan $ENGINE$ mengakses data gambar kanvas Anda.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Ada yang salah. Halaman web tidak bisa dianalisis.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Ada yang salah. Buka konsol browser untuk lebih banyak detail.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Setelan"
+  },
+  "ui_retry": {
+    "message": "Coba lagi"
+  },
+  "panel_newSearch": {
+    "message": "Penelusuran baru"
+  },
+  "panel_pageCapture": {
+    "message": "Catatan halaman"
+  },
+  "panel_chooseImage": {
+    "message": "Pilih gambar"
+  },
+  "panel_chooseFile": {
+    "message": "Pilih file"
+  },
+  "panel_pasteLabel": {
+    "message": "Tempel gambar atau tautan"
+  },
+  "panel_captureArea": {
+    "message": "Tangkap area"
+  },
+  "panel_dropHint": {
+    "message": "Letakkan gambar di bagian mana pun dalam panel ini."
+  },
+  "panel_imageLink": {
+    "message": "Tautan gambar"
+  },
+  "panel_previewLink": {
+    "message": "Pratinjau gambar"
+  },
+  "panel_linkPrivacy": {
+    "message": "Pratinjau dapat menghubungi situs tempat gambar dihosting."
+  },
+  "panel_selectedImage": {
+    "message": "Gambar yang dipilih"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Pratinjau tidak tersedia. Anda masih bisa menelusuri dengan file ini."
+  },
+  "panel_urlPreview": {
+    "message": "Pratinjau URL Gambar"
+  },
+  "panel_loadingPreview": {
+    "message": "Memuat pratinjau…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Pratinjau tidak tersedia. Anda masih bisa menelusuri dengan tautan ini."
+  },
+  "panel_imagePreviews": {
+    "message": "Pratinjau gambar"
+  },
+  "panel_chooseEngines": {
+    "message": "Pilih mesin telusur"
+  },
+  "panel_enableEngines": {
+    "message": "Aktifkan mesin telusur"
+  },
+  "panel_openTabs": {
+    "message": "Buka tab"
+  },
+  "panel_manageEngines": {
+    "message": "Kelola mesin telusur"
+  },
+  "panel_filterEnabled": {
+    "message": "Filter mesin telusur aktif"
+  },
+  "panel_filterEngines": {
+    "message": "Filter mesin telusur"
+  },
+  "panel_availableEngines": {
+    "message": "Mesin telusur yang tersedia"
+  },
+  "ui_clearFilter": {
+    "message": "Hapus filter"
+  },
+  "ui_openSettings": {
+    "message": "Buka setelan"
+  },
+  "panel_uploadOnly": {
+    "message": "Hanya unggah file"
+  },
+  "ui_done": {
+    "message": "Selesai"
+  },
+  "settings_showEnabled": {
+    "message": "Tampilkan yang aktif saja"
+  },
+  "settings_addEngines": {
+    "message": "Mesin telusur lainnya"
+  },
+  "settings_findEngines": {
+    "message": "Temukan mesin telusur"
+  },
+  "settings_searchAllEngines": {
+    "message": "Filter mesin telusur"
+  },
+  "ui_undo": {
+    "message": "Urungkan"
+  },
+  "settings_dragReorder": {
+    "message": "Seret untuk mengubah urutan"
+  },
+  "settings_moveUp": {
+    "message": "Pindahkan ke atas"
+  },
+  "settings_moveDown": {
+    "message": "Pindahkan ke bawah"
+  },
+  "settings_contextMenu": {
+    "message": "Menu klik kanan"
+  },
+  "settings_showOnRightClick": {
+    "message": "Tampilkan di menu klik kanan"
+  },
+  "settings_menuLayout": {
+    "message": "Opsi menu"
+  },
+  "ui_off": {
+    "message": "Nonaktif"
+  },
+  "settings_imageTab": {
+    "message": "Di tab terpisah"
+  },
+  "settings_extensionViewer": {
+    "message": "Penampil gambar"
+  },
+  "settings_advancedMenu": {
+    "message": "Opsi menu lanjutan"
+  },
+  "settings_imageInput": {
+    "message": "Sumber gambar"
+  },
+  "settings_addOpenImage": {
+    "message": "Tambahkan perintah untuk membuka gambar ke menu"
+  },
+  "settings_addShareImage": {
+    "message": "Tambahkan perintah untuk berbagi gambar ke menu"
+  },
+  "settings_preferences": {
+    "message": "Preferensi"
+  },
+  "settings_advanced": {
+    "message": "Setelan lanjutan"
+  },
+  "settings_startingFocus": {
+    "message": "Fokus awal di panel samping"
+  },
+  "panel_findMatches": {
+    "message": "Temukan gambar yang cocok"
+  },
+  "panel_yourImage": {
+    "message": "Gambar Anda"
+  },
+  "panel_openingCapture": {
+    "message": "Membuka alat tangkapan layar…"
+  },
+  "panel_preparingCapture": {
+    "message": "Menyiapkan tangkapan layar…"
+  },
+  "panel_captureInstruction": {
+    "message": "Seret untuk memilih area halaman, lalu klik “Gunakan tangkapan layar”."
+  },
+  "panel_linkTooLong": {
+    "message": "Tautan gambar tidak boleh lebih dari 2.048 karakter."
+  },
+  "panel_invalidLink": {
+    "message": "Masukkan tautan langsung ke gambar yang diawali http:// atau https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Perlu file gambar"
+  },
+  "panel_preparingImage": {
+    "message": "Menyiapkan gambar…"
+  },
+  "panel_searchImage": {
+    "message": "Telusuri dengan gambar"
+  },
+  "panel_captureNoPage": {
+    "message": "Buka halaman web dan coba menangkap lagi."
+  },
+  "panel_captureUnavailable": {
+    "message": "Tangkapan layar tidak bisa diambil di halaman ini. Coba halaman web lain."
+  },
+  "panel_captureTabChanged": {
+    "message": "Anda beralih tab. Mulai tangkapan layar baru di halaman yang diinginkan."
+  },
+  "panel_capturePageChanged": {
+    "message": "Halaman berubah. Mulai tangkapan layar baru."
+  },
+  "panel_captureTabClosed": {
+    "message": "Tab yang sedang diambil tangkapan layarnya telah ditutup."
+  },
+  "panel_captureFailed": {
+    "message": "Area tersebut tidak dapat diambil tangkapan layarnya. Mulai tangkapan layar baru dan coba lagi."
+  },
+  "panel_noActiveTab": {
+    "message": "Tidak ada tab aktif. Buka tab, lalu coba lagi."
+  },
+  "panel_prepareFailed": {
+    "message": "Tidak bisa mempersiapkan setiap gambar. Mulai pencarian baru dan pilih gambar lagi."
+  },
+  "panel_searchFailed": {
+    "message": "Penelusuran tidak dapat dimulai. Periksa mesin telusur yang aktif, lalu coba lagi."
+  },
+  "panel_searchRequested": {
+    "message": "Permintaan penelusuran dikirim. Lihat hasilnya di tab yang terbuka."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Tidak dapat memastikan penelusuran sudah dimulai. Periksa tab yang terbuka sebelum mencoba lagi."
+  },
+  "panel_dropFailed": {
+    "message": "Item yang dilepas tidak dapat digunakan. Pilih gambar atau tempel tautan langsungnya."
+  },
+  "panel_readingClipboard": {
+    "message": "Membaca papan klip…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Papan klip tidak dapat diakses. Gunakan pintasan keyboard untuk menempel di panel atau pilih file."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Salin gambar atau tautannya, lalu tempel di sini."
+  },
+  "panel_clipboardFailed": {
+    "message": "Papan klip tidak dapat dibaca. Coba pilih file."
+  },
+  "panel_preparingImages": {
+    "message": "Menyiapkan gambar…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Ukuran file gambar maksimal 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Pilih file gambar dan coba lagi."
+  },
+  "panel_readFilesFailed": {
+    "message": "File tidak dapat dibaca. Pilih file itu lagi."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Tidak bisa membuka pengaturan. Coba lagi."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Tidak ada mesin telusur aktif yang cocok dengan filter."
+  },
+  "panel_noEngines": {
+    "message": "Tidak ada mesin telusur yang aktif."
+  },
+  "settings_noMatches": {
+    "message": "Tidak ada mesin telusur yang cocok dengan filter."
+  },
+  "settings_enableEngine": {
+    "message": "Memungkinkan mesin untuk mulai mencari."
+  },
+  "settings_enableContextEngine": {
+    "message": "Memungkinkan mesin pencari untuk menambahkan perintah pencarian ke menu."
+  },
+  "settings_saving": {
+    "message": "Menyimpan perubahan…"
+  },
+  "settings_saveFailed": {
+    "message": "Beberapa perubahan tidak dapat diterapkan."
+  },
+  "settings_saved": {
+    "message": "Perubahan disimpan."
+  },
+  "panel_filePreview": {
+    "message": "Pratinjau: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Pilihan mesin telusur tidak disimpan."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Perlu file gambar",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Perlu file gambar",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Mulai penelusuran? Maksimal $COUNT$ tab akan dibuka.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Maksimal $COUNT$ tab",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Saat penelusuran, gambar atau tautannya dikirim ke mesin telusur yang dipilih."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ tersedia",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ dipilih",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Telusuri dengan $COUNT$ gambar",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ lainnya",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Tidak dapat memastikan penelusuran dengan $ENGINES$ sudah dimulai. Periksa tab yang terbuka sebelum mencoba lagi.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "$COUNT$ tab hasil dibuka dalam satu grup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "$COUNT$ tab hasil dibuka dalam satu grup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "$COUNT$ tab hasil dibuka.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "$COUNT$ tab hasil dibuka.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Tidak dapat memastikan penelusuran dengan $ENGINES$ sudah dimulai. Periksa tab yang terbuka sebelum mencoba lagi.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Pilihanmu sebelumnya tidak berubah."
+  },
+  "panel_maxImages": {
+    "message": "Pilih maksimal 3 gambar."
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ file dilewati.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ file dilewati.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ diaktifkan",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Seret atau gunakan panah untuk mengubah urutan"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ dinonaktifkan.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Pindahkan ke atas — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Pindahkan ke bawah — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Mesin telusur di menu: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ sekarang di posisi $POSITION$ dari $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Membuka panel pencarian..."
+  },
+  "pageStartup_panelError": {
+    "message": "Tidak bisa membuka panel pencarian."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Pembukaan pengaturan..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Tidak bisa membuka pengaturan."
+  },
+  "ui_reload": {
+    "message": "Muat ulang"
+  },
+  "localeCode": {
+    "message": "id",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

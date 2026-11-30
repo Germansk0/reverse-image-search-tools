@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "আপনার অভিজ্ঞতার রেটিং দিন"
+  },
+  "feedback_oneStar": {
+    "message": "এক তারকা"
+  },
+  "feedback_stars": {
+    "message": "৫-এর মধ্যে $COUNT$ তারা",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "রেটিং দেওয়ার অনুরোধ বন্ধ করুন"
+  },
+  "feedback_openError": {
+    "message": "পৃষ্ঠাটি খোলা যায়নি। আবার চেষ্টা করতে একটি তারা বেছে নিন।"
+  },
+  "feedback_opening": {
+    "message": "পৃষ্ঠা খোলা হচ্ছে…"
+  },
+  "feedback_saving": {
+    "message": "আপনার পছন্দ সেভ করা হচ্ছে…"
+  },
+  "feedback_saveError": {
+    "message": "আপনার পছন্দ সেভ করা যায়নি। আবার চেষ্টা করুন।"
+  },
+  "feedback_sendFeedback": {
+    "message": "ব্যক্তিগত মতামত পাঠান"
+  },
+  "feedback_reportProblem": {
+    "message": "সমস্যা জানান"
+  },
+  "feedback_helpHeading": {
+    "message": "সাহায্য ও প্রতিক্রিয়া"
+  },
+  "feedback_writeReview": {
+    "message": "Chrome Web Store-এ পর্যালোচনা লিখুন"
+  },
   "storeDesc": {
-    "message": "Chrome-এর এই এক্সটেনশনে ছবি দিয়ে সার্চ করে ছবির উৎস খুঁজুন, স্ক্রিনশট থেকে পণ্য শনাক্ত করুন বা মিল থাকা ছবি তুলনা করুন। Chrome-এর সাইড প্যানেলে কেটে নেওয়া অংশটি দেখে আপনার পছন্দের সার্চ ইঞ্জিনে পাঠান।\n\n10টি সার্চ ইঞ্জিন, 4টি ডিফল্টরূপে সক্রিয়\n✅ Google Lens, Bing Visual Search, Yandex Images, এবং TinEye একটি নতুন ইনস্টলে সক্ষম এবং নির্বাচন করা হয়েছে৷\n✅ “Settings” খুলুন এবং আপনার প্রথম অনুসন্ধানের জন্য ছয়টি ঐচ্ছিক প্রদানকারীর যেকোনো একটি সক্ষম করতে “Add engines” বেছে নিন।\n✅ একটি ভিন্ন সূচক অনুসন্ধান করতে Baidu বা Sogou ব্যবহার করে দেখুন, অথবা এর উত্সের একটি চিত্র খুঁজে পেতে SauceNAO ব্যবহার করুন৷\n✅ ধারনাগুলির জন্য Pinterest চেষ্টা করুন এবং ফটোতে একটি আইটেমের মতো দেখতে পণ্যগুলির জন্য SHEIN এবং Wildberries পরীক্ষা করুন৷\n✅ সার্চ ইঞ্জিন চালু বা বন্ধ করুন এবং সেগুলিকে “Settings” এ পুনরায় সাজান। আপনার পছন্দগুলি আপডেট করার পরে বহন করে।\n✅ এক, একাধিক বা সমস্ত সক্ষম ইঞ্জিন চয়ন করুন। প্রতিটি তার নিজস্ব ট্যাবে ফলাফল খোলে যাতে আপনি তাদের তুলনা করতে পারেন।\n\nডান ক্লিকে ছবি দিয়ে সার্চ\n⚡ একটি ওয়েব পৃষ্ঠায় একটি ছবিতে ডান ক্লিক করুন এবং এটি অনুসন্ধান করতে এক্সটেনশন মেনু থেকে একটি ইঞ্জিন নির্বাচন করুন৷\n⚡ সাবমেনু থেকে সমস্ত সক্ষম প্রদানকারীর সাথে একই লুকআপ চালানোর জন্য “All enabled engines” বেছে নিন।\n⚡ একটি লুকআপ চালানোর আগে একটি পৃথক ট্যাবে নিজেই ছবি পরিদর্শন করতে “Open image” চয়ন করুন৷\n⚡ একটি নতুন ইনস্টলে, এক্সটেনশনটি আপনার ক্লিক করা ছবির আশেপাশের ছবি এবং আকারের সন্ধান করে৷\n\nস্ক্রিনশট দিয়ে ছবি খোঁজা\n✂️ বর্তমান পৃষ্ঠার পাশে Chrome সাইড প্যানেল খুলতে টুলবারে এক্সটেনশন আইকনে ক্লিক করুন।\n✂️ “Capture area” চয়ন করুন এবং দৃশ্যমান পৃষ্ঠার যে অংশটি আপনি পরীক্ষা করতে চান তার চারপাশে একটি আয়তক্ষেত্র আঁকুন৷\n✂️ আপনি যে আইটেমটি অনুসন্ধান করতে চান তার উপর ক্রপ ফোকাস রাখতে ক্যাপশন, মেনু এবং বিশৃঙ্খলা বাদ দিন।\n✂️ “Use capture” নির্বাচন করুন, ক্রপ প্রিভিউ পরীক্ষা করুন এবং আপনার ইঞ্জিনগুলি বেছে নেওয়ার পরে “Search image” এ ক্লিক করুন৷\n✂️ “Capture area” অনুপস্থিত থাকলে, আপনার নেওয়া একটি স্ক্রিনশট পেস্ট করুন বা আপলোড করুন এবং প্যানেল থেকে অনুসন্ধান করুন।\n\nফটো, ক্লিপবোর্ড বা URL দ্বারা অনুসন্ধান করুন\n⬆️ একটি সংরক্ষিত ছবি বা স্ক্রিনশট যোগ করতে “Choose file”-এ ক্লিক করুন। পূর্বরূপ পরীক্ষা করুন এবং আপনি ব্যবহার করতে চান প্রদানকারী চয়ন করুন.\n⬆️ পাশের প্যানেলে তিনটি পর্যন্ত ফাইল টেনে আনুন। আপনি একটি অনুসন্ধান চালানোর আগে তাদের পর্যালোচনা করতে থাম্বনেল ক্লিক করুন.\n⬆️ আপনার ক্লিপবোর্ড থেকে একটি কপি করা ছবি বা সরাসরি লিঙ্ক পেস্ট করুন। “Paste” বোতামটি আপনার ক্লিপবোর্ডে অ্যাক্সেস চাইতে পারে।\n⬆️ “Image link”-এ সরাসরি HTTP বা HTTPS ঠিকানা লিখুন, তারপর সঠিক ছবি তা নিশ্চিত করতে “Preview link” নির্বাচন করুন।\n⬆️ লিঙ্ক প্রিভিউ লোড করতে ব্যর্থ হলে, আপনি এখনও এই ধরনের লিঙ্ক সমর্থন করে এমন একটি প্রদানকারীর সাথে URL দ্বারা অনুসন্ধান করতে পারেন।\n⬆️ যদি একটি ইঞ্জিন “Upload only” চিহ্নিত করা হয়, তাহলে ছবিটি সংরক্ষণ করুন এবং একই প্রদানকারীর সাথে একটি চেক চালানোর জন্য “Choose file” এ ক্লিক করুন৷\n\nফলাফলের জন্য কি দেখতে হবে\n⭐ ছবিটি কোথা থেকে এসেছে তা জানতে একই ছবি থাকা পৃষ্ঠাগুলোর প্রকাশের তারিখ, ক্যাপশন ও কৃতিত্বের তথ্য দেখুন।\n⭐ ক্রেডিটটি একজন প্রকাশক বা স্রষ্টার কাছে ফিরে যান এবং তারা কীভাবে ছবি বর্ণনা করেন, তারিখ দেন এবং উপস্থাপন করেন তা দেখুন।\n⭐ বেশ কয়েকটি মিলে যাওয়া পৃষ্ঠা এবং তালিকায় অনুলিপিগুলির মাত্রা তুলনা করে একটি উচ্চ-রেজোলিউশন চিত্র খুঁজুন।\n⭐ অনুরূপ চিত্রগুলি খুঁজুন এবং লক্ষ্য করুন যে মিলগুলি একই বিষয়, একটি বিকল্প ক্রপ, বা একটি দ্বিতীয় দৃশ্য দেখায় কিনা৷\n⭐ একটি দ্বিতীয় প্রদানকারীর চেষ্টা করুন যদি ফলাফলের প্রথম সেটটি খুব কম মিল দেখায় বা আপনার আগ্রহের বিবরণ মিস করে।\n⭐ একটি সংরক্ষিত ফটো, একটি তালিকার ছবি, বা একটি ক্রপ করা স্ক্রিনশট থেকে একটি আইটেম মেলানোর জন্য চিত্র দ্বারা পণ্য অনুসন্ধান ব্যবহার করুন৷\n⭐ আপনি যে আইটেমটির পরে আছেন তার থেকে একটি ঘনিষ্ঠ মিল বলতে বিক্রেতাদের মধ্যে একটি পণ্যের আকৃতি এবং প্যাটার্নের তুলনা করুন।\n⭐ দেখুন কোথায় একটি ছবি পুনরায় ব্যবহার করা হয়েছে। প্রতিটি প্রকাশক কীভাবে ছবিটি উপস্থাপন করেছে তা পরীক্ষা করতে তারিখ এবং ক্যাপশন তুলনা করুন।\n\nপ্রদানকারীদের কাছে কি পাঠানো হয়\nℹ️ ইনপুটের উপর নির্ভর করে আপনি যখন অনুসন্ধান চালান তখন আপনার নির্বাচিত প্রদানকারীরা ছবিটি বা এর URL পাবেন।\nℹ️ প্রদানকারীর জন্য প্রস্তুত করার সময় এক্সটেনশনটি আপনার ব্রাউজারে ফাইলটিকে সাময়িকভাবে সংরক্ষণ করতে পারে।\nℹ️ একটি সরাসরি ছবির লিঙ্কের প্রিভিউ করে আপনি আপনার অনুসন্ধান শুরু করার আগে এটি পরিবেশনকারী সাইটের সাথে যোগাযোগ করতে পারেন।\nℹ️ প্রতিটি প্রদানকারী তার নিজস্ব নিয়মের অধীনে আপনার ইনপুট পরিচালনা করে। আপনি ফাইল পাঠানোর আগে পূর্বরূপ চেক করুন.\n\nChrome এ শুরু করুন\n▶️ “Chrome-এ যোগ করুন” নির্বাচন করুন। তারপর Extensions মেনু খুলে এক্সটেনশনটি টুলবারে পিন করুন।\n▶️ পাশের প্যানেলটি খুলুন এবং আপনার নিজের ফটো দিয়ে এই এক্সটেনশনটি ব্যবহার করে দেখতে একটি সংরক্ষিত ছবিতে ড্রপ করুন৷\n▶️ দুটি প্রদানকারী বেছে নিন এবং আপনার প্রথম অনুসন্ধান থেকে খোলা ট্যাবগুলিতে ফলাফলের তুলনা করুন।"
+    "message": "Chrome-এর এই এক্সটেনশনে ছবি দিয়ে সার্চ করে ছবির উৎস খুঁজুন, স্ক্রিনশট থেকে পণ্য শনাক্ত করুন বা মিল থাকা ছবি তুলনা করুন। Chrome-এর সাইড প্যানেলে কেটে নেওয়া অংশটি দেখে আপনার পছন্দের সার্চ ইঞ্জিনে পাঠান।\n\n10টি সার্চ ইঞ্জিন, 4টি ডিফল্টরূপে সক্রিয়\n✅ Google Lens, Bing Visual Search, Yandex Images, এবং TinEye একটি নতুন ইনস্টলে সক্ষম এবং নির্বাচন করা হয়েছে৷\n✅ “Settings” খুলুন এবং আপনার প্রথম অনুসন্ধানের জন্য ছয়টি ঐচ্ছিক প্রদানকারীর যেকোনো একটি সক্ষম করতে “আরও সার্চ ইঞ্জিন” বেছে নিন।\n✅ একটি ভিন্ন সূচক অনুসন্ধান করতে Baidu বা Sogou ব্যবহার করে দেখুন, অথবা এর উত্সের একটি চিত্র খুঁজে পেতে SauceNAO ব্যবহার করুন৷\n✅ ধারনাগুলির জন্য Pinterest চেষ্টা করুন এবং ফটোতে একটি আইটেমের মতো দেখতে পণ্যগুলির জন্য SHEIN এবং Wildberries পরীক্ষা করুন৷\n✅ সার্চ ইঞ্জিন চালু বা বন্ধ করুন এবং সেগুলিকে “Settings” এ পুনরায় সাজান। আপনার পছন্দগুলি আপডেট করার পরে বহন করে।\n✅ এক, একাধিক বা সমস্ত সক্ষম ইঞ্জিন চয়ন করুন। প্রতিটি তার নিজস্ব ট্যাবে ফলাফল খোলে যাতে আপনি তাদের তুলনা করতে পারেন।\n\nডান ক্লিকে ছবি দিয়ে সার্চ\n⚡ একটি ওয়েব পৃষ্ঠায় একটি ছবিতে ডান ক্লিক করুন এবং এটি অনুসন্ধান করতে এক্সটেনশন মেনু থেকে একটি ইঞ্জিন নির্বাচন করুন৷\n⚡ সাবমেনু থেকে সমস্ত সক্ষম প্রদানকারীর সাথে একই লুকআপ চালানোর জন্য “All enabled engines” বেছে নিন।\n⚡ একটি লুকআপ চালানোর আগে একটি পৃথক ট্যাবে নিজেই ছবি পরিদর্শন করতে “Open image” চয়ন করুন৷\n⚡ একটি নতুন ইনস্টলে, এক্সটেনশনটি আপনার ক্লিক করা ছবির আশেপাশের ছবি এবং আকারের সন্ধান করে৷\n\nস্ক্রিনশট দিয়ে ছবি খোঁজা\n✂️ বর্তমান পৃষ্ঠার পাশে Chrome সাইড প্যানেল খুলতে টুলবারে এক্সটেনশন আইকনে ক্লিক করুন।\n✂️ “Capture area” চয়ন করুন এবং দৃশ্যমান পৃষ্ঠার যে অংশটি আপনি পরীক্ষা করতে চান তার চারপাশে একটি আয়তক্ষেত্র আঁকুন৷\n✂️ আপনি যে আইটেমটি অনুসন্ধান করতে চান তার উপর ক্রপ ফোকাস রাখতে ক্যাপশন, মেনু এবং বিশৃঙ্খলা বাদ দিন।\n✂️ “Use capture” নির্বাচন করুন, ক্রপ প্রিভিউ পরীক্ষা করুন এবং আপনার ইঞ্জিনগুলি বেছে নেওয়ার পরে “ছবি দিয়ে খুঁজুন” এ ক্লিক করুন৷\n✂️ “Capture area” অনুপস্থিত থাকলে, আপনার নেওয়া একটি স্ক্রিনশট পেস্ট করুন বা আপলোড করুন এবং প্যানেল থেকে অনুসন্ধান করুন।\n\nফটো, ক্লিপবোর্ড বা URL দ্বারা অনুসন্ধান করুন\n⬆️ একটি সংরক্ষিত ছবি বা স্ক্রিনশট যোগ করতে “Choose file”-এ ক্লিক করুন। পূর্বরূপ পরীক্ষা করুন এবং আপনি ব্যবহার করতে চান প্রদানকারী চয়ন করুন.\n⬆️ পাশের প্যানেলে তিনটি পর্যন্ত ফাইল টেনে আনুন। আপনি একটি অনুসন্ধান চালানোর আগে তাদের পর্যালোচনা করতে থাম্বনেল ক্লিক করুন.\n⬆️ আপনার ক্লিপবোর্ড থেকে একটি কপি করা ছবি বা সরাসরি লিঙ্ক পেস্ট করুন। “Paste” বোতামটি আপনার ক্লিপবোর্ডে অ্যাক্সেস চাইতে পারে।\n⬆️ “Image link”-এ সরাসরি HTTP বা HTTPS ঠিকানা লিখুন, তারপর সঠিক ছবি তা নিশ্চিত করতে “ছবির প্রিভিউ দেখুন” নির্বাচন করুন।\n⬆️ লিঙ্ক প্রিভিউ লোড করতে ব্যর্থ হলে, আপনি এখনও এই ধরনের লিঙ্ক সমর্থন করে এমন একটি প্রদানকারীর সাথে URL দ্বারা অনুসন্ধান করতে পারেন।\n⬆️ যদি একটি ইঞ্জিন “Upload only” চিহ্নিত করা হয়, তাহলে ছবিটি সংরক্ষণ করুন এবং একই প্রদানকারীর সাথে একটি চেক চালানোর জন্য “Choose file” এ ক্লিক করুন৷\n\nফলাফলের জন্য কি দেখতে হবে\n⭐ ছবিটি কোথা থেকে এসেছে তা জানতে একই ছবি থাকা পৃষ্ঠাগুলোর প্রকাশের তারিখ, ক্যাপশন ও কৃতিত্বের তথ্য দেখুন।\n⭐ ক্রেডিটটি একজন প্রকাশক বা স্রষ্টার কাছে ফিরে যান এবং তারা কীভাবে ছবি বর্ণনা করেন, তারিখ দেন এবং উপস্থাপন করেন তা দেখুন।\n⭐ বেশ কয়েকটি মিলে যাওয়া পৃষ্ঠা এবং তালিকায় অনুলিপিগুলির মাত্রা তুলনা করে একটি উচ্চ-রেজোলিউশন চিত্র খুঁজুন।\n⭐ অনুরূপ চিত্রগুলি খুঁজুন এবং লক্ষ্য করুন যে মিলগুলি একই বিষয়, একটি বিকল্প ক্রপ, বা একটি দ্বিতীয় দৃশ্য দেখায় কিনা৷\n⭐ একটি দ্বিতীয় প্রদানকারীর চেষ্টা করুন যদি ফলাফলের প্রথম সেটটি খুব কম মিল দেখায় বা আপনার আগ্রহের বিবরণ মিস করে।\n⭐ একটি সংরক্ষিত ফটো, একটি তালিকার ছবি, বা একটি ক্রপ করা স্ক্রিনশট থেকে একটি আইটেম মেলানোর জন্য চিত্র দ্বারা পণ্য অনুসন্ধান ব্যবহার করুন৷\n⭐ আপনি যে আইটেমটির পরে আছেন তার থেকে একটি ঘনিষ্ঠ মিল বলতে বিক্রেতাদের মধ্যে একটি পণ্যের আকৃতি এবং প্যাটার্নের তুলনা করুন।\n⭐ দেখুন কোথায় একটি ছবি পুনরায় ব্যবহার করা হয়েছে। প্রতিটি প্রকাশক কীভাবে ছবিটি উপস্থাপন করেছে তা পরীক্ষা করতে তারিখ এবং ক্যাপশন তুলনা করুন।\n\nপ্রদানকারীদের কাছে কি পাঠানো হয়\nℹ️ ইনপুটের উপর নির্ভর করে আপনি যখন অনুসন্ধান চালান তখন আপনার নির্বাচিত প্রদানকারীরা ছবিটি বা এর URL পাবেন।\nℹ️ প্রদানকারীর জন্য প্রস্তুত করার সময় এক্সটেনশনটি আপনার ব্রাউজারে ফাইলটিকে সাময়িকভাবে সংরক্ষণ করতে পারে।\nℹ️ একটি সরাসরি ছবির লিঙ্কের প্রিভিউ করে আপনি আপনার অনুসন্ধান শুরু করার আগে এটি পরিবেশনকারী সাইটের সাথে যোগাযোগ করতে পারেন।\nℹ️ প্রতিটি প্রদানকারী তার নিজস্ব নিয়মের অধীনে আপনার ইনপুট পরিচালনা করে। আপনি ফাইল পাঠানোর আগে পূর্বরূপ চেক করুন.\n\nChrome এ শুরু করুন\n▶️ “Chrome-এ যোগ করুন” নির্বাচন করুন। তারপর Extensions মেনু খুলে এক্সটেনশনটি টুলবারে পিন করুন।\n▶️ পাশের প্যানেলটি খুলুন এবং আপনার নিজের ফটো দিয়ে এই এক্সটেনশনটি ব্যবহার করে দেখতে একটি সংরক্ষিত ছবিতে ড্রপ করুন৷\n▶️ দুটি প্রদানকারী বেছে নিন এবং আপনার প্রথম অনুসন্ধান থেকে খোলা ট্যাবগুলিতে ফলাফলের তুলনা করুন।"
   },
   "extensionName": {
-    "message": "রিভার্স ইমেজ সার্চ"
+    "message": "রিভার্স ইমেজ সার্চ",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Chrome-এ ছবিতে ডান ক্লিক করে বা স্ক্রিনশট দিয়ে সার্চ করুন। ১০টি সার্চ ইঞ্জিনে মিল থাকা ছবি খুঁজে তুলনা করুন।"
+    "message": "Chrome-এ ছবিতে ডান ক্লিক করে বা স্ক্রিনশট দিয়ে সার্চ করুন। ১০টি সার্চ ইঞ্জিনে মিল থাকা ছবি খুঁজে তুলনা করুন।",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "সব সার্চ ইঞ্জিন",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "সব ইঞ্জিনে ছবিটি খুঁজুন",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$ দিয়ে ছবিটি খুঁজুন",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "সব ইঞ্জিনে ছবিটি খুঁজুন",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "ছবি খুলুন",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "ছবি শেয়ার করুন",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "সব ইঞ্জিনে ছবিটি খুঁজুন",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$ দিয়ে ছবিটি খুঁজুন",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "সার্চ ইঞ্জিন",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "সার্চ ইঞ্জিনগুলিকে ট্যাগ করুন এবং তাদের অর্ডারটি কাস্টমাইজ করুন (ড্র্যাগ এবং ড্রপ)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest-এর ফলাফল: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "আরও ফলাফল লোড করুন",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "আরও ফলাফল লোড হচ্ছে…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "আরও ফলাফল লোড করা যায়নি। আবার চেষ্টা করুন।",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest-এ এই ছবির সঙ্গে মেলে এমন কোনো ফলাফল পাওয়া যায়নি।",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "অনুসন্ধান মোড",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "সব ইঞ্জিনে ছবিটি খুঁজুন",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "ডান ক্লিকের মেনু",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "সব চালু সার্চ ইঞ্জিন",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "শুধু সব ইঞ্জিনে একসঙ্গে",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "একসঙ্গে বা আলাদা ইঞ্জিনে",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "একসঙ্গে বা আলাদা ইঞ্জিনে",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "শুধু আলাদা ইঞ্জিনে",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "শুধু আলাদা ইঞ্জিনে",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "ডান ক্লিকের মেনুতে দেখান",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "বেছে নেওয়া ছবির লিঙ্ক ব্যবহার করুন",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "বেছে নেওয়া ছবি আপলোড করুন",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "একটি অংশ বেছে নিন",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "খোলা ছবি",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "চিত্র শেয়ার করুন",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "ব্রাউজার টুলবার",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "ব্রাউজার মেনু",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "ব্রাউজার টুলবার থেকে",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "ব্রাউজার টুলবার পপআপ থেকে",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "অক্ষম করা",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "ব্রাউজার মেনু থেকে",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "ব্রাউজার মেনু পপআপ থেকে",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "অক্ষম করা",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL নির্বাচন করুন",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "চিত্র নির্বাচন করুন",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "ধরা",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "ব্রাউজ",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL নির্বাচন করুন",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "চিত্র নির্বাচন করুন",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "ধরা",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "ছবি আপলোড করুন",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "ছবির লিঙ্ক",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "ক্লিপবোর্ড থেকে চিত্র সনাক্ত করুন",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "চালু সার্চ ইঞ্জিনগুলো সাইড প্যানেল ও ডান ক্লিকের মেনুতে পাওয়া যায়।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "একটি ওয়েবপৃষ্ঠার চিত্রের ডান ক্লিক করে অনুসন্ধান শুরু করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "কোন অনুসন্ধান কমান্ডগুলো মেনুতে দেখাবেন তা বেছে নিন। বন্ধ করলে এক্সটেনশনের মেনু লুকানো হবে।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "ডান ক্লিকের মেনু থেকে খুঁজলে এক্সটেনশন কীভাবে ছবি নেবে তা বেছে নিন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "ক্লিক করা ছবির ওপর থাকা বা কাছাকাছি ছবিগুলোও খোঁজা হয়।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "পৃষ্ঠায় থাকা ছবিটির অন্য সংস্করণও খুঁজুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "ছবির লিঙ্ক ব্লক করতে পারে এমন সার্চ ইঞ্জিনে ছবির ফাইল পাঠানো হয়।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "ডান ক্লিকের মেনুতে «ছবি খুলুন» দেখান এবং ছবি কোথায় খুলবে তা বেছে নিন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "ক্লিক করা ছবিটি নিজে থেকেই খুলুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "একটি চিত্র খোলার সময় ব্রাউজার এক্সটেনশনে চিত্র ভিউয়ার ব্যবহার করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "আপনার অপারেটিং সিস্টেমের শেয়ারিং মেনু ব্যবহার করে ক্লিক করা ছবিটি প্রেরণ করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "ভাগ করার জন্য ওয়েবপি এবং এভিআইএফ চিত্রগুলিকে পিএনজি-তে রূপান্তর করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "টুলবার থেকে কিভাবে একটি চিত্র প্রদান করবেন তা নির্বাচন করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "সব ইঞ্জিন সার্চ করার বিকল্পটি কোথায় প্রদর্শিত হবে তা নির্বাচন করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "আপলোড পাতা খোলার সময় ক্লিপবোর্ড থেকে একটি চিত্র ব্যবহার করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "হালকা বা গাঢ় থিম বেছে নিন, অথবা সিস্টেমের সেটিং ব্যবহার করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "অনুসন্ধানের ফল খুললেও বর্তমান ট্যাবটি সক্রিয় থাকে।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "সাইড প্যানেলে গেলে প্রথমে কোন কন্ট্রোলে ফোকাস যাবে তা বেছে নিন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "অনুসন্ধান করার আগে একটি ক্লিপবোর্ড ছবি পরীক্ষা করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "ইঞ্জিনের নামের সাথে সরবরাহকারীর লোগো দেখান।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "যুক্তরাষ্ট্রের Google ফলাফল পেতে এই বিকল্পটি বন্ধ করুন।",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "অনুসন্ধানের জন্য ইয়ানডেক্সের .com বা .ru সংস্করণ নির্বাচন করুন।",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "বিভিন্ন",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "ব্যাকগ্রাউন্ডে নতুন ট্যাব খুলুন",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "থিম",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "সিস্টেমের ডিফল্ট",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "হালকা",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "গাঢ়",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "সার্চ ইঞ্জিন আইকন দেখান",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "গুগলকে অঞ্চল নির্বাচন করতে দিন",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "কাছাকাছি ছবি খুঁজুন",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "বিকল্প চিত্রের আকার খুঁজুন",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "যে ইঞ্জিনগুলি লিঙ্ক ব্লক করতে পারে তাদের আপলোড করুন",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "শেয়ার করা ছবিগুলি রূপান্তর করুন",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "ভিউয়ারের মধ্যে সবসময় ছবি খুলুন",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "ক্লিপবোর্ড থেকে ছবি নিশ্চিত করুন",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "ইয়ানডেক্স সাইট",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "চিত্র নির্বাচন করুন",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "ছবি নির্বাচন করুন $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "অনুমতি প্রয়োজন",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "$ENGINE$ আপনার ক্যানভাস ইমেজ ডেটা অ্যাক্সেস করতে অনুমতি দিন একটি ইমেজের সাথে অনুসন্ধান করতে. অনুমতিটি ব্রাউজারের ঠিকানা বারের মাধ্যমে পরিচালনা করা যায়।",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "চিত্র নির্বাচন করুন",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "একটি অংশ বেছে নিন",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "বাতিল",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "বন্ধ করুন",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "ব্রাউজ",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "পেস্ট করুন",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "স্ক্রিনশট ব্যবহার করুন",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "খুঁজুন",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "ছবি খুলুন",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "ছবি শেয়ার করুন",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "মেনু",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "অনুসন্ধান মোড",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "সেটিংস",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "টুলবারের পিন",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "টুলবার থেকে আনপিন",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "পরিষ্কার চিত্র",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "মূল ছবি খুলুন",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "লিঙ্ক কপি করুন",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "ছবির লিঙ্ক কপি হয়েছে।",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "লিঙ্কটি কপি করতে পারিনি। দয়া করে আবার চেষ্টা করুন।",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "প্রিভিউ পাওয়া যাচ্ছে না।",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "খোঁজা হচ্ছে…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "লিঙ্ক কপি করুন",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "বন্ধ করুন",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "খোলা পৃষ্ঠা",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "চিত্র নির্বাচন করুন",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "ছবিগুলো এখানে টেনে আনুন",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "ছবিগুলো এখানে ফেলে দিন",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "বৃহত্তম চিত্র",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "বৃহত্তম চিত্র",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "সর্বোচ্চ চিত্র",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "ছবির লিঙ্ক",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "সেটিংস",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "ব্রাউজ",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "চিত্র",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "ছবি খুলুন",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "ছবি শেয়ার করুন",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "সেটিংস",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "পৃষ্ঠাটির URL বৈধ নয়।",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "সেশন শেষ হয়েছে।",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "সেশন শেষ হয়েছে। $ENGINE$-এ ছবিটা আবার খুঁজতে চেষ্টা করুন।",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "আপলোড করা ছবিটি খুব বড়। $ENGINE$ $SIZE$ পর্যন্ত আকারের ছবি গ্রহণ করে।",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "ছবির URL বৈধ নয়।",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "স্থানীয় ফাইল URL থেকে লোড করা চিত্রগুলি অনুসন্ধান করা সমর্থিত নয়।",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "চিত্র URL অনুসন্ধান শুধুমাত্র ব্রাউজার টুলবার পপআপ থেকে সমর্থিত। অন্য অনুসন্ধান মোড নির্বাচন করতে এক্সটেনশনের বিকল্পগুলি দেখুন।",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "চিত্র URL অনুসন্ধান শুধুমাত্র ব্রাউজার মেনু পপআপ থেকে সমর্থিত. অন্য অনুসন্ধান মোড নির্বাচন করতে এক্সটেনশনের বিকল্পগুলি দেখুন।",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "নির্বাচিত আইটেমগুলো ছবি নয়।",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "কম ছবি নির্বাচন করুন। একসাথে তিনটি ছবি আপলোড করা যাবে।",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "$ENGINE$ দিয়ে ছবিটি খোঁজা যায়নি।",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ আপনাকে অ্যাক্সেস যাচাই করতে বলছে। তার ট্যাবে চেকটি সম্পূর্ণ করুন, তারপর প্রয়োজন হলে আবার চেষ্টা করুন।",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "তার ট্যাবে $ENGINE$ এ লগইন করুন, তারপর ছবি অনুসন্ধান আবার চেষ্টা করুন.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ তার অনুসন্ধান পৃষ্ঠায় অ্যাক্সেস অস্বীকার করেছে। বিস্তারিত জানতে সরবরাহকারীর ট্যাবটি দেখুন।",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "আইকেএ কুকিজ প্রম্পটটি দেখুন। ক্যামেরা আইকন পাওয়া গেলে অনুসন্ধান শুরু হবে।",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "আইকেএ এর এই দোকানে ক্যামেরার আইকন ছিল না। উপলব্ধতা দোকান এবং তার কুকি সেটিংসের উপর নির্ভর করে।",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "লেক্সিয়ায় ছবি আপলোডের জন্য সক্রিয় সাবস্ক্রিপশন প্রয়োজন। যদি আপনার কাছে থাকে, সাইন ইন করুন এবং আবার চেষ্টা করুন।",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "পিমইয়েস-এ অনুসন্ধান শেষ করুন। এর শর্তাবলী পর্যালোচনা করুন এবং তার পাতায় আপনার ছবি আপলোড করুন ব্যবহার করুন।",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "এই পাতায় কন্টেন্ট স্ক্রিপ্ট ব্যবহার করা যাবে না।",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "কোন ছবি পাওয়া যায়নি। একটি ছবি নির্বাচন করে আবার অনুসন্ধান করুন।",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "নির্বাচিত ছবিটি শেয়ার করা যাবে না।",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "নির্বাচিত সার্চ ইঞ্জিন বর্তমান সার্চ পদ্ধতি সমর্থন করে না।",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "অনুসন্ধান করার আগে একটি পৃষ্ঠা এলাকা নির্বাচন করুন।",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "সেটিংস-এ সার্চ ইঞ্জিনকে সার্চ শুরু করতে সক্ষম করুন।",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "এই সার্চ ইঞ্জিনটি নিষ্ক্রিয়। সেটিংস থেকে অন্য ইঞ্জিন নির্বাচন করুন অথবা এটি সক্ষম করুন।",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "অনুসন্ধান পৃষ্ঠার ফলাফল অ্যাক্সেস করতে পারছি না। মেনু > এক্সটেনশন দেখুন এবং এক্সট্যানশনের জন্য \"অনুসন্ধান পৃষ্ঠার ফলাফলগুলিতে অ্যাক্সেস অনুমোদন করুন\" বিকল্পটি সক্ষম করুন।",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "পরিবর্তনগুলি কার্যকর হওয়ার জন্য ব্রাউজারটি পুনরায় চালু করুন।",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "ক্লিপবোর্ড থেকে কোনো তথ্য পাওয়া যাচ্ছে না।",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "ক্লিপবোর্ডে ডেটা যোগ করতে পারছি না।",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "ক্যানভাস ডেটা অ্যাক্সেস করতে পারছি না। আবার চেষ্টা করে দেখুন এবং $ENGINE$ আপনার ক্যানভাস চিত্র তথ্য অ্যাক্সেস করতে অনুমতি দিন.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "কিছু একটা ভুল হয়ে গেছে। ওয়েব পেজটি বিশ্লেষণ করা যায়নি।",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "কিছু একটা ভুল হয়ে গেছে। আরো বিস্তারিত জানতে ব্রাউজার কনসোল খুলুন।",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "সেটিংস"
+  },
+  "ui_retry": {
+    "message": "আবার চেষ্টা করুন"
+  },
+  "panel_newSearch": {
+    "message": "নতুন অনুসন্ধান"
+  },
+  "panel_pageCapture": {
+    "message": "পৃষ্ঠা ক্যাপচার"
+  },
+  "panel_chooseImage": {
+    "message": "চিত্র নির্বাচন করুন"
+  },
+  "panel_chooseFile": {
+    "message": "ফাইল বেছে নিন"
+  },
+  "panel_pasteLabel": {
+    "message": "ছবি বা লিঙ্ক পেস্ট করুন"
+  },
+  "panel_captureArea": {
+    "message": "অংশের স্ক্রিনশট নিন"
+  },
+  "panel_dropHint": {
+    "message": "এই প্যানেলের যেকোনো জায়গায় ছবি ছেড়ে দিন।"
+  },
+  "panel_imageLink": {
+    "message": "ছবির লিঙ্ক"
+  },
+  "panel_previewLink": {
+    "message": "ছবির প্রিভিউ দেখুন"
+  },
+  "panel_linkPrivacy": {
+    "message": "প্রিভিউ দেখাতে ছবি যে সাইটে আছে সেখানে অনুরোধ পাঠানো হতে পারে।"
+  },
+  "panel_selectedImage": {
+    "message": "নির্বাচিত চিত্র"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "প্রিভিউ পাওয়া যাচ্ছে না। তবে এই ফাইল দিয়ে খুঁজতে পারবেন।"
+  },
+  "panel_urlPreview": {
+    "message": "চিত্র URL প্রিভিউ"
+  },
+  "panel_loadingPreview": {
+    "message": "প্রিভিউ লোড হচ্ছে…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "প্রিভিউ পাওয়া যাচ্ছে না। তবে এই লিঙ্ক দিয়ে খুঁজতে পারবেন।"
+  },
+  "panel_imagePreviews": {
+    "message": "চিত্র পূর্বরূপ"
+  },
+  "panel_chooseEngines": {
+    "message": "সার্চ ইঞ্জিন বেছে নিন"
+  },
+  "panel_enableEngines": {
+    "message": "সার্চ ইঞ্জিন চালু করুন"
+  },
+  "panel_openTabs": {
+    "message": "ট্যাব খুলুন"
+  },
+  "panel_manageEngines": {
+    "message": "সার্চ ইঞ্জিন পরিচালনা করুন"
+  },
+  "panel_filterEnabled": {
+    "message": "চালু সার্চ ইঞ্জিন ফিল্টার করুন"
+  },
+  "panel_filterEngines": {
+    "message": "সার্চ ইঞ্জিন ফিল্টার করুন"
+  },
+  "panel_availableEngines": {
+    "message": "উপলভ্য সার্চ ইঞ্জিন"
+  },
+  "ui_clearFilter": {
+    "message": "ফিল্টার মুছুন"
+  },
+  "ui_openSettings": {
+    "message": "সেটিংস খুলুন"
+  },
+  "panel_uploadOnly": {
+    "message": "শুধু ফাইল আপলোড"
+  },
+  "ui_done": {
+    "message": "সম্পন্ন"
+  },
+  "settings_showEnabled": {
+    "message": "শুধু চালু ইঞ্জিন দেখান"
+  },
+  "settings_addEngines": {
+    "message": "আরও সার্চ ইঞ্জিন"
+  },
+  "settings_findEngines": {
+    "message": "সার্চ ইঞ্জিন খুঁজুন"
+  },
+  "settings_searchAllEngines": {
+    "message": "সার্চ ইঞ্জিন ফিল্টার করুন"
+  },
+  "ui_undo": {
+    "message": "আগের অবস্থায় ফেরান"
+  },
+  "settings_dragReorder": {
+    "message": "ক্রম বদলাতে টেনে সরান"
+  },
+  "settings_moveUp": {
+    "message": "ওপরে সরান"
+  },
+  "settings_moveDown": {
+    "message": "নিচে সরান"
+  },
+  "settings_contextMenu": {
+    "message": "ডান ক্লিকের মেনু"
+  },
+  "settings_showOnRightClick": {
+    "message": "ডান ক্লিকের মেনুতে দেখান"
+  },
+  "settings_menuLayout": {
+    "message": "মেনুর বিন্যাস"
+  },
+  "ui_off": {
+    "message": "বন্ধ"
+  },
+  "settings_imageTab": {
+    "message": "আলাদা ট্যাবে"
+  },
+  "settings_extensionViewer": {
+    "message": "ছবি দেখার সরঞ্জাম"
+  },
+  "settings_advancedMenu": {
+    "message": "মেনুর উন্নত বিকল্প"
+  },
+  "settings_imageInput": {
+    "message": "ছবির উৎস"
+  },
+  "settings_addOpenImage": {
+    "message": "মেনুতে ছবি খোলার জন্য একটি কমান্ড যোগ করুন"
+  },
+  "settings_addShareImage": {
+    "message": "মেনুতে ছবি শেয়ার করার জন্য একটি কমান্ড যোগ করুন"
+  },
+  "settings_preferences": {
+    "message": "পছন্দসমূহ"
+  },
+  "settings_advanced": {
+    "message": "উন্নত সেটিংস"
+  },
+  "settings_startingFocus": {
+    "message": "সাইড প্যানেলে শুরুর ফোকাস"
+  },
+  "panel_findMatches": {
+    "message": "মিলে যাওয়া ছবি খুঁজুন"
+  },
+  "panel_yourImage": {
+    "message": "আপনার ছবি"
+  },
+  "panel_openingCapture": {
+    "message": "স্ক্রিনশট টুল খোলা হচ্ছে…"
+  },
+  "panel_preparingCapture": {
+    "message": "স্ক্রিনশট প্রস্তুত করা হচ্ছে…"
+  },
+  "panel_captureInstruction": {
+    "message": "পৃষ্ঠায় টেনে একটি অংশ বেছে নিন, তারপর «স্ক্রিনশট ব্যবহার করুন» চাপুন।"
+  },
+  "panel_linkTooLong": {
+    "message": "ছবির লিঙ্ক ২,০৪৮ অক্ষরের বেশি হতে পারবে না।"
+  },
+  "panel_invalidLink": {
+    "message": "http:// বা https:// দিয়ে শুরু হওয়া ছবির সরাসরি লিঙ্ক লিখুন।"
+  },
+  "panel_uploadNeeded": {
+    "message": "ফাইল আপলোড করতে হবে"
+  },
+  "panel_preparingImage": {
+    "message": "ছবি প্রস্তুত করা হচ্ছে…"
+  },
+  "panel_searchImage": {
+    "message": "ছবি দিয়ে খুঁজুন"
+  },
+  "panel_captureNoPage": {
+    "message": "একটি ওয়েব পেজ খুলুন এবং আবার ক্যাপচার করার চেষ্টা করুন।"
+  },
+  "panel_captureUnavailable": {
+    "message": "এই পৃষ্ঠায় স্ক্রিনশট নেওয়া যায় না। অন্য একটি ওয়েবপৃষ্ঠায় চেষ্টা করুন।"
+  },
+  "panel_captureTabChanged": {
+    "message": "আপনি অন্য ট্যাবে গিয়েছেন। যে পৃষ্ঠার স্ক্রিনশট চান, সেখানে আবার শুরু করুন।"
+  },
+  "panel_capturePageChanged": {
+    "message": "পৃষ্ঠাটি বদলেছে। নতুন করে স্ক্রিনশট নেওয়া শুরু করুন।"
+  },
+  "panel_captureTabClosed": {
+    "message": "যে ট্যাব থেকে ছবি ক্যাপচার করছিলেন সেটি বন্ধ হয়েছে।"
+  },
+  "panel_captureFailed": {
+    "message": "ওই অংশের স্ক্রিনশট নেওয়া যায়নি। নতুন করে শুরু করে আবার চেষ্টা করুন।"
+  },
+  "panel_noActiveTab": {
+    "message": "কোনো সক্রিয় ট্যাব নেই। একটি ট্যাব খুলে আবার চেষ্টা করুন।"
+  },
+  "panel_prepareFailed": {
+    "message": "আমি সব ছবি প্রস্তুত করতে পারিনি। নতুন অনুসন্ধান শুরু করুন এবং আবার ছবিগুলো নির্বাচন করুন।"
+  },
+  "panel_searchFailed": {
+    "message": "অনুসন্ধান শুরু করা যায়নি। চালু সার্চ ইঞ্জিনগুলো দেখে আবার চেষ্টা করুন।"
+  },
+  "panel_searchRequested": {
+    "message": "অনুসন্ধানের অনুরোধ পাঠানো হয়েছে। খোলা ট্যাবগুলোতে ফলাফল দেখুন।"
+  },
+  "panel_searchUnconfirmed": {
+    "message": "অনুসন্ধান শুরু হয়েছে কি না নিশ্চিত হওয়া যায়নি। আবার চেষ্টা করার আগে খোলা ট্যাবগুলো দেখুন।"
+  },
+  "panel_dropFailed": {
+    "message": "ছেড়ে দেওয়া আইটেমটি ব্যবহার করা যায়নি। একটি ছবি বেছে নিন বা তার সরাসরি লিঙ্ক পেস্ট করুন।"
+  },
+  "panel_readingClipboard": {
+    "message": "ক্লিপবোর্ড থেকে পড়া হচ্ছে…"
+  },
+  "panel_clipboardDenied": {
+    "message": "ক্লিপবোর্ডে অ্যাক্সেস পাওয়া যায়নি। প্যানেলে কীবোর্ড শর্টকাট দিয়ে পেস্ট করুন অথবা একটি ফাইল বেছে নিন।"
+  },
+  "panel_clipboardEmpty": {
+    "message": "ছবি বা তার লিঙ্ক কপি করে এখানে পেস্ট করুন।"
+  },
+  "panel_clipboardFailed": {
+    "message": "ক্লিপবোর্ড থেকে পড়া যায়নি। একটি ফাইল বেছে দেখুন।"
+  },
+  "panel_preparingImages": {
+    "message": "ছবিগুলো প্রস্তুত করা হচ্ছে…"
+  },
+  "panel_imageTooLarge": {
+    "message": "ছবির ফাইল ৩০০ এমবির বেশি হতে পারবে না।"
+  },
+  "panel_invalidFile": {
+    "message": "একটি চিত্র ফাইল নির্বাচন করুন এবং আবার চেষ্টা করুন।"
+  },
+  "panel_readFilesFailed": {
+    "message": "ফাইলগুলো পড়া যায়নি। সেগুলো আবার বেছে নিন।"
+  },
+  "panel_openSettingsFailed": {
+    "message": "সেটিংস খুলতে পারলাম না। দয়া করে আবার চেষ্টা করুন।"
+  },
+  "panel_noMatchingEngines": {
+    "message": "এই ফিল্টারের সঙ্গে কোনো চালু সার্চ ইঞ্জিন মেলেনি।"
+  },
+  "panel_noEngines": {
+    "message": "কোনো সার্চ ইঞ্জিন চালু নেই।"
+  },
+  "settings_noMatches": {
+    "message": "এই ফিল্টারের সঙ্গে কোনো সার্চ ইঞ্জিন মেলেনি।"
+  },
+  "settings_enableEngine": {
+    "message": "ইঞ্জিনকে অনুসন্ধান শুরু করতে সক্ষম করুন।"
+  },
+  "settings_enableContextEngine": {
+    "message": "মেনুতে একটি অনুসন্ধান কমান্ড যোগ করার জন্য একটি অনুসন্ধানের ইঞ্জিন সক্ষম করুন।"
+  },
+  "settings_saving": {
+    "message": "পরিবর্তন সেভ করা হচ্ছে…"
+  },
+  "settings_saveFailed": {
+    "message": "কিছু পরিবর্তন প্রয়োগ করা যায়নি।"
+  },
+  "settings_saved": {
+    "message": "পরিবর্তন সেভ হয়েছে।"
+  },
+  "panel_filePreview": {
+    "message": "প্রিভিউঃ $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "সার্চ ইঞ্জিনের নির্বাচন সেভ হয়নি।"
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — ফাইল আপলোড করতে হবে",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — ফাইল আপলোড করতে হবে",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "অনুসন্ধান শুরু করবেন? সর্বোচ্চ $COUNT$টি ট্যাব খুলবে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "সর্বোচ্চ $COUNT$টি ট্যাব",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "অনুসন্ধানের সময় ছবি বা তার লিঙ্ক বেছে নেওয়া ইঞ্জিনে পাঠানো হয়।"
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "নির্বাচিত $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "$COUNT$টি ছবি দিয়ে খুঁজুন",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "আরও $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "$ENGINES$ দিয়ে অনুসন্ধান শুরু হয়েছে কি না নিশ্চিত হওয়া যায়নি। আবার চেষ্টা করার আগে খোলা ট্যাবগুলো দেখুন।",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "ফলাফলের $COUNT$টি ট্যাব একটি গ্রুপে খোলা হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "ফলাফলের $COUNT$টি ট্যাব একটি গ্রুপে খোলা হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "ফলাফলের $COUNT$টি ট্যাব খোলা হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "ফলাফলের $COUNT$টি ট্যাব খোলা হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ $ENGINES$ দিয়ে অনুসন্ধান শুরু হয়েছে কি না নিশ্চিত হওয়া যায়নি। আবার চেষ্টা করার আগে খোলা ট্যাবগুলো দেখুন।",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "আপনার আগের পছন্দটা অপরিবর্তিত।"
+  },
+  "panel_maxImages": {
+    "message": "সর্বোচ্চ ৩টি ছবি বেছে নিন।"
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$টি ফাইল বাদ দেওয়া হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$টি ফাইল বাদ দেওয়া হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ সক্ষম",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "ক্রম বদলাতে টেনে সরান বা তীর চিহ্ন ব্যবহার করুন"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ বন্ধ করা হয়েছে।",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "ওপরে সরান — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "নিচে সরান — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "মেনুর সার্চ ইঞ্জিন: $ENGINE$।",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$: $TOTAL$টির মধ্যে $POSITION$ নম্বরে।",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "সার্চ প্যানেল খুলছে..."
+  },
+  "pageStartup_panelError": {
+    "message": "সার্চ প্যানেল খুলতে পারলাম না।"
+  },
+  "pageStartup_optionsOpening": {
+    "message": "ওপেন সেটিং..."
+  },
+  "pageStartup_optionsError": {
+    "message": "সেটিং খুলতে পারলাম না।"
+  },
+  "ui_reload": {
+    "message": "আবার লোড করুন"
+  },
+  "localeCode": {
+    "message": "bn",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

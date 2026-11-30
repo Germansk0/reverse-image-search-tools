@@ -115,7 +115,7 @@ export const test = base.extend({
           await page.setViewportSize(viewport);
           await page.goto(`${origin}/src/sidepanel/index.html`);
           await expect(
-            page.getByRole('heading', {name: 'Find image matches'})
+            page.getByRole('heading', {name: 'Find matching images'})
           ).toBeVisible();
           return page;
         },

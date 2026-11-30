@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Arvioi kokemuksesi"
+  },
+  "feedback_oneStar": {
+    "message": "Yksi tähti"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ tähteä",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Sulje arviointipyyntö"
+  },
+  "feedback_openError": {
+    "message": "Sivua ei voitu avata. Yritä uudelleen valitsemalla tähti."
+  },
+  "feedback_opening": {
+    "message": "Avataan sivua…"
+  },
+  "feedback_saving": {
+    "message": "Tallennetaan valintaa…"
+  },
+  "feedback_saveError": {
+    "message": "Valintaa ei voitu tallentaa. Yritä uudelleen."
+  },
+  "feedback_sendFeedback": {
+    "message": "Lähetä yksityistä palautetta"
+  },
+  "feedback_reportProblem": {
+    "message": "Ilmoita ongelmasta"
+  },
+  "feedback_helpHeading": {
+    "message": "Avun ja palautteen"
+  },
+  "feedback_writeReview": {
+    "message": "Kirjoita arvostelu Chrome Web Storessa"
+  },
   "storeDesc": {
-    "message": "Käänteinen kuvahaku auttaa löytämään kuvan lähteen, tunnistamaan tuotteen kuvakaappauksesta tai vertailemaan samankaltaisia kuvia. Tarkista rajaus Chromen sivupaneelissa ja lähetä se valitsemiisi hakupalveluihin.\n\n10 hakukonetta, 4 oletuksena käytössä\n✅ Google Lens, Bing Visual Search, Yandex Images ja TinEye otetaan käyttöön ja valitaan uudessa asennuksessa.\n✅ Avaa “Settings” ja valitse “Add engines” ottaaksesi minkä tahansa kuudesta valinnaisesta palveluntarjoajasta käyttöön ensimmäisessä haussasi.\n✅ Kokeile Baidu:ta tai Sogou:ta hakeaksesi eri hakemistosta tai käytä SauceNAO:ta jäljittääksesi kuvan sen lähteeseen.\n✅ Kokeile Pinterest:ta ideoiden saamiseksi ja SHEIN:sta ja Wildberries:sta tuotteita, jotka näyttävät esineeltä valokuvassa.\n✅ Kytke hakukoneet päälle tai pois päältä ja järjestä ne uudelleen “Settings”:ssa. Asetuksesi säilyvät päivityksen jälkeen.\n✅ Valitse yksi, useita tai kaikki käytössä olevat moottorit. Jokainen avaa tulokset omassa välilehdessään, jotta voit vertailla niitä.\n\nKäänteinen kuvahaku hiiren kakkospainikkeella\n⚡ Napsauta verkkosivulla olevaa kuvaa hiiren kakkospainikkeella ja valitse hakukone laajennusvalikosta.\n⚡ Valitse “All enabled engines” suorittaaksesi saman haun kaikkien käytössä olevien palveluntarjoajien kanssa alivalikosta.\n⚡ Valitse “Open image” tarkistaaksesi kuvan sellaisenaan erillisellä välilehdellä ennen haun suorittamista.\n⚡ Uudessa asennuksessa laajennus etsii lähellä olevia kuvia ja klikkaamasi kuvan kokoja.\n\nKuvahaku kuvakaappauksella\n✂️ Napsauta työkalupalkin laajennuskuvaketta avataksesi Chromen sivupaneelin nykyisen sivun viereen.\n✂️ Valitse “Capture area” ja piirrä suorakulmio näkyvän sivun sen osan ympärille, jonka haluat tarkistaa.\n✂️ Jätä pois kuvatekstejä, valikoita ja sotkua, jotta sato keskittyy haettavaan kohteeseen.\n✂️ Valitse “Use capture”, tarkista sadon esikatselu ja napsauta “Search image”, kun olet valinnut moottorisi.\n✂️ Jos “Capture area” puuttuu, liitä tai lähetä ottamasi kuvakaappaus ja etsi se paneelista.\n\nHae valokuvan, leikepöydän tai URL-osoitteen perusteella\n⬆️ Napsauta “Choose file” lisätäksesi tallennettu kuva tai kuvakaappaus. Tarkista esikatselu ja valitse palveluntarjoajat, joita haluat käyttää.\n⬆️ Vedä ja pudota enintään kolme tiedostoa sivupaneeliin. Napsauta pikkukuvia tarkistaaksesi ne ennen haun suorittamista.\n⬆️ Liitä kopioitu kuva tai suora linkki leikepöydältäsi. “Paste”-painike saattaa pyytää pääsyä leikepöydällesi.\n⬆️ Kirjoita suora HTTP- tai HTTPS-osoite “Image link”-kenttään ja valitse sitten “Preview link” vahvistaaksesi, että kuva on oikea.\n⬆️ Jos linkin esikatselu ei lataudu, voit silti hakea URL-osoitteen perusteella palveluntarjoajalta, joka tukee tämäntyyppisiä linkkejä.\n⬆️ Jos moottori on merkitty “Upload only”, tallenna kuva ja napsauta “Choose file” suorittaaksesi tarkistuksen saman palveluntarjoajan kanssa.\n\nMitä tuloksista pitää etsiä\n⭐ Tarkista samaa kuvaa käyttävien sivujen julkaisupäivät, kuvatekstit ja tekijätiedot, jotta löydät alkuperäisen julkaisun.\n⭐ Seuraa mainosta takaisin julkaisijalle tai sisällöntuottajalle ja tarkista, kuinka he kuvaavat, päivämäärävät ja esittävät kuvan.\n⭐ Löydä korkeamman resoluution kuva vertaamalla kopioiden mittoja useilla vastaavilla sivuilla ja luetteloissa.\n⭐ Etsi samankaltaisia ​​kuvia ja pane merkille, onko osumissa sama aihe, vaihtoehtoinen rajaus vai toinen näkymä.\n⭐ Kokeile toista palveluntarjoajaa, jos ensimmäinen tulossarja näyttää liian vähän osumia tai puuttuu sinua kiinnostavia tietoja.\n⭐ Käytä tuotehakua kuvan perusteella löytääksesi tuotteen tallennetusta valokuvasta, listauskuvasta tai rajatusta kuvakaappauksesta.\n⭐ Vertaa tuotteen muotoa ja kuvioita eri toimittajien välillä löytääksesi läheisen vastaavuuden etsimäsi tuotteesta.\n⭐ Katso, missä kuvaa on käytetty uudelleen. Vertaa päivämääriä ja kuvatekstejä ja tarkista, miten kukin julkaisija esitti kuvan.\n\nMitä palveluntarjoajille lähetetään\nℹ️ Valitsemasi palveluntarjoajat saavat kuvan tai sen URL-osoitteen, kun teet haun, syötteestä riippuen.\nℹ️ Laajennus saattaa tallentaa tiedoston väliaikaisesti selaimeesi valmisteltuaan sitä palveluntarjoajalle.\nℹ️ Suoran kuvalinkin esikatselu voi ottaa yhteyttä sitä palvelevaan sivustoon ennen haun käynnistämistä.\nℹ️ Jokainen palveluntarjoaja käsittelee syötteesi omien sääntöjensä mukaisesti. Tarkista esikatselu ennen tiedoston lähettämistä.\n\nAloita Chromen käyttö\n▶️ Kiinnitä tämä laajennus työkalupalkkiin valitsemalla Lisää Chromeen ja avaamalla Laajennukset-valikko.\n▶️ Avaa sivupaneeli ja pudota sisään tallennettu kuva kokeillaksesi tätä laajennusta omalla kuvallasi.\n▶️ Valitse kaksi palveluntarjoajaa ja vertaa tuloksia välilehdistä, jotka avautuvat ensimmäisestä haustasi."
+    "message": "Käänteinen kuvahaku auttaa löytämään kuvan lähteen, tunnistamaan tuotteen kuvakaappauksesta tai vertailemaan samankaltaisia kuvia. Tarkista rajaus Chromen sivupaneelissa ja lähetä se valitsemiisi hakupalveluihin.\n\n10 hakukonetta, 4 oletuksena käytössä\n✅ Google Lens, Bing Visual Search, Yandex Images ja TinEye otetaan käyttöön ja valitaan uudessa asennuksessa.\n✅ Avaa “Settings” ja valitse “Lisää hakukoneita” ottaaksesi minkä tahansa kuudesta valinnaisesta palveluntarjoajasta käyttöön ensimmäisessä haussasi.\n✅ Kokeile Baidu:ta tai Sogou:ta hakeaksesi eri hakemistosta tai käytä SauceNAO:ta jäljittääksesi kuvan sen lähteeseen.\n✅ Kokeile Pinterest:ta ideoiden saamiseksi ja SHEIN:sta ja Wildberries:sta tuotteita, jotka näyttävät esineeltä valokuvassa.\n✅ Kytke hakukoneet päälle tai pois päältä ja järjestä ne uudelleen “Settings”:ssa. Asetuksesi säilyvät päivityksen jälkeen.\n✅ Valitse yksi, useita tai kaikki käytössä olevat moottorit. Jokainen avaa tulokset omassa välilehdessään, jotta voit vertailla niitä.\n\nKäänteinen kuvahaku hiiren kakkospainikkeella\n⚡ Napsauta verkkosivulla olevaa kuvaa hiiren kakkospainikkeella ja valitse hakukone laajennusvalikosta.\n⚡ Valitse “All enabled engines” suorittaaksesi saman haun kaikkien käytössä olevien palveluntarjoajien kanssa alivalikosta.\n⚡ Valitse “Open image” tarkistaaksesi kuvan sellaisenaan erillisellä välilehdellä ennen haun suorittamista.\n⚡ Uudessa asennuksessa laajennus etsii lähellä olevia kuvia ja klikkaamasi kuvan kokoja.\n\nKuvahaku kuvakaappauksella\n✂️ Napsauta työkalupalkin laajennuskuvaketta avataksesi Chromen sivupaneelin nykyisen sivun viereen.\n✂️ Valitse “Capture area” ja piirrä suorakulmio näkyvän sivun sen osan ympärille, jonka haluat tarkistaa.\n✂️ Jätä pois kuvatekstejä, valikoita ja sotkua, jotta sato keskittyy haettavaan kohteeseen.\n✂️ Valitse “Use capture”, tarkista sadon esikatselu ja napsauta “Hae kuvalla”, kun olet valinnut moottorisi.\n✂️ Jos “Capture area” puuttuu, liitä tai lähetä ottamasi kuvakaappaus ja etsi se paneelista.\n\nHae valokuvan, leikepöydän tai URL-osoitteen perusteella\n⬆️ Napsauta “Choose file” lisätäksesi tallennettu kuva tai kuvakaappaus. Tarkista esikatselu ja valitse palveluntarjoajat, joita haluat käyttää.\n⬆️ Vedä ja pudota enintään kolme tiedostoa sivupaneeliin. Napsauta pikkukuvia tarkistaaksesi ne ennen haun suorittamista.\n⬆️ Liitä kopioitu kuva tai suora linkki leikepöydältäsi. “Paste”-painike saattaa pyytää pääsyä leikepöydällesi.\n⬆️ Kirjoita suora HTTP- tai HTTPS-osoite “Image link”-kenttään ja valitse sitten “Näytä esikatselu” vahvistaaksesi, että kuva on oikea.\n⬆️ Jos linkin esikatselu ei lataudu, voit silti hakea URL-osoitteen perusteella palveluntarjoajalta, joka tukee tämäntyyppisiä linkkejä.\n⬆️ Jos moottori on merkitty “Upload only”, tallenna kuva ja napsauta “Choose file” suorittaaksesi tarkistuksen saman palveluntarjoajan kanssa.\n\nMitä tuloksista pitää etsiä\n⭐ Tarkista samaa kuvaa käyttävien sivujen julkaisupäivät, kuvatekstit ja tekijätiedot, jotta löydät alkuperäisen julkaisun.\n⭐ Seuraa mainosta takaisin julkaisijalle tai sisällöntuottajalle ja tarkista, kuinka he kuvaavat, päivämäärävät ja esittävät kuvan.\n⭐ Löydä korkeamman resoluution kuva vertaamalla kopioiden mittoja useilla vastaavilla sivuilla ja luetteloissa.\n⭐ Etsi samankaltaisia ​​kuvia ja pane merkille, onko osumissa sama aihe, vaihtoehtoinen rajaus vai toinen näkymä.\n⭐ Kokeile toista palveluntarjoajaa, jos ensimmäinen tulossarja näyttää liian vähän osumia tai puuttuu sinua kiinnostavia tietoja.\n⭐ Käytä tuotehakua kuvan perusteella löytääksesi tuotteen tallennetusta valokuvasta, listauskuvasta tai rajatusta kuvakaappauksesta.\n⭐ Vertaa tuotteen muotoa ja kuvioita eri toimittajien välillä löytääksesi läheisen vastaavuuden etsimäsi tuotteesta.\n⭐ Katso, missä kuvaa on käytetty uudelleen. Vertaa päivämääriä ja kuvatekstejä ja tarkista, miten kukin julkaisija esitti kuvan.\n\nMitä palveluntarjoajille lähetetään\nℹ️ Valitsemasi palveluntarjoajat saavat kuvan tai sen URL-osoitteen, kun teet haun, syötteestä riippuen.\nℹ️ Laajennus saattaa tallentaa tiedoston väliaikaisesti selaimeesi valmisteltuaan sitä palveluntarjoajalle.\nℹ️ Suoran kuvalinkin esikatselu voi ottaa yhteyttä sitä palvelevaan sivustoon ennen haun käynnistämistä.\nℹ️ Jokainen palveluntarjoaja käsittelee syötteesi omien sääntöjensä mukaisesti. Tarkista esikatselu ennen tiedoston lähettämistä.\n\nAloita Chromen käyttö\n▶️ Kiinnitä tämä laajennus työkalupalkkiin valitsemalla Lisää Chromeen ja avaamalla Laajennukset-valikko.\n▶️ Avaa sivupaneeli ja pudota sisään tallennettu kuva kokeillaksesi tätä laajennusta omalla kuvallasi.\n▶️ Valitse kaksi palveluntarjoajaa ja vertaa tuloksia välilehdistä, jotka avautuvat ensimmäisestä haustasi."
   },
   "extensionName": {
-    "message": "Käänteinen kuvahaku"
+    "message": "Käänteinen kuvahaku",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Tee kuvahaku kuvalla Chromessa. Napsauta kuvaa hiiren oikealla tai käytä kuvakaappausta ja vertaa tuloksia 10 hakukoneessa."
+    "message": "Tee kuvahaku kuvalla Chromessa. Napsauta kuvaa hiiren oikealla tai käytä kuvakaappausta ja vertaa tuloksia 10 hakukoneessa.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "kaikki hakukoneet",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Hae kuvaa kaikilla hakukoneilla",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Hae kuvaa hakukoneella $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Hae kuvaa kaikilla hakukoneilla",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Avaa kuva",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Jaa kuva",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Hae kuvaa kaikilla hakukoneilla",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Hae kuvaa hakukoneella $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Hakukoneet",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Valitse hakukoneet ja muokkaa niiden tilaus (hiihdytä ja pudota)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest-tulokset: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Lataa lisää tuloksia",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Ladataan lisää tuloksia…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Lisää tuloksia ei voitu ladata. Yritä uudelleen.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest ei löytänyt tätä kuvaa vastaavia tuloksia.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Hakemustilan",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Hae kuvaa kaikilla hakukoneilla",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Hiiren kakkospainikkeen valikko",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Kaikki käytössä olevat hakukoneet",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Vain kaikki kerralla",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Kaikki kerralla tai yksitellen",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Kaikki kerralla tai yksitellen",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Vain yksitellen",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Vain yksitellen",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Näytä hiiren kakkospainikkeen valikossa",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Käytä valitun kuvan linkkiä",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Lähetä valittu kuva",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Valitse alue",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Avaat kuvat",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Jaa kuvia",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Selaimessa käytettävät työkalujen pane",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Selaimessa menuja",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Selaimessa käytettävät työkalujen pane",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Selaimessa oleva työkalujenpainos",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Vähennä",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Selaimenala",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Selaimella oleva menuja",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Vähennä",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Valitse URL: tä",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Valmista kuva",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Saaliin",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Seuraa",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Valitse URL: tä",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Valmista kuva",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Saaliin",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Lähetä kuva",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Kuvan linkki",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Näytä kuvia pinnoitteesta",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Käytössä olevat hakukoneet näkyvät sivupaneelissa ja hiiren kakkospainikkeen valikossa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Aloita hakemus oikean napsauttamalla verkkosivujen kuvaa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Valitse valikossa näytettävät hakukomennot. Pois käytöstä ‑valinta piilottaa laajennuksen valikon.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Valitse, miten laajennus hakee kuvan, kun aloitat haun hiiren kakkospainikkeen valikosta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Etsii myös napsauttamasi kuvan kanssa päällekkäisiä tai sen lähellä olevia kuvia.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Etsii myös muita sivulla olevia versioita kuvasta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Lähettää kuvatiedoston hakukoneille, jotka saattavat estää kuvan linkin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Lisää Avaa kuva ‑komento hiiren kakkospainikkeen valikkoon ja valitse, missä kuva avataan.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Avaa itse klikkautuneesta kuvasta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Käytä kuvataavaa selaimen laajennuksessa kuvatavan avatessasi kuvasta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Lähetä klikkautuneena kuvana käyttöjärjestelmän jakelumenussa.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Muunnella WebP- ja AVIF-kuvia PNG:ksi jaetaan.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Valitse, miten kuvata työkalupeen.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Valitse, missä kaikki hakukoneet näkyvät.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Käytä kuvaa liitepuheesta, kun lataussivu avautuu.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Valitse vaalea tai tumma teema tai käytä järjestelmän asetusta.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Nykyinen välilehti pysyy aktiivisena, kun hakutulokset avataan.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Valitse, mihin kohdistus siirtyy ensin, kun siirryt sivupaneeliin.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Tarkista kuva, ennen kuin etsit.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Näytä palveluntarjoajan logoja moottorin nimissä.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Poista tämä käytöstä, jos haluat Googlen hakutulokset Yhdysvalloista.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Valitse Yandexin .com- tai .ru-versio hakukäynnin yhteydessä.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Erilaiset",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Avaa uudet välilehdet taustalla",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Teema",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Järjestelmän oletus",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Vaalea",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Tumma",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Näytä hakukoneet",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Google voi valita alueen",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Etsi lähistöllä olevia kuvia",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Etsikää vaihtoehtoisia kuvien kokoja",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Laittaminen moottorille, jotka voivat estää linkkejä",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Vaihda yhteiset kuvat",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Avaa aina kuvia katsojalla",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Vahvista kuvaa liputurilta",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Yandex-sivustolla",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Valmista kuva",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Valitse kuva $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Lupa vaaditaan",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Salli $ENGINE$ käyttää kuva- kuva- tietosi hakemaan kuvaa. Lupa voidaan hallita selaimen osoitteenpaisteesta.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Valmista kuva",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Valitse alue",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Peruuta",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Sulje",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Seuraa",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Liitä",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Käytä kuvakaappausta",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Hae",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Avaa kuva",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Jaa kuva",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Valikko",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Hakemustilan",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Asetukset",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Pinta työkalujen varalle",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Valituslaatikosta",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Selkeät kuvat",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Avaa alkuperäinen",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Kopioi linkki",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Kuvan linkki kopioitu.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "En voinut kopioida linkkiä. Yritä uudestaan.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Esikatselu ei ole käytettävissä.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Haetaan…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Kopioi linkki",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Sulje",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Avoin sivu",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Valmista kuvia",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Vedä kuvia tänne",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Laske kuvia tänne",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Suurin kuva",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Laajempi kuva",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Korkein kuva",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Kuvan linkki",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Asetukset",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Seuraa",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Kuva",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Avaa kuva",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Jaa kuva",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Asetukset",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "Sivun URL-osoite ei ole voimassa.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Kokous on päättynyt.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Kokous on päättynyt. Yritä etsiä kuva uudelleen $ENGINE$: ssä.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Laitettu kuva on liian iso. $ENGINE$ hyväksyy kuvia enintään $SIZE$ kokoiseksi.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "Kuvan URL ei ole voimassa.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Paikallisista tiedostoista latautuvien kuvien hakemus ei ole tukematon.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Kuva-URL-osoitteiden hakemus tukee vain selaimen työkalujen panevan näkyvyysnäyttöä. Käytä laajennuksen vaihtoehtoja valitsemalla erilainen hakemustila.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Kuva-URL-osoitteiden hakemus on mahdollista vain selaimen menuu-ilmenestä. Käytä laajennuksen vaihtoehtoja valitsemalla erilainen hakemustila.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Valitujen kohteiden ei ole kuvia.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Valitse vähemmän kuvia. Yli kolme kuvaa voi ladata kerralla.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Kuvan haku hakukoneella $ENGINE$ epäonnistui.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ pyytää sinua tarkistamaan pääsyn. Täytä tarkistus ja yritä uudelleen tarvittaessa.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Sisäänty $ENGINE$ -tilille ja yritä uudelleen kuvata.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ kieltäytyi pääsemästä hakukerrokselle. Tarkista palveluntarjoajan laskusta.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Tarkista IKEA:n keksi-ohje. Etsintä alkaa, jos kamera-ikonetta on saatavilla.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "IKEA:n kauppakentällä ei ollut kameran ikonia. Käyttöoikeus riippuu myymälän ja sen evästeiden asetuksista.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica vaatii aktiivista tilausta kuvaan laskemiseen. Jos sinulla on sellainen, kirjaudu sisään ja yritä uudelleen etsiä.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Lopeta etsintä PimEyesissä. Tarkista sen ehdot ja käytä Sellaista kuvaasi sen sivuille.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Sisällön käsikirjoitukset eivät ole sallittuja tällä sivulla.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Kuvaa ei löytynyt. Yritä etsiä uudelleen valitsemalla kuvan.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Valitu kuva ei voida jakaa.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Valitu hakukone ei tue nykyistä hakukehitystä.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Valitse sivun alue, jonka haluat ottaa ennen hakua.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Käytännössä asetuksissa hakukoneen käynnistää hakemus.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Tämä hakukone on laittomasti. Valitse toinen moottori tai aktivoi se asetuksissa.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Et voi käyttää hakusivun tuloksia. Käytä menuja > laajennukset ja salli laajennuksen \"Laavuta pääsy hakusivun tuloksiin\".",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Käynnistä selaimen uudelleen muutosten tulokseksi.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "En saa tietoja.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "En voi lisätä tietoja.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "En voi käyttää kanvassiintiä. Yritä etsiä uudelleen ja salli $ENGINE$ käyttää kuvaantodistustasi.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Jokin meni pieleen. Sivusta ei voitu analysoida.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Jokin meni pieleen. Avaa selaimekonsooli lisätietoja varten.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Asetukset"
+  },
+  "ui_retry": {
+    "message": "Yritä uudelleen"
+  },
+  "panel_newSearch": {
+    "message": "Uusi haku"
+  },
+  "panel_pageCapture": {
+    "message": "Sivuston kuvaus"
+  },
+  "panel_chooseImage": {
+    "message": "Valmista kuva"
+  },
+  "panel_chooseFile": {
+    "message": "Valitse tiedosto"
+  },
+  "panel_pasteLabel": {
+    "message": "Liitä kuva tai linkki"
+  },
+  "panel_captureArea": {
+    "message": "Kaappaa alue"
+  },
+  "panel_dropHint": {
+    "message": "Pudota kuvat mihin tahansa kohtaan tässä paneelissa."
+  },
+  "panel_imageLink": {
+    "message": "Kuvan linkki"
+  },
+  "panel_previewLink": {
+    "message": "Näytä esikatselu"
+  },
+  "panel_linkPrivacy": {
+    "message": "Esikatselu voi muodostaa yhteyden sivustoon, jolla kuva sijaitsee."
+  },
+  "panel_selectedImage": {
+    "message": "Valitu kuva"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Esikatselu ei ole käytettävissä. Voit silti hakea tiedoston avulla."
+  },
+  "panel_urlPreview": {
+    "message": "Kuvan URL-näytös"
+  },
+  "panel_loadingPreview": {
+    "message": "Ladataan esikatselua…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Esikatselu ei ole käytettävissä. Voit silti hakea linkin avulla."
+  },
+  "panel_imagePreviews": {
+    "message": "Kuvan esivaikutukset"
+  },
+  "panel_chooseEngines": {
+    "message": "Valitse hakukoneet"
+  },
+  "panel_enableEngines": {
+    "message": "Ota hakukoneita käyttöön"
+  },
+  "panel_openTabs": {
+    "message": "Avaa välilehdet"
+  },
+  "panel_manageEngines": {
+    "message": "Hallinnoi hakukoneita"
+  },
+  "panel_filterEnabled": {
+    "message": "Suodata käytössä olevia hakukoneita"
+  },
+  "panel_filterEngines": {
+    "message": "Suodata hakukoneita"
+  },
+  "panel_availableEngines": {
+    "message": "Saatavilla olevat hakukoneet"
+  },
+  "ui_clearFilter": {
+    "message": "Tyhjennä suodatin"
+  },
+  "ui_openSettings": {
+    "message": "Avaa asetukset"
+  },
+  "panel_uploadOnly": {
+    "message": "Vain kuvatiedosto"
+  },
+  "ui_done": {
+    "message": "Valmis"
+  },
+  "settings_showEnabled": {
+    "message": "Näytä vain käytössä olevat"
+  },
+  "settings_addEngines": {
+    "message": "Lisää hakukoneita"
+  },
+  "settings_findEngines": {
+    "message": "Etsi hakukoneita"
+  },
+  "settings_searchAllEngines": {
+    "message": "Suodata hakukoneita"
+  },
+  "ui_undo": {
+    "message": "Kumoa"
+  },
+  "settings_dragReorder": {
+    "message": "Muuta järjestystä vetämällä"
+  },
+  "settings_moveUp": {
+    "message": "Siirrä ylös"
+  },
+  "settings_moveDown": {
+    "message": "Siirrä alas"
+  },
+  "settings_contextMenu": {
+    "message": "Hiiren kakkospainikkeen valikko"
+  },
+  "settings_showOnRightClick": {
+    "message": "Näytä hiiren kakkospainikkeen valikossa"
+  },
+  "settings_menuLayout": {
+    "message": "Valikon kohteet"
+  },
+  "ui_off": {
+    "message": "Pois käytöstä"
+  },
+  "settings_imageTab": {
+    "message": "Erillisessä välilehdessä"
+  },
+  "settings_extensionViewer": {
+    "message": "Kuvankatselin"
+  },
+  "settings_advancedMenu": {
+    "message": "Valikon lisäasetukset"
+  },
+  "settings_imageInput": {
+    "message": "Kuvan lähde"
+  },
+  "settings_addOpenImage": {
+    "message": "Lisää kuvaa avaava käsky menuuun"
+  },
+  "settings_addShareImage": {
+    "message": "Lisää kuvaiden jakamista varten käsky menuuun"
+  },
+  "settings_preferences": {
+    "message": "Asetukset"
+  },
+  "settings_advanced": {
+    "message": "Lisäasetukset"
+  },
+  "settings_startingFocus": {
+    "message": "Sivupaneelin kohdistus avattaessa"
+  },
+  "panel_findMatches": {
+    "message": "Etsi vastaavia kuvia"
+  },
+  "panel_yourImage": {
+    "message": "Kuvasi"
+  },
+  "panel_openingCapture": {
+    "message": "Avataan kuvakaappaustyökalu…"
+  },
+  "panel_preparingCapture": {
+    "message": "Valmistellaan kuvakaappausta…"
+  },
+  "panel_captureInstruction": {
+    "message": "Rajaa sivulta alue vetämällä ja valitse Käytä kuvakaappausta."
+  },
+  "panel_linkTooLong": {
+    "message": "Kuvalinkki saa olla enintään 2 048 merkkiä pitkä."
+  },
+  "panel_invalidLink": {
+    "message": "Anna kuvan suora linkki, joka alkaa merkkijonolla http:// tai https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Kuvatiedosto vaaditaan"
+  },
+  "panel_preparingImage": {
+    "message": "Valmistellaan kuvaa…"
+  },
+  "panel_searchImage": {
+    "message": "Hae kuvalla"
+  },
+  "panel_captureNoPage": {
+    "message": "Avaa verkkosivusto ja yritä ottaa uudelleen."
+  },
+  "panel_captureUnavailable": {
+    "message": "Tältä sivulta ei voi ottaa kuvakaappausta. Kokeile toista verkkosivua."
+  },
+  "panel_captureTabChanged": {
+    "message": "Vaihdoit välilehteä. Aloita kuvakaappaus uudelleen haluamallasi sivulla."
+  },
+  "panel_capturePageChanged": {
+    "message": "Sivu muuttui. Aloita uusi kuvakaappaus."
+  },
+  "panel_captureTabClosed": {
+    "message": "Välilehti, josta otit kuvakaappausta, suljettiin."
+  },
+  "panel_captureFailed": {
+    "message": "Alueelta ei voitu ottaa kuvakaappausta. Aloita uusi kuvakaappaus ja yritä uudelleen."
+  },
+  "panel_noActiveTab": {
+    "message": "Ei aktiivista välilehteä. Avaa välilehti ja yritä uudelleen."
+  },
+  "panel_prepareFailed": {
+    "message": "En voinut valmistautua jokaiseen kuvaan. Aloita uusi hakemus ja vali kuvia uudelleen."
+  },
+  "panel_searchFailed": {
+    "message": "Hakua ei voitu aloittaa. Tarkista käytössä olevat hakukoneet ja yritä uudelleen."
+  },
+  "panel_searchRequested": {
+    "message": "Hakupyyntö lähetettiin. Katso tulokset avoimilta välilehdiltä."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Haun alkamista ei voitu vahvistaa. Tarkista avoimet välilehdet ennen uutta yritystä."
+  },
+  "panel_dropFailed": {
+    "message": "Pudottamaasi kohdetta ei voitu käyttää. Valitse kuva tai liitä sen suora linkki."
+  },
+  "panel_readingClipboard": {
+    "message": "Luetaan leikepöytää…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Leikepöytää ei voitu käyttää. Liitä sisältö paneeliin pikanäppäimellä tai valitse tiedosto."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Kopioi kuva tai sen linkki ja liitä se tähän."
+  },
+  "panel_clipboardFailed": {
+    "message": "Leikepöytää ei voitu lukea. Kokeile valita tiedosto."
+  },
+  "panel_preparingImages": {
+    "message": "Valmistellaan kuvia…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Kuvatiedoston enimmäiskoko on 300 Mt."
+  },
+  "panel_invalidFile": {
+    "message": "Valitse kuva- tiedosto ja kokeile uudelleen."
+  },
+  "panel_readFilesFailed": {
+    "message": "Tiedostoja ei voitu lukea. Valitse ne uudelleen."
+  },
+  "panel_openSettingsFailed": {
+    "message": "En voinut avata asetuksia. Yritä uudestaan."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Yksikään käytössä oleva hakukone ei vastaa suodatinta."
+  },
+  "panel_noEngines": {
+    "message": "Yhtään hakukonetta ei ole käytössä."
+  },
+  "settings_noMatches": {
+    "message": "Yksikään hakukone ei vastaa suodatinta."
+  },
+  "settings_enableEngine": {
+    "message": "Päästä moottori etsimään."
+  },
+  "settings_enableContextEngine": {
+    "message": "Päästä hakukoneen lisätä hakukommiota menuun."
+  },
+  "settings_saving": {
+    "message": "Tallennetaan muutoksia…"
+  },
+  "settings_saveFailed": {
+    "message": "Joitakin muutoksia ei voitu ottaa käyttöön."
+  },
+  "settings_saved": {
+    "message": "Muutokset tallennettu."
+  },
+  "panel_filePreview": {
+    "message": "Näyttely: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Hakukonevalintaa ei tallennettu."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Kuvatiedosto vaaditaan",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Kuvatiedosto vaaditaan",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Aloitetaanko haku? Avataan enintään $COUNT$ välilehteä.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Enintään $COUNT$ välilehteä",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Haettaessa kuva tai sen linkki lähetetään valituille hakukoneille."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ käytettävissä",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ valittu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Hae $COUNT$ kuvalla",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ lisää",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Haun alkamista hakukoneella $ENGINES$ ei voitu vahvistaa. Tarkista avoimet välilehdet ennen uutta yritystä.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Avattiin $COUNT$ tulosvälilehti ryhmään.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Avattiin $COUNT$ tulosvälilehteä samaan ryhmään.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Avattiin $COUNT$ tulosvälilehti.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Avattiin $COUNT$ tulosvälilehteä.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Haun alkamista hakukoneella $ENGINES$ ei voitu vahvistaa. Tarkista avoimet välilehdet ennen uutta yritystä.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Aiempi valintasi on muuttumaton."
+  },
+  "panel_maxImages": {
+    "message": "Valitse enintään 3 kuvaa."
+  },
+  "panel_skippedOne": {
+    "message": "Ohitettiin $COUNT$ tiedosto.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Ohitettiin $COUNT$ tiedostoa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ mahdollistettu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Muuta järjestystä vetämällä tai nuolilla"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ poistettiin käytöstä.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Siirrä ylös — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Siirrä alas — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Valikon hakukone: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "Hakukoneen $ENGINE$ uusi sijainti on $POSITION$/$TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Avaan hakupaneelia..."
+  },
+  "pageStartup_panelError": {
+    "message": "Et voinut avata hakupanelia."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Avausasetukset..."
+  },
+  "pageStartup_optionsError": {
+    "message": "En voinut avata asetuksia."
+  },
+  "ui_reload": {
+    "message": "Lataa uudelleen"
+  },
+  "localeCode": {
+    "message": "fi",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

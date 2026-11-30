@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Valora tu experiencia"
+  },
+  "feedback_oneStar": {
+    "message": "Una estrella"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ estrellas",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Cerrar la solicitud de calificación"
+  },
+  "feedback_openError": {
+    "message": "No se pudo abrir la página. Elige una estrella para volver a intentarlo."
+  },
+  "feedback_opening": {
+    "message": "Abriendo la página…"
+  },
+  "feedback_saving": {
+    "message": "Guardando tu elección…"
+  },
+  "feedback_saveError": {
+    "message": "No se pudo guardar tu elección. Inténtalo de nuevo."
+  },
+  "feedback_sendFeedback": {
+    "message": "Enviar comentarios privados"
+  },
+  "feedback_reportProblem": {
+    "message": "Informar un problema"
+  },
+  "feedback_helpHeading": {
+    "message": "Ayuda y retroalimentación"
+  },
+  "feedback_writeReview": {
+    "message": "Escribir una reseña en Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Con esta extensión de Chrome, usa la búsqueda por imagen para encontrar el origen de una foto, identificar un producto en una captura de pantalla o comparar imágenes similares. Revisa el recorte en el panel lateral de Chrome y envíalo a los servicios de búsqueda que elijas.\n\n10 buscadores, 4 activados de forma predeterminada\n✅ Al instalar la extensión, Google Lens, Bing Visual Search, Yandex Images y TinEye están activados y seleccionados.\n✅ Abre «Settings» y selecciona «Add engines» para activar cualquiera de los seis servicios opcionales desde la primera búsqueda.\n✅ Prueba Baidu o Sogou para consultar otro índice, o usa SauceNAO para encontrar el origen de una ilustración.\n✅ Busca ideas en Pinterest y consulta SHEIN y Wildberries para ver productos parecidos al que aparece en una foto.\n✅ Activa, desactiva y reordena los buscadores en «Settings». Tus preferencias se conservan tras actualizar la extensión.\n✅ Elige uno, varios o todos los buscadores activos. Cada uno abre sus resultados en una pestaña distinta para que puedas compararlos.\n\nBúsqueda por imagen con clic derecho\n⚡ Haz clic derecho en una imagen de la web y elige un buscador en el menú de la extensión.\n⚡ Selecciona «All enabled engines» en el submenú para buscar la misma imagen con todos los servicios activos.\n⚡ Selecciona «Open image» para ver la imagen sola en otra pestaña antes de buscar.\n⚡ Con la configuración inicial, la extensión también busca imágenes cercanas y versiones de otros tamaños de la foto seleccionada.\n\nBúsqueda con una captura de pantalla\n✂️ Haz clic en el icono de la extensión en la barra de herramientas para abrir el panel lateral de Chrome junto a la página actual.\n✂️ Selecciona «Capture area» y dibuja un rectángulo alrededor de la parte visible de la página que quieras consultar.\n✂️ Deja fuera los descripciones de las fotos, los menús y otros elementos que distraigan para centrar el recorte en lo que quieres buscar.\n✂️ Selecciona «Use capture», comprueba el recorte, elige los buscadores y haz clic en «Search image».\n✂️ Si no aparece «Capture area», pega o sube una captura que ya hayas hecho y búscala desde el panel.\n\nBuscar por foto, portapapeles o URL\n⬆️ Haz clic en «Choose file» para agregar una imagen o una captura guardada. Comprueba la vista previa y selecciona los servicios que quieras usar.\n⬆️ Arrastra y suelta hasta tres archivos en el panel lateral. Haz clic en las miniaturas para revisarlos antes de buscar.\n⬆️ Pega una imagen copiada o su enlace directo desde el portapapeles. El botón «Paste» puede solicitar acceso al portapapeles.\n⬆️ Ingresa una dirección HTTP o HTTPS directa en «Image link» y selecciona «Preview link» para confirmar que es la imagen correcta.\n⬆️ Si la vista previa no se carga, aún puedes buscar por URL con un servicio que admita ese tipo de enlace.\n⬆️ Si un buscador indica «Upload only», guarda la imagen y selecciónala con «Choose file» para buscarla con ese mismo servicio.\n\nQué revisar en los resultados\n⭐ Para saber de dónde viene una imagen, revisa las fechas, las descripciones de las fotos y los créditos de las páginas que muestran la misma foto.\n⭐ Sigue los créditos hasta el medio o el autor y comprueba cómo describe, fecha y presenta la imagen.\n⭐ Compara las dimensiones de las copias en varias páginas y anuncios coincidentes para encontrar una imagen de mayor resolución.\n⭐ Compara las coincidencias y fíjate en si muestran el mismo motivo, un recorte diferente u otro ángulo.\n⭐ Prueba otro buscador si el primero devuelve pocos resultados o no muestra los detalles que te interesan.\n⭐ Usa la búsqueda de productos por imagen para encontrar un artículo a partir de una foto guardada, una imagen de un anuncio o una captura recortada.\n⭐ Compara la forma y el estampado del producto entre distintos vendedores para distinguir un artículo parecido del que realmente buscas.\n⭐ Comprueba dónde se ha reutilizado la imagen. Compara fechas y descripciones de las fotos para ver cómo la presentó cada medio.\n\nQué se envía a los servicios de búsqueda\nℹ️ Al iniciar una búsqueda, los servicios que elijas reciben la imagen o su URL, según cómo la hayas ingresado.\nℹ️ La extensión puede guardar el archivo temporalmente en el navegador mientras lo prepara para enviarlo.\nℹ️ Al previsualizar un enlace directo a una imagen, Chrome puede contactar con el sitio que la aloja antes de que inicies la búsqueda.\nℹ️ Cada servicio trata la información que recibe según sus propias normas. Comprueba la vista previa antes de enviar el archivo.\n\nPrimeros pasos en Chrome\n▶️ Selecciona «Agregar a Chrome» y abre el menú de extensiones para fijar la extensión a la barra de herramientas.\n▶️ Abre el panel lateral y arrastra una imagen guardada para probar la extensión con una foto tuya.\n▶️ Elige dos buscadores y compara los resultados en las pestañas que se abran tras la primera búsqueda."
+    "message": "Con esta extensión de Chrome, usa la búsqueda por imagen para encontrar el origen de una foto, identificar un producto en una captura de pantalla o comparar imágenes similares. Revisa el recorte en el panel lateral de Chrome y envíalo a los servicios de búsqueda que elijas.\n\n10 buscadores, 4 activados de forma predeterminada\n✅ Al instalar la extensión, Google Lens, Bing Visual Search, Yandex Images y TinEye están activados y seleccionados.\n✅ Abre «Settings» y selecciona «Más motores de búsqueda» para activar cualquiera de los seis servicios opcionales desde la primera búsqueda.\n✅ Prueba Baidu o Sogou para consultar otro índice, o usa SauceNAO para encontrar el origen de una ilustración.\n✅ Busca ideas en Pinterest y consulta SHEIN y Wildberries para ver productos parecidos al que aparece en una foto.\n✅ Activa, desactiva y reordena los buscadores en «Settings». Tus preferencias se conservan tras actualizar la extensión.\n✅ Elige uno, varios o todos los buscadores activos. Cada uno abre sus resultados en una pestaña distinta para que puedas compararlos.\n\nBúsqueda por imagen con clic derecho\n⚡ Haz clic derecho en una imagen de la web y elige un buscador en el menú de la extensión.\n⚡ Selecciona «All enabled engines» en el submenú para buscar la misma imagen con todos los servicios activos.\n⚡ Selecciona «Open image» para ver la imagen sola en otra pestaña antes de buscar.\n⚡ Con la configuración inicial, la extensión también busca imágenes cercanas y versiones de otros tamaños de la foto seleccionada.\n\nBúsqueda con una captura de pantalla\n✂️ Haz clic en el icono de la extensión en la barra de herramientas para abrir el panel lateral de Chrome junto a la página actual.\n✂️ Selecciona «Capture area» y dibuja un rectángulo alrededor de la parte visible de la página que quieras consultar.\n✂️ Deja fuera los descripciones de las fotos, los menús y otros elementos que distraigan para centrar el recorte en lo que quieres buscar.\n✂️ Selecciona «Use capture», comprueba el recorte, elige los buscadores y haz clic en «Buscar por imagen».\n✂️ Si no aparece «Capture area», pega o sube una captura que ya hayas hecho y búscala desde el panel.\n\nBuscar por foto, portapapeles o URL\n⬆️ Haz clic en «Choose file» para agregar una imagen o una captura guardada. Comprueba la vista previa y selecciona los servicios que quieras usar.\n⬆️ Arrastra y suelta hasta tres archivos en el panel lateral. Haz clic en las miniaturas para revisarlos antes de buscar.\n⬆️ Pega una imagen copiada o su enlace directo desde el portapapeles. El botón «Paste» puede solicitar acceso al portapapeles.\n⬆️ Ingresa una dirección HTTP o HTTPS directa en «Image link» y selecciona «Ver vista previa» para confirmar que es la imagen correcta.\n⬆️ Si la vista previa no se carga, aún puedes buscar por URL con un servicio que admita ese tipo de enlace.\n⬆️ Si un buscador indica «Upload only», guarda la imagen y selecciónala con «Choose file» para buscarla con ese mismo servicio.\n\nQué revisar en los resultados\n⭐ Para saber de dónde viene una imagen, revisa las fechas, las descripciones de las fotos y los créditos de las páginas que muestran la misma foto.\n⭐ Sigue los créditos hasta el medio o el autor y comprueba cómo describe, fecha y presenta la imagen.\n⭐ Compara las dimensiones de las copias en varias páginas y anuncios coincidentes para encontrar una imagen de mayor resolución.\n⭐ Compara las coincidencias y fíjate en si muestran el mismo motivo, un recorte diferente u otro ángulo.\n⭐ Prueba otro buscador si el primero devuelve pocos resultados o no muestra los detalles que te interesan.\n⭐ Usa la búsqueda de productos por imagen para encontrar un artículo a partir de una foto guardada, una imagen de un anuncio o una captura recortada.\n⭐ Compara la forma y el estampado del producto entre distintos vendedores para distinguir un artículo parecido del que realmente buscas.\n⭐ Comprueba dónde se ha reutilizado la imagen. Compara fechas y descripciones de las fotos para ver cómo la presentó cada medio.\n\nQué se envía a los servicios de búsqueda\nℹ️ Al iniciar una búsqueda, los servicios que elijas reciben la imagen o su URL, según cómo la hayas ingresado.\nℹ️ La extensión puede guardar el archivo temporalmente en el navegador mientras lo prepara para enviarlo.\nℹ️ Al previsualizar un enlace directo a una imagen, Chrome puede contactar con el sitio que la aloja antes de que inicies la búsqueda.\nℹ️ Cada servicio trata la información que recibe según sus propias normas. Comprueba la vista previa antes de enviar el archivo.\n\nPrimeros pasos en Chrome\n▶️ Selecciona «Agregar a Chrome» y abre el menú de extensiones para fijar la extensión a la barra de herramientas.\n▶️ Abre el panel lateral y arrastra una imagen guardada para probar la extensión con una foto tuya.\n▶️ Elige dos buscadores y compara los resultados en las pestañas que se abran tras la primera búsqueda."
   },
   "extensionName": {
-    "message": "Buscar por imagen"
+    "message": "Buscar por imagen",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Busca por foto en Chrome con clic derecho o una captura de pantalla. Encuentra imágenes similares en 10 buscadores."
+    "message": "Busca por foto en Chrome con clic derecho o una captura de pantalla. Encuentra imágenes similares en 10 buscadores.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "todos los motores de búsqueda",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Buscar la imagen con todos los motores",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Buscar la imagen con $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Buscar la imagen con todos los motores",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Abrir imagen",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Compartir imagen",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Buscar la imagen con todos los motores",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Buscar la imagen con $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Motores de búsqueda",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Descargar los motores de búsqueda y personalizar su orden (arrastrar y soltar)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Resultados de Pinterest: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Cargar más resultados",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Cargando más resultados…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "No se pudieron cargar más resultados. Vuelve a intentarlo.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest no encontró resultados que coincidan con esta imagen.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Modo de búsqueda",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Buscar la imagen con todos los motores",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Menú del clic derecho",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Todos los motores activos",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Solo todos a la vez",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Todos a la vez o por separado",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Todos a la vez o por separado",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Solo por separado",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Solo por separado",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Mostrar en el menú del clic derecho",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Usar el enlace de la imagen seleccionada",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Subir la imagen seleccionada",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Selecciona un área",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Imágenes abiertas",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Compartir imágenes",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Barras de herramientas del navegador",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Menú del navegador",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Desde la barra de herramientas del navegador",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Desde la barra de herramientas del navegador",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Desactivar",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Desde el menú del navegador",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Desde el menú emergente del navegador",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Desactivar",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Seleccione la dirección de URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Elige la imagen",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Captura",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Descarga",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Seleccione la dirección de URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Elige la imagen",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Captura",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Subir imagen",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Enlace de la imagen",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Detectar imágenes de la plancha de pinchaje",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Los motores activos están disponibles en el panel lateral y en el menú del clic derecho.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Inicie una búsqueda haciendo clic derecho en una imagen de la página web.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Elige qué opciones de búsqueda aparecen en el menú. «Desactivado» oculta el menú de la extensión.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Elige cómo obtiene la imagen la extensión al buscar desde el menú del clic derecho.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Busca también imágenes que se superponen a la imagen seleccionada o están cerca de ella.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Busca también otras versiones de la imagen disponibles en la página.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Envía el archivo a los motores de búsqueda que podrían bloquear el enlace de la imagen.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Agrega «Abrir imagen» al menú del clic derecho y elige dónde se abre la imagen.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Abre la imagen clicada por sí misma.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Utilice el visor de imagen en la extensión del navegador al abrir una imagen.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Envía la imagen clicada utilizando el menú de compartir de tu sistema operativo.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Convierta imágenes WebP y AVIF a PNG para compartir.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Elija cómo proporcionar una imagen en la barra de herramientas.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Elija donde aparece la opción de buscar todos los motores.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Utilice una imagen del panel de archivo cuando se abra la página de carga.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Elige un tema claro u oscuro, o usa la configuración del sistema.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "La pestaña actual permanece activa cuando se abren los resultados.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Elige qué control recibe el foco primero al pasar al panel lateral.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Revise una imagen del tablero antes de buscar.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Muestre los logotipos del proveedor junto con los nombres del motor.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Desactiva esta opción para obtener resultados de Google para Estados Unidos.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Elige la versión .com o .ru de Yandex para las búsquedas.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Varios",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Abrir las pestañas nuevas en segundo plano",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Tema",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Predeterminado del sistema",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Claro",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Oscuro",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Muestre iconos del motor de búsqueda",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Deja que Google elija la región",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Busca imágenes cercanas",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Busca tamaños de imagen alternativos",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Cargar a los motores que pueden bloquear los enlaces",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Convierta imágenes compartidas",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Siempre abra imágenes en el visor",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Confirmar las imágenes de la plantilla",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Sitio de Yandex",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Elige la imagen",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Seleccione la imagen $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Se requiere permiso",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Permite que $ENGINE$ acceda a los datos de la imagen de lienzo para buscar con una imagen. El permiso se puede administrar desde la barra de direcciones del navegador.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Elige la imagen",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Selecciona un área",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Cancelar",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Cerrar",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Descarga",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Pegar",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Usar captura",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Buscar",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Abrir imagen",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Compartir imagen",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Menú",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Modo de búsqueda",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Configuración",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Pinar a la barra de herramientas",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Desinstalación de la barra de herramientas",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Imágenes claras",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Abrir original",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Copiar enlace",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Se copió el enlace de la imagen.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "No pude copiar el enlace. Por favor, vuelve a intentarlo.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Vista previa no disponible.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Buscando…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Copiar enlace",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Cerrar",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Página abierta",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Seleccionar imágenes",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Arraste las imágenes aquí",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Arraste las imágenes aquí",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "La imagen más grande",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Imagen más amplia",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Imagen más alta",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Enlace de la imagen",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Configuración",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Descarga",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Imagen",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Abrir imagen",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Compartir imagen",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Configuración",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "La dirección de la página no es válida.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "La sesión ha expirado.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "La sesión ha expirado. Intente buscar de nuevo la imagen en $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "La imagen es demasiado grande. $ENGINE$ acepta imágenes de hasta $SIZE$ de tamaño.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "La URL de la imagen no es válida.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "No se admite la búsqueda de imágenes cargadas desde URL de archivos locales.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "La búsqueda de URL de imágenes solo se admite en la barra de herramientas del navegador. Visite las opciones de la extensión para seleccionar un modo de búsqueda diferente.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "La búsqueda de URL de imágenes solo se admite en el menú emergente del navegador. Visite las opciones de la extensión para seleccionar un modo de búsqueda diferente.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Los elementos seleccionados no son imágenes.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Seleccione menos imágenes. Se pueden subir hasta tres imágenes a la vez.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "No se pudo buscar la imagen con $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ le pide que verifique el acceso. Completa el chequeo en su pestaña, y luego vuelva a intentarlo si es necesario.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Ingrese a $ENGINE$ en su pestaña, y luego vuelva a intentar la búsqueda de imágenes.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ se negó el acceso a su página de búsqueda. Consulte la pestaña de proveedor para obtener detalles.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Revise el pedido de galletas de IKEA. La búsqueda comenzará si el icono de la cámara se pone disponible.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Esta tienda de IKEA no mostraba un icono de cámara. La disponibilidad depende de la tienda y de sus configuraciones de cookies.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica requiere una suscripción activa para las cargas de imágenes. Si tienes uno, inicie la búsqueda.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Terminemos la búsqueda en PimEyes. Revise sus términos y use Cargar su foto en su página.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "No se permiten scripts de contenido en esta página.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "No se encontró ninguna imagen. Intente buscar otra vez seleccionando una imagen.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "La imagen seleccionada no puede ser compartida.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "El motor de búsqueda seleccionado no admite el método de búsquea actual.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Seleccione un área de la página para capturar antes de buscar.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Habilitar un motor de búsqueda en Configuraciones para comenzar a buscar.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Este motor de búsqueda está desactivado. Elija otro motor o habilite en Configuración.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "No puedo acceder a los resultados de la página de búsqueda. Visite Menú > Extensiones y habilite la opción \"Permitir acceso a los resultados de la página de búsqueda\" para la extensión.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Reinicie el navegador para que los cambios entren en vigor.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "No puedo obtener datos del clipboard.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "No puedo añadir datos al clipboard.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "No puedo acceder a los datos de la tela. Intente buscar de nuevo y permita que $ENGINE$ acceda a sus datos de imagen de lienzo.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Algo salió mal. La página web no pudo ser analizada.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Algo salió mal. Abre la consola del navegador para más detalles.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Configuración"
+  },
+  "ui_retry": {
+    "message": "Reintentar"
+  },
+  "panel_newSearch": {
+    "message": "Nueva búsqueda"
+  },
+  "panel_pageCapture": {
+    "message": "Captura de página"
+  },
+  "panel_chooseImage": {
+    "message": "Elige la imagen"
+  },
+  "panel_chooseFile": {
+    "message": "Elegir archivo"
+  },
+  "panel_pasteLabel": {
+    "message": "Pegar imagen o enlace"
+  },
+  "panel_captureArea": {
+    "message": "Capturar área"
+  },
+  "panel_dropHint": {
+    "message": "Suelta las imágenes en cualquier parte de este panel."
+  },
+  "panel_imageLink": {
+    "message": "Enlace de la imagen"
+  },
+  "panel_previewLink": {
+    "message": "Ver vista previa"
+  },
+  "panel_linkPrivacy": {
+    "message": "Para mostrar la vista previa, es posible que se establezca una conexión con el sitio que aloja la imagen."
+  },
+  "panel_selectedImage": {
+    "message": "Imagen seleccionada"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Vista previa no disponible. Puedes buscar usando el archivo."
+  },
+  "panel_urlPreview": {
+    "message": "Previsión de la URL de la imagen"
+  },
+  "panel_loadingPreview": {
+    "message": "Cargando vista previa…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Vista previa no disponible. Puedes buscar usando el enlace."
+  },
+  "panel_imagePreviews": {
+    "message": "Previews de las imágenes"
+  },
+  "panel_chooseEngines": {
+    "message": "Elegir motores de búsqueda"
+  },
+  "panel_enableEngines": {
+    "message": "Activar motores de búsqueda"
+  },
+  "panel_openTabs": {
+    "message": "Abrir pestañas"
+  },
+  "panel_manageEngines": {
+    "message": "Administrar motores de búsqueda"
+  },
+  "panel_filterEnabled": {
+    "message": "Filtrar motores de búsqueda activos"
+  },
+  "panel_filterEngines": {
+    "message": "Filtrar motores de búsqueda"
+  },
+  "panel_availableEngines": {
+    "message": "Motores de búsqueda disponibles"
+  },
+  "ui_clearFilter": {
+    "message": "Borrar filtro"
+  },
+  "ui_openSettings": {
+    "message": "Abrir configuración"
+  },
+  "panel_uploadOnly": {
+    "message": "Solo archivos"
+  },
+  "ui_done": {
+    "message": "Listo"
+  },
+  "settings_showEnabled": {
+    "message": "Mostrar solo los activos"
+  },
+  "settings_addEngines": {
+    "message": "Más motores de búsqueda"
+  },
+  "settings_findEngines": {
+    "message": "Encontrar motores de búsqueda"
+  },
+  "settings_searchAllEngines": {
+    "message": "Filtrar motores de búsqueda"
+  },
+  "ui_undo": {
+    "message": "Deshacer"
+  },
+  "settings_dragReorder": {
+    "message": "Arrastra para cambiar el orden"
+  },
+  "settings_moveUp": {
+    "message": "Mover hacia arriba"
+  },
+  "settings_moveDown": {
+    "message": "Mover hacia abajo"
+  },
+  "settings_contextMenu": {
+    "message": "Menú del clic derecho"
+  },
+  "settings_showOnRightClick": {
+    "message": "Mostrar en el menú del clic derecho"
+  },
+  "settings_menuLayout": {
+    "message": "Opciones del menú"
+  },
+  "ui_off": {
+    "message": "Desactivado"
+  },
+  "settings_imageTab": {
+    "message": "En otra pestaña"
+  },
+  "settings_extensionViewer": {
+    "message": "Visor de imágenes"
+  },
+  "settings_advancedMenu": {
+    "message": "Opciones avanzadas del menú"
+  },
+  "settings_imageInput": {
+    "message": "Origen de la imagen"
+  },
+  "settings_addOpenImage": {
+    "message": "Añadir un comando para abrir imágenes en el menú"
+  },
+  "settings_addShareImage": {
+    "message": "Añadir un comando para compartir imágenes al menú"
+  },
+  "settings_preferences": {
+    "message": "Preferencias"
+  },
+  "settings_advanced": {
+    "message": "Configuración avanzada"
+  },
+  "settings_startingFocus": {
+    "message": "Foco inicial en el panel lateral"
+  },
+  "panel_findMatches": {
+    "message": "Encuentra imágenes coincidentes"
+  },
+  "panel_yourImage": {
+    "message": "Tu imagen"
+  },
+  "panel_openingCapture": {
+    "message": "Abriendo la herramienta de captura…"
+  },
+  "panel_preparingCapture": {
+    "message": "Preparando la captura…"
+  },
+  "panel_captureInstruction": {
+    "message": "Arrastra el cursor para seleccionar un área de la página y haz clic en «Usar captura»."
+  },
+  "panel_linkTooLong": {
+    "message": "El enlace de la imagen puede tener 2048 caracteres como máximo."
+  },
+  "panel_invalidLink": {
+    "message": "Ingresa un enlace directo a la imagen que comience con http:// o https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Se necesita un archivo"
+  },
+  "panel_preparingImage": {
+    "message": "Preparando imagen…"
+  },
+  "panel_searchImage": {
+    "message": "Buscar por imagen"
+  },
+  "panel_captureNoPage": {
+    "message": "Abre una página web y intenta capturar de nuevo."
+  },
+  "panel_captureUnavailable": {
+    "message": "No se puede hacer una captura de esta página. Prueba en otra página web."
+  },
+  "panel_captureTabChanged": {
+    "message": "Cambiaste de pestaña. Inicia otra captura en la página que quieras."
+  },
+  "panel_capturePageChanged": {
+    "message": "La página cambió. Inicia otra captura."
+  },
+  "panel_captureTabClosed": {
+    "message": "Se cerró la pestaña desde la que estabas capturando."
+  },
+  "panel_captureFailed": {
+    "message": "No se pudo capturar esa área. Inicia otra captura y vuelve a intentarlo."
+  },
+  "panel_noActiveTab": {
+    "message": "No hay ninguna pestaña activa. Abre una pestaña y vuelve a intentarlo."
+  },
+  "panel_prepareFailed": {
+    "message": "No podía preparar todas las imágenes. Comience una nueva búsqueda y elija las imágenes de nuevo."
+  },
+  "panel_searchFailed": {
+    "message": "No se pudo iniciar la búsqueda. Revisa los motores activos y vuelve a intentarlo."
+  },
+  "panel_searchRequested": {
+    "message": "Se envió la solicitud de búsqueda. Busca los resultados en las pestañas abiertas."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "No se pudo confirmar si se inició la búsqueda. Revisa tus pestañas abiertas antes de volver a intentarlo."
+  },
+  "panel_dropFailed": {
+    "message": "No se pudo usar el elemento que soltaste. Elige una imagen o pega su enlace directo."
+  },
+  "panel_readingClipboard": {
+    "message": "Leyendo el portapapeles…"
+  },
+  "panel_clipboardDenied": {
+    "message": "No se pudo acceder al portapapeles. Pega en el panel con el atajo de teclado o elige un archivo."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Copia una imagen o su enlace y pégalo aquí."
+  },
+  "panel_clipboardFailed": {
+    "message": "No se pudo leer el portapapeles. Prueba con un archivo."
+  },
+  "panel_preparingImages": {
+    "message": "Preparando imágenes…"
+  },
+  "panel_imageTooLarge": {
+    "message": "El archivo de imagen no puede superar los 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Elija un archivo de imagen y vuelva a intentarlo."
+  },
+  "panel_readFilesFailed": {
+    "message": "No se pudieron leer los archivos. Selecciónalos de nuevo."
+  },
+  "panel_openSettingsFailed": {
+    "message": "No pude abrir Configuraciones. Por favor, vuelve a intentarlo."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Ningún motor activo coincide con el filtro."
+  },
+  "panel_noEngines": {
+    "message": "No hay motores de búsqueda activos."
+  },
+  "settings_noMatches": {
+    "message": "Ningún motor coincide con el filtro."
+  },
+  "settings_enableEngine": {
+    "message": "Habilitar un motor para comenzar a buscar."
+  },
+  "settings_enableContextEngine": {
+    "message": "Habilitar un motor de búsqueda para agregar un comando de búsquea al menú."
+  },
+  "settings_saving": {
+    "message": "Guardando cambios…"
+  },
+  "settings_saveFailed": {
+    "message": "No se pudieron aplicar algunos cambios."
+  },
+  "settings_saved": {
+    "message": "Cambios guardados."
+  },
+  "panel_filePreview": {
+    "message": "Previsión: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "No se guardó la selección de motores de búsqueda."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Se necesita un archivo",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Se necesita un archivo",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "¿Comenzar la búsqueda? Se abrirán hasta $COUNT$ pestañas.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Hasta $COUNT$ pestañas",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Al buscar, la imagen o su enlace se envía a los motores de búsqueda seleccionados."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ disponible",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ seleccionado",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Buscar con $COUNT$ imágenes",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ más",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "No se pudo confirmar si se inició la búsqueda con $ENGINES$. Revisa tus pestañas abiertas antes de volver a intentarlo.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Se abrió $COUNT$ pestaña de resultados en un grupo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Se abrieron $COUNT$ pestañas de resultados en un grupo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Se abrió $COUNT$ pestaña de resultados.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Se abrieron $COUNT$ pestañas de resultados.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ No se pudo confirmar si se inició la búsqueda con $ENGINES$. Revisa tus pestañas abiertas antes de volver a intentarlo.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Su selección anterior no ha cambiado."
+  },
+  "panel_maxImages": {
+    "message": "Elige hasta 3 imágenes."
+  },
+  "panel_skippedOne": {
+    "message": "Se omitió $COUNT$ archivo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Se omitieron $COUNT$ archivos.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ habilitado",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Arrastra o usa las flechas para cambiar el orden"
+  },
+  "settings_engineDisabled": {
+    "message": "Se desactivó $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Mover hacia arriba — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Mover hacia abajo — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "El menú busca con $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ está en la posición $POSITION$ de $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Abriendo el panel de búsqueda..."
+  },
+  "pageStartup_panelError": {
+    "message": "No pude abrir el panel de búsqueda."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Configuración de apertura..."
+  },
+  "pageStartup_optionsError": {
+    "message": "No pude abrir Configuración."
+  },
+  "ui_reload": {
+    "message": "Volver a cargar"
+  },
+  "localeCode": {
+    "message": "es-419",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

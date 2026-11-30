@@ -88,13 +88,13 @@ test('Pinterest requests more pins and can retry and continue without duplicates
 
   const results = await searchWithUpload(extension, 'pinterest');
   const more = results.getByRole('button', {name: 'Load more results'});
-  await expect(results.getByText('35 from Pinterest')).toBeVisible();
+  await expect(results.getByText('Results from Pinterest: 35')).toBeVisible();
   await expect(results.locator('.grid-item-loaded')).toHaveCount(35);
   await more.press('Enter');
   await expect(results.getByText('Couldn’t load more results. Try again.')).toBeVisible();
   await expect(results.locator('.grid-item-loaded')).toHaveCount(35);
   await more.press('Enter');
-  await expect(results.getByText('37 from Pinterest')).toBeVisible();
+  await expect(results.getByText('Results from Pinterest: 37')).toBeVisible();
   await expect(results.locator('.grid-item-loaded')).toHaveCount(37);
   await expect(
     results.locator('.grid-item').filter({
@@ -163,10 +163,10 @@ test('Sogou downloads a pasted image link and supplies the original bytes to the
   });
   const panel = await extension.openPanel();
   await panel.getByRole('textbox', {name: 'Image link'}).fill(imageUrl);
-  await panel.getByRole('button', {name: 'Preview link'}).click();
+  await panel.getByRole('button', {name: 'Preview image'}).click();
   await expect(panel.locator('#engine-selector-button')).toContainText('Sogou');
   const opened = extension.context.waitForEvent('page');
-  await panel.getByRole('button', {name: 'Search image'}).click();
+  await panel.getByRole('button', {name: 'Search by image'}).click();
   const result = await opened;
   await expect(result).toHaveURL('https://pic.sogou.com/');
   await expect(result.locator('body')).toHaveAttribute('data-mime', 'image/png');
@@ -268,13 +268,13 @@ test('provider verification and account gates explain why a search stopped', asy
       'dreamstime',
       'https://www.dreamstime.com/**',
       '<title>Dreamstime is loading ...</title>',
-      /Dreamstime is asking you to verify access/
+      /Dreamstime needs you to verify access/
     ],
     [
       'kagi',
       'https://kagi.com/**',
       '<title>Verification</title>',
-      /Kagi is asking you to verify access/
+      /Kagi needs you to verify access/
     ],
     [
       'freepik',
@@ -286,7 +286,7 @@ test('provider verification and account gates explain why a search stopped', asy
       'icons8',
       'https://icons8.com/**',
       '<title>Just a moment...</title>',
-      /Icons8 is asking you to verify access/
+      /Icons8 needs you to verify access/
     ],
     [
       'unsplash',
@@ -298,7 +298,7 @@ test('provider verification and account gates explain why a search stopped', asy
       'vcg',
       'https://vcg.com/**',
       '<title>安全验证</title>',
-      /VCG is asking you to verify access/
+      /VCG needs you to verify access/
     ],
     [
       'lexica',

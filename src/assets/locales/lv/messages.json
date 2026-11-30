@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Novērtējiet savu pieredzi"
+  },
+  "feedback_oneStar": {
+    "message": "Viens zvaigzne"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ zvaigznes",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Aizvērt vērtējuma pieprasījumu"
+  },
+  "feedback_openError": {
+    "message": "Neizdevās atvērt lapu. Izvēlieties zvaigzni, lai mēģinātu vēlreiz."
+  },
+  "feedback_opening": {
+    "message": "Notiek lapas atvēršana…"
+  },
+  "feedback_saving": {
+    "message": "Notiek izvēles saglabāšana…"
+  },
+  "feedback_saveError": {
+    "message": "Neizdevās saglabāt izvēli. Mēģiniet vēlreiz."
+  },
+  "feedback_sendFeedback": {
+    "message": "Nosūtīt privātu atsauksmi"
+  },
+  "feedback_reportProblem": {
+    "message": "Ziņot par problēmu"
+  },
+  "feedback_helpHeading": {
+    "message": "Atbalsts un atsauksmes"
+  },
+  "feedback_writeReview": {
+    "message": "Rakstīt atsauksmi Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Izmantojiet šo apgrieztās attēlu meklēšanas Chrome paplašinājumu, lai izsekotu fotoattēlam līdz tā avotam, identificētu produktu no ekrānuzņēmuma vai salīdzinātu vizuālās atbilstības. Priekšskatiet apgriešanu Chrome sānu panelī un nosūtiet to izvēlētajiem pakalpojumu sniedzējiem.\n\n10 meklētājprogrammas, 4 iespējotas pēc noklusējuma\n✅ Google Lens, Bing Visual Search, Yandex Images un TinEye ir iespējoti un atlasīti, veicot jaunu instalēšanu.\n✅ Atveriet “Settings” un izvēlieties “Add engines”, lai iespējotu kādu no sešiem izvēles pakalpojumu sniedzējiem pirmajai meklēšanai.\n✅ Izmēģiniet Baidu vai Sogou, lai meklētu citā rādītājā, vai izmantojiet SauceNAO, lai izsekotu ilustrācijai līdz tā avotam.\n✅ Izmēģiniet Pinterest, lai iegūtu idejas, un pārbaudiet SHEIN un Wildberries produktus, kas fotoattēlā izskatās kā prece.\n✅ Ieslēdziet vai izslēdziet meklētājprogrammas un pārkārtojiet tās pakalpojumā “Settings”. Jūsu preferences tiks saglabātas pēc atjaunināšanas.\n✅ Izvēlieties vienu, vairākus vai visus iespējotos dzinējus. Katrs no tiem atver rezultātus savā cilnē, lai jūs varētu tos salīdzināt.\n\nMeklēšana pēc attēla ar peles labo pogu\n⚡ Ar peles labo pogu noklikšķiniet uz attēla tīmekļa lapā un paplašinājuma izvēlnē atlasiet programmu, lai to meklētu.\n⚡ Izvēlieties “All enabled engines”, lai apakšizvēlnē palaistu to pašu meklēšanu ar visiem iespējotajiem pakalpojumu sniedzējiem.\n⚡ Izvēlieties “Open image”, lai pirms uzmeklēšanas pārbaudītu attēlu atsevišķā cilnē.\n⚡ Jaunas instalēšanas laikā paplašinājums meklē tuvumā esošos attēlus un tā fotoattēla izmērus, uz kuriem noklikšķinājāt.\n\nMeklēšana pēc ekrānuzņēmuma\n✂️ Rīkjoslā noklikšķiniet uz paplašinājuma ikonas, lai blakus pašreizējai lapai atvērtu Chrome sānu paneli.\n✂️ Izvēlieties “Capture area” un uzzīmējiet taisnstūri ap to redzamās lapas daļu, kuru vēlaties pārbaudīt.\n✂️ Atstājiet parakstus, izvēlnes un jucekli, lai saglabātu fokusu uz vienumu, kuru vēlaties meklēt.\n✂️ Atlasiet “Use capture”, pārbaudiet apgriešanas priekšskatījumu un pēc dzinēju izvēles noklikšķiniet uz “Search image”.\n✂️ Ja trūkst “Capture area”, ielīmējiet vai augšupielādējiet uzņemto ekrānuzņēmumu un meklējiet to panelī.\n\nMeklējiet pēc fotoattēla, starpliktuves vai URL\n⬆️ Noklikšķiniet uz “Choose file”, lai pievienotu saglabātu attēlu vai ekrānuzņēmumu. Pārbaudiet priekšskatījumu un izvēlieties pakalpojumu sniedzējus, kurus vēlaties izmantot.\n⬆️ Sānu panelī velciet un nometiet līdz trim failiem. Noklikšķiniet uz sīktēliem, lai tos pārskatītu pirms meklēšanas.\n⬆️ Ielīmējiet nokopētu attēlu vai tiešo saiti no starpliktuves. “Paste” poga var lūgt piekļuvi jūsu starpliktuvei.\n⬆️ Ievadiet tiešo HTTP vai HTTPS adresi “Image link”, pēc tam atlasiet “Preview link”, lai apstiprinātu, ka attēls ir pareizais.\n⬆️ Ja saites priekšskatījumu neizdodas ielādēt, joprojām varat meklēt pēc URL, izmantojot pakalpojumu sniedzēju, kas atbalsta šāda veida saites.\n⬆️ Ja dzinējs ir apzīmēts ar “Upload only”, saglabājiet attēlu un noklikšķiniet uz “Choose file”, lai veiktu pārbaudi ar to pašu pakalpojumu sniedzēju.\n\nKo meklēt rezultātos\n⭐ Atrodiet attēla avotu, pārbaudot lappušu datumus, parakstus un titrus lapās, kurās redzams viens un tas pats fotoattēls.\n⭐ Sekojiet līdzi izdevējam vai satura veidotājam un pārbaudiet, kā viņi apraksta, datē un parāda attēlu.\n⭐ Atrodiet augstākas izšķirtspējas attēlu, salīdzinot kopiju izmērus vairākās atbilstošās lapās un sarakstos.\n⭐ Atrodiet līdzīgus attēlus un atzīmējiet, vai atbilstības parāda vienu un to pašu tēmu, alternatīvu apgriešanu vai otru skatu.\n⭐ Izmēģiniet otru pakalpojumu sniedzēju, ja pirmajā rezultātu kopā ir pārāk maz atbilstības vai trūkst informāciju, kas jūs interesē.\n⭐ Izmantojiet produktu meklēšanu pēc attēla, lai atrastu vienumu no saglabātā fotoattēla, saraksta attēla vai apgriezta ekrānuzņēmuma.\n⭐ Salīdziniet produktu formu un rakstu starp pārdevējiem, lai noteiktu precīzu atbilstību konkrētajai precei.\n⭐ Skatiet, kur attēls tika atkārtoti izmantots. Salīdziniet datumus un parakstus, lai pārbaudītu, kā katrs izdevējs attēlo attēlu.\n\nKas tiek nosūtīts pakalpojumu sniedzējiem\nℹ️ Atkarībā no ievades jūsu izvēlētie pakalpojumu sniedzēji saņem attēlu vai tā URL, kad veicat meklēšanu.\nℹ️ Paplašinājums var īslaicīgi saglabāt failu jūsu pārlūkprogrammā, kamēr tas tiek sagatavots pakalpojumu sniedzējam.\nℹ️ Priekšskatot tiešo attēla saiti, var sazināties ar vietni, kas to apkalpo, pirms sākat meklēšanu.\nℹ️ Katrs pakalpojumu sniedzējs apstrādā jūsu ievadi saskaņā ar saviem noteikumiem. Pirms faila nosūtīšanas pārbaudiet priekšskatījumu.\n\nSāciet darbu pārlūkā Chrome\n▶️ Atlasiet Pievienot pārlūkam Chrome un atveriet izvēlni Paplašinājumi, lai piespraustu šo paplašinājumu savai rīkjoslai.\n▶️ Atveriet sānu paneli un ievietojiet saglabāto attēlu, lai izmēģinātu šo paplašinājumu ar savu fotoattēlu.\n▶️ Izvēlieties divus pakalpojumu sniedzējus un salīdziniet rezultātus cilnēs, kas tiek atvērtas pēc pirmās meklēšanas reizes."
+    "message": "Izmantojiet šo apgrieztās attēlu meklēšanas Chrome paplašinājumu, lai izsekotu fotoattēlam līdz tā avotam, identificētu produktu no ekrānuzņēmuma vai salīdzinātu vizuālās atbilstības. Priekšskatiet apgriešanu Chrome sānu panelī un nosūtiet to izvēlētajiem pakalpojumu sniedzējiem.\n\n10 meklētājprogrammas, 4 iespējotas pēc noklusējuma\n✅ Google Lens, Bing Visual Search, Yandex Images un TinEye ir iespējoti un atlasīti, veicot jaunu instalēšanu.\n✅ Atveriet “Settings” un izvēlieties “Citas meklētājprogrammas”, lai iespējotu kādu no sešiem izvēles pakalpojumu sniedzējiem pirmajai meklēšanai.\n✅ Izmēģiniet Baidu vai Sogou, lai meklētu citā rādītājā, vai izmantojiet SauceNAO, lai izsekotu ilustrācijai līdz tā avotam.\n✅ Izmēģiniet Pinterest, lai iegūtu idejas, un pārbaudiet SHEIN un Wildberries produktus, kas fotoattēlā izskatās kā prece.\n✅ Ieslēdziet vai izslēdziet meklētājprogrammas un pārkārtojiet tās pakalpojumā “Settings”. Jūsu preferences tiks saglabātas pēc atjaunināšanas.\n✅ Izvēlieties vienu, vairākus vai visus iespējotos dzinējus. Katrs no tiem atver rezultātus savā cilnē, lai jūs varētu tos salīdzināt.\n\nMeklēšana pēc attēla ar peles labo pogu\n⚡ Ar peles labo pogu noklikšķiniet uz attēla tīmekļa lapā un paplašinājuma izvēlnē atlasiet programmu, lai to meklētu.\n⚡ Izvēlieties “All enabled engines”, lai apakšizvēlnē palaistu to pašu meklēšanu ar visiem iespējotajiem pakalpojumu sniedzējiem.\n⚡ Izvēlieties “Open image”, lai pirms uzmeklēšanas pārbaudītu attēlu atsevišķā cilnē.\n⚡ Jaunas instalēšanas laikā paplašinājums meklē tuvumā esošos attēlus un tā fotoattēla izmērus, uz kuriem noklikšķinājāt.\n\nMeklēšana pēc ekrānuzņēmuma\n✂️ Rīkjoslā noklikšķiniet uz paplašinājuma ikonas, lai blakus pašreizējai lapai atvērtu Chrome sānu paneli.\n✂️ Izvēlieties “Capture area” un uzzīmējiet taisnstūri ap to redzamās lapas daļu, kuru vēlaties pārbaudīt.\n✂️ Atstājiet parakstus, izvēlnes un jucekli, lai saglabātu fokusu uz vienumu, kuru vēlaties meklēt.\n✂️ Atlasiet “Use capture”, pārbaudiet apgriešanas priekšskatījumu un pēc dzinēju izvēles noklikšķiniet uz “Meklēt pēc attēla”.\n✂️ Ja trūkst “Capture area”, ielīmējiet vai augšupielādējiet uzņemto ekrānuzņēmumu un meklējiet to panelī.\n\nMeklējiet pēc fotoattēla, starpliktuves vai URL\n⬆️ Noklikšķiniet uz “Choose file”, lai pievienotu saglabātu attēlu vai ekrānuzņēmumu. Pārbaudiet priekšskatījumu un izvēlieties pakalpojumu sniedzējus, kurus vēlaties izmantot.\n⬆️ Sānu panelī velciet un nometiet līdz trim failiem. Noklikšķiniet uz sīktēliem, lai tos pārskatītu pirms meklēšanas.\n⬆️ Ielīmējiet nokopētu attēlu vai tiešo saiti no starpliktuves. “Paste” poga var lūgt piekļuvi jūsu starpliktuvei.\n⬆️ Ievadiet tiešo HTTP vai HTTPS adresi “Image link”, pēc tam atlasiet “Skatīt attēla priekšskatījumu”, lai apstiprinātu, ka attēls ir pareizais.\n⬆️ Ja saites priekšskatījumu neizdodas ielādēt, joprojām varat meklēt pēc URL, izmantojot pakalpojumu sniedzēju, kas atbalsta šāda veida saites.\n⬆️ Ja dzinējs ir apzīmēts ar “Upload only”, saglabājiet attēlu un noklikšķiniet uz “Choose file”, lai veiktu pārbaudi ar to pašu pakalpojumu sniedzēju.\n\nKo meklēt rezultātos\n⭐ Atrodiet attēla avotu, pārbaudot lappušu datumus, parakstus un titrus lapās, kurās redzams viens un tas pats fotoattēls.\n⭐ Sekojiet līdzi izdevējam vai satura veidotājam un pārbaudiet, kā viņi apraksta, datē un parāda attēlu.\n⭐ Atrodiet augstākas izšķirtspējas attēlu, salīdzinot kopiju izmērus vairākās atbilstošās lapās un sarakstos.\n⭐ Atrodiet līdzīgus attēlus un atzīmējiet, vai atbilstības parāda vienu un to pašu tēmu, alternatīvu apgriešanu vai otru skatu.\n⭐ Izmēģiniet otru pakalpojumu sniedzēju, ja pirmajā rezultātu kopā ir pārāk maz atbilstības vai trūkst informāciju, kas jūs interesē.\n⭐ Izmantojiet produktu meklēšanu pēc attēla, lai atrastu vienumu no saglabātā fotoattēla, saraksta attēla vai apgriezta ekrānuzņēmuma.\n⭐ Salīdziniet produktu formu un rakstu starp pārdevējiem, lai noteiktu precīzu atbilstību konkrētajai precei.\n⭐ Skatiet, kur attēls tika atkārtoti izmantots. Salīdziniet datumus un parakstus, lai pārbaudītu, kā katrs izdevējs attēlo attēlu.\n\nKas tiek nosūtīts pakalpojumu sniedzējiem\nℹ️ Atkarībā no ievades jūsu izvēlētie pakalpojumu sniedzēji saņem attēlu vai tā URL, kad veicat meklēšanu.\nℹ️ Paplašinājums var īslaicīgi saglabāt failu jūsu pārlūkprogrammā, kamēr tas tiek sagatavots pakalpojumu sniedzējam.\nℹ️ Priekšskatot tiešo attēla saiti, var sazināties ar vietni, kas to apkalpo, pirms sākat meklēšanu.\nℹ️ Katrs pakalpojumu sniedzējs apstrādā jūsu ievadi saskaņā ar saviem noteikumiem. Pirms faila nosūtīšanas pārbaudiet priekšskatījumu.\n\nSāciet darbu pārlūkā Chrome\n▶️ Atlasiet Pievienot pārlūkam Chrome un atveriet izvēlni Paplašinājumi, lai piespraustu šo paplašinājumu savai rīkjoslai.\n▶️ Atveriet sānu paneli un ievietojiet saglabāto attēlu, lai izmēģinātu šo paplašinājumu ar savu fotoattēlu.\n▶️ Izvēlieties divus pakalpojumu sniedzējus un salīdziniet rezultātus cilnēs, kas tiek atvērtas pēc pirmās meklēšanas reizes."
   },
   "extensionName": {
-    "message": "Meklēt pēc attēla"
+    "message": "Meklēt pēc attēla",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Meklē pēc attēla pārlūkā Chrome ar labo peles pogu vai no ekrānuzņēmuma. Salīdzini līdzīgus attēlus 10 meklētājos."
+    "message": "Meklē pēc attēla pārlūkā Chrome ar labo peles pogu vai no ekrānuzņēmuma. Salīdzini līdzīgus attēlus 10 meklētājos.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "visi meklēšanas mehānismi",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Meklēt attēlu visās meklētājprogrammās",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Meklēt attēlu, izmantojot $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Meklēt attēlu visās meklētājprogrammās",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Atvērt attēlu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Kopīgot attēlu",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Meklēt attēlu visās meklētājprogrammās",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Meklēt attēlu, izmantojot $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Meklētājprogrammas",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Izmeklēšanas motoriem un pielāgojiet to pasūtījumu (izsargājiet un izdrīkstējiet)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest rezultāti: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Ielādēt vairāk rezultātu",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Notiek papildu rezultātu ielāde…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Neizdevās ielādēt vairāk rezultātu. Mēģiniet vēlreiz.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest neatrada šim attēlam atbilstošus rezultātus.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Ievautības režīms",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Meklēt attēlu visās meklētājprogrammās",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Labā klikšķa izvēlne",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Visas ieslēgtās meklētājprogrammas",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Tikai visas reizē",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Visas reizē vai atsevišķi",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Visas reizē vai atsevišķi",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Tikai atsevišķi",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Tikai atsevišķi",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Rādīt labā klikšķa izvēlnē",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Izmantot atlasītā attēla saiti",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Augšupielādēt atlasīto attēlu",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Atlasiet apgabalu",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Atvērtas attēlus",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Pievieno attēlus",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Braukotāja rīku spāks",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Brauzers menu",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Ar brauciena rīku staru",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Izbraukšanas rīku staru izplūdes",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Izvairīt",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "No pārlūkošanas menu",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "No brauciena menu izplūdes",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Izvairīt",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Izvēli URL adresi",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Izvēli attēlu",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Apņemšana",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Aplūkojiet",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Izvēli URL adresi",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Izvēli attēlu",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Apņemšana",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Augšupielādēt attēlu",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Attēla saite",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Izkļūt attēli no klīpbrūces",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Ieslēgtās meklētājprogrammas ir pieejamas sānu panelī un labā klikšķa izvēlnē.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Ievautīt ar kreisajā klikšanas pa tālruni WEB",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Izvēlieties, kuras meklēšanas komandas rādīt. Opcija “Izslēgts” paslēpj paplašinājuma izvēlni.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Izvēlieties, kā paplašinājums iegūst attēlu, ja meklēšanu sākat no labā klikšķa izvēlnes.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Meklē arī attēlus, kuri pārklājas ar atlasīto attēlu vai atrodas tā tuvumā.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Meklē arī citas lapā pieejamās attēla versijas.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Nosūta attēla failu meklētājprogrammām, kas var bloķēt tā saiti.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Pievienojiet labā klikšķa izvēlnei komandu “Atvērt attēlu” un izvēlieties, kur attēls tiks atvērts.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Atver kliktu attēlu pats.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Ja ir atvērts attēls, izmanto attēla skatītāju brauceļa paplašināšanā.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Sūta klikto attēlu ar izmantošanu jūsu operētājsistēmas dalīšanās menī.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Lai dalītos, konvertujiet WebP un AVIF attēlus PNG.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Izvēli, kā sniegt attēlu no rīku stangā.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Izvēli, kur parādās izvēle meklēt visus motoriem.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Ja atvērs uploads, izmanto attēlu no klīpbrūces.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Izvēlieties gaišu vai tumšu motīvu vai izmantojiet sistēmas iestatījumu.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Kad atver meklēšanas rezultātus, pašreizējā cilne paliek aktīva.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Izvēlieties, kurš elements saņem fokusu pirmais, pārejot uz sānu paneli.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Pirms meklēšanas pārskati attēlu no klīpbrūces.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Izskatīt piegādātāja logo kopā ar motora nosaukumu.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Izslēdziet šo opciju, lai skatītu Google rezultātus, kas paredzēti ASV.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Izvēliet .com vai .ru Yandex versiju meklēšanai.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Dažāda veida",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Atvērt jaunas cilnes fonā",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Motīvs",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Sistēmas noklusējums",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Gaišs",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Tumšs",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Izskatīt meklēšanas ierīču ikonu",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Lai Google izvēlētos reģionu",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Ievērojot apkārtējo attēlu",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Izvēli alternatīvas attēla lielumu",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Uzlabojot motoriem, kas var blokēt savienojumus",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Pārvērsot kopīgus attēlus",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Vispirms atvērtu attēlus skatītāju",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Apstiprināt attēlus no klīpbrūces",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Yandex tīmekļa vietne",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Izvēli attēlu",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Izvēli attēlu $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Vajadzīga atļauja",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Lai $ENGINE$ piekļūtu jūsu kanvas attēla datiem, lai meklētu ar attēlu. Pieļaujamo informāciju var pārvaldīt no brauceļa adreses staru.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Izvēli attēlu",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Atlasiet apgabalu",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Atcelt",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Aizvērt",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Aplūkojiet",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Ielīmēt",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Izmantot ekrānattēlu",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Meklēt",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Atvērt attēlu",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Kopīgot attēlu",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Izvēlne",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Ievautības režīms",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Iestatījumi",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Piekrīt ar rīku",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Atpūtīt no rīku stulpas",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Skaistas attēlus",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Atvērt oriģinālu",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Kopēt saiti",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Attēla saite ir nokopēta.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Nevaru kopēt saikni. Lūdzu, mēģiniet vēlreiz.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Priekšskatījums nav pieejams.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Notiek meklēšana…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Kopēt saiti",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Aizvērt",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Atvērtā lapa",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Izvēli attēlus",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Izsargujiet attēlus šeit",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Uzstājiet attēlus šeit",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Lielākais attēls",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Labākais attēls",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Augstākā attēla",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Attēla saite",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Iestatījumi",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Aplūkojiet",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Izskats",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Atvērt attēlu",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Kopīgot attēlu",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Iestatījumi",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "Pagājušā gada 1. janvārī",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Sēcija beidzās.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Sēcija beidzās. Izceros vēlreiz meklēt attēlu $ENGINE$ numurā.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Uzdevs attēls ir pārāk liels. $ENGINE$ pieņem attēlus līdz $SIZE$ izmēram.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "Izskats nav spēkā.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Ievērojot attēlus, kas ir uzpildīti no vietējiem failām URL, nav atbalstīts.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Izmeklēšanas attēla URL ir atbalstīts tikai no brauciena rīku staru izplūdes. Izmeklē paplašinājuma izvēli, lai izvēlētos citu meklēšanas režīmu.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Izmeklēšanas attēla URL ir atbalstīts tikai no brauciena menu izplūdes. Izmeklē paplašinājuma izvēli, lai izvēlētos citu meklēšanas režīmu.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Izvēlētie elementi nav attēli.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Izvēli mazāk attēlu. Vienlaicīgi var uzlabojot līdz trīs attēlus.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Attēla meklēšana ar $ENGINE$ neizdevās.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ prasa, lai pārbaudītu piekļuvi. Izpildīt pārbaudi, un pēc tam, ja nepieciešams, mēģiniet atkal.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Atkāpties no tā tabs uz $ENGINE$, tad mēģiniet atkal meklēt attēlu.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ atteikusi piekļuvi tās meklēšanas lapam. Pārbaudiet pakalpojumu sniedzēja tabā par sīki izstrādātiem.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Izskatīt IKEA sīkfaļu pieprasījumu. Ievērošana sāksies, ja kamera ikona būs pieejama.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Šajā IKEA veikalā nebija fotoaparāta ikona. Pieprasība ir atkarīga no veikalā un tās sīkfailu iestatījumiem.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica prasa aktīvu abonamentu attēlu uzlabojumiem. Ja tev ir, ierakstīsi un mēģini meklēt.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Pieliksim meklēšanu PimEyes. Pārskatīt tās noteikumus un izmantot Uzlaidiet savu fotogrāfiju tās lapā.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Šajā lapā nav atļauts rakstīt rakstus.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Neatrodas attēls. Izcerējiet vēlreiz, izvēloties attēlu.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Izvēlēto attēlu nevar nodot.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Izvēlētajā meklēšanas motoriem nav pieejama pašreizējā meklēšanas metode.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Izvēliet lapu apgabals, ko gribat noņemt pirms meklēšanas.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Atbalstot meklēšanas motoru iestatījumos, lai sāktu meklēšanu.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Šī meklēšanas sistēma ir izslēgta. Izvēli citu dzinēju vai aktivizēji to iestatījumos.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Neatkarīgi no meklēšanas lapas rezultātiem. Atpakaļ uz menu > Pielaides un atvērt \"Atļaujiet piekļuvi meklēšanas lapas rezultātiem\" izvēli.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Atkārtojiet pārlūkojumu, lai izmaiņas varētu stāties spēkā.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Neatkaras datus no klīpbrūces.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Nevaru pievienot datus klīpbrūkai.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Neatkarīgi no datuma. Izceraties vēlreiz un ļaujot $ENGINE$ piekļūt jūsu kanvas attēla datiem.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Koga nav kārtībā. Webspašu nevarēja analizēt.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Koga nav kārtībā. Atvērt pārlūkošanas konsolu, lai uzzinātu vairāk.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Iestatījumi"
+  },
+  "ui_retry": {
+    "message": "Mēģināt vēlreiz"
+  },
+  "panel_newSearch": {
+    "message": "Jauna meklēšana"
+  },
+  "panel_pageCapture": {
+    "message": "Pagājušo ierakstu"
+  },
+  "panel_chooseImage": {
+    "message": "Izvēli attēlu"
+  },
+  "panel_chooseFile": {
+    "message": "Izvēlēties failu"
+  },
+  "panel_pasteLabel": {
+    "message": "Ielīmēt attēlu vai saiti"
+  },
+  "panel_captureArea": {
+    "message": "Uzņemt apgabalu"
+  },
+  "panel_dropHint": {
+    "message": "Nometiet attēlus jebkurā vietā šajā panelī."
+  },
+  "panel_imageLink": {
+    "message": "Attēla saite"
+  },
+  "panel_previewLink": {
+    "message": "Skatīt attēla priekšskatījumu"
+  },
+  "panel_linkPrivacy": {
+    "message": "Priekšskatījuma ielāde var izveidot savienojumu ar vietni, kurā atrodas attēls."
+  },
+  "panel_selectedImage": {
+    "message": "Izvēlēta attēla"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Priekšskatījums nav pieejams. Joprojām varat meklēt pēc faila."
+  },
+  "panel_urlPreview": {
+    "message": "Izskatīt URL attēlu"
+  },
+  "panel_loadingPreview": {
+    "message": "Notiek priekšskatījuma ielāde…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Priekšskatījums nav pieejams. Joprojām varat meklēt pēc saites."
+  },
+  "panel_imagePreviews": {
+    "message": "Izskats"
+  },
+  "panel_chooseEngines": {
+    "message": "Izvēlēties meklētājprogrammas"
+  },
+  "panel_enableEngines": {
+    "message": "Ieslēgt meklētājprogrammas"
+  },
+  "panel_openTabs": {
+    "message": "Atvērt cilnes"
+  },
+  "panel_manageEngines": {
+    "message": "Pārvaldīt meklētājprogrammas"
+  },
+  "panel_filterEnabled": {
+    "message": "Filtrēt ieslēgtās meklētājprogrammas"
+  },
+  "panel_filterEngines": {
+    "message": "Filtrēt meklētājprogrammas"
+  },
+  "panel_availableEngines": {
+    "message": "Pieejamās meklētājprogrammas"
+  },
+  "ui_clearFilter": {
+    "message": "Notīrīt filtru"
+  },
+  "ui_openSettings": {
+    "message": "Atvērt iestatījumus"
+  },
+  "panel_uploadOnly": {
+    "message": "Tikai faila augšupielāde"
+  },
+  "ui_done": {
+    "message": "Gatavs"
+  },
+  "settings_showEnabled": {
+    "message": "Rādīt tikai ieslēgtās"
+  },
+  "settings_addEngines": {
+    "message": "Citas meklētājprogrammas"
+  },
+  "settings_findEngines": {
+    "message": "Atrast meklētājprogrammas"
+  },
+  "settings_searchAllEngines": {
+    "message": "Filtrēt meklētājprogrammas"
+  },
+  "ui_undo": {
+    "message": "Atsaukt"
+  },
+  "settings_dragReorder": {
+    "message": "Velciet, lai mainītu secību"
+  },
+  "settings_moveUp": {
+    "message": "Pārvietot augšup"
+  },
+  "settings_moveDown": {
+    "message": "Pārvietot lejup"
+  },
+  "settings_contextMenu": {
+    "message": "Labā klikšķa izvēlne"
+  },
+  "settings_showOnRightClick": {
+    "message": "Rādīt labā klikšķa izvēlnē"
+  },
+  "settings_menuLayout": {
+    "message": "Izvēlnes vienumi"
+  },
+  "ui_off": {
+    "message": "Izslēgts"
+  },
+  "settings_imageTab": {
+    "message": "Atsevišķā cilnē"
+  },
+  "settings_extensionViewer": {
+    "message": "Attēlu skatītājs"
+  },
+  "settings_advancedMenu": {
+    "message": "Izvēlnes papildu opcijas"
+  },
+  "settings_imageInput": {
+    "message": "Attēla avots"
+  },
+  "settings_addOpenImage": {
+    "message": "Pievieno komandu attēlu atvēršanai menu"
+  },
+  "settings_addShareImage": {
+    "message": "Pievieno komandu attēlu dalībai menu"
+  },
+  "settings_preferences": {
+    "message": "Vispārīgi"
+  },
+  "settings_advanced": {
+    "message": "Papildu iestatījumi"
+  },
+  "settings_startingFocus": {
+    "message": "Sākotnējais fokuss sānu panelī"
+  },
+  "panel_findMatches": {
+    "message": "Atrast atbilstošus attēlus"
+  },
+  "panel_yourImage": {
+    "message": "Jūsu attēls"
+  },
+  "panel_openingCapture": {
+    "message": "Tiek atvērts ekrānattēlu rīks…"
+  },
+  "panel_preparingCapture": {
+    "message": "Tiek sagatavots ekrānattēls…"
+  },
+  "panel_captureInstruction": {
+    "message": "Velciet, lai atlasītu lapas daļu, un noklikšķiniet uz “Izmantot ekrānattēlu”."
+  },
+  "panel_linkTooLong": {
+    "message": "Attēla saite var būt ne vairāk kā 2048 rakstzīmes gara."
+  },
+  "panel_invalidLink": {
+    "message": "Ievadiet tiešu attēla saiti, kas sākas ar http:// vai https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Nepieciešams attēla fails"
+  },
+  "panel_preparingImage": {
+    "message": "Notiek attēla sagatavošana…"
+  },
+  "panel_searchImage": {
+    "message": "Meklēt pēc attēla"
+  },
+  "panel_captureNoPage": {
+    "message": "Atvērt tīmekļa vietni un mēģināt atkal uzņemt."
+  },
+  "panel_captureUnavailable": {
+    "message": "Šajā lapā nevar uzņemt ekrānattēlu. Mēģiniet citā tīmekļa lapā."
+  },
+  "panel_captureTabChanged": {
+    "message": "Jūs pārslēdzāt cilni. Uzņemiet jaunu ekrānattēlu vajadzīgajā lapā."
+  },
+  "panel_capturePageChanged": {
+    "message": "Lapa ir mainījusies. Sāciet ekrānattēla uzņemšanu no jauna."
+  },
+  "panel_captureTabClosed": {
+    "message": "Cilne, no kuras tika uzņemts ekrānattēls, ir aizvērta."
+  },
+  "panel_captureFailed": {
+    "message": "Neizdevās uzņemt šī apgabala ekrānattēlu. Sāciet uzņemšanu no jauna."
+  },
+  "panel_noActiveTab": {
+    "message": "Nav aktīvas pārlūka cilnes. Atveriet cilni un mēģiniet vēlreiz."
+  },
+  "panel_prepareFailed": {
+    "message": "Neatbalsoja katru attēlu. Sākot jaunu meklēšanu un atkal izvēlieties attēlus."
+  },
+  "panel_searchFailed": {
+    "message": "Neizdevās sākt meklēšanu. Pārbaudiet ieslēgtās meklētājprogrammas un mēģiniet vēlreiz."
+  },
+  "panel_searchRequested": {
+    "message": "Meklēšanas pieprasījums ir nosūtīts. Meklējiet rezultātus atvērtajās cilnēs."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Neizdevās apstiprināt, vai meklēšana ir sākta. Pirms mēģināt vēlreiz, pārbaudiet atvērtās cilnes."
+  },
+  "panel_dropFailed": {
+    "message": "Nomesto vienumu nevar izmantot. Atlasiet attēlu vai ielīmējiet tā tiešo saiti."
+  },
+  "panel_readingClipboard": {
+    "message": "Notiek lasīšana no starpliktuves…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Neizdevās piekļūt starpliktuvei. Ielīmējiet saturu panelī ar īsinājumtaustiņu vai izvēlieties failu."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Kopējiet attēlu vai tā saiti un ielīmējiet šeit."
+  },
+  "panel_clipboardFailed": {
+    "message": "Neizdevās nolasīt starpliktuvi. Mēģiniet izvēlēties failu."
+  },
+  "panel_preparingImages": {
+    "message": "Notiek attēlu sagatavošana…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Attēla fails nedrīkst pārsniegt 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Izvēli attēla datumu un mēģini atkal."
+  },
+  "panel_readFilesFailed": {
+    "message": "Neizdevās nolasīt failus. Atlasiet tos vēlreiz."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Neatverēju iestatījumus. Lūdzu, mēģiniet vēlreiz."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Neviena ieslēgtā meklētājprogramma neatbilst filtram."
+  },
+  "panel_noEngines": {
+    "message": "Nav ieslēgtu meklētājprogrammu."
+  },
+  "settings_noMatches": {
+    "message": "Neviena meklētājprogramma neatbilst filtram."
+  },
+  "settings_enableEngine": {
+    "message": "Lai motori sāk meklēt."
+  },
+  "settings_enableContextEngine": {
+    "message": "Atbalstot meklēšanas motoru, lai uz menu pievienotu meklēšanas komandu."
+  },
+  "settings_saving": {
+    "message": "Notiek izmaiņu saglabāšana…"
+  },
+  "settings_saveFailed": {
+    "message": "Dažas izmaiņas neizdevās lietot."
+  },
+  "settings_saved": {
+    "message": "Izmaiņas ir saglabātas."
+  },
+  "panel_filePreview": {
+    "message": "Prejūras: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Meklētājprogrammu izvēle netika saglabāta."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Nepieciešams attēla fails",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Nepieciešams attēla fails",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Sākt meklēšanu? Tiks atvērtas līdz $COUNT$ cilnēm.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Līdz $COUNT$ cilnēm",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Meklējot attēls vai tā saite tiek nosūtīta izvēlētajām meklētājprogrammām."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ pieejams",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ izvēlēts",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Meklēt pēc attēliem ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ vairāk",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Neizdevās apstiprināt, vai meklēšana ar $ENGINES$ ir sākta. Pirms mēģināt vēlreiz, pārbaudiet atvērtās cilnes.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Grupā atvērta $COUNT$ rezultātu cilne.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Grupā atvērto rezultātu ciļņu skaits: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Atvērta $COUNT$ rezultātu cilne.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Atvērto rezultātu ciļņu skaits: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Neizdevās apstiprināt, vai meklēšana ar $ENGINES$ ir sākta. Pirms mēģināt vēlreiz, pārbaudiet atvērtās cilnes.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Jūsu iepriekšējā izvēle ir nemainīga."
+  },
+  "panel_maxImages": {
+    "message": "Atlasiet ne vairāk kā 3 attēlus."
+  },
+  "panel_skippedOne": {
+    "message": "Izlaists $COUNT$ fails.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Izlaisti faili: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ aktivizēts",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Mainiet secību, velkot vienumus vai izmantojot bultiņas"
+  },
+  "settings_engineDisabled": {
+    "message": "Meklētājprogramma $ENGINE$ ir izslēgta.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Pārvietot augšup — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Pārvietot lejup — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Izvēlnes meklētājprogramma: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ tagad ir $POSITION$. vietā no $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Atverot meklēšanas paneli..."
+  },
+  "pageStartup_panelError": {
+    "message": "Nevaru atvērt meklēšanas paneli."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Atvērtas iestatījumi..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Neatveras iestatījumi."
+  },
+  "ui_reload": {
+    "message": "Ielādēt atkārtoti"
+  },
+  "localeCode": {
+    "message": "lv",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

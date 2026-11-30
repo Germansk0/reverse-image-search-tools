@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "మీ అనుభవానికి రేటింగ్ ఇవ్వండి"
+  },
+  "feedback_oneStar": {
+    "message": "ఒక నక్షత్రం"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ స్టార్‌లు",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "రేటింగ్ అభ్యర్థనను మూసివేయండి"
+  },
+  "feedback_openError": {
+    "message": "పేజీని తెరవడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించడానికి ఒక స్టార్‌ను ఎంచుకోండి."
+  },
+  "feedback_opening": {
+    "message": "పేజీ తెరుస్తోంది…"
+  },
+  "feedback_saving": {
+    "message": "మీ ఎంపికను సేవ్ చేస్తోంది…"
+  },
+  "feedback_saveError": {
+    "message": "మీ ఎంపికను సేవ్ చేయడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి."
+  },
+  "feedback_sendFeedback": {
+    "message": "ప్రైవేట్ అభిప్రాయాన్ని పంపండి"
+  },
+  "feedback_reportProblem": {
+    "message": "సమస్యను నివేదించండి"
+  },
+  "feedback_helpHeading": {
+    "message": "సహాయం & అభిప్రాయ"
+  },
+  "feedback_writeReview": {
+    "message": "Chrome Web Storeలో సమీక్ష రాయండి"
+  },
   "storeDesc": {
-    "message": "ఫోటోను దాని మూలానికి గుర్తించడానికి, స్క్రీన్‌షాట్ నుండి ఉత్పత్తిని గుర్తించడానికి లేదా విజువల్ మ్యాచ్‌లను సరిపోల్చడానికి ఈ రివర్స్ ఇమేజ్ సెర్చ్ Chrome ఎక్స్‌టెన్షన్‌ని ఉపయోగించండి. Chrome సైడ్ ప్యానెల్‌లో క్రాప్‌ని ప్రివ్యూ చేసి, మీరు ఎంచుకున్న ప్రొవైడర్‌లకు పంపండి.\n\n10 శోధన ఇంజిన్‌లు, 4 డిఫాల్ట్‌గా ప్రారంభించబడ్డాయి\n✅ Google Lens, Bing Visual Search, Yandex Images, మరియు TinEye ప్రారంభించబడ్డాయి మరియు తాజా ఇన్‌స్టాల్‌లో ఎంపిక చేయబడ్డాయి.\n✅ “Settings”ని తెరిచి, మీ మొదటి శోధన కోసం ఆరు ఐచ్ఛిక ప్రొవైడర్‌లలో దేనినైనా ప్రారంభించడానికి “Add engines”ని ఎంచుకోండి.\n✅ వేరే ఇండెక్స్‌ని శోధించడానికి Baidu లేదా Sogouని ప్రయత్నించండి లేదా దాని మూలానికి దృష్టాంతాన్ని కనుగొనడానికి SauceNAOని ఉపయోగించండి.\n✅ ఆలోచనల కోసం Pinterestని ప్రయత్నించండి మరియు ఫోటోలోని అంశం వలె కనిపించే ఉత్పత్తుల కోసం SHEIN మరియు Wildberriesని తనిఖీ చేయండి.\n✅ శోధన ఇంజిన్‌లను ఆన్ లేదా ఆఫ్ చేయండి మరియు వాటిని “Settings”లో క్రమాన్ని మార్చండి. అప్‌డేట్ చేసిన తర్వాత మీ ప్రాధాన్యతలు కొనసాగుతాయి.\n✅ ఒకటి, అనేకం లేదా అన్ని ప్రారంభించబడిన ఇంజిన్‌లను ఎంచుకోండి. ప్రతి ఒక్కటి దాని స్వంత ట్యాబ్‌లో ఫలితాలను తెరుస్తుంది కాబట్టి మీరు వాటిని సరిపోల్చవచ్చు.\n\nకుడి క్లిక్‌తో చిత్రంతో శోధన\n⚡ వెబ్ పేజీలో చిత్రంపై కుడి-క్లిక్ చేసి, దానిని శోధించడానికి పొడిగింపు మెను నుండి ఇంజిన్‌ను ఎంచుకోండి.\n⚡ ఉపమెను నుండి ప్రారంభించబడిన అందరు ప్రొవైడర్‌లతో ఒకే శోధనను అమలు చేయడానికి “All enabled engines”ని ఎంచుకోండి.\n⚡ లుక్అప్‌ని అమలు చేయడానికి ముందు ప్రత్యేక ట్యాబ్‌లో చిత్రాన్ని స్వయంగా తనిఖీ చేయడానికి “Open image”ని ఎంచుకోండి.\n⚡ తాజా ఇన్‌స్టాల్‌లో, పొడిగింపు మీరు క్లిక్ చేసిన ఫోటో యొక్క సమీప చిత్రాలు మరియు పరిమాణాల కోసం చూస్తుంది.\n\nస్క్రీన్‌షాట్‌తో శోధన\n✂️ ప్రస్తుత పేజీ పక్కన ఉన్న Chrome సైడ్ ప్యానెల్‌ను తెరవడానికి టూల్‌బార్‌లోని పొడిగింపు చిహ్నాన్ని క్లిక్ చేయండి.\n✂️ “Capture area”ని ఎంచుకుని, మీరు తనిఖీ చేయాలనుకుంటున్న కనిపించే పేజీలో భాగం చుట్టూ దీర్ఘచతురస్రాన్ని గీయండి.\n✂️ మీరు శోధించదలిచిన వస్తువుపై దృష్టి కేంద్రీకరించడానికి క్యాప్షన్‌లు, మెనూలు మరియు అయోమయాన్ని వదిలివేయండి.\n✂️ “Use capture”ని ఎంచుకోండి, క్రాప్ ప్రివ్యూను తనిఖీ చేయండి మరియు మీ ఇంజిన్‌లను ఎంచుకున్న తర్వాత “Search image”ని క్లిక్ చేయండి.\n✂️ “Capture area” లేకుంటే, మీరు తీసిన స్క్రీన్‌షాట్‌ను అతికించండి లేదా అప్‌లోడ్ చేయండి మరియు ప్యానెల్ నుండి శోధించండి.\n\nఫోటో, క్లిప్‌బోర్డ్ లేదా URL ద్వారా శోధించండి\n⬆️ సేవ్ చేయబడిన చిత్రం లేదా స్క్రీన్‌షాట్‌ను జోడించడానికి “Choose file” క్లిక్ చేయండి. ప్రివ్యూను తనిఖీ చేసి, మీరు ఉపయోగించాలనుకుంటున్న ప్రొవైడర్‌లను ఎంచుకోండి.\n⬆️ సైడ్ ప్యానెల్‌లో మూడు ఫైల్‌ల వరకు లాగండి మరియు వదలండి. మీరు శోధనను అమలు చేయడానికి ముందు వాటిని సమీక్షించడానికి సూక్ష్మచిత్రాలను క్లిక్ చేయండి.\n⬆️ మీ క్లిప్‌బోర్డ్ నుండి కాపీ చేయబడిన ఇమేజ్ లేదా డైరెక్ట్ లింక్‌ను అతికించండి. “Paste” బటన్ మీ క్లిప్‌బోర్డ్‌కి యాక్సెస్ కోసం అడగవచ్చు.\n⬆️ “Image link”లో ప్రత్యక్ష HTTP లేదా HTTPS చిరునామాను నమోదు చేయండి, ఆపై ఇది సరైన చిత్రమని నిర్ధారించడానికి “Preview link”ని ఎంచుకోండి.\n⬆️ లింక్ ప్రివ్యూ లోడ్ కావడంలో విఫలమైతే, మీరు ఇప్పటికీ ఈ రకమైన లింక్‌కు మద్దతిచ్చే ప్రొవైడర్‌తో URL ద్వారా శోధించవచ్చు.\n⬆️ ఇంజిన్ “Upload only” అని గుర్తు పెట్టబడితే, అదే ప్రొవైడర్‌తో చెక్‌ను అమలు చేయడానికి చిత్రాన్ని సేవ్ చేసి “Choose file”ని క్లిక్ చేయండి.\n\nఫలితాలలో ఏమి చూడాలి\n⭐ అదే ఫోటోను చూపించే పేజీలలోని పేజీ తేదీలు, శీర్షికలు మరియు క్రెడిట్‌లను తనిఖీ చేయడం ద్వారా చిత్రం యొక్క మూలాన్ని కనుగొనండి.\n⭐ క్రెడిట్‌ని తిరిగి పబ్లిషర్ లేదా క్రియేటర్‌కు అనుసరించండి మరియు వారు చిత్రాన్ని ఎలా వివరిస్తారు, తేదీ మరియు ప్రదర్శించారు.\n⭐ సరిపోలే అనేక పేజీలు మరియు జాబితాలలో కాపీల కొలతలు సరిపోల్చడం ద్వారా అధిక-రిజల్యూషన్ చిత్రాన్ని కనుగొనండి.\n⭐ సారూప్య చిత్రాలను కనుగొని, మ్యాచ్‌లు ఒకే విషయం, ప్రత్యామ్నాయ క్రాప్ లేదా రెండవ వీక్షణను చూపుతున్నాయో లేదో గమనించండి.\n⭐ మొదటి సెట్ ఫలితాలు చాలా తక్కువ సరిపోలికలను చూపిస్తే లేదా మీకు ఆసక్తి కలిగించే వివరాలను మిస్ అయితే రెండవ ప్రొవైడర్‌ని ప్రయత్నించండి.\n⭐ సేవ్ చేసిన ఫోటో, లిస్టింగ్ పిక్చర్ లేదా క్రాప్ చేసిన స్క్రీన్‌షాట్ నుండి ఐటెమ్‌ను సరిపోల్చడానికి చిత్రం ద్వారా ఉత్పత్తి శోధనను ఉపయోగించండి.\n⭐ మీరు వెంబడిస్తున్న ఖచ్చితమైన అంశం నుండి ఒక దగ్గరి సరిపోలికను చెప్పడానికి విక్రేతల మధ్య ఉత్పత్తి యొక్క ఆకృతి మరియు నమూనాను సరిపోల్చండి.\n⭐ చిత్రం ఎక్కడ తిరిగి ఉపయోగించబడిందో చూడండి. ప్రతి ప్రచురణకర్త చిత్రాన్ని ఎలా అందించారో తనిఖీ చేయడానికి తేదీలు మరియు శీర్షికలను సరిపోల్చండి.\n\nప్రొవైడర్‌లకు ఏమి పంపబడుతుంది\nℹ️ మీరు ఇన్‌పుట్‌పై ఆధారపడి శోధనను అమలు చేసినప్పుడు మీరు ఎంచుకున్న ప్రొవైడర్‌లు చిత్రం లేదా దాని URLని స్వీకరిస్తారు.\nℹ️ ఫైల్‌ను ప్రొవైడర్ కోసం సిద్ధం చేస్తున్నప్పుడు పొడిగింపు తాత్కాలికంగా మీ బ్రౌజర్‌లో నిల్వ చేయవచ్చు.\nℹ️ డైరెక్ట్ ఇమేజ్ లింక్‌ని ప్రివ్యూ చేయడం ద్వారా మీరు మీ శోధనను ప్రారంభించే ముందు దానిని అందించే సైట్‌ని సంప్రదించవచ్చు.\nℹ️ ప్రతి ప్రొవైడర్ దాని స్వంత నిబంధనల ప్రకారం మీ ఇన్‌పుట్‌ను నిర్వహిస్తుంది. మీరు ఫైల్‌ను పంపే ముందు ప్రివ్యూను తనిఖీ చేయండి.\n\nChromeలో ప్రారంభించండి\n▶️ ఈ పొడిగింపును మీ టూల్‌బార్‌కి పిన్ చేయడానికి Chromeకి జోడించు ఎంచుకోండి మరియు పొడిగింపుల మెనుని తెరవండి.\n▶️ మీ స్వంత ఫోటోతో ఈ పొడిగింపును ప్రయత్నించడానికి సైడ్ ప్యానెల్‌ని తెరిచి, సేవ్ చేసిన ఇమేజ్‌లో వదలండి.\n▶️ ఇద్దరు ప్రొవైడర్‌లను ఎంచుకుని, మీ మొదటి శోధన నుండి తెరిచే ట్యాబ్‌లలో ఫలితాలను సరిపోల్చండి."
+    "message": "ఫోటోను దాని మూలానికి గుర్తించడానికి, స్క్రీన్‌షాట్ నుండి ఉత్పత్తిని గుర్తించడానికి లేదా విజువల్ మ్యాచ్‌లను సరిపోల్చడానికి ఈ రివర్స్ ఇమేజ్ సెర్చ్ Chrome ఎక్స్‌టెన్షన్‌ని ఉపయోగించండి. Chrome సైడ్ ప్యానెల్‌లో క్రాప్‌ని ప్రివ్యూ చేసి, మీరు ఎంచుకున్న ప్రొవైడర్‌లకు పంపండి.\n\n10 శోధన ఇంజిన్‌లు, 4 డిఫాల్ట్‌గా ప్రారంభించబడ్డాయి\n✅ Google Lens, Bing Visual Search, Yandex Images, మరియు TinEye ప్రారంభించబడ్డాయి మరియు తాజా ఇన్‌స్టాల్‌లో ఎంపిక చేయబడ్డాయి.\n✅ “Settings”ని తెరిచి, మీ మొదటి శోధన కోసం ఆరు ఐచ్ఛిక ప్రొవైడర్‌లలో దేనినైనా ప్రారంభించడానికి “మరిన్ని శోధన ఇంజిన్‌లు”ని ఎంచుకోండి.\n✅ వేరే ఇండెక్స్‌ని శోధించడానికి Baidu లేదా Sogouని ప్రయత్నించండి లేదా దాని మూలానికి దృష్టాంతాన్ని కనుగొనడానికి SauceNAOని ఉపయోగించండి.\n✅ ఆలోచనల కోసం Pinterestని ప్రయత్నించండి మరియు ఫోటోలోని అంశం వలె కనిపించే ఉత్పత్తుల కోసం SHEIN మరియు Wildberriesని తనిఖీ చేయండి.\n✅ శోధన ఇంజిన్‌లను ఆన్ లేదా ఆఫ్ చేయండి మరియు వాటిని “Settings”లో క్రమాన్ని మార్చండి. అప్‌డేట్ చేసిన తర్వాత మీ ప్రాధాన్యతలు కొనసాగుతాయి.\n✅ ఒకటి, అనేకం లేదా అన్ని ప్రారంభించబడిన ఇంజిన్‌లను ఎంచుకోండి. ప్రతి ఒక్కటి దాని స్వంత ట్యాబ్‌లో ఫలితాలను తెరుస్తుంది కాబట్టి మీరు వాటిని సరిపోల్చవచ్చు.\n\nకుడి క్లిక్‌తో చిత్రంతో శోధన\n⚡ వెబ్ పేజీలో చిత్రంపై కుడి-క్లిక్ చేసి, దానిని శోధించడానికి పొడిగింపు మెను నుండి ఇంజిన్‌ను ఎంచుకోండి.\n⚡ ఉపమెను నుండి ప్రారంభించబడిన అందరు ప్రొవైడర్‌లతో ఒకే శోధనను అమలు చేయడానికి “All enabled engines”ని ఎంచుకోండి.\n⚡ లుక్అప్‌ని అమలు చేయడానికి ముందు ప్రత్యేక ట్యాబ్‌లో చిత్రాన్ని స్వయంగా తనిఖీ చేయడానికి “Open image”ని ఎంచుకోండి.\n⚡ తాజా ఇన్‌స్టాల్‌లో, పొడిగింపు మీరు క్లిక్ చేసిన ఫోటో యొక్క సమీప చిత్రాలు మరియు పరిమాణాల కోసం చూస్తుంది.\n\nస్క్రీన్‌షాట్‌తో శోధన\n✂️ ప్రస్తుత పేజీ పక్కన ఉన్న Chrome సైడ్ ప్యానెల్‌ను తెరవడానికి టూల్‌బార్‌లోని పొడిగింపు చిహ్నాన్ని క్లిక్ చేయండి.\n✂️ “Capture area”ని ఎంచుకుని, మీరు తనిఖీ చేయాలనుకుంటున్న కనిపించే పేజీలో భాగం చుట్టూ దీర్ఘచతురస్రాన్ని గీయండి.\n✂️ మీరు శోధించదలిచిన వస్తువుపై దృష్టి కేంద్రీకరించడానికి క్యాప్షన్‌లు, మెనూలు మరియు అయోమయాన్ని వదిలివేయండి.\n✂️ “Use capture”ని ఎంచుకోండి, క్రాప్ ప్రివ్యూను తనిఖీ చేయండి మరియు మీ ఇంజిన్‌లను ఎంచుకున్న తర్వాత “చిత్రంతో వెతకండి”ని క్లిక్ చేయండి.\n✂️ “Capture area” లేకుంటే, మీరు తీసిన స్క్రీన్‌షాట్‌ను అతికించండి లేదా అప్‌లోడ్ చేయండి మరియు ప్యానెల్ నుండి శోధించండి.\n\nఫోటో, క్లిప్‌బోర్డ్ లేదా URL ద్వారా శోధించండి\n⬆️ సేవ్ చేయబడిన చిత్రం లేదా స్క్రీన్‌షాట్‌ను జోడించడానికి “Choose file” క్లిక్ చేయండి. ప్రివ్యూను తనిఖీ చేసి, మీరు ఉపయోగించాలనుకుంటున్న ప్రొవైడర్‌లను ఎంచుకోండి.\n⬆️ సైడ్ ప్యానెల్‌లో మూడు ఫైల్‌ల వరకు లాగండి మరియు వదలండి. మీరు శోధనను అమలు చేయడానికి ముందు వాటిని సమీక్షించడానికి సూక్ష్మచిత్రాలను క్లిక్ చేయండి.\n⬆️ మీ క్లిప్‌బోర్డ్ నుండి కాపీ చేయబడిన ఇమేజ్ లేదా డైరెక్ట్ లింక్‌ను అతికించండి. “Paste” బటన్ మీ క్లిప్‌బోర్డ్‌కి యాక్సెస్ కోసం అడగవచ్చు.\n⬆️ “Image link”లో ప్రత్యక్ష HTTP లేదా HTTPS చిరునామాను నమోదు చేయండి, ఆపై ఇది సరైన చిత్రమని నిర్ధారించడానికి “చిత్రం ప్రివ్యూ”ని ఎంచుకోండి.\n⬆️ లింక్ ప్రివ్యూ లోడ్ కావడంలో విఫలమైతే, మీరు ఇప్పటికీ ఈ రకమైన లింక్‌కు మద్దతిచ్చే ప్రొవైడర్‌తో URL ద్వారా శోధించవచ్చు.\n⬆️ ఇంజిన్ “Upload only” అని గుర్తు పెట్టబడితే, అదే ప్రొవైడర్‌తో చెక్‌ను అమలు చేయడానికి చిత్రాన్ని సేవ్ చేసి “Choose file”ని క్లిక్ చేయండి.\n\nఫలితాలలో ఏమి చూడాలి\n⭐ అదే ఫోటోను చూపించే పేజీలలోని పేజీ తేదీలు, శీర్షికలు మరియు క్రెడిట్‌లను తనిఖీ చేయడం ద్వారా చిత్రం యొక్క మూలాన్ని కనుగొనండి.\n⭐ క్రెడిట్‌ని తిరిగి పబ్లిషర్ లేదా క్రియేటర్‌కు అనుసరించండి మరియు వారు చిత్రాన్ని ఎలా వివరిస్తారు, తేదీ మరియు ప్రదర్శించారు.\n⭐ సరిపోలే అనేక పేజీలు మరియు జాబితాలలో కాపీల కొలతలు సరిపోల్చడం ద్వారా అధిక-రిజల్యూషన్ చిత్రాన్ని కనుగొనండి.\n⭐ సారూప్య చిత్రాలను కనుగొని, మ్యాచ్‌లు ఒకే విషయం, ప్రత్యామ్నాయ క్రాప్ లేదా రెండవ వీక్షణను చూపుతున్నాయో లేదో గమనించండి.\n⭐ మొదటి సెట్ ఫలితాలు చాలా తక్కువ సరిపోలికలను చూపిస్తే లేదా మీకు ఆసక్తి కలిగించే వివరాలను మిస్ అయితే రెండవ ప్రొవైడర్‌ని ప్రయత్నించండి.\n⭐ సేవ్ చేసిన ఫోటో, లిస్టింగ్ పిక్చర్ లేదా క్రాప్ చేసిన స్క్రీన్‌షాట్ నుండి ఐటెమ్‌ను సరిపోల్చడానికి చిత్రం ద్వారా ఉత్పత్తి శోధనను ఉపయోగించండి.\n⭐ మీరు వెంబడిస్తున్న ఖచ్చితమైన అంశం నుండి ఒక దగ్గరి సరిపోలికను చెప్పడానికి విక్రేతల మధ్య ఉత్పత్తి యొక్క ఆకృతి మరియు నమూనాను సరిపోల్చండి.\n⭐ చిత్రం ఎక్కడ తిరిగి ఉపయోగించబడిందో చూడండి. ప్రతి ప్రచురణకర్త చిత్రాన్ని ఎలా అందించారో తనిఖీ చేయడానికి తేదీలు మరియు శీర్షికలను సరిపోల్చండి.\n\nప్రొవైడర్‌లకు ఏమి పంపబడుతుంది\nℹ️ మీరు ఇన్‌పుట్‌పై ఆధారపడి శోధనను అమలు చేసినప్పుడు మీరు ఎంచుకున్న ప్రొవైడర్‌లు చిత్రం లేదా దాని URLని స్వీకరిస్తారు.\nℹ️ ఫైల్‌ను ప్రొవైడర్ కోసం సిద్ధం చేస్తున్నప్పుడు పొడిగింపు తాత్కాలికంగా మీ బ్రౌజర్‌లో నిల్వ చేయవచ్చు.\nℹ️ డైరెక్ట్ ఇమేజ్ లింక్‌ని ప్రివ్యూ చేయడం ద్వారా మీరు మీ శోధనను ప్రారంభించే ముందు దానిని అందించే సైట్‌ని సంప్రదించవచ్చు.\nℹ️ ప్రతి ప్రొవైడర్ దాని స్వంత నిబంధనల ప్రకారం మీ ఇన్‌పుట్‌ను నిర్వహిస్తుంది. మీరు ఫైల్‌ను పంపే ముందు ప్రివ్యూను తనిఖీ చేయండి.\n\nChromeలో ప్రారంభించండి\n▶️ ఈ పొడిగింపును మీ టూల్‌బార్‌కి పిన్ చేయడానికి Chromeకి జోడించు ఎంచుకోండి మరియు పొడిగింపుల మెనుని తెరవండి.\n▶️ మీ స్వంత ఫోటోతో ఈ పొడిగింపును ప్రయత్నించడానికి సైడ్ ప్యానెల్‌ని తెరిచి, సేవ్ చేసిన ఇమేజ్‌లో వదలండి.\n▶️ ఇద్దరు ప్రొవైడర్‌లను ఎంచుకుని, మీ మొదటి శోధన నుండి తెరిచే ట్యాబ్‌లలో ఫలితాలను సరిపోల్చండి."
   },
   "extensionName": {
-    "message": "చిత్రంతో శోధన"
+    "message": "చిత్రంతో శోధన",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Chromeలో చిత్రంపై కుడి క్లిక్ చేయండి లేదా స్క్రీన్‌షాట్ వాడండి. 10 సెర్చ్ ఇంజిన్‌లలో పోలిన చిత్రాలను వెతకండి."
+    "message": "Chromeలో చిత్రంపై కుడి క్లిక్ చేయండి లేదా స్క్రీన్‌షాట్ వాడండి. 10 సెర్చ్ ఇంజిన్‌లలో పోలిన చిత్రాలను వెతకండి.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "అన్ని శోధన యంత్రాలు",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "అన్ని శోధన ఇంజిన్‌లతో చిత్రాన్ని వెతకండి",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$తో చిత్రాన్ని వెతకండి",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "అన్ని శోధన ఇంజిన్‌లతో చిత్రాన్ని వెతకండి",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "చిత్రాన్ని తెరవండి",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "చిత్రాన్ని షేర్ చేయండి",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "అన్ని శోధన ఇంజిన్‌లతో చిత్రాన్ని వెతకండి",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "$ENGINE$తో చిత్రాన్ని వెతకండి",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "శోధన ఇంజిన్‌లు",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "శోధన ఇంజిన్లను టోగ్ చేసి వారి ఆర్డర్ను అనుకూలీకరించండి (డ్రాగ్ మరియు డ్రాప్)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Pinterest ఫలితాలు: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "మరిన్ని ఫలితాలను లోడ్ చేయండి",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "మరిన్ని ఫలితాలను లోడ్ చేస్తోంది…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "మరిన్ని ఫలితాలను లోడ్ చేయలేకపోయాం. మళ్లీ ప్రయత్నించండి.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "ఈ చిత్రానికి సరిపోలే ఫలితాలు Pinterestలో దొరకలేదు.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "శోధన మోడ్",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "అన్ని శోధన ఇంజిన్‌లతో చిత్రాన్ని వెతకండి",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "కుడి క్లిక్ మెనూ",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "ఎనేబుల్ చేసిన అన్ని శోధన ఇంజిన్‌లు",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "అన్నింటిలో ఒకేసారి మాత్రమే",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "అన్నింటిలో ఒకేసారి లేదా విడివిడిగా",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "అన్నింటిలో ఒకేసారి లేదా విడివిడిగా",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "విడివిడిగా మాత్రమే",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "విడివిడిగా మాత్రమే",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "కుడి క్లిక్ మెనూలో చూపండి",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "ఎంచుకున్న చిత్రం లింక్‌ను ఉపయోగించండి",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "ఎంచుకున్న చిత్రాన్ని అప్‌లోడ్ చేయండి",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "ప్రాంతాన్ని ఎంచుకోండి",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "తెరచిన చిత్రాలు",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "చిత్రాలను పంచుకోవడం",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "బ్రౌజర్ టూల్బార్",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "బ్రౌజర్ మెను",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "బ్రౌజర్ టూల్బార్ నుండి",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "బ్రౌజర్ టూల్బార్ నుండి పాప్అప్",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "నిష్క్రియం",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "బ్రౌజర్ మెను నుండి",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "బ్రౌజర్ మెను పాప్అప్ నుండి",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "నిష్క్రియం",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL ను ఎంచుకోండి",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "చిత్రం ఎంచుకోండి",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "సంగ్రహించు",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "బ్రౌజ్",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "URL ను ఎంచుకోండి",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "చిత్రం ఎంచుకోండి",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "సంగ్రహించు",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "చిత్రాన్ని అప్‌లోడ్ చేయండి",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "చిత్రం లింక్",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "క్లిప్బోర్డ్ నుండి చిత్రాలను గుర్తించండి",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "ఎనేబుల్ చేసిన శోధన ఇంజిన్‌లు సైడ్ ప్యానెల్‌లో, కుడి క్లిక్ మెనూలో అందుబాటులో ఉంటాయి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "వెబ్ పేజీ చిత్రాన్ని కుడి క్లిక్ చేయడం ద్వారా శోధనను ప్రారంభించండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "మెనూలో చూపాల్సిన శోధన ఆదేశాలను ఎంచుకోండి. ‘ఆఫ్’ ఎంచుకుంటే ఎక్స్‌టెన్షన్ మెనూ కనిపించదు.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "కుడి క్లిక్ మెనూ నుంచి వెతికేటప్పుడు ఎక్స్‌టెన్షన్ చిత్రాన్ని ఎలా తీసుకోవాలో ఎంచుకోండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "క్లిక్ చేసిన చిత్రంపై లేదా దాని దగ్గర ఉన్న చిత్రాలనూ వెతుకుతుంది.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "పేజీలో అందుబాటులో ఉన్న చిత్రం ఇతర వెర్షన్‌లను కూడా వెతుకుతుంది.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "చిత్రం లింక్‌ను బ్లాక్ చేయగల శోధన ఇంజిన్‌లకు చిత్ర ఫైల్‌ను పంపుతుంది.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "కుడి క్లిక్ మెనూలో ‘చిత్రాన్ని తెరవండి’ చూపించి, చిత్రం ఎక్కడ తెరవాలో ఎంచుకోండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "క్లిక్ చేసిన చిత్రాన్ని దాని స్వంతంగా తెరవండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "ఒక చిత్రాన్ని తెరిచినప్పుడు బ్రౌజర్ పొడిగింపులో చిత్ర వీక్షకమును ఉపయోగించండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "మీ ఆపరేటింగ్ సిస్టమ్ యొక్క భాగస్వామ్య మెనుని ఉపయోగించి క్లిక్ చేసిన చిత్రాన్ని పంపండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "భాగస్వామ్యం కోసం వెబ్పి మరియు AVIF చిత్రాలను PNG కి మార్చండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "టూల్బార్ నుండి ఒక చిత్రాన్ని ఎలా అందించాలో ఎంచుకోండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "అన్ని శోధన ఇంజిన్ల కోసం ఎంపికను ఎంచుకోండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "అప్లోడ్ పేజీ తెరిచినప్పుడు క్లిప్బోర్డ్ నుండి ఒక చిత్రాన్ని ఉపయోగించండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "లైట్ లేదా డార్క్ థీమ్‌ను ఎంచుకోండి, లేదా సిస్టమ్ సెట్టింగ్‌ను ఉపయోగించండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "శోధన ఫలితాలు తెరిచినప్పుడు ప్రస్తుతం ఉన్న ట్యాబ్ సక్రియంగానే ఉంటుంది.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "సైడ్ ప్యానెల్‌కు మారినప్పుడు మొదట ఏ కంట్రోల్‌పై ఫోకస్ ఉండాలో ఎంచుకోండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "శోధన చేయడానికి ముందు క్లిప్బోర్డ్ చిత్రాన్ని పరిశీలించండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "ఇంజిన్ పేర్లతో పాటు ప్రొవైడర్ లోగోలను చూపించు.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "అమెరికా కోసం Google ఫలితాలు పొందడానికి ఈ ఎంపికను ఆఫ్ చేయండి.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "శోధనల కోసం యాండెక్స్ యొక్క .com లేదా .ru వెర్షన్ను ఎంచుకోండి.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "వివిధ",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "కొత్త ట్యాబ్‌లను నేపథ్యంలో తెరవండి",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "థీమ్",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "సిస్టమ్ డిఫాల్ట్",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "లైట్",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "డార్క్",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "శోధన ఇంజిన్ చిహ్నాలను ప్రదర్శించు",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "గూగుల్ ప్రాంతాన్ని ఎంచుకోనివ్వండి",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "సమీపంలోని చిత్రాలను చూడండి",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "ప్రత్యామ్నాయ చిత్ర పరిమాణాలను కనుగొనండి",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "లింకులను నిరోధించే ఇంజిన్లకు అప్లోడ్ చేయండి",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "భాగస్వామ్య చిత్రాలను మార్చు",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "ఎల్లప్పుడూ వీక్షకుడు లో చిత్రాలు తెరవండి",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "క్లిప్బోర్డ్ నుండి చిత్రాలను నిర్ధారించండి",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "యాండెక్స్ సైట్",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "చిత్రం ఎంచుకోండి",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "చిత్రం $1 ఎంచుకోండి",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "అనుమతి అవసరం",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "$ENGINE$ మీ కన్వాస్ చిత్ర డేటాకు ప్రాప్యత చేయడానికి ఒక చిత్రంతో శోధించడానికి అనుమతించండి. అనుమతి బ్రౌజర్ యొక్క చిరునామా పట్టీ నుండి నిర్వహించబడుతుంది.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "చిత్రం ఎంచుకోండి",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "ప్రాంతాన్ని ఎంచుకోండి",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "రద్దు చేయండి",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "మూసివేయండి",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "బ్రౌజ్",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "అతికించండి",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "స్క్రీన్‌షాట్‌ను ఉపయోగించండి",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "వెతకండి",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "చిత్రాన్ని తెరవండి",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "చిత్రాన్ని షేర్ చేయండి",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "మెనూ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "శోధన మోడ్",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "సెట్టింగ్‌లు",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "సాధన పట్టీకి పిన్",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "టూల్బార్ నుండి అన్పిన్",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "స్పష్టమైన చిత్రాలు",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "అసలు చిత్రాన్ని తెరవండి",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "లింక్‌ను కాపీ చేయండి",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "చిత్రం లింక్ కాపీ అయింది.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "లింక్ కాపీ చేయలేకపోయాను. దయచేసి మళ్ళీ ప్రయత్నించండి.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "ప్రివ్యూ అందుబాటులో లేదు.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "వెతుకుతోంది…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "లింక్‌ను కాపీ చేయండి",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "మూసివేయండి",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "పేజీ తెరవండి",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "చిత్రాలను ఎంచుకోండి",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "చిత్రాలను ఇక్కడ లాగండి",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "చిత్రాలు ఇక్కడ డ్రాప్",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "అతిపెద్ద చిత్రం",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "విస్తృత చిత్రం",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "ఎత్తైన చిత్రం",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "చిత్రం లింక్",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "సెట్టింగ్‌లు",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "బ్రౌజ్",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "చిత్రం",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "చిత్రాన్ని తెరవండి",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "చిత్రాన్ని షేర్ చేయండి",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "సెట్టింగ్‌లు",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "పేజీ URL చెల్లుబాటు కాదు.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "సెషన్ ముగిసింది.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "సెషన్ ముగిసింది. $ENGINE$ లో చిత్రం కోసం మళ్ళీ శోధించడానికి ప్రయత్నించండి.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "అప్లోడ్ చేసిన చిత్రం చాలా పెద్దది. $ENGINE$ పరిమాణం $SIZE$ వరకు చిత్రాలను అంగీకరిస్తుంది.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "చిత్రం URL చెల్లుబాటు కాదు.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "స్థానిక ఫైల్ URL ల నుండి లోడ్ చేయబడిన చిత్రాల కోసం శోధించడం మద్దతు లేదు.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "చిత్రం URL ల కోసం శోధించడం బ్రౌజర్ టూల్బార్ పాప్అప్ నుండి మాత్రమే మద్దతు ఇస్తుంది. వేరే శోధన మోడ్ను ఎంచుకోవడానికి పొడిగింపు యొక్క ఎంపికలను సందర్శించండి.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "బ్రౌజర్ మెను పాప్అప్ నుండి మాత్రమే చిత్ర URL ల కోసం శోధన మద్దతు ఉంది. వేరే శోధన మోడ్ను ఎంచుకోవడానికి పొడిగింపు యొక్క ఎంపికలను సందర్శించండి.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "ఎంపిక చేసిన అంశాలు చిత్రాలు కావు.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "తక్కువ చిత్రాలను ఎంచుకోండి. ఒకేసారి మూడు చిత్రాలు అప్లోడ్ చేయవచ్చు.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "$ENGINE$తో చిత్రాన్ని వెతకడం సాధ్యం కాలేదు.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ మీరు యాక్సెస్ ధృవీకరించడానికి అడుగుతుంది. దాని ట్యాబ్ లో తనిఖీ పూర్తి చేసి, అవసరమైతే మళ్లీ ప్రయత్నించండి.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "దాని ట్యాబ్ లో $ENGINE$ లో లాగిన్, అప్పుడు చిత్రం శోధన మళ్ళీ ప్రయత్నించండి.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ దాని శోధన పేజీకి ప్రాప్యత నిరాకరించారు. వివరాల కోసం ప్రొవైడర్ ట్యాబ్ను తనిఖీ చేయండి.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "ఐకెఇఎ కుకీ సూచనను సమీక్షించండి. కెమెరా ఐకాన్ అందుబాటులో ఉంటే శోధన ప్రారంభమవుతుంది.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "ఈ ఐకెఇఎ స్టోర్ ఫ్రంట్ లో కెమెరా చిహ్నం లేదు. లభ్యత స్టోర్ ఫ్రంట్ మరియు దాని కుకీ సెట్టింగుల మీద ఆధారపడి ఉంటుంది.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica చిత్రాలను అప్లోడ్ చేయడానికి క్రియాశీల చందా అవసరం. మీకు ఒకటి ఉంటే, సైన్ ఇన్ చేసి మళ్లీ శోధన ప్రయత్నించండి.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "PimEyes లో శోధన పూర్తి. దాని నిబంధనలను సమీక్షించండి మరియు దాని పేజీలో మీ ఫోటోను అప్లోడ్ చేయండి.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "ఈ పేజీలో కంటెంట్ స్క్రిప్టులు అనుమతించబడవు.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "ఏ చిత్రం కనుగొనబడింది. ఒక చిత్రాన్ని ఎంచుకోవడం ద్వారా మళ్ళీ శోధించడానికి ప్రయత్నించండి.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "ఎంచుకున్న చిత్రాన్ని భాగస్వామ్యం చేయలేరు.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "ఎంచుకున్న శోధన ఇంజిన్ ప్రస్తుత శోధనా పద్ధతిని మద్దతు ఇవ్వదు.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "శోధన చేయడానికి ముందు మీరు తీయాలనుకుంటున్న పేజీ ప్రాంతాన్ని ఎంచుకోండి.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "సెట్టింగులలో శోధన ఇంజిన్ శోధనను ప్రారంభించడానికి ప్రారంభించండి.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "ఈ శోధన ఇంజిన్ నిలిపివేయబడింది. సెట్టింగులలో మరొక ఇంజిన్ను ఎంచుకోండి లేదా దాన్ని ప్రారంభించండి.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "శోధన పేజీ ఫలితాలను యాక్సెస్ చేయలేము. మెను > పొడిగింపులను సందర్శించండి మరియు పొడిగించినందుకు \"శోధన పేజీ ఫలితాలకు ప్రాప్యతను అనుమతించు\" ఎంపికను ప్రారంభించండి.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "మార్పులు అమలులోకి రావడానికి బ్రౌజర్ను పునఃప్రారంభించండి.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "క్లిప్బోర్డ్ నుండి డేటా పొందలేము.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "క్లిప్బోర్డుకు డేటాను జోడించలేను.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "కన్వాస్ డేటా యాక్సెస్ కాదు. మళ్ళీ శోధించండి మరియు మీ కన్వాస్ చిత్రం డేటా $ENGINE$ యాక్సెస్ అనుమతిస్తుంది.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "ఏదో తప్పు జరిగింది. వెబ్ పేజీని విశ్లేషించలేకపోయాము.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "ఏదో తప్పు జరిగింది. మరిన్ని వివరాల కోసం బ్రౌజర్ కన్సోల్ను తెరవండి.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "ui_retry": {
+    "message": "మళ్లీ ప్రయత్నించండి"
+  },
+  "panel_newSearch": {
+    "message": "కొత్త శోధన"
+  },
+  "panel_pageCapture": {
+    "message": "పేజీని సంగ్రహించు"
+  },
+  "panel_chooseImage": {
+    "message": "చిత్రం ఎంచుకోండి"
+  },
+  "panel_chooseFile": {
+    "message": "ఫైల్‌ను ఎంచుకోండి"
+  },
+  "panel_pasteLabel": {
+    "message": "చిత్రం లేదా లింక్‌ను అతికించండి"
+  },
+  "panel_captureArea": {
+    "message": "ప్రాంతాన్ని క్యాప్చర్ చేయండి"
+  },
+  "panel_dropHint": {
+    "message": "ఈ ప్యానెల్‌లో ఎక్కడైనా చిత్రాలను వదలండి."
+  },
+  "panel_imageLink": {
+    "message": "చిత్రం లింక్"
+  },
+  "panel_previewLink": {
+    "message": "చిత్రం ప్రివ్యూ"
+  },
+  "panel_linkPrivacy": {
+    "message": "ప్రివ్యూ చూపడానికి చిత్రం ఉన్న సైట్‌తో కనెక్ట్ కావచ్చు."
+  },
+  "panel_selectedImage": {
+    "message": "ఎంపిక చేసిన చిత్రం"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "ప్రివ్యూ అందుబాటులో లేదు. అయినా ఫైల్‌తో వెతకవచ్చు."
+  },
+  "panel_urlPreview": {
+    "message": "చిత్రం URL ప్రివ్యూ"
+  },
+  "panel_loadingPreview": {
+    "message": "ప్రివ్యూ లోడ్ అవుతోంది…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "ప్రివ్యూ అందుబాటులో లేదు. అయినా లింక్‌తో వెతకవచ్చు."
+  },
+  "panel_imagePreviews": {
+    "message": "చిత్ర ముందస్తు వీక్షణలు"
+  },
+  "panel_chooseEngines": {
+    "message": "శోధన ఇంజిన్‌లను ఎంచుకోండి"
+  },
+  "panel_enableEngines": {
+    "message": "శోధన ఇంజిన్‌లను ప్రారంభించండి"
+  },
+  "panel_openTabs": {
+    "message": "ట్యాబ్‌లను తెరవండి"
+  },
+  "panel_manageEngines": {
+    "message": "శోధన ఇంజిన్‌లను నిర్వహించండి"
+  },
+  "panel_filterEnabled": {
+    "message": "ప్రారంభించిన శోధన ఇంజిన్‌లను ఫిల్టర్ చేయండి"
+  },
+  "panel_filterEngines": {
+    "message": "శోధన ఇంజిన్‌లను ఫిల్టర్ చేయండి"
+  },
+  "panel_availableEngines": {
+    "message": "అందుబాటులో ఉన్న శోధన ఇంజిన్‌లు"
+  },
+  "ui_clearFilter": {
+    "message": "ఫిల్టర్‌ను తొలగించండి"
+  },
+  "ui_openSettings": {
+    "message": "సెట్టింగ్‌లను తెరవండి"
+  },
+  "panel_uploadOnly": {
+    "message": "ఫైల్ అప్‌లోడ్ మాత్రమే"
+  },
+  "ui_done": {
+    "message": "పూర్తయింది"
+  },
+  "settings_showEnabled": {
+    "message": "ఎనేబుల్ చేసినవి మాత్రమే చూపండి"
+  },
+  "settings_addEngines": {
+    "message": "మరిన్ని శోధన ఇంజిన్‌లు"
+  },
+  "settings_findEngines": {
+    "message": "శోధన ఇంజిన్‌లను కనుగొనండి"
+  },
+  "settings_searchAllEngines": {
+    "message": "శోధన ఇంజిన్‌లను ఫిల్టర్ చేయండి"
+  },
+  "ui_undo": {
+    "message": "చర్యను వెనక్కి తీసుకోండి"
+  },
+  "settings_dragReorder": {
+    "message": "క్రమం మార్చడానికి లాగండి"
+  },
+  "settings_moveUp": {
+    "message": "పైకి జరపండి"
+  },
+  "settings_moveDown": {
+    "message": "కిందికి జరపండి"
+  },
+  "settings_contextMenu": {
+    "message": "కుడి క్లిక్ మెనూ"
+  },
+  "settings_showOnRightClick": {
+    "message": "కుడి క్లిక్ మెనూలో చూపండి"
+  },
+  "settings_menuLayout": {
+    "message": "మెనూ ఎంపికలు"
+  },
+  "ui_off": {
+    "message": "ఆఫ్"
+  },
+  "settings_imageTab": {
+    "message": "వేరే ట్యాబ్‌లో"
+  },
+  "settings_extensionViewer": {
+    "message": "చిత్ర వీక్షకం"
+  },
+  "settings_advancedMenu": {
+    "message": "అధునాతన మెనూ ఎంపికలు"
+  },
+  "settings_imageInput": {
+    "message": "చిత్ర మూలం"
+  },
+  "settings_addOpenImage": {
+    "message": "మెనులో చిత్రాలను తెరవడానికి ఒక ఆదేశాన్ని జోడించండి"
+  },
+  "settings_addShareImage": {
+    "message": "మెనులో చిత్రాలను పంచుకునే ఆదేశాన్ని జోడించండి"
+  },
+  "settings_preferences": {
+    "message": "ప్రాధాన్యతలు"
+  },
+  "settings_advanced": {
+    "message": "అధునాతన సెట్టింగ్‌లు"
+  },
+  "settings_startingFocus": {
+    "message": "సైడ్ ప్యానెల్‌లో మొదట ఫోకస్ అయ్యేది"
+  },
+  "panel_findMatches": {
+    "message": "సరిపోలే చిత్రాలను కనుగొనండి"
+  },
+  "panel_yourImage": {
+    "message": "మీ చిత్రం"
+  },
+  "panel_openingCapture": {
+    "message": "స్క్రీన్‌షాట్ టూల్ తెరుచుకుంటోంది…"
+  },
+  "panel_preparingCapture": {
+    "message": "స్క్రీన్‌షాట్ సిద్ధమవుతోంది…"
+  },
+  "panel_captureInstruction": {
+    "message": "పేజీలో లాగి ప్రాంతాన్ని ఎంచుకోండి, తర్వాత ‘స్క్రీన్‌షాట్‌ను ఉపయోగించండి’ క్లిక్ చేయండి."
+  },
+  "panel_linkTooLong": {
+    "message": "చిత్రం లింక్ 2,048 అక్షరాలకు మించకూడదు."
+  },
+  "panel_invalidLink": {
+    "message": "http:// లేదా https://తో మొదలయ్యే చిత్రం నేరుగా కనిపించే లింక్‌ను నమోదు చేయండి."
+  },
+  "panel_uploadNeeded": {
+    "message": "చిత్రం ఫైల్ అవసరం"
+  },
+  "panel_preparingImage": {
+    "message": "చిత్రాన్ని సిద్ధం చేస్తోంది…"
+  },
+  "panel_searchImage": {
+    "message": "చిత్రంతో వెతకండి"
+  },
+  "panel_captureNoPage": {
+    "message": "ఒక వెబ్ పేజీని తెరిచి మళ్ళీ క్యాప్చర్ ప్రయత్నించండి."
+  },
+  "panel_captureUnavailable": {
+    "message": "ఈ పేజీలో స్క్రీన్‌షాట్ తీయలేరు. మరో వెబ్‌పేజీలో ప్రయత్నించండి."
+  },
+  "panel_captureTabChanged": {
+    "message": "మీరు మరో ట్యాబ్‌కు మారారు. మీకు కావాల్సిన పేజీలో మళ్లీ స్క్రీన్‌షాట్ తీయడం ప్రారంభించండి."
+  },
+  "panel_capturePageChanged": {
+    "message": "పేజీ మారింది. కొత్తగా స్క్రీన్‌షాట్ తీయడం ప్రారంభించండి."
+  },
+  "panel_captureTabClosed": {
+    "message": "స్క్రీన్‌షాట్ తీస్తున్న ట్యాబ్ మూసివేయబడింది."
+  },
+  "panel_captureFailed": {
+    "message": "ఆ ప్రాంతాన్ని క్యాప్చర్ చేయలేకపోయాం. కొత్తగా స్క్రీన్‌షాట్ తీసి చూడండి."
+  },
+  "panel_noActiveTab": {
+    "message": "యాక్టివ్ బ్రౌజర్ ట్యాబ్ లేదు. ట్యాబ్ తెరిచి మళ్లీ ప్రయత్నించండి."
+  },
+  "panel_prepareFailed": {
+    "message": "ప్రతి చిత్రం సిద్ధం కాలేదు. క్రొత్త శోధనను ప్రారంభించండి మరియు చిత్రాలను మళ్ళీ ఎంచుకోండి."
+  },
+  "panel_searchFailed": {
+    "message": "శోధనను ప్రారంభించలేకపోయాం. ఎనేబుల్ చేసిన శోధన ఇంజిన్‌లను చూసి మళ్లీ ప్రయత్నించండి."
+  },
+  "panel_searchRequested": {
+    "message": "శోధన అభ్యర్థన పంపబడింది. ఫలితాల కోసం తెరిచిన ట్యాబ్‌లను చూడండి."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "శోధన మొదలైందో లేదో నిర్ధారించలేకపోయాం. మళ్లీ ప్రయత్నించే ముందు తెరిచిన ట్యాబ్‌లను చూడండి."
+  },
+  "panel_dropFailed": {
+    "message": "వదిలిన అంశాన్ని ఉపయోగించలేకపోయాం. చిత్రాన్ని ఎంచుకోండి లేదా దాని డైరెక్ట్ లింక్‌ను అతికించండి."
+  },
+  "panel_readingClipboard": {
+    "message": "క్లిప్‌బోర్డ్ నుంచి చదువుతోంది…"
+  },
+  "panel_clipboardDenied": {
+    "message": "క్లిప్‌బోర్డ్‌ను యాక్సెస్ చేయలేకపోయాం. కీబోర్డ్ షార్ట్‌కట్‌తో ప్యానెల్‌లో అతికించండి లేదా ఫైల్‌ను ఎంచుకోండి."
+  },
+  "panel_clipboardEmpty": {
+    "message": "చిత్రం లేదా దాని లింక్‌ను కాపీ చేసి ఇక్కడ అతికించండి."
+  },
+  "panel_clipboardFailed": {
+    "message": "క్లిప్‌బోర్డ్‌ను చదవడం సాధ్యం కాలేదు. ఫైల్‌ను ఎంచుకుని చూడండి."
+  },
+  "panel_preparingImages": {
+    "message": "చిత్రాలను సిద్ధం చేస్తోంది…"
+  },
+  "panel_imageTooLarge": {
+    "message": "చిత్రం ఫైల్ పరిమాణం 300 MB మించకూడదు."
+  },
+  "panel_invalidFile": {
+    "message": "ఒక చిత్ర ఫైల్ను ఎంచుకుని, మళ్లీ ప్రయత్నించండి."
+  },
+  "panel_readFilesFailed": {
+    "message": "ఫైల్‌లను చదవడం సాధ్యం కాలేదు. వాటిని మళ్లీ ఎంచుకోండి."
+  },
+  "panel_openSettingsFailed": {
+    "message": "సెట్టింగులను తెరవలేకపోయాను. దయచేసి మళ్ళీ ప్రయత్నించండి."
+  },
+  "panel_noMatchingEngines": {
+    "message": "ఈ ఫిల్టర్‌కు సరిపోలే ప్రారంభించిన శోధన ఇంజిన్‌లు లేవు."
+  },
+  "panel_noEngines": {
+    "message": "శోధన ఇంజిన్‌లు ఏవీ ప్రారంభించబడలేదు."
+  },
+  "settings_noMatches": {
+    "message": "ఈ ఫిల్టర్‌కు సరిపోలే శోధన ఇంజిన్‌లు లేవు."
+  },
+  "settings_enableEngine": {
+    "message": "ఒక ఇంజిన్ శోధన ప్రారంభించడానికి అనుమతిస్తుంది."
+  },
+  "settings_enableContextEngine": {
+    "message": "మెనులో శోధన ఆదేశాన్ని జోడించడానికి శోధనా యంత్రాన్ని ప్రారంభించండి."
+  },
+  "settings_saving": {
+    "message": "మార్పులను సేవ్ చేస్తోంది…"
+  },
+  "settings_saveFailed": {
+    "message": "కొన్ని మార్పులను వర్తింపజేయడం సాధ్యం కాలేదు."
+  },
+  "settings_saved": {
+    "message": "మార్పులు సేవ్ అయ్యాయి."
+  },
+  "panel_filePreview": {
+    "message": "మునుపటి పేజీః $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "శోధన ఇంజిన్‌ల ఎంపిక సేవ్ కాలేదు."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — చిత్రం ఫైల్ అవసరం",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — చిత్రం ఫైల్ అవసరం",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "శోధనను ప్రారంభించాలా? గరిష్ఠంగా $COUNT$ ట్యాబ్‌లు తెరుచుకుంటాయి.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "గరిష్ఠంగా $COUNT$ ట్యాబ్‌లు",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "వెతికేటప్పుడు చిత్రం లేదా దాని లింక్ ఎంచుకున్న శోధన ఇంజిన్‌లకు పంపబడుతుంది."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ అందుబాటులో ఉంది",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ ఎంపిక",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "$COUNT$ చిత్రాలతో వెతకండి",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ ఎక్కువ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "$ENGINES$తో శోధన మొదలైందో లేదో నిర్ధారించలేకపోయాం. మళ్లీ ప్రయత్నించే ముందు తెరిచిన ట్యాబ్‌లను చూడండి.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "ఫలితం కోసం $COUNT$ ట్యాబ్ గ్రూపులో తెరవబడింది.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "ఫలితాల కోసం $COUNT$ ట్యాబ్‌లు ఒక గ్రూపులో తెరవబడ్డాయి.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "ఫలితం కోసం $COUNT$ ట్యాబ్ తెరవబడింది.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "ఫలితాల కోసం $COUNT$ ట్యాబ్‌లు తెరవబడ్డాయి.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ $ENGINES$తో శోధన మొదలైందో లేదో నిర్ధారించలేకపోయాం. మళ్లీ ప్రయత్నించే ముందు తెరిచిన ట్యాబ్‌లను చూడండి.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "మీ మునుపటి ఎంపిక మారలేదు."
+  },
+  "panel_maxImages": {
+    "message": "గరిష్ఠంగా 3 చిత్రాలను ఎంచుకోండి."
+  },
+  "panel_skippedOne": {
+    "message": "$COUNT$ ఫైల్‌ను దాటవేశాం.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "$COUNT$ ఫైళ్లను దాటవేశాం.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ సక్రియం చేయబడింది",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "క్రమం మార్చడానికి లాగండి లేదా బాణాలను ఉపయోగించండి"
+  },
+  "settings_engineDisabled": {
+    "message": "$ENGINE$ నిలిపివేయబడింది.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "పైకి జరపండి — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "కిందికి జరపండి — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "మెనూలో ఉపయోగించే శోధన ఇంజిన్: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "మొత్తం $TOTAL$లో $ENGINE$ ఇప్పుడు $POSITION$వ స్థానంలో ఉంది.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "శోధన ప్యానెల్ ప్రారంభించడం..."
+  },
+  "pageStartup_panelError": {
+    "message": "శోధన ప్యానెల్ తెరవలేకపోయాను."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "ప్రారంభ సెట్టింగులు..."
+  },
+  "pageStartup_optionsError": {
+    "message": "సెట్టింగులను తెరవలేకపోయాను."
+  },
+  "ui_reload": {
+    "message": "మళ్లీ లోడ్ చేయండి"
+  },
+  "localeCode": {
+    "message": "te",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }

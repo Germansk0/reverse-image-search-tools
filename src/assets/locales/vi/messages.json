@@ -1,159 +1,251 @@
 {
+  "feedback_question": {
+    "message": "Đánh giá trải nghiệm của bạn"
+  },
+  "feedback_oneStar": {
+    "message": "Một ngôi sao"
+  },
+  "feedback_stars": {
+    "message": "$COUNT$ sao",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "feedback_dismiss": {
+    "message": "Đóng lời mời đánh giá"
+  },
+  "feedback_openError": {
+    "message": "Không mở được trang. Hãy chọn một sao để thử lại."
+  },
+  "feedback_opening": {
+    "message": "Đang mở trang…"
+  },
+  "feedback_saving": {
+    "message": "Đang lưu lựa chọn…"
+  },
+  "feedback_saveError": {
+    "message": "Không lưu được lựa chọn của bạn. Hãy thử lại."
+  },
+  "feedback_sendFeedback": {
+    "message": "Gửi phản hồi riêng tư"
+  },
+  "feedback_reportProblem": {
+    "message": "Báo cáo sự cố"
+  },
+  "feedback_helpHeading": {
+    "message": "Hỗ trợ & phản hồi"
+  },
+  "feedback_writeReview": {
+    "message": "Viết bài đánh giá trên Chrome Web Store"
+  },
   "storeDesc": {
-    "message": "Tiện ích Chrome này cho phép tìm kiếm bằng hình ảnh để tìm nguồn của ảnh, nhận diện sản phẩm từ ảnh chụp màn hình hoặc so sánh các ảnh tương tự. Xem trước phần đã cắt trong bảng điều khiển bên của Chrome rồi gửi đến dịch vụ tìm kiếm bạn chọn.\n\n10 công cụ tìm kiếm, 4 công cụ được bật theo mặc định\n✅ Google Lens, Bing Visual Search, Yandex Images và TinEye được bật và chọn khi cài đặt mới.\n✅ Mở “Settings” và chọn “Add engines” để kích hoạt bất kỳ nhà cung cấp nào trong số sáu nhà cung cấp tùy chọn cho lần tìm kiếm đầu tiên của bạn.\n✅ Hãy thử Baidu hoặc Sogou để tìm kiếm một chỉ mục khác hoặc sử dụng SauceNAO để truy tìm nguồn của hình minh họa.\n✅ Dùng thử Pinterest để lấy ý tưởng và kiểm tra SHEIN và Wildberries để tìm các sản phẩm trông giống vật phẩm trong ảnh.\n✅ Bật hoặc tắt công cụ tìm kiếm và sắp xếp lại chúng trong “Settings”. Tùy chọn của bạn sẽ tiếp tục sau khi cập nhật.\n✅ Chọn một, một số hoặc tất cả các công cụ được kích hoạt. Mỗi kết quả sẽ mở ra trong tab riêng để bạn có thể so sánh chúng.\n\nTìm kiếm bằng hình ảnh qua menu chuột phải\n⚡ Nhấp chuột phải vào hình ảnh trên trang web và chọn công cụ từ menu tiện ích mở rộng để tìm kiếm nó.\n⚡ Chọn “All enabled engines” để chạy tra cứu tương tự với tất cả các nhà cung cấp được bật từ menu phụ.\n⚡ Chọn “Open image” để tự kiểm tra ảnh trong tab riêng trước khi tra cứu.\n⚡ Khi cài đặt mới, tiện ích mở rộng sẽ tìm kiếm các hình ảnh và kích thước lân cận của ảnh bạn đã nhấp vào.\n\nTìm kiếm bằng ảnh chụp màn hình\n✂️ Nhấp vào biểu tượng tiện ích mở rộng trên thanh công cụ để mở bảng điều khiển bên Chrome bên cạnh trang hiện tại.\n✂️ Chọn “Capture area” và vẽ một hình chữ nhật xung quanh phần trang hiển thị mà bạn muốn kiểm tra.\n✂️ Loại bỏ chú thích, menu và nội dung lộn xộn để tập trung vào mục bạn muốn tìm kiếm.\n✂️ Chọn “Use capture”, kiểm tra bản xem trước cắt xén và nhấp vào “Search image” sau khi chọn công cụ của bạn.\n✂️ Nếu thiếu “Capture area”, hãy dán hoặc tải lên ảnh chụp màn hình bạn đã chụp và tìm kiếm nó từ bảng điều khiển.\n\nTìm kiếm theo ảnh, bảng nhớ tạm hoặc URL\n⬆️ Nhấp vào “Choose file” để thêm hình ảnh hoặc ảnh chụp màn hình đã lưu. Kiểm tra bản xem trước và chọn nhà cung cấp bạn muốn sử dụng.\n⬆️ Kéo và thả tối đa ba tệp vào bảng điều khiển bên cạnh. Nhấp vào hình thu nhỏ để xem lại trước khi bạn thực hiện tìm kiếm.\n⬆️ Dán hình ảnh đã sao chép hoặc liên kết trực tiếp từ khay nhớ tạm của bạn. Nút “Paste” có thể yêu cầu quyền truy cập vào khay nhớ tạm của bạn.\n⬆️ Nhập địa chỉ HTTP hoặc HTTPS trực tiếp vào “Image link”, sau đó chọn “Preview link” để xác nhận đó là hình ảnh phù hợp.\n⬆️ Nếu bản xem trước liên kết không tải được, bạn vẫn có thể tìm kiếm theo URL với nhà cung cấp hỗ trợ loại liên kết này.\n⬆️ Nếu một công cụ được đánh dấu “Upload only”, hãy lưu hình ảnh và nhấp vào “Choose file” để tiến hành kiểm tra với cùng một nhà cung cấp.\n\nNhững gì cần tìm kiếm trong kết quả\n⭐ Để biết ảnh xuất phát từ đâu, hãy đối chiếu ngày đăng, chú thích và thông tin ghi công trên những trang có cùng ảnh.\n⭐ Theo dõi phần ghi công cho nhà xuất bản hoặc người sáng tạo và kiểm tra cách họ mô tả, ghi ngày tháng và trình bày bức ảnh.\n⭐ Tìm hình ảnh có độ phân giải cao hơn bằng cách so sánh kích thước của bản sao trên một số trang và danh sách phù hợp.\n⭐ So sánh các kết quả để xem chúng có cùng chủ thể, cách cắt khác hay một góc nhìn khác.\n⭐ Hãy thử nhà cung cấp thứ hai nếu nhóm kết quả đầu tiên hiển thị quá ít kết quả trùng khớp hoặc bỏ lỡ các chi tiết mà bạn quan tâm.\n⭐ Sử dụng tìm kiếm sản phẩm bằng hình ảnh để khớp một mặt hàng từ ảnh đã lưu, ảnh danh sách hoặc ảnh chụp màn hình đã cắt.\n⭐ So sánh hình dạng và kiểu dáng của sản phẩm giữa các nhà cung cấp để biết sự trùng khớp gần đúng với mặt hàng chính xác mà bạn đang theo đuổi.\n⭐ Xem nơi hình ảnh được sử dụng lại. So sánh ngày tháng và chú thích để kiểm tra xem mỗi nhà xuất bản trình bày bức tranh như thế nào.\n\nNhững gì được gửi đến nhà cung cấp\nℹ️ Nhà cung cấp mà bạn đã chọn sẽ nhận được hình ảnh hoặc URL của nó khi bạn thực hiện tìm kiếm, tùy thuộc vào đầu vào.\nℹ️ Tiện ích mở rộng có thể lưu trữ tạm thời tệp trong trình duyệt của bạn trong khi chuẩn bị cho nhà cung cấp.\nℹ️ Việc xem trước liên kết hình ảnh trực tiếp có thể liên hệ với trang web cung cấp liên kết đó trước khi bạn bắt đầu tìm kiếm.\nℹ️ Mỗi nhà cung cấp xử lý thông tin đầu vào của bạn theo các quy tắc riêng. Kiểm tra bản xem trước trước khi bạn gửi tệp.\n\nBắt đầu trong Chrome\n▶️ ♥️ Chọn Thêm vào Chrome và mở menu Tiện ích mở rộng để ghim tiện ích mở rộng này vào thanh công cụ của bạn.\n▶️ ♥️ Mở bảng điều khiển bên cạnh và thả hình ảnh đã lưu vào để thử tiện ích mở rộng này với ảnh của chính bạn.\n▶️ ♥️ Chọn hai nhà cung cấp và so sánh kết quả trong các tab mở ra từ lần tìm kiếm đầu tiên của bạn."
+    "message": "Tiện ích Chrome này cho phép tìm kiếm bằng hình ảnh để tìm nguồn của ảnh, nhận diện sản phẩm từ ảnh chụp màn hình hoặc so sánh các ảnh tương tự. Xem trước phần đã cắt trong bảng điều khiển bên của Chrome rồi gửi đến dịch vụ tìm kiếm bạn chọn.\n\n10 công cụ tìm kiếm, 4 công cụ được bật theo mặc định\n✅ Google Lens, Bing Visual Search, Yandex Images và TinEye được bật và chọn khi cài đặt mới.\n✅ Mở “Cài đặt” rồi chọn “Các công cụ tìm kiếm khác” để kích hoạt bất kỳ nhà cung cấp nào trong số sáu nhà cung cấp tùy chọn cho lần tìm kiếm đầu tiên của bạn.\n✅ Hãy thử Baidu hoặc Sogou để tìm kiếm một chỉ mục khác hoặc sử dụng SauceNAO để truy tìm nguồn của hình minh họa.\n✅ Dùng thử Pinterest để lấy ý tưởng và kiểm tra SHEIN và Wildberries để tìm các sản phẩm trông giống vật phẩm trong ảnh.\n✅ Bật hoặc tắt công cụ tìm kiếm và sắp xếp lại chúng trong “Settings”. Tùy chọn của bạn sẽ tiếp tục sau khi cập nhật.\n✅ Chọn một, một số hoặc tất cả các công cụ được kích hoạt. Mỗi kết quả sẽ mở ra trong tab riêng để bạn có thể so sánh chúng.\n\nTìm kiếm bằng hình ảnh qua menu chuột phải\n⚡ Nhấp chuột phải vào hình ảnh trên trang web và chọn công cụ từ menu tiện ích mở rộng để tìm kiếm nó.\n⚡ Chọn “All enabled engines” để chạy tra cứu tương tự với tất cả các nhà cung cấp được bật từ menu phụ.\n⚡ Chọn “Open image” để tự kiểm tra ảnh trong tab riêng trước khi tra cứu.\n⚡ Khi cài đặt mới, tiện ích mở rộng sẽ tìm kiếm các hình ảnh và kích thước lân cận của ảnh bạn đã nhấp vào.\n\nTìm kiếm bằng ảnh chụp màn hình\n✂️ Nhấp vào biểu tượng tiện ích mở rộng trên thanh công cụ để mở bảng điều khiển bên Chrome bên cạnh trang hiện tại.\n✂️ Chọn “Capture area” và vẽ một hình chữ nhật xung quanh phần trang hiển thị mà bạn muốn kiểm tra.\n✂️ Loại bỏ chú thích, menu và nội dung lộn xộn để tập trung vào mục bạn muốn tìm kiếm.\n✂️ Chọn “Use capture”, kiểm tra bản xem trước cắt xén và nhấp vào “Tìm bằng hình ảnh” sau khi chọn công cụ của bạn.\n✂️ Nếu thiếu “Capture area”, hãy dán hoặc tải lên ảnh chụp màn hình bạn đã chụp và tìm kiếm nó từ bảng điều khiển.\n\nTìm kiếm theo ảnh, bảng nhớ tạm hoặc URL\n⬆️ Nhấp vào “Choose file” để thêm hình ảnh hoặc ảnh chụp màn hình đã lưu. Kiểm tra bản xem trước và chọn nhà cung cấp bạn muốn sử dụng.\n⬆️ Kéo và thả tối đa ba tệp vào bảng điều khiển bên cạnh. Nhấp vào hình thu nhỏ để xem lại trước khi bạn thực hiện tìm kiếm.\n⬆️ Dán hình ảnh đã sao chép hoặc liên kết trực tiếp từ khay nhớ tạm của bạn. Nút “Paste” có thể yêu cầu quyền truy cập vào khay nhớ tạm của bạn.\n⬆️ Nhập địa chỉ HTTP hoặc HTTPS trực tiếp vào “Image link”, sau đó chọn “Xem trước ảnh” để xác nhận đó là hình ảnh phù hợp.\n⬆️ Nếu bản xem trước liên kết không tải được, bạn vẫn có thể tìm kiếm theo URL với nhà cung cấp hỗ trợ loại liên kết này.\n⬆️ Nếu một công cụ được đánh dấu “Upload only”, hãy lưu hình ảnh và nhấp vào “Choose file” để tiến hành kiểm tra với cùng một nhà cung cấp.\n\nNhững gì cần tìm kiếm trong kết quả\n⭐ Để biết ảnh xuất phát từ đâu, hãy đối chiếu ngày đăng, chú thích và thông tin ghi công trên những trang có cùng ảnh.\n⭐ Theo dõi phần ghi công cho nhà xuất bản hoặc người sáng tạo và kiểm tra cách họ mô tả, ghi ngày tháng và trình bày bức ảnh.\n⭐ Tìm hình ảnh có độ phân giải cao hơn bằng cách so sánh kích thước của bản sao trên một số trang và danh sách phù hợp.\n⭐ So sánh các kết quả để xem chúng có cùng chủ thể, cách cắt khác hay một góc nhìn khác.\n⭐ Hãy thử nhà cung cấp thứ hai nếu nhóm kết quả đầu tiên hiển thị quá ít kết quả trùng khớp hoặc bỏ lỡ các chi tiết mà bạn quan tâm.\n⭐ Sử dụng tìm kiếm sản phẩm bằng hình ảnh để khớp một mặt hàng từ ảnh đã lưu, ảnh danh sách hoặc ảnh chụp màn hình đã cắt.\n⭐ So sánh hình dạng và kiểu dáng của sản phẩm giữa các nhà cung cấp để biết sự trùng khớp gần đúng với mặt hàng chính xác mà bạn đang theo đuổi.\n⭐ Xem nơi hình ảnh được sử dụng lại. So sánh ngày tháng và chú thích để kiểm tra xem mỗi nhà xuất bản trình bày bức tranh như thế nào.\n\nNhững gì được gửi đến nhà cung cấp\nℹ️ Nhà cung cấp mà bạn đã chọn sẽ nhận được hình ảnh hoặc URL của nó khi bạn thực hiện tìm kiếm, tùy thuộc vào đầu vào.\nℹ️ Tiện ích mở rộng có thể lưu trữ tạm thời tệp trong trình duyệt của bạn trong khi chuẩn bị cho nhà cung cấp.\nℹ️ Việc xem trước liên kết hình ảnh trực tiếp có thể liên hệ với trang web cung cấp liên kết đó trước khi bạn bắt đầu tìm kiếm.\nℹ️ Mỗi nhà cung cấp xử lý thông tin đầu vào của bạn theo các quy tắc riêng. Kiểm tra bản xem trước trước khi bạn gửi tệp.\n\nBắt đầu trong Chrome\n▶️ ♥️ Chọn Thêm vào Chrome và mở menu Tiện ích mở rộng để ghim tiện ích mở rộng này vào thanh công cụ của bạn.\n▶️ ♥️ Mở bảng điều khiển bên cạnh và thả hình ảnh đã lưu vào để thử tiện ích mở rộng này với ảnh của chính bạn.\n▶️ ♥️ Chọn hai nhà cung cấp và so sánh kết quả trong các tab mở ra từ lần tìm kiếm đầu tiên của bạn."
   },
   "extensionName": {
-    "message": "Tìm kiếm bằng hình ảnh"
+    "message": "Tìm kiếm bằng hình ảnh",
+    "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Tìm ảnh tương tự trong Chrome bằng cách nhấp chuột phải hoặc dùng ảnh chụp màn hình. So sánh kết quả từ 10 công cụ tìm kiếm."
+    "message": "Tìm ảnh tương tự trong Chrome bằng cách nhấp chuột phải hoặc dùng ảnh chụp màn hình. So sánh kết quả từ 10 công cụ tìm kiếm.",
+    "description": "Description of the extension."
   },
   "engineName_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Name of the search engine."
   },
   "engineName_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Name of the search engine."
   },
   "engineName_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Name of the search engine."
   },
   "engineName_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Name of the search engine."
   },
   "engineName_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Name of the search engine."
   },
   "engineName_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Name of the search engine."
   },
   "engineName_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Name of the search engine."
   },
   "engineName_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Name of the search engine."
   },
   "engineName_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Name of the search engine."
   },
   "engineName_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Name of the search engine."
   },
   "engineName_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Name of the search engine."
   },
   "engineName_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Name of the search engine."
   },
   "engineName_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Name of the search engine."
   },
   "engineName_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Name of the search engine."
   },
   "engineName_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Name of the search engine."
   },
   "engineName_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Name of the search engine."
   },
   "engineName_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Name of the search engine."
   },
   "engineName_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Name of the search engine."
   },
   "engineName_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Name of the search engine."
   },
   "engineName_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Name of the search engine."
   },
   "engineName_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Name of the search engine."
   },
   "engineName_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Name of the search engine."
   },
   "engineName_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Name of the search engine."
   },
   "engineName_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Name of the search engine."
   },
   "engineName_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Name of the search engine."
   },
   "engineName_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Name of the search engine."
   },
   "engineName_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Name of the search engine."
   },
   "engineName_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Name of the search engine."
   },
   "engineName_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Name of the search engine."
   },
   "engineName_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Name of the search engine."
   },
   "engineName_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Name of the search engine."
   },
   "engineName_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Name of the search engine."
   },
   "engineName_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Name of the search engine."
   },
   "engineName_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Name of the search engine."
   },
   "engineName_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Name of the search engine."
   },
   "engineName_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Name of the search engine."
   },
   "engineName_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Name of the search engine."
   },
   "engineName_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Name of the search engine."
   },
   "engineName_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Name of the search engine."
   },
   "engineName_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Name of the search engine."
   },
   "engineName_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Name of the search engine."
   },
   "engineName_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Name of the search engine."
   },
   "engineName_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Name of the search engine."
   },
   "engineName_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Name of the search engine."
   },
   "engineName_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Name of the search engine."
   },
   "engineName_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Name of the search engine."
   },
   "engineName_allEngines": {
-    "message": "all search engines"
+    "message": "tất cả các công cụ tìm kiếm",
+    "description": "Name of the search engine."
   },
   "actionTitle_allEngines": {
-    "message": "Search all engines for image"
+    "message": "Tìm ảnh bằng tất cả công cụ tìm kiếm",
+    "description": "Title of the action."
   },
   "actionTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Tìm ảnh bằng $ENGINE$",
+    "description": "Title of the action.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -162,159 +254,208 @@
     }
   },
   "menuItemTitle_bing": {
-    "message": "Bing"
+    "message": "Bing",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_yandex": {
-    "message": "Yandex"
+    "message": "Yandex",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_baidu": {
-    "message": "Baidu"
+    "message": "Baidu",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tineye": {
-    "message": "TinEye"
+    "message": "TinEye",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_sogou": {
-    "message": "Sogou"
+    "message": "Sogou",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_getty": {
-    "message": "Getty"
+    "message": "Getty",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_kagi": {
-    "message": "Kagi"
+    "message": "Kagi",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_allEngines": {
-    "message": "All enabled engines",
+    "message": "Tìm ảnh bằng tất cả công cụ tìm kiếm",
     "description": "Title of the menu item."
   },
   "menuItemTitle_viewImage": {
-    "message": "Open image"
+    "message": "Mở hình ảnh",
+    "description": "Title of the menu item."
   },
   "menuItemTitle_shareImage": {
-    "message": "Share image"
+    "message": "Chia sẻ ảnh",
+    "description": "Title of the menu item."
   },
   "mainMenuItemTitle_allEngines": {
-    "message": "Search image with all enabled engines",
+    "message": "Tìm ảnh bằng tất cả công cụ tìm kiếm",
     "description": "Title of the menu item."
   },
   "mainMenuItemTitle_engine": {
-    "message": "Search $ENGINE$ for image",
+    "message": "Tìm ảnh bằng $ENGINE$",
+    "description": "Title of the menu item.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -323,300 +464,530 @@
     }
   },
   "optionSectionTitle_engines": {
-    "message": "Search engines"
+    "message": "Công cụ tìm kiếm",
+    "description": "Title of the options section."
   },
   "optionSectionDescription_engines": {
-    "message": "Toggle search engines and customize their order (drag and drop)"
+    "message": "Chuyển động tìm kiếm và tùy chỉnh đơn đặt hàng của họ (hãy kéo và thả)",
+    "description": "Description of the options section."
   },
   "optionTitle_bing": {
-    "message": "Bing Images"
+    "message": "Bing Images",
+    "description": "Title of the option."
   },
   "optionTitle_yandex": {
-    "message": "Yandex.Images"
+    "message": "Yandex.Images",
+    "description": "Title of the option."
   },
   "optionTitle_baidu": {
-    "message": "Baidu Image Search"
+    "message": "Baidu Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_tineye": {
-    "message": "TinEye Reverse Image Search"
+    "message": "TinEye Reverse Image Search",
+    "description": "Title of the option."
   },
   "optionTitle_sogou": {
-    "message": "Sogou Images"
+    "message": "Sogou Images",
+    "description": "Title of the option."
   },
   "optionTitle_whatanime": {
-    "message": "trace.moe"
+    "message": "trace.moe",
+    "description": "Title of the option."
   },
   "optionTitle_saucenao": {
-    "message": "SauceNAO"
+    "message": "SauceNAO",
+    "description": "Title of the option."
   },
   "optionTitle_iqdb": {
-    "message": "IQDB"
+    "message": "IQDB",
+    "description": "Title of the option."
   },
   "optionTitle_ascii2d": {
-    "message": "Ascii2d"
+    "message": "Ascii2d",
+    "description": "Title of the option."
   },
   "optionTitle_getty": {
-    "message": "Getty Images"
+    "message": "Getty Images",
+    "description": "Title of the option."
   },
   "optionTitle_istock": {
-    "message": "iStock"
+    "message": "iStock",
+    "description": "Title of the option."
   },
   "optionTitle_shutterstock": {
-    "message": "Shutterstock"
+    "message": "Shutterstock",
+    "description": "Title of the option."
   },
   "optionTitle_adobestock": {
-    "message": "Adobe Stock"
+    "message": "Adobe Stock",
+    "description": "Title of the option."
   },
   "optionTitle_depositphotos": {
-    "message": "Depositphotos"
+    "message": "Depositphotos",
+    "description": "Title of the option."
+  },
+  "pinterestResultsCount": {
+    "message": "Kết quả từ Pinterest: $COUNT$",
+    "description": "Number of Pinterest results shown.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "35"
+      }
+    }
+  },
+  "pinterestLoadMore": {
+    "message": "Tải thêm kết quả",
+    "description": "Button for the next page of Pinterest results."
+  },
+  "pinterestLoadingMore": {
+    "message": "Đang tải thêm kết quả…",
+    "description": "Status while fetching another page of Pinterest results."
+  },
+  "pinterestLoadMoreError": {
+    "message": "Không tải được thêm kết quả. Hãy thử lại.",
+    "description": "Error when fetching another page of Pinterest results."
+  },
+  "pinterestNoResults": {
+    "message": "Pinterest không tìm thấy kết quả nào khớp với ảnh này.",
+    "description": "Empty Pinterest search result."
   },
   "optionTitle_pinterest": {
-    "message": "Pinterest"
+    "message": "Pinterest",
+    "description": "Title of the option."
   },
   "optionTitle_qihoo": {
-    "message": "360 Search"
+    "message": "360 Search",
+    "description": "Title of the option."
   },
   "optionTitle_taobao": {
-    "message": "Taobao"
+    "message": "Taobao",
+    "description": "Title of the option."
   },
   "optionTitle_alibabaChina": {
-    "message": "Alibaba China"
+    "message": "Alibaba China",
+    "description": "Title of the option."
   },
   "optionTitle_dreamstime": {
-    "message": "Dreamstime"
+    "message": "Dreamstime",
+    "description": "Title of the option."
   },
   "optionTitle_alamy": {
-    "message": "Alamy"
+    "message": "Alamy",
+    "description": "Title of the option."
   },
   "optionTitle_123rf": {
-    "message": "123RF"
+    "message": "123RF",
+    "description": "Title of the option."
   },
   "optionTitle_esearch": {
-    "message": "eSearch plus"
+    "message": "eSearch plus",
+    "description": "Title of the option."
   },
   "optionTitle_tmview": {
-    "message": "TMview"
+    "message": "TMview",
+    "description": "Title of the option."
   },
   "optionTitle_branddb": {
-    "message": "Global Brand Database"
+    "message": "Global Brand Database",
+    "description": "Title of the option."
   },
   "optionTitle_madridMonitor": {
-    "message": "Madrid Monitor"
+    "message": "Madrid Monitor",
+    "description": "Title of the option."
   },
   "optionTitle_auTrademark": {
-    "message": "Australian Trade Mark Search"
+    "message": "Australian Trade Mark Search",
+    "description": "Title of the option."
   },
   "optionTitle_auDesign": {
-    "message": "Australian Design Search"
+    "message": "Australian Design Search",
+    "description": "Title of the option."
   },
   "optionTitle_nzTrademark": {
-    "message": "IPONZ Trade Mark Check"
+    "message": "IPONZ Trade Mark Check",
+    "description": "Title of the option."
   },
   "optionTitle_jpDesign": {
-    "message": "Graphic Image Park"
+    "message": "Graphic Image Park",
+    "description": "Title of the option."
   },
   "optionTitle_pimeyes": {
-    "message": "PimEyes"
+    "message": "PimEyes",
+    "description": "Title of the option."
   },
   "optionTitle_stocksy": {
-    "message": "Stocksy United"
+    "message": "Stocksy United",
+    "description": "Title of the option."
   },
   "optionTitle_pond5": {
-    "message": "Pond5"
+    "message": "Pond5",
+    "description": "Title of the option."
   },
   "optionTitle_pixta": {
-    "message": "PIXTA"
+    "message": "PIXTA",
+    "description": "Title of the option."
   },
   "optionTitle_ikea": {
-    "message": "IKEA"
+    "message": "IKEA",
+    "description": "Title of the option."
   },
   "optionTitle_repostSleuth": {
-    "message": "Reddit Repost Sleuth"
+    "message": "Reddit Repost Sleuth",
+    "description": "Title of the option."
   },
   "optionTitle_shein": {
-    "message": "SHEIN"
+    "message": "SHEIN",
+    "description": "Title of the option."
   },
   "optionTitle_lykdat": {
-    "message": "LykDat"
+    "message": "LykDat",
+    "description": "Title of the option."
   },
   "optionTitle_wildberries": {
-    "message": "Wildberries"
+    "message": "Wildberries",
+    "description": "Title of the option."
   },
   "optionTitle_googleLens": {
-    "message": "Google Lens"
+    "message": "Google Lens",
+    "description": "Title of the option."
   },
   "optionTitle_lexica": {
-    "message": "Lexica"
+    "message": "Lexica",
+    "description": "Title of the option."
   },
   "optionTitle_kagi": {
-    "message": "Kagi Search"
+    "message": "Kagi Search",
+    "description": "Title of the option."
   },
   "optionTitle_freepik": {
-    "message": "Freepik"
+    "message": "Freepik",
+    "description": "Title of the option."
   },
   "optionTitle_icons8": {
-    "message": "Icons8"
+    "message": "Icons8",
+    "description": "Title of the option."
   },
   "optionTitle_googleImages": {
-    "message": "Google Images (deprecated)"
+    "message": "Google Images (deprecated)",
+    "description": "Title of the option."
   },
   "optionTitle_unsplash": {
-    "message": "Unsplash"
+    "message": "Unsplash",
+    "description": "Title of the option."
   },
   "optionTitle_vcg": {
-    "message": "VCG"
+    "message": "VCG",
+    "description": "Title of the option."
   },
   "optionTitle_searchMode": {
-    "message": "Search mode"
+    "message": "Phương thức tìm kiếm",
+    "description": "Title of the option."
   },
   "optionTitle_searchAllEngines": {
-    "message": "Search all engines"
+    "message": "Tìm ảnh bằng tất cả công cụ tìm kiếm",
+    "description": "Title of the option."
   },
   "optionSectionTitle_contextmenu": {
-    "message": "Context menu"
+    "message": "Menu nhấp chuột phải",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesContextMenu_main": {
-    "message": "All enabled engines",
+    "message": "Tất cả công cụ tìm kiếm đang bật",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_main": {
+    "message": "Chỉ tìm với tất cả cùng lúc",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_sub": {
-    "message": "Choose or search all",
+    "message": "Tìm với tất cả hoặc từng công cụ",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_sub": {
+    "message": "Tìm với tất cả hoặc từng công cụ",
     "description": "Value of the option."
   },
   "optionValue_searchAllEnginesContextMenu_false": {
-    "message": "Engine choices only",
+    "message": "Chỉ tìm với từng công cụ",
+    "description": "Value of the option."
+  },
+  "optionValue_chromeContextMenu_false": {
+    "message": "Chỉ tìm với từng công cụ",
     "description": "Value of the option."
   },
   "optionTitle_showInContextMenu": {
-    "message": "Show in context menu"
+    "message": "Hiển thị trong menu nhấp chuột phải",
+    "description": "Title of the option."
   },
   "optionValue_searchModeContextMenu_selectUrl": {
-    "message": "Use image URL",
+    "message": "Dùng liên kết của ảnh đã chọn",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_selectImage": {
-    "message": "Upload image",
+    "message": "Tải ảnh đã chọn lên",
     "description": "Value of the option."
   },
   "optionValue_searchModeContextMenu_capture": {
-    "message": "Capture an area",
+    "message": "Chọn một vùng",
     "description": "Value of the option."
   },
   "optionTitle_viewImageContextMenu": {
-    "message": "Open images"
+    "message": "Hình ảnh mở",
+    "description": "Title of the option."
   },
   "optionTitle_shareImageContextMenu": {
-    "message": "Share images"
+    "message": "Chia sẻ hình ảnh",
+    "description": "Title of the option."
   },
   "optionSectionTitle_toolbar": {
-    "message": "Browser toolbar"
+    "message": "Các thanh công cụ trình duyệt",
+    "description": "Title of the options section."
   },
   "optionSectionTitleMobile_toolbar": {
-    "message": "Browser menu"
+    "message": "Menu trình duyệt",
+    "description": "Title of the options section."
   },
   "optionValue_searchAllEnginesAction_main": {
-    "message": "From browser toolbar"
+    "message": "Từ thanh công cụ trình duyệt",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_sub": {
-    "message": "From browser toolbar popup"
+    "message": "Từ popup bar công cụ trình duyệt",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesAction_false": {
-    "message": "Disable"
+    "message": "Thiết lập",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_main": {
-    "message": "From browser menu"
+    "message": "Từ menu trình duyệt",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_sub": {
-    "message": "From browser menu popup"
+    "message": "Từ menu trình duyệt popup",
+    "description": "Value of the option."
   },
   "optionValue_searchAllEnginesActionMobile_false": {
-    "message": "Disable"
+    "message": "Thiết lập",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Chọn URL",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Chọn hình ảnh",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Tận bắt",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_browse": {
-    "message": "Browse"
+    "message": "Nhìn qua",
+    "description": "Value of the option."
   },
   "optionValue_action_searchModeAction_url": {
-    "message": "URL"
+    "message": "URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectUrl": {
-    "message": "Select URL"
+    "message": "Chọn URL",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_selectImage": {
-    "message": "Select image"
+    "message": "Chọn hình ảnh",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_capture": {
-    "message": "Capture"
+    "message": "Tận bắt",
+    "description": "Value of the option."
   },
   "optionValue_searchModeAction_browse": {
-    "message": "Upload image",
+    "message": "Tải ảnh lên",
     "description": "Value of the option."
   },
   "optionValue_searchModeAction_url": {
-    "message": "Image URL",
+    "message": "Liên kết hình ảnh",
     "description": "Value of the option."
   },
   "optionTitle_autoPasteAction": {
-    "message": "Detect images from clipboard"
+    "message": "Khám ảnh từ clipboard",
+    "description": "Title of the option."
+  },
+  "optionHelp_engines": {
+    "message": "Các công cụ đang bật có thể dùng từ bảng điều khiển bên và menu nhấp chuột phải.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showInContextMenu": {
+    "message": "Bắt đầu tìm kiếm bằng cách nhấp chuột phải vào hình ảnh trang web.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_menuLayout": {
+    "message": "Chọn các lệnh tìm kiếm sẽ hiển thị. Chọn Tắt để ẩn menu của tiện ích.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeContextMenu": {
+    "message": "Chọn cách tiện ích lấy ảnh khi bạn tìm kiếm từ menu nhấp chuột phải.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_imgFullParse": {
+    "message": "Tìm cả những ảnh chồng lên hoặc ở gần ảnh bạn đã nhấp.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_detectAltImageDimension": {
+    "message": "Tìm cả những phiên bản khác của ảnh có trên trang.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_bypassImageHostBlocking": {
+    "message": "Gửi tệp ảnh đến các công cụ tìm kiếm có thể chặn liên kết ảnh.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_openImageCommand": {
+    "message": "Hiển thị “Mở hình ảnh” trong menu nhấp chuột phải và chọn nơi mở ảnh.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageContextMenu": {
+    "message": "Mở hình ảnh được nhấp vào tự động.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_viewImageUseViewer": {
+    "message": "Sử dụng trình xem hình ảnh trong phần mở rộng trình duyệt khi mở hình ảnh.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_shareImageContextMenu": {
+    "message": "Gửi hình ảnh được nhấp qua bằng cách sử dụng menu chia sẻ của hệ điều hành của bạn.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_convertSharedImage": {
+    "message": "Chuyển đổi hình ảnh WebP và AVIF sang PNG để chia sẻ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchModeAction": {
+    "message": "Chọn cách cung cấp hình ảnh từ thanh công cụ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_searchAllEnginesAction": {
+    "message": "Chọn nơi tùy chọn tìm kiếm tất cả các công cụ xuất hiện.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_autoPasteAction": {
+    "message": "Sử dụng hình ảnh từ bảng ghi nhớ khi trang tải lên mở.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_appTheme": {
+    "message": "Chọn giao diện sáng, tối hoặc dùng cài đặt hệ thống.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_tabInBackgound": {
+    "message": "Thẻ hiện tại vẫn được giữ khi kết quả tìm kiếm mở ra.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_panelSearchMode": {
+    "message": "Chọn mục nhận tiêu điểm đầu tiên khi chuyển sang bảng điều khiển bên.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_confirmPaste": {
+    "message": "Xem lại hình ảnh trên bảng clip trước khi tìm kiếm.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_showEngineIcons": {
+    "message": "Hình bày logo nhà cung cấp bên cạnh tên động cơ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_localGoogle": {
+    "message": "Tắt tùy chọn này để nhận kết quả Google dành cho Hoa Kỳ.",
+    "description": "Helper text for a setting."
+  },
+  "optionHelp_yandexHost": {
+    "message": "Chọn phiên bản .com hoặc .ru của Yandex để tìm kiếm.",
+    "description": "Helper text for a setting."
   },
   "optionSectionTitle_misc": {
-    "message": "Miscellaneous"
+    "message": "Các loại khác nhau",
+    "description": "Title of the options section."
   },
   "optionTitle_tabInBackgound": {
-    "message": "Open new tabs in the background"
+    "message": "Mở thẻ mới trong nền",
+    "description": "Title of the option."
   },
   "optionTitle_appTheme": {
-    "message": "Theme"
+    "message": "Giao diện",
+    "description": "Title of the option."
   },
   "optionValue_appTheme_auto": {
-    "message": "System default"
+    "message": "Mặc định hệ thống",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_light": {
-    "message": "Light"
+    "message": "Sáng",
+    "description": "Value of the option."
   },
   "optionValue_appTheme_dark": {
-    "message": "Dark"
+    "message": "Tối",
+    "description": "Value of the option."
   },
   "optionTitle_showEngineIcons": {
-    "message": "Show search engine icons"
+    "message": "Khải tượng công cụ tìm kiếm",
+    "description": "Title of the option."
   },
   "optionTitle_localGoogle": {
-    "message": "Use local Google site"
+    "message": "Hãy để Google chọn vùng",
+    "description": "Title of the option."
   },
   "optionTitle_imgFullParse": {
-    "message": "Use deep search when selecting images"
+    "message": "Tìm hình ảnh gần đó",
+    "description": "Title of the option."
   },
   "optionTitle_detectAltImageDimension": {
-    "message": "Detect alternative image sizes"
+    "message": "Tìm kích thước hình ảnh thay thế",
+    "description": "Title of the option."
   },
   "optionTitle_bypassImageHostBlocking": {
-    "message": "Bypass image host blocking"
+    "message": "Tải lên các động cơ có thể chặn các liên kết",
+    "description": "Title of the option."
   },
   "optionTitle_convertSharedImage": {
-    "message": "Convert shared images"
+    "message": "Chuyển đổi hình ảnh chia sẻ",
+    "description": "Title of the option."
   },
   "optionTitle_viewImageUseViewer": {
-    "message": "Always open images in the viewer"
+    "message": "Luôn mở hình ảnh trong người xem",
+    "description": "Title of the option."
   },
   "optionTitle_confirmPaste": {
-    "message": "Confirm images from clipboard"
+    "message": "Bắt kết hình ảnh từ clipboard",
+    "description": "Title of the option."
+  },
+  "optionTitle_yandexHost": {
+    "message": "Trang web Yandex",
+    "description": "Title of the option."
+  },
+  "optionValue_yandexHost_yandex_com": {
+    "message": "yandex.com",
+    "description": "Value of the option."
+  },
+  "optionValue_yandexHost_yandex_ru": {
+    "message": "yandex.ru",
+    "description": "Value of the option."
   },
   "dialogTitle_imageConfirmation": {
-    "message": "Select an image"
+    "message": "Chọn hình ảnh",
+    "description": "Title of the dialog."
+  },
+  "buttonLabel_selectImageNumber": {
+    "message": "Chọn hình ảnh $1",
+    "description": "Action label for an image choice without a filename."
   },
   "dialogTitle_permissionNeeded": {
-    "message": "Permission needed"
+    "message": "Giấy phép cần thiết",
+    "description": "Title of the dialog."
   },
   "dialogText_CanvasAccessNeeded": {
-    "message": "Allow $ENGINE$ to access your canvas image data to search with an image. The permission can be managed from the browser's address bar.",
+    "message": "Cho phép $ENGINE$ truy cập dữ liệu hình ảnh tranh vẽ của bạn để tìm kiếm với một hình ảnh. Các quyền có thể được quản lý từ thanh địa chỉ của trình duyệt.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -625,82 +996,136 @@
     }
   },
   "snackbarMessage_imageSelection": {
-    "message": "Select an image"
+    "message": "Chọn hình ảnh",
+    "description": "Text of the snackbar."
   },
   "snackbarMessage_imageCapture": {
-    "message": "Select an area"
+    "message": "Chọn một vùng",
+    "description": "Text of the snackbar."
   },
   "buttonLabel_cancel": {
-    "message": "Cancel"
+    "message": "Hủy",
+    "description": "Text of the button."
   },
   "buttonLabel_close": {
-    "message": "Close"
+    "message": "Đóng",
+    "description": "Text of the button."
   },
   "buttonLabel_browse": {
-    "message": "Browse"
+    "message": "Nhìn qua",
+    "description": "Text of the button."
   },
   "buttonLabel_paste": {
-    "message": "Paste"
+    "message": "Dán",
+    "description": "Text of the button."
+  },
+  "buttonLabel_useCapture": {
+    "message": "Dùng ảnh chụp",
+    "description": "Button to return a cropped webpage image to the side panel."
   },
   "buttonLabel_search": {
-    "message": "Search"
+    "message": "Tìm kiếm",
+    "description": "Text of the button."
   },
   "buttonTooltip_viewImage": {
-    "message": "Open image"
+    "message": "Mở hình ảnh",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_shareImage": {
-    "message": "Share image"
+    "message": "Chia sẻ ảnh",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_menu": {
-    "message": "Menu"
+    "message": "Menu",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_searchMode": {
-    "message": "Search mode"
+    "message": "Phương thức tìm kiếm",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_options": {
-    "message": "Options"
+    "message": "Cài đặt",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_pin": {
-    "message": "Pin"
+    "message": "Pin đến thanh công cụ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_unpin": {
-    "message": "Unpin"
+    "message": "Unpin từ thanh công cụ",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_clearImage": {
-    "message": "Clear images"
+    "message": "Hình ảnh rõ ràng",
+    "description": "Tooltip of the button."
+  },
+  "buttonLabel_openOriginal": {
+    "message": "Mở ảnh gốc",
+    "description": "Link to open the original image."
+  },
+  "buttonLabel_copyLink": {
+    "message": "Sao chép liên kết",
+    "description": "Button to copy the original image link."
+  },
+  "status_imageLinkCopied": {
+    "message": "Đã sao chép liên kết ảnh.",
+    "description": "Confirmation after copying the original image link."
+  },
+  "error_copyImageLink": {
+    "message": "Không thể sao chép liên kết. Xin hãy thử lại.",
+    "description": "Error after copying the original image link fails."
+  },
+  "status_previewUnavailable": {
+    "message": "Không có bản xem trước.",
+    "description": "Status when the image preview could not load."
+  },
+  "status_searchingImages": {
+    "message": "Đang tìm kiếm…",
+    "description": "Status while image search results are loading."
   },
   "buttonTooltip_copyImageUrl": {
-    "message": "Copy image URL"
+    "message": "Sao chép liên kết",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_close": {
-    "message": "Close"
+    "message": "Đóng",
+    "description": "Tooltip of the button."
   },
   "buttonTooltip_viewPage": {
-    "message": "Open page"
+    "message": "Trang mở",
+    "description": "Tooltip of the button."
   },
   "pageContent_browse": {
-    "message": "Select images"
+    "message": "Chọn hình ảnh",
+    "description": "Page content."
   },
   "pageContent_browse_drag": {
-    "message": "Drag images here"
+    "message": "Chuyển hình ảnh ở đây",
+    "description": "Page content."
   },
   "pageContent_browse_drop": {
-    "message": "Drop images here"
+    "message": "Nhấp vào hình ảnh ở đây",
+    "description": "Page content."
   },
   "pageContent_largest_image": {
-    "message": "Largest image"
+    "message": "Hình ảnh lớn nhất",
+    "description": "Page content."
   },
   "pageContent_widest_image": {
-    "message": "Widest image"
+    "message": "Hình ảnh rộng nhất",
+    "description": "Page content."
   },
   "pageContent_tallest_image": {
-    "message": "Tallest image"
+    "message": "Hình ảnh cao nhất",
+    "description": "Page content."
   },
   "inputPlaceholder_imageUrl": {
-    "message": "Image URL"
+    "message": "Liên kết hình ảnh",
+    "description": "Placeholder of the input."
   },
   "pageTitle": {
     "message": "$PAGETITLE$ - $EXTENSIONNAME$",
+    "description": "Title of the page.",
     "placeholders": {
       "pageTitle": {
         "content": "$1",
@@ -713,31 +1138,40 @@
     }
   },
   "pageTitle_options": {
-    "message": "Options"
+    "message": "Cài đặt",
+    "description": "Title of the page."
   },
   "pageTitle_browse": {
-    "message": "Browse"
+    "message": "Nhìn qua",
+    "description": "Title of the page."
   },
   "pageTitle_view": {
-    "message": "Image"
+    "message": "Hình ảnh",
+    "description": "Title of the page."
   },
   "actionMenu_viewImage": {
-    "message": "Open image"
+    "message": "Mở hình ảnh",
+    "description": "Title of the menu item."
   },
   "actionMenu_shareImage": {
-    "message": "Share image"
+    "message": "Chia sẻ ảnh",
+    "description": "Title of the menu item."
   },
   "actionMenu_options": {
-    "message": "Options"
+    "message": "Cài đặt",
+    "description": "Title of the menu item."
   },
   "error_invalidPageUrl": {
-    "message": "The page URL is not valid."
+    "message": "URL trang không hợp lệ.",
+    "description": "Error message."
   },
   "error_sessionExpired": {
-    "message": "The session has expired."
+    "message": "Trò chơi đã hết hạn.",
+    "description": "Error message."
   },
   "error_sessionExpiredEngine": {
-    "message": "The session has expired. Try searching again for the image on $ENGINE$.",
+    "message": "Trò chơi đã hết hạn. Cố gắng tìm lại hình ảnh trên $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -746,7 +1180,8 @@
     }
   },
   "error_invalidImageSize": {
-    "message": "The uploaded image is too large. $ENGINE$ accepts images up to $SIZE$ in size.",
+    "message": "Hình ảnh được tải lên quá lớn. $ENGINE$ chấp nhận hình ảnh lên đến $SIZE$ kích thước.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -760,6 +1195,7 @@
   },
   "unit_mb": {
     "message": "$VALUE$ MB",
+    "description": "Unit notation.",
     "placeholders": {
       "value": {
         "content": "$1",
@@ -768,25 +1204,32 @@
     }
   },
   "error_invalidImageUrl": {
-    "message": "The image URL is not valid."
+    "message": "URL hình ảnh không hợp lệ.",
+    "description": "Error message."
   },
   "error_invalidImageUrl_fileUrl": {
-    "message": "Searching for images loaded from local file URLs is not supported."
+    "message": "Tìm kiếm hình ảnh tải từ URL tệp địa phương không được hỗ trợ.",
+    "description": "Error message."
   },
   "error_invalidSearchMode_url": {
-    "message": "Searching for image URLs is only supported from the browser toolbar popup. Visit the extension's options to select a different search mode."
+    "message": "Tìm kiếm URL hình ảnh chỉ được hỗ trợ từ popup bar công cụ của trình duyệt. Hãy truy cập các tùy chọn của phần mở rộng để chọn chế độ tìm kiếm khác.",
+    "description": "Error message."
   },
   "error_invalidSearchModeMobile_url": {
-    "message": "Searching for image URLs is only supported from the browser menu popup. Visit the extension's options to select a different search mode."
+    "message": "Tìm kiếm URL hình ảnh chỉ được hỗ trợ từ menu bật lên của trình duyệt. Hãy truy cập các tùy chọn của phần mở rộng để chọn chế độ tìm kiếm khác.",
+    "description": "Error message."
   },
   "error_invalidImageFile": {
-    "message": "The selected items are not images."
+    "message": "Các mục được chọn không phải là hình ảnh.",
+    "description": "Error message."
   },
   "error_invalidImageCount": {
-    "message": "Select fewer images. Up to three images can be uploaded at once."
+    "message": "Chọn ít hình ảnh hơn. Có thể tải lên tới ba hình ảnh cùng một lúc.",
+    "description": "Error message."
   },
   "error_engine": {
-    "message": "Something went wrong. Searching on $ENGINE$ has failed.",
+    "message": "Không thể tìm kiếm ảnh bằng $ENGINE$.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -794,38 +1237,99 @@
       }
     }
   },
+  "error_engineVerification": {
+    "message": "$ENGINE$ yêu cầu bạn xác minh quyền truy cập. Hoàn thành kiểm tra trong thẻ của nó, sau đó thử lại nếu cần thiết.",
+    "description": "Message when a search provider requires verification.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineSignIn": {
+    "message": "Nhập vào $ENGINE$ trong tab của nó, sau đó thử lại tìm kiếm hình ảnh.",
+    "description": "Message when a search provider requires sign-in.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Kagi"
+      }
+    }
+  },
+  "error_engineAccessDenied": {
+    "message": "$ENGINE$ đã từ chối truy cập vào trang tìm kiếm của nó. Kiểm tra tab cung cấp cho chi tiết.",
+    "description": "Message when a search provider denies access.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Unsplash"
+      }
+    }
+  },
+  "error_ikeaCookieChoice": {
+    "message": "Xem lại đơn đặt hàng cookie của IKEA. Việc tìm kiếm sẽ bắt đầu nếu biểu tượng máy ảnh có sẵn.",
+    "description": "Message when IKEA's cookie prompt is shown before its camera control."
+  },
+  "error_ikeaCameraUnavailable": {
+    "message": "Đường cửa hàng IKEA này không có biểu tượng camera. Sự sẵn có phụ thuộc vào cửa hàng và cài đặt cookie của nó.",
+    "description": "Message when IKEA does not display its image search control."
+  },
+  "error_lexicaSubscription": {
+    "message": "Lexica yêu cầu đăng ký hoạt động để tải lên hình ảnh. Nếu có, hãy đăng nhập và thử lại tìm kiếm.",
+    "description": "Message shown to a signed-out Lexica user."
+  },
+  "error_pimeyesManualSearch": {
+    "message": "Kết thúc tìm kiếm ở PimEyes. Xem lại các điều khoản của nó và sử dụng tải lên ảnh của bạn trên trang của nó.",
+    "description": "Message for a user who needs to use the provider's consent and upload flow."
+  },
   "error_scriptsNotAllowed": {
-    "message": "Content scripts are not allowed on this page."
+    "message": "Các kịch bản nội dung không được phép trên trang này.",
+    "description": "Error message."
   },
   "error_imageNotFound": {
-    "message": "No image found. Try searching again by selecting an image."
+    "message": "Không có hình ảnh nào được tìm thấy. Hãy thử tìm lại bằng cách chọn một hình ảnh.",
+    "description": "Error message."
   },
   "error_imageShareNotSupported": {
-    "message": "The selected image cannot be shared."
+    "message": "Hình ảnh được chọn không thể được chia sẻ.",
+    "description": "Error message."
   },
   "error_invalidSearchMethod": {
-    "message": "The selected search engine does not support the current search method."
+    "message": "Công cụ tìm kiếm được chọn không hỗ trợ phương pháp tìm kiếm hiện tại.",
+    "description": "Error message."
   },
   "error_invalidCaptureArea": {
-    "message": "Select a page area to capture before searching."
+    "message": "Chọn một khu vực trang để chụp trước khi tìm kiếm.",
+    "description": "Error message."
   },
   "error_allEnginesDisabled": {
-    "message": "All search engines have been disabled. Visit the extensions's options to enable a search engine."
+    "message": "Khả năng công cụ tìm kiếm trong Settings để bắt đầu tìm kiếm.",
+    "description": "Error message."
+  },
+  "error_searchEngineDisabled": {
+    "message": "Công cụ tìm kiếm này bị vô hiệu hóa. Chọn một động cơ khác hoặc bật nó trong Settings.",
+    "description": "Error message."
   },
   "error_noSearchEngineAccess": {
-    "message": "Cannot access search page results. Visit Menu > Extensions and enable the \"Allow access to search page results\" option for the extension."
+    "message": "Không thể truy cập kết quả trang tìm kiếm. truy cập Menu > Extensions và kích hoạt tùy chọn \"Cho phép truy cập vào kết quả trang tìm kiếm\" cho phần mở rộng.",
+    "description": "Error message."
   },
   "error_optionsNotApplied": {
-    "message": "Restart the browser for changes to take effect."
+    "message": "Khởi động lại trình duyệt để thay đổi có hiệu lực.",
+    "description": "Error message."
   },
   "error_noClipboardReadAccess": {
-    "message": "Cannot get data from the clipboard."
+    "message": "Không thể lấy dữ liệu từ bảng ghi nhớ.",
+    "description": "Error message."
   },
   "error_noClipboardWriteAccess": {
-    "message": "Cannot add data to the clipboard."
+    "message": "Không thể thêm dữ liệu vào clipboard.",
+    "description": "Error message."
   },
   "error_noCanvasAccess": {
-    "message": "Cannot access canvas data. Try searching again and allow $ENGINE$ to access your canvas image data.",
+    "message": "Không thể truy cập dữ liệu tấm tranh. Hãy thử tìm lại và cho phép $ENGINE$ truy cập dữ liệu hình ảnh tấm hình của bạn.",
+    "description": "Error message.",
     "placeholders": {
       "engine": {
         "content": "$1",
@@ -834,9 +1338,505 @@
     }
   },
   "error_pageParseError": {
-    "message": "Something went wrong. The web page could not be parsed."
+    "message": "Có chuyện gì đó sai. Trang web không thể được phân tích.",
+    "description": "Error message."
   },
   "error_internalError": {
-    "message": "Something went wrong. Open the browser console for more details."
+    "message": "Có chuyện gì đó sai. Mở máy điều khiển trình duyệt để biết thêm chi tiết.",
+    "description": "Error message."
+  },
+  "ui_settings": {
+    "message": "Cài đặt"
+  },
+  "ui_retry": {
+    "message": "Thử lại"
+  },
+  "panel_newSearch": {
+    "message": "Tìm kiếm mới"
+  },
+  "panel_pageCapture": {
+    "message": "Chụp trang"
+  },
+  "panel_chooseImage": {
+    "message": "Chọn hình ảnh"
+  },
+  "panel_chooseFile": {
+    "message": "Chọn tệp"
+  },
+  "panel_pasteLabel": {
+    "message": "Dán ảnh hoặc liên kết"
+  },
+  "panel_captureArea": {
+    "message": "Chụp vùng"
+  },
+  "panel_dropHint": {
+    "message": "Thả ảnh vào bất kỳ vị trí nào trong bảng này."
+  },
+  "panel_imageLink": {
+    "message": "Liên kết hình ảnh"
+  },
+  "panel_previewLink": {
+    "message": "Xem trước ảnh"
+  },
+  "panel_linkPrivacy": {
+    "message": "Khi tải bản xem trước, tiện ích có thể kết nối với trang web lưu trữ ảnh."
+  },
+  "panel_selectedImage": {
+    "message": "Hình ảnh được chọn"
+  },
+  "panel_filePreviewUnavailable": {
+    "message": "Không có bản xem trước. Bạn vẫn có thể tìm bằng tệp ảnh."
+  },
+  "panel_urlPreview": {
+    "message": "Hình ảnh URL"
+  },
+  "panel_loadingPreview": {
+    "message": "Đang tải bản xem trước…"
+  },
+  "panel_linkPreviewUnavailable": {
+    "message": "Không có bản xem trước. Bạn vẫn có thể tìm bằng liên kết ảnh."
+  },
+  "panel_imagePreviews": {
+    "message": "Hình ảnh trước"
+  },
+  "panel_chooseEngines": {
+    "message": "Chọn công cụ tìm kiếm"
+  },
+  "panel_enableEngines": {
+    "message": "Bật công cụ tìm kiếm"
+  },
+  "panel_openTabs": {
+    "message": "Mở các thẻ"
+  },
+  "panel_manageEngines": {
+    "message": "Quản lý công cụ tìm kiếm"
+  },
+  "panel_filterEnabled": {
+    "message": "Lọc các công cụ tìm kiếm đang bật"
+  },
+  "panel_filterEngines": {
+    "message": "Lọc công cụ tìm kiếm"
+  },
+  "panel_availableEngines": {
+    "message": "Công cụ tìm kiếm có thể dùng"
+  },
+  "ui_clearFilter": {
+    "message": "Xóa bộ lọc"
+  },
+  "ui_openSettings": {
+    "message": "Mở cài đặt"
+  },
+  "panel_uploadOnly": {
+    "message": "Chỉ tải tệp lên"
+  },
+  "ui_done": {
+    "message": "Xong"
+  },
+  "settings_showEnabled": {
+    "message": "Chỉ hiện công cụ đang bật"
+  },
+  "settings_addEngines": {
+    "message": "Các công cụ tìm kiếm khác"
+  },
+  "settings_findEngines": {
+    "message": "Tìm công cụ tìm kiếm"
+  },
+  "settings_searchAllEngines": {
+    "message": "Lọc công cụ tìm kiếm"
+  },
+  "ui_undo": {
+    "message": "Hoàn tác"
+  },
+  "settings_dragReorder": {
+    "message": "Kéo để đổi thứ tự"
+  },
+  "settings_moveUp": {
+    "message": "Di chuyển lên"
+  },
+  "settings_moveDown": {
+    "message": "Di chuyển xuống"
+  },
+  "settings_contextMenu": {
+    "message": "Menu nhấp chuột phải"
+  },
+  "settings_showOnRightClick": {
+    "message": "Hiển thị trong menu nhấp chuột phải"
+  },
+  "settings_menuLayout": {
+    "message": "Tùy chọn trong menu"
+  },
+  "ui_off": {
+    "message": "Tắt"
+  },
+  "settings_imageTab": {
+    "message": "Trong tab riêng"
+  },
+  "settings_extensionViewer": {
+    "message": "Trình xem ảnh"
+  },
+  "settings_advancedMenu": {
+    "message": "Tùy chọn menu nâng cao"
+  },
+  "settings_imageInput": {
+    "message": "Nguồn ảnh"
+  },
+  "settings_addOpenImage": {
+    "message": "Thêm lệnh mở hình ảnh vào menu"
+  },
+  "settings_addShareImage": {
+    "message": "Thêm lệnh chia sẻ hình ảnh vào menu"
+  },
+  "settings_preferences": {
+    "message": "Tùy chọn"
+  },
+  "settings_advanced": {
+    "message": "Cài đặt nâng cao"
+  },
+  "settings_startingFocus": {
+    "message": "Vị trí lấy nét ban đầu trong bảng điều khiển bên"
+  },
+  "panel_findMatches": {
+    "message": "Tìm hình ảnh trùng khớp"
+  },
+  "panel_yourImage": {
+    "message": "Ảnh của bạn"
+  },
+  "panel_openingCapture": {
+    "message": "Đang mở công cụ chụp màn hình…"
+  },
+  "panel_preparingCapture": {
+    "message": "Đang chuẩn bị ảnh chụp…"
+  },
+  "panel_captureInstruction": {
+    "message": "Kéo để chọn một vùng trên trang, rồi nhấp vào “Dùng ảnh chụp”."
+  },
+  "panel_linkTooLong": {
+    "message": "Liên kết ảnh không được dài quá 2.048 ký tự."
+  },
+  "panel_invalidLink": {
+    "message": "Nhập liên kết trực tiếp tới ảnh, bắt đầu bằng http:// hoặc https://."
+  },
+  "panel_uploadNeeded": {
+    "message": "Cần có tệp ảnh"
+  },
+  "panel_preparingImage": {
+    "message": "Đang chuẩn bị ảnh…"
+  },
+  "panel_searchImage": {
+    "message": "Tìm bằng hình ảnh"
+  },
+  "panel_captureNoPage": {
+    "message": "Mở một trang web và thử chụp lại."
+  },
+  "panel_captureUnavailable": {
+    "message": "Không thể chụp ảnh màn hình trên trang này. Hãy thử trên một trang web khác."
+  },
+  "panel_captureTabChanged": {
+    "message": "Bạn đã chuyển thẻ. Hãy bắt đầu chụp lại trên trang mong muốn."
+  },
+  "panel_capturePageChanged": {
+    "message": "Trang đã thay đổi. Hãy bắt đầu chụp lại."
+  },
+  "panel_captureTabClosed": {
+    "message": "Thẻ bạn đang chụp đã đóng."
+  },
+  "panel_captureFailed": {
+    "message": "Không chụp được vùng này. Hãy bắt đầu chụp lại."
+  },
+  "panel_noActiveTab": {
+    "message": "Không có thẻ trình duyệt nào đang hoạt động. Hãy mở một thẻ rồi thử lại."
+  },
+  "panel_prepareFailed": {
+    "message": "Không thể chuẩn bị mọi hình ảnh. Bắt đầu tìm kiếm mới và chọn lại hình ảnh."
+  },
+  "panel_searchFailed": {
+    "message": "Không thể bắt đầu tìm kiếm. Kiểm tra các công cụ tìm kiếm đang bật rồi thử lại."
+  },
+  "panel_searchRequested": {
+    "message": "Đã gửi yêu cầu tìm kiếm. Hãy xem kết quả trong các thẻ đang mở."
+  },
+  "panel_searchUnconfirmed": {
+    "message": "Không xác nhận được đã bắt đầu tìm kiếm hay chưa. Hãy kiểm tra các thẻ đang mở trước khi thử lại."
+  },
+  "panel_dropFailed": {
+    "message": "Không thể sử dụng mục vừa thả. Hãy chọn ảnh hoặc dán liên kết trực tiếp tới ảnh."
+  },
+  "panel_readingClipboard": {
+    "message": "Đang đọc bảng nhớ tạm…"
+  },
+  "panel_clipboardDenied": {
+    "message": "Không truy cập được bảng nhớ tạm. Dùng phím tắt để dán vào bảng điều khiển bên hoặc chọn một tệp."
+  },
+  "panel_clipboardEmpty": {
+    "message": "Sao chép ảnh hoặc liên kết của ảnh rồi dán vào đây."
+  },
+  "panel_clipboardFailed": {
+    "message": "Không đọc được bảng nhớ tạm. Hãy thử chọn một tệp."
+  },
+  "panel_preparingImages": {
+    "message": "Đang chuẩn bị các ảnh…"
+  },
+  "panel_imageTooLarge": {
+    "message": "Tệp ảnh không được lớn hơn 300 MB."
+  },
+  "panel_invalidFile": {
+    "message": "Chọn một tệp hình ảnh và thử lại."
+  },
+  "panel_readFilesFailed": {
+    "message": "Không đọc được các tệp. Hãy chọn lại các tệp đó."
+  },
+  "panel_openSettingsFailed": {
+    "message": "Không thể mở Settings. Xin hãy thử lại."
+  },
+  "panel_noMatchingEngines": {
+    "message": "Không có công cụ đang bật nào khớp với bộ lọc."
+  },
+  "panel_noEngines": {
+    "message": "Chưa bật công cụ tìm kiếm nào."
+  },
+  "settings_noMatches": {
+    "message": "Không có công cụ tìm kiếm nào khớp với bộ lọc."
+  },
+  "settings_enableEngine": {
+    "message": "Khả năng một động cơ bắt đầu tìm kiếm."
+  },
+  "settings_enableContextEngine": {
+    "message": "Khả năng công cụ tìm kiếm để thêm lệnh tìm kiếm vào menu."
+  },
+  "settings_saving": {
+    "message": "Đang lưu thay đổi…"
+  },
+  "settings_saveFailed": {
+    "message": "Không áp dụng được một số thay đổi."
+  },
+  "settings_saved": {
+    "message": "Đã lưu thay đổi."
+  },
+  "panel_filePreview": {
+    "message": "Xem trước: $FILE$",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectionNotSaved": {
+    "message": "Chưa lưu các công cụ tìm kiếm đã chọn."
+  },
+  "panel_requiresUpload": {
+    "message": "$ENGINES$ — Cần có tệp ảnh",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_requireUpload": {
+    "message": "$ENGINES$ — Cần có tệp ảnh",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_confirmTabs": {
+    "message": "Bắt đầu tìm kiếm? Sẽ mở tối đa $COUNT$ thẻ.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_upToTabs": {
+    "message": "Tối đa $COUNT$ thẻ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchPrivacy": {
+    "message": "Khi tìm kiếm, ảnh hoặc liên kết ảnh sẽ được gửi đến các công cụ đã chọn."
+  },
+  "panel_availableCount": {
+    "message": "$COUNT$ có sẵn",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_selectedCount": {
+    "message": "$COUNT$ được chọn",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_searchImages": {
+    "message": "Tìm bằng $COUNT$ ảnh",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_moreCount": {
+    "message": "$COUNT$ thêm",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_enginesUnconfirmed": {
+    "message": "Không xác nhận được đã bắt đầu tìm với $ENGINES$ hay chưa. Hãy kiểm tra các thẻ đang mở trước khi thử lại.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOneGrouped": {
+    "message": "Đã mở $COUNT$ thẻ kết quả trong một nhóm.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedGrouped": {
+    "message": "Đã mở $COUNT$ thẻ kết quả trong một nhóm.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedOne": {
+    "message": "Đã mở $COUNT$ thẻ kết quả.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_openedTabs": {
+    "message": "Đã mở $COUNT$ thẻ kết quả.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_partialResults": {
+    "message": "$OPENED$ Không xác nhận được đã bắt đầu tìm với $ENGINES$ hay chưa. Hãy kiểm tra các thẻ đang mở trước khi thử lại.",
+    "placeholders": {
+      "opened": {
+        "content": "$1"
+      },
+      "engines": {
+        "content": "$2"
+      }
+    }
+  },
+  "panel_previousSelection": {
+    "message": "Sự lựa chọn trước của anh vẫn không thay đổi."
+  },
+  "panel_maxImages": {
+    "message": "Chọn tối đa 3 ảnh."
+  },
+  "panel_skippedOne": {
+    "message": "Đã bỏ qua $COUNT$ tệp.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_skippedFiles": {
+    "message": "Đã bỏ qua $COUNT$ tệp.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enabledCount": {
+    "message": "$COUNT$ được kích hoạt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_reorderHint": {
+    "message": "Kéo thả hoặc dùng các mũi tên để đổi thứ tự"
+  },
+  "settings_engineDisabled": {
+    "message": "Đã tắt $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineUp": {
+    "message": "Di chuyển lên — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_moveEngineDown": {
+    "message": "Di chuyển xuống — $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_searchesWith": {
+    "message": "Công cụ tìm kiếm trong menu: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings_enginePosition": {
+    "message": "$ENGINE$ hiện ở vị trí $POSITION$ trong tổng số $TOTAL$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      },
+      "position": {
+        "content": "$2"
+      },
+      "total": {
+        "content": "$3"
+      }
+    }
+  },
+  "pageStartup_panelOpening": {
+    "message": "Mở bảng tìm kiếm..."
+  },
+  "pageStartup_panelError": {
+    "message": "Không thể mở bảng tìm kiếm."
+  },
+  "pageStartup_optionsOpening": {
+    "message": "Khởi mở cài đặt..."
+  },
+  "pageStartup_optionsError": {
+    "message": "Không thể mở Settings."
+  },
+  "ui_reload": {
+    "message": "Tải lại"
+  },
+  "localeCode": {
+    "message": "vi",
+    "description": "BCP 47 language code of this catalog. Do not translate."
   }
 }
