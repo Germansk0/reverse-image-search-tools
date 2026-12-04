@@ -40,11 +40,12 @@ test('toolbar setup clears a previously saved popup and configures the Chromium 
     chrome: {sidePanel: {async setPanelBehavior({openPanelOnActionClick}) {
       calls.push(['openPanelOnActionClick', openPanelOnActionClick]);
     }}},
+    prepareInterfaceLanguage: async () => {},
     getText: () => 'Reverse Image Search Tools'
   });
   await setBrowserAction();
   assert.deepEqual(calls, [
-    ['popup', ''], ['title', 'Reverse Image Search Tools'], ['openPanelOnActionClick', true]
+    ['popup', ''], ['title', 'Reverse Image Search Tools'], ['openPanelOnActionClick', false]
   ]);
 });
 

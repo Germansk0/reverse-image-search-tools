@@ -11,7 +11,7 @@ async function search({search, image, storageIds} = {}) {
     const file = blob && await dataToImage({blob});
     const processed = file && await processImage(file);
     if (!processed) {
-      throw new EngineError('Sogou could not load this image link. Try uploading the image file.');
+      throw new EngineError('error_sogouImageLink');
     }
     image = await prepareImageForUpload({image: processed, engine});
   }

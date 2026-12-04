@@ -161,7 +161,13 @@ export default async function (env, argv) {
           ]
         },
         {
+          test: /\.css$/,
+          resourceQuery: /inline/,
+          type: 'asset/source'
+        },
+        {
           test: /\.(c|sc|sa)ss$/,
+          resourceQuery: {not: [/inline/]},
           use: [
             MiniCssExtractPlugin.loader,
             'css-loader',

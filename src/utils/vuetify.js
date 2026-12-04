@@ -1,6 +1,8 @@
 import {createVuetify} from 'vuetify';
+import {watch} from 'vue';
 
 import {getAppTheme, addThemeListener} from 'utils/app';
+import {documentDirection, initializeDocumentLocale} from 'utils/uiLocale';
 import './ui.css';
 
 const LightTheme = {
@@ -44,11 +46,12 @@ async function configTheme(vuetify, {theme = ''} = {}) {
 }
 
 async function configVuetify(app) {
+  await initializeDocumentLocale();
   const theme = await getAppTheme();
 
   const vuetify = createVuetify({
     locale: {
-      rtl: {en: document.documentElement.dir === 'rtl'}
+      rtl: {en: documentDirection.value === 'rtl'}
     },
     theme: {
       themes: {light: LightTheme, dark: DarkTheme},
@@ -70,6 +73,9 @@ async function configVuetify(app) {
     }
   });
 
+  watch(documentDirection, direction => {
+    vuetify.locale.rtl.value.en = direction === 'rtl';
+  });
   await configTheme(vuetify, {theme});
 
   app.use(vuetify);

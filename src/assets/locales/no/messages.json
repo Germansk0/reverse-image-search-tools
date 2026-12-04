@@ -41,14 +41,14 @@
     "message": "Skriv en anmeldelse i Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Bruk denne Chrome-utvidelsen for omvendt bildesøk for å spore et bilde til kilden, identifisere et produkt fra et skjermbilde eller sammenligne visuelle treff. Forhåndsvis en beskjæring i Chrome-sidepanelet og send den til leverandørene du velger.\n\n10 søkemotorer, 4 aktivert som standard\n✅ Google Lens, Bing Visual Search, Yandex Images og TinEye er aktivert og valgt på en ny installasjon.\n✅ Åpne “Settings” og velg “Flere søkemotorer” for å aktivere en av de seks valgfrie leverandørene for ditt første søk.\n✅ Prøv Baidu eller Sogou for å søke i en annen indeks, eller bruk SauceNAO for å spore en illustrasjon til kilden.\n✅ Prøv Pinterest for ideer og sjekk SHEIN og Wildberries for produkter som ser ut som en gjenstand på et bilde.\n✅ Slå søkemotorer på eller av og omorganiser dem i “Settings”. Dine preferanser overføres etter oppdatering.\n✅ Velg én, flere eller alle aktiverte motorer. Hver åpner resultater i sin egen fane slik at du kan sammenligne dem.\n\nOmvendt bildesøk med høyreklikk\n⚡ Høyreklikk på et bilde på en nettside og velg en motor fra utvidelsesmenyen for å søke i den.\n⚡ Velg “All enabled engines” for å kjøre det samme oppslaget med alle aktiverte leverandører fra undermenyen.\n⚡ Velg “Open image” for å inspisere bildet selv i en egen fane før du kjører et oppslag.\n⚡ På en ny installasjon ser utvidelsen etter bilder i nærheten og størrelser på bildet du klikket på.\n\nSøk med et skjermbilde\n✂️ Klikk på utvidelsesikonet på verktøylinjen for å åpne Chrome-sidepanelet ved siden av gjeldende side.\n✂️ Velg “Capture area” og tegn et rektangel rundt den delen av den synlige siden du vil sjekke.\n✂️ Utelat bildetekster, menyer og rot for å holde beskjæringen fokusert på elementet du vil søke etter.\n✂️ Velg “Use capture”, sjekk forhåndsvisningen av beskjæringen, og klikk på “Søk med bilde” etter å ha valgt motorene dine.\n✂️ Hvis “Capture area” mangler, lim inn eller last opp et skjermbilde du tok og søk det fra panelet.\n\nSøk etter bilde, utklippstavle eller URL\n⬆️ Klikk “Choose file” for å legge til et lagret bilde eller skjermbilde. Sjekk forhåndsvisningen og velg leverandørene du vil bruke.\n⬆️ Dra og slipp opptil tre filer i sidepanelet. Klikk på miniatyrbildene for å se dem før du kjører et søk.\n⬆️ Lim inn et kopiert bilde eller direkte lenke fra utklippstavlen. “Paste”-knappen kan be om tilgang til utklippstavlen din.\n⬆️ Skriv inn en direkte HTTP- eller HTTPS-adresse i “Image link”, og velg deretter “Forhåndsvis bildet” for å bekrefte at det er riktig bilde.\n⬆️ Hvis forhåndsvisningen av koblingen ikke lastes inn, kan du fortsatt søke etter URL med en leverandør som støtter denne typen lenker.\n⬆️ Hvis en motor er merket “Upload only”, lagre bildet og klikk “Choose file” for å kjøre en sjekk med samme leverandør.\n\nHva du skal se etter i resultatene\n⭐ Finn kilden til et bilde ved å sjekke sidedatoer, bildetekster og kreditt på sider som viser det samme bildet.\n⭐ Følg kreditten tilbake til en utgiver eller skaper og sjekk hvordan de beskriver, daterer og presenterer bildet.\n⭐ Finn et bilde med høyere oppløsning ved å sammenligne dimensjonene til kopier på flere samsvarende sider og oppføringer.\n⭐ Finn lignende bilder og legg merke til om kampene viser det samme motivet, en alternativ beskjæring eller en annen visning.\n⭐ Prøv en annen leverandør hvis det første settet med resultater viser for få treff eller mangler detaljer som interesserer deg.\n⭐ Bruk produktsøk etter bilde for å matche et element fra et lagret bilde, et oppføringsbilde eller et beskåret skjermbilde.\n⭐ Sammenlign et produkts form og mønster på tvers av leverandører for å finne en nær match fra den eksakte varen du er ute etter.\n⭐ Se hvor et bilde ble gjenbrukt. Sammenlign datoer og bildetekster for å sjekke hvordan hver utgiver presenterte bildet.\n\nHva blir sendt til leverandører\nℹ️ Dine valgte leverandører mottar bildet eller URL-en når du kjører et søk, avhengig av inndata.\nℹ️ Utvidelsen kan midlertidig lagre filen i nettleseren din mens du forbereder den for leverandøren.\nℹ️ Forhåndsvisning av en direkte bildelenke kan kontakte nettstedet som betjener den før du starter søket.\nℹ️ Hver leverandør håndterer dine innspill under sine egne regler. Sjekk forhåndsvisningen før du sender filen.\n\nKom i gang i Chrome\n▶️ Velg Legg til Chrome og åpne utvidelsesmenyen for å feste denne utvidelsen til verktøylinjen.\n▶️ Åpne sidepanelet og slipp inn et lagret bilde for å prøve denne utvidelsen med ditt eget bilde.\n▶️ Velg to leverandører og sammenlign resultatene i fanene som åpnes fra ditt første søk."
+    "message": "Bruk denne Chrome-utvidelsen for omvendt bildesøk for å spore et bilde til kilden, identifisere et produkt fra et skjermbilde eller sammenligne visuelle treff. Forhåndsvis en beskjæring i Chrome-sidepanelet og send den til leverandørene du velger.\n\n11 søkemotorer, 4 aktivert som standard\n✅ Google Lens, Bing Visual Search, Yandex Images og TinEye er aktivert og valgt på en ny installasjon.\n✅ Åpne “Settings” og velg “Flere søkemotorer” for å aktivere en av de sju valgfrie leverandørene for ditt første søk.\n✅ Prøv Baidu eller Sogou for å søke i en annen indeks, eller bruk SauceNAO for å spore en illustrasjon til kilden.\n✅ Prøv Pinterest for ideer og sjekk SHEIN og Wildberries for produkter som ser ut som en gjenstand på et bilde.\n✅ Slå søkemotorer på eller av og omorganiser dem i “Settings”. Dine preferanser overføres etter oppdatering.\n✅ Velg én, flere eller alle aktiverte motorer. Hver åpner resultater i sin egen fane slik at du kan sammenligne dem.\n\nOmvendt bildesøk med høyreklikk\n⚡ Høyreklikk på et bilde på en nettside og velg en motor fra utvidelsesmenyen for å søke i den.\n⚡ Velg “All enabled engines” for å kjøre det samme oppslaget med alle aktiverte leverandører fra undermenyen.\n⚡ Velg “Open image” for å inspisere bildet selv i en egen fane før du kjører et oppslag.\n⚡ På en ny installasjon ser utvidelsen etter bilder i nærheten og størrelser på bildet du klikket på.\n\nSøk med et skjermbilde\n✂️ Klikk på utvidelsesikonet på verktøylinjen for å åpne Chrome-sidepanelet ved siden av gjeldende side.\n✂️ Velg “Capture area” og tegn et rektangel rundt den delen av den synlige siden du vil sjekke.\n✂️ Utelat bildetekster, menyer og rot for å holde beskjæringen fokusert på elementet du vil søke etter.\n✂️ Velg “Use capture”, sjekk forhåndsvisningen av beskjæringen, og klikk på “Søk med bilde” etter å ha valgt motorene dine.\n✂️ Hvis “Capture area” mangler, lim inn eller last opp et skjermbilde du tok og søk det fra panelet.\n\nSøk etter bilde, utklippstavle eller URL\n⬆️ Klikk “Choose file” for å legge til et lagret bilde eller skjermbilde. Sjekk forhåndsvisningen og velg leverandørene du vil bruke.\n⬆️ Dra og slipp opptil tre filer i sidepanelet. Klikk på miniatyrbildene for å se dem før du kjører et søk.\n⬆️ Lim inn et kopiert bilde eller direkte lenke fra utklippstavlen. “Paste”-knappen kan be om tilgang til utklippstavlen din.\n⬆️ Skriv inn en direkte HTTP- eller HTTPS-adresse i “Image link”, og velg deretter “Forhåndsvis bildet” for å bekrefte at det er riktig bilde.\n⬆️ Hvis forhåndsvisningen av koblingen ikke lastes inn, kan du fortsatt søke etter URL med en leverandør som støtter denne typen lenker.\n⬆️ Hvis en motor er merket “Upload only”, lagre bildet og klikk “Choose file” for å kjøre en sjekk med samme leverandør.\n\nHva du skal se etter i resultatene\n⭐ Finn kilden til et bilde ved å sjekke sidedatoer, bildetekster og kreditt på sider som viser det samme bildet.\n⭐ Følg kreditten tilbake til en utgiver eller skaper og sjekk hvordan de beskriver, daterer og presenterer bildet.\n⭐ Finn et bilde med høyere oppløsning ved å sammenligne dimensjonene til kopier på flere samsvarende sider og oppføringer.\n⭐ Finn lignende bilder og legg merke til om kampene viser det samme motivet, en alternativ beskjæring eller en annen visning.\n⭐ Prøv en annen leverandør hvis det første settet med resultater viser for få treff eller mangler detaljer som interesserer deg.\n⭐ Bruk produktsøk etter bilde for å matche et element fra et lagret bilde, et oppføringsbilde eller et beskåret skjermbilde.\n⭐ Sammenlign et produkts form og mønster på tvers av leverandører for å finne en nær match fra den eksakte varen du er ute etter.\n⭐ Se hvor et bilde ble gjenbrukt. Sammenlign datoer og bildetekster for å sjekke hvordan hver utgiver presenterte bildet.\n\nHva blir sendt til leverandører\nℹ️ Dine valgte leverandører mottar bildet eller URL-en når du kjører et søk, avhengig av inndata.\nℹ️ Når du velger ChatGPT, mottar OpenAI bildet og en forespørsel om å søke på nettet.\nℹ️ Utvidelsen kan midlertidig lagre filen i nettleseren din mens du forbereder den for leverandøren.\nℹ️ Forhåndsvisning av en direkte bildelenke kan kontakte nettstedet som betjener den før du starter søket.\nℹ️ Hver leverandør håndterer dine innspill under sine egne regler. Sjekk forhåndsvisningen før du sender filen.\n\nKom i gang i Chrome\n▶️ Velg Legg til Chrome og åpne utvidelsesmenyen for å feste denne utvidelsen til verktøylinjen.\n▶️ Åpne sidepanelet og slipp inn et lagret bilde for å prøve denne utvidelsen med ditt eget bilde.\n▶️ Velg to leverandører og sammenlign resultatene i fanene som åpnes fra ditt første søk."
   },
   "extensionName": {
     "message": "Søk med bilde",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Søk etter lignende bilder i Chrome med høyreklikk eller et skjermbilde. Sammenlign treff fra 10 søkemotorer.",
+    "message": "Søk etter lignende bilder i Chrome med høyreklikk eller et skjermbilde. Sammenlign treff fra 11 søkemotorer.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Velg færre bilder. Opp til tre bilder kan lastes opp samtidig.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou kunne ikke laste inn denne bildelenken. Prøv å laste opp bildefilen."
+  },
   "error_engine": {
     "message": "Bildesøket med $ENGINE$ mislyktes.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Noe gikk galt. Åpne nettleserkonsollen for mer detaljer.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Innstillinger"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Legg til et kommando for å dele bilder i menyen"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Grensesnittspråk"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Gjelder for den gjeldende nettleserprofilen."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Bruk nettleserens språk"
   },
   "settings_preferences": {
     "message": "Innstillinger"

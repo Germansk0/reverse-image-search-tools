@@ -34,10 +34,10 @@
       <button v-if="pinterestBookmark" ref="loadMoreButton" type="button" class="ui-button" :aria-disabled="loadingMore" @click="loadMorePinterest">
         {{ getText(loadingMore ? 'pinterestLoadingMore' : 'pinterestLoadMore') }}
       </button>
-      <p v-if="moreError" class="pinterest-load-error" role="status">{{ moreError }}</p>
+      <p v-if="moreError" class="pinterest-load-error" role="status">{{ getText('pinterestLoadMoreError') }}</p>
     </footer>
     <main v-if="!resultsLoaded || !results.length" class="page-overlay" :class="{'is-error': error}">
-      <p role="status">{{ error || (searchPending ? getText('status_searchingImages') : resultsLoaded ? getText('pinterestNoResults') : '') }}</p>
+      <p role="status">{{ errorText || (searchPending ? getText('status_searchingImages') : resultsLoaded ? getText('pinterestNoResults') : '') }}</p>
     </main>
   </vn-app>
 </template>
@@ -49,7 +49,7 @@ import imagesLoaded from 'imagesloaded';
 import {App, IconButton} from 'vueton';
 
 import {validateUrl, sendLargeMessage, showPage} from 'utils/app';
-import {getText} from 'utils/common';
+import {getText} from 'utils/uiLocale';
 import {
   prepareImageForUpload,
   searchGoogleImages,
@@ -77,15 +77,23 @@ export default {
       pinterestQuery: null,
       pinterestBookmark: '',
       loadingMore: false,
-      moreError: ''
+      moreError: false
     };
+  },
+
+  computed: {
+    errorText: function () {
+      if (!this.error) return '';
+      return this.error === 'error_engine'
+        ? this.getText(this.error, this.getText(`engineName_${this.engine}`))
+        : this.getText(this.error);
+    }
   },
 
   methods: {
     getText,
 
     setup: async function () {
-      document.documentElement.lang = browser.i18n.getUILanguage() || 'en';
       const storageId = new URL(window.location.href).searchParams.get('id');
 
       const task = await browser.runtime.sendMessage({
@@ -101,11 +109,6 @@ export default {
 
         try {
           this.engine = task.search.engine;
-
-          document.title = getText('pageTitle', [
-            getText(`optionTitle_${this.engine}`),
-            getText('extensionName')
-          ]);
 
           let image = await sendLargeMessage({
             message: {
@@ -143,19 +146,16 @@ export default {
               image
             });
           } else {
-            this.error = getText('error_invalidPageUrl');
+            this.error = 'error_invalidPageUrl';
           }
         } catch (err) {
-          this.error = getText(
-            'error_engine',
-            getText(`engineName_${this.engine}`)
-          );
+          this.error = 'error_engine';
 
           console.log(err.toString());
           throw err;
         }
       } else {
-        this.error = getText('error_invalidPageUrl');
+        this.error = 'error_invalidPageUrl';
         this.dataLoaded = true;
       }
     },
@@ -239,7 +239,7 @@ export default {
       const buttonFocused = document.activeElement === this.$refs.loadMoreButton;
       const firstNewIndex = this.visibleResultCount;
       this.loadingMore = true;
-      this.moreError = '';
+      this.moreError = false;
       try {
         const query = this.pinterestQuery;
         const page = await this.fetchPinterest(query, this.pinterestBookmark);
@@ -250,7 +250,7 @@ export default {
           this.$refs.resultsCount?.focus();
         }
       } catch (err) {
-        this.moreError = getText('pinterestLoadMoreError');
+        this.moreError = true;
       } finally {
         this.loadingMore = false;
       }
@@ -290,6 +290,9 @@ export default {
   },
 
   created: function () {
+    this.$watch(() => this.engine && getText('pageTitle', [
+      getText(`optionTitle_${this.engine}`), getText('extensionName')
+    ]), title => { if (title) document.title = title; });
     this.setup();
   },
 

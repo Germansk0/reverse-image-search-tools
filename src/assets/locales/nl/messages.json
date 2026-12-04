@@ -41,14 +41,14 @@
     "message": "Een review schrijven in de Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Met deze Chrome-extensie kun je zoeken op afbeelding om de bron van een foto te vinden, een product op een screenshot te herkennen of vergelijkbare afbeeldingen naast elkaar te leggen. Bekijk de uitsnede in het zijpaneel van Chrome en stuur die naar de zoekdiensten die je kiest.\n\n10 zoekmachines, 4 standaard ingeschakeld\n✅ Google Lens, Bing Visual Search, Yandex Images en TinEye zijn ingeschakeld en geselecteerd bij een nieuwe installatie.\n✅ Open “Settings” en kies “Meer zoekmachines” om een ​​van de zes optionele providers in te schakelen voor uw eerste zoekopdracht.\n✅ Probeer Baidu of Sogou om in een andere index te zoeken, of gebruik SauceNAO om een ​​illustratie naar de bron te traceren.\n✅ Probeer Pinterest voor ideeën en bekijk SHEIN en Wildberries voor producten die op een item op een foto lijken.\n✅ Schakel zoekmachines in of uit en herschik ze in “Settings”. Uw voorkeuren worden na het bijwerken behouden.\n✅ Kies één, meerdere of alle ingeschakelde motoren. Elk opent de resultaten op een eigen tabblad, zodat u ze kunt vergelijken.\n\nZoeken op afbeelding met de rechtermuisknop\n⚡ Klik met de rechtermuisknop op een afbeelding op een webpagina en selecteer een engine in het extensiemenu om ernaar te zoeken.\n⚡ Kies “All enabled engines” om dezelfde zoekopdracht uit te voeren met alle ingeschakelde providers uit het submenu.\n⚡ Kies “Open image” om de afbeelding afzonderlijk op een apart tabblad te bekijken voordat u een zoekopdracht uitvoert.\n⚡ Bij een nieuwe installatie zoekt de extensie naar afbeeldingen en formaten in de buurt van de foto waarop u hebt geklikt.\n\nZoeken met een screenshot\n✂️ Klik op het extensiepictogram in de werkbalk om het Chrome-zijpaneel naast de huidige pagina te openen.\n✂️ Kies “Capture area” en teken een rechthoek rond het deel van de zichtbare pagina dat u wilt controleren.\n✂️ Laat bijschriften, menu's en rommel weg om de uitsnede gericht te houden op het item dat u wilt doorzoeken.\n✂️ Selecteer “Use capture”, controleer het bijsnijdvoorbeeld en klik op “Zoeken met afbeelding” nadat u uw motoren heeft gekozen.\n✂️ Als “Capture area” ontbreekt, plak of upload dan een screenshot die je hebt gemaakt en zoek deze vanuit het paneel.\n\nZoek op foto, klembord of URL\n⬆️ Klik op “Choose file” om een opgeslagen afbeelding of screenshot toe te voegen. Bekijk het voorbeeld en kies de providers die je wilt gebruiken.\n⬆️ Sleep maximaal drie bestanden naar het zijpaneel. Klik op de miniaturen om ze te bekijken voordat u een zoekopdracht uitvoert.\n⬆️ Plak een gekopieerde afbeelding of directe link vanaf uw klembord. De “Paste”-knop vraagt ​​mogelijk om toegang tot uw klembord.\n⬆️ Voer een direct HTTP- of HTTPS-adres in “Image link” in en selecteer vervolgens “Afbeelding bekijken” om te bevestigen dat dit de juiste afbeelding is.\n⬆️ Als het linkvoorbeeld niet laadt, kun je nog steeds op URL zoeken bij een provider die dit type link ondersteunt.\n⬆️ Als een engine gemarkeerd is als “Upload only”, sla dan de afbeelding op en klik op “Choose file” om een ​​controle uit te voeren bij dezelfde provider.\n\nWaar u op moet letten in de resultaten\n⭐ Controleer publicatiedatums, bijschriften en naamsvermeldingen op pagina’s met dezelfde foto om te achterhalen waar die vandaan komt.\n⭐ Volg de credit terug naar een uitgever of maker en controleer hoe zij de foto beschrijven, dateren en presenteren.\n⭐ Zoek een afbeelding met een hogere resolutie door de afmetingen van kopieën op verschillende overeenkomende pagina's en lijsten te vergelijken.\n⭐ Zoek vergelijkbare afbeeldingen en noteer of de overeenkomsten hetzelfde onderwerp, een alternatieve uitsnede of een tweede weergave tonen.\n⭐ Probeer een tweede aanbieder als de eerste reeks resultaten te weinig overeenkomsten vertoont of details mist die u interesseren.\n⭐ Gebruik productzoeken op afbeelding om een ​​item uit een opgeslagen foto, een aanbiedingsfoto of een bijgesneden screenshot te matchen.\n⭐ Vergelijk de vorm en het patroon van een product bij verschillende leveranciers om te zien of het precies overeenkomt met het item dat u zoekt.\n⭐ Zie waar een afbeelding is hergebruikt. Vergelijk data en bijschriften om te controleren hoe elke uitgever de foto presenteerde.\n\nWat wordt naar providers verzonden\nℹ️ De door jou gekozen providers ontvangen de afbeelding of de URL ervan wanneer je een zoekopdracht uitvoert, afhankelijk van de invoer.\nℹ️ De extensie kan het bestand tijdelijk in uw browser opslaan terwijl het wordt voorbereid voor de provider.\nℹ️ Als u een voorbeeld van een directe afbeeldingslink bekijkt, kunt u contact opnemen met de site die deze aanbiedt voordat u uw zoekopdracht start.\nℹ️ Elke aanbieder behandelt jouw inbreng volgens zijn eigen regels. Controleer het voorbeeld voordat u het bestand verzendt.\n\nGa aan de slag in Chrome\n▶️ Selecteer Toevoegen aan Chrome en open het menu Extensies om deze extensie aan uw werkbalk vast te zetten.\n▶️ Open het zijpaneel en plaats een opgeslagen afbeelding om deze extensie met uw eigen foto te proberen.\n▶️ Kies twee aanbieders en vergelijk de resultaten in de tabbladen die worden geopend vanaf uw eerste zoekopdracht."
+    "message": "Met deze Chrome-extensie kun je zoeken op afbeelding om de bron van een foto te vinden, een product op een screenshot te herkennen of vergelijkbare afbeeldingen naast elkaar te leggen. Bekijk de uitsnede in het zijpaneel van Chrome en stuur die naar de zoekdiensten die je kiest.\n\n11 zoekmachines, 4 standaard ingeschakeld\n✅ Google Lens, Bing Visual Search, Yandex Images en TinEye zijn ingeschakeld en geselecteerd bij een nieuwe installatie.\n✅ Open “Settings” en kies “Meer zoekmachines” om een ​​van de zeven optionele providers in te schakelen voor uw eerste zoekopdracht.\n✅ Probeer Baidu of Sogou om in een andere index te zoeken, of gebruik SauceNAO om een ​​illustratie naar de bron te traceren.\n✅ Probeer Pinterest voor ideeën en bekijk SHEIN en Wildberries voor producten die op een item op een foto lijken.\n✅ Schakel zoekmachines in of uit en herschik ze in “Settings”. Uw voorkeuren worden na het bijwerken behouden.\n✅ Kies één, meerdere of alle ingeschakelde motoren. Elk opent de resultaten op een eigen tabblad, zodat u ze kunt vergelijken.\n\nZoeken op afbeelding met de rechtermuisknop\n⚡ Klik met de rechtermuisknop op een afbeelding op een webpagina en selecteer een engine in het extensiemenu om ernaar te zoeken.\n⚡ Kies “All enabled engines” om dezelfde zoekopdracht uit te voeren met alle ingeschakelde providers uit het submenu.\n⚡ Kies “Open image” om de afbeelding afzonderlijk op een apart tabblad te bekijken voordat u een zoekopdracht uitvoert.\n⚡ Bij een nieuwe installatie zoekt de extensie naar afbeeldingen en formaten in de buurt van de foto waarop u hebt geklikt.\n\nZoeken met een screenshot\n✂️ Klik op het extensiepictogram in de werkbalk om het Chrome-zijpaneel naast de huidige pagina te openen.\n✂️ Kies “Capture area” en teken een rechthoek rond het deel van de zichtbare pagina dat u wilt controleren.\n✂️ Laat bijschriften, menu's en rommel weg om de uitsnede gericht te houden op het item dat u wilt doorzoeken.\n✂️ Selecteer “Use capture”, controleer het bijsnijdvoorbeeld en klik op “Zoeken met afbeelding” nadat u uw motoren heeft gekozen.\n✂️ Als “Capture area” ontbreekt, plak of upload dan een screenshot die je hebt gemaakt en zoek deze vanuit het paneel.\n\nZoek op foto, klembord of URL\n⬆️ Klik op “Choose file” om een opgeslagen afbeelding of screenshot toe te voegen. Bekijk het voorbeeld en kies de providers die je wilt gebruiken.\n⬆️ Sleep maximaal drie bestanden naar het zijpaneel. Klik op de miniaturen om ze te bekijken voordat u een zoekopdracht uitvoert.\n⬆️ Plak een gekopieerde afbeelding of directe link vanaf uw klembord. De “Paste”-knop vraagt ​​mogelijk om toegang tot uw klembord.\n⬆️ Voer een direct HTTP- of HTTPS-adres in “Image link” in en selecteer vervolgens “Afbeelding bekijken” om te bevestigen dat dit de juiste afbeelding is.\n⬆️ Als het linkvoorbeeld niet laadt, kun je nog steeds op URL zoeken bij een provider die dit type link ondersteunt.\n⬆️ Als een engine gemarkeerd is als “Upload only”, sla dan de afbeelding op en klik op “Choose file” om een ​​controle uit te voeren bij dezelfde provider.\n\nWaar u op moet letten in de resultaten\n⭐ Controleer publicatiedatums, bijschriften en naamsvermeldingen op pagina’s met dezelfde foto om te achterhalen waar die vandaan komt.\n⭐ Volg de credit terug naar een uitgever of maker en controleer hoe zij de foto beschrijven, dateren en presenteren.\n⭐ Zoek een afbeelding met een hogere resolutie door de afmetingen van kopieën op verschillende overeenkomende pagina's en lijsten te vergelijken.\n⭐ Zoek vergelijkbare afbeeldingen en noteer of de overeenkomsten hetzelfde onderwerp, een alternatieve uitsnede of een tweede weergave tonen.\n⭐ Probeer een tweede aanbieder als de eerste reeks resultaten te weinig overeenkomsten vertoont of details mist die u interesseren.\n⭐ Gebruik productzoeken op afbeelding om een ​​item uit een opgeslagen foto, een aanbiedingsfoto of een bijgesneden screenshot te matchen.\n⭐ Vergelijk de vorm en het patroon van een product bij verschillende leveranciers om te zien of het precies overeenkomt met het item dat u zoekt.\n⭐ Zie waar een afbeelding is hergebruikt. Vergelijk data en bijschriften om te controleren hoe elke uitgever de foto presenteerde.\n\nWat wordt naar providers verzonden\nℹ️ De door jou gekozen providers ontvangen de afbeelding of de URL ervan wanneer je een zoekopdracht uitvoert, afhankelijk van de invoer.\nℹ️ Als je ChatGPT kiest, ontvangt OpenAI de afbeelding en een opdracht om op het web te zoeken.\nℹ️ De extensie kan het bestand tijdelijk in uw browser opslaan terwijl het wordt voorbereid voor de provider.\nℹ️ Als u een voorbeeld van een directe afbeeldingslink bekijkt, kunt u contact opnemen met de site die deze aanbiedt voordat u uw zoekopdracht start.\nℹ️ Elke aanbieder behandelt jouw inbreng volgens zijn eigen regels. Controleer het voorbeeld voordat u het bestand verzendt.\n\nGa aan de slag in Chrome\n▶️ Selecteer Toevoegen aan Chrome en open het menu Extensies om deze extensie aan uw werkbalk vast te zetten.\n▶️ Open het zijpaneel en plaats een opgeslagen afbeelding om deze extensie met uw eigen foto te proberen.\n▶️ Kies twee aanbieders en vergelijk de resultaten in de tabbladen die worden geopend vanaf uw eerste zoekopdracht."
   },
   "extensionName": {
     "message": "Zoeken op afbeelding",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Zoek op foto in Chrome met de rechtermuisknop of een screenshot. Vergelijk soortgelijke afbeeldingen in 10 zoekmachines.",
+    "message": "Zoek op foto in Chrome met de rechtermuisknop of een screenshot. Vergelijk soortgelijke afbeeldingen in 11 zoekmachines.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Selecteer minder beelden. Tot drie beelden kunnen tegelijk worden geüpload.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou kon deze afbeeldingslink niet laden. Probeer het afbeeldingsbestand te uploaden."
+  },
   "error_engine": {
     "message": "Zoeken naar de afbeelding met $ENGINE$ is mislukt.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Er is iets mis gegaan. Open de browserconsole voor meer details.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Bèta"
   },
   "ui_settings": {
     "message": "Instellingen"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Voeg een opdracht toe voor het delen van afbeeldingen aan het menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Taal van de interface"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Geldt voor het huidige browserprofiel."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Browsertaal gebruiken"
   },
   "settings_preferences": {
     "message": "Voorkeuren"

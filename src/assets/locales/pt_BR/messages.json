@@ -41,14 +41,14 @@
     "message": "Escrever uma avaliação na Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Use esta extensão do Chrome de pesquisa por imagem para encontrar a origem de uma foto, identificar um produto em uma captura de tela ou comparar imagens parecidas. Confira o recorte no painel lateral do Chrome e envie-o aos serviços de busca escolhidos.\n\n10 mecanismos de pesquisa, 4 ativados por padrão\n✅ Google Lens, Bing Visual Search, Yandex Images e TinEye são habilitados e selecionados em uma nova instalação.\n✅ Abra “Settings” e escolha “Mais mecanismos de pesquisa” para habilitar qualquer um dos seis provedores opcionais para sua primeira pesquisa.\n✅ Experimente Baidu ou Sogou para pesquisar um índice diferente ou use SauceNAO para rastrear uma ilustração até sua origem.\n✅ Experimente Pinterest para ter ideias e verifique SHEIN e Wildberries para produtos que se parecem com um item em uma foto.\n✅ Ative ou desative os mecanismos de pesquisa e reordene-os em “Settings”. Suas preferências são mantidas após a atualização.\n✅ Escolha um, vários ou todos os motores habilitados. Cada um abre os resultados em sua própria guia para que você possa compará-los.\n\nPesquisa por imagem com o botão direito\n⚡ Clique com o botão direito em uma imagem em uma página da web e selecione um mecanismo no menu de extensão para pesquisá-lo.\n⚡ Escolha “All enabled engines” para executar a mesma pesquisa com todos os provedores habilitados no submenu.\n⚡ Escolha “Open image” para inspecionar a imagem sozinha em uma guia separada antes de executar uma pesquisa.\n⚡ Na configuração inicial, a extensão também procura imagens próximas à foto selecionada e versões da mesma foto em outros tamanhos.\n\nPesquisa com captura de tela\n✂️ Clique no ícone da extensão na barra de ferramentas para abrir o painel lateral do Chrome próximo à página atual.\n✂️ Escolha “Capture area” e desenhe um retângulo ao redor da parte da página visível que deseja verificar.\n✂️ Deixe de lado legendas, menus e desordem para manter o recorte focado no item que você deseja pesquisar.\n✂️ Selecione “Use capture”, verifique a visualização do corte e clique em “Pesquisar por imagem” após escolher seus motores.\n✂️ Se “Capture area” estiver faltando, cole ou carregue uma captura de tela que você tirou e pesquise no painel.\n\nPesquise por foto, área de transferência ou URL\n⬆️ Clique em “Choose file” para adicionar uma imagem ou captura de tela salva. Verifique a visualização e escolha os provedores que deseja usar.\n⬆️ Arraste e solte até três arquivos no painel lateral. Clique nas miniaturas para revisá-las antes de fazer uma pesquisa.\n⬆️ Cole uma imagem copiada ou link direto da sua área de transferência. O botão “Paste” pode solicitar acesso à sua área de transferência.\n⬆️ Insira um endereço HTTP ou HTTPS direto em “Image link” e selecione “Visualizar imagem” para confirmar que é a imagem correta.\n⬆️ Se a visualização do link não carregar, você ainda poderá pesquisar por URL com um provedor que suporte esse tipo de link.\n⬆️ Se um mecanismo estiver marcado como “Upload only”, salve a imagem e clique em “Choose file” para executar uma verificação com o mesmo provedor.\n\nO que procurar nos resultados\n⭐ Para descobrir de onde veio uma imagem, confira as datas de publicação, legendas e créditos nas páginas com a mesma foto.\n⭐ Siga o crédito de um editor ou criador e verifique como eles descrevem, datam e apresentam a imagem.\n⭐ Encontre uma imagem de alta resolução comparando as dimensões das cópias em várias páginas e listagens correspondentes.\n⭐ Encontre imagens semelhantes e observe se as correspondências mostram o mesmo assunto, um corte alternativo ou uma segunda visualização.\n⭐ Experimente um segundo provedor se o primeiro conjunto de resultados mostrar poucas correspondências ou perder detalhes de seu interesse.\n⭐ Use a pesquisa de produtos por imagem para encontrar um item a partir de uma foto salva, da imagem de um anúncio ou de uma captura de tela recortada.\n⭐ Compare o formato e o padrão de um produto entre os fornecedores para saber qual é a correspondência exata com o item exato que você procura.\n⭐ Veja onde uma imagem foi reutilizada. Compare datas e legendas para verificar como cada editor apresentou a imagem.\n\nO que é enviado aos provedores\nℹ️ Os provedores escolhidos recebem a imagem ou seu URL quando você faz uma pesquisa, dependendo da entrada.\nℹ️ A extensão pode armazenar temporariamente o arquivo em seu navegador enquanto o prepara para o provedor.\nℹ️ A visualização de um link direto de imagem pode entrar em contato com o site que o veicula antes de iniciar sua pesquisa.\nℹ️ Cada provedor lida com suas informações de acordo com suas próprias regras. Verifique a visualização antes de enviar o arquivo.\n\nComece no Chrome\n▶️ Selecione Adicionar ao Chrome e abra o menu Extensões para fixar esta extensão em sua barra de ferramentas.\n▶️ Abra o painel lateral e insira uma imagem salva para experimentar esta extensão com sua própria foto.\n▶️ Escolha dois provedores e compare os resultados nas abas que se abrem na sua primeira pesquisa."
+    "message": "Use esta extensão do Chrome de pesquisa por imagem para encontrar a origem de uma foto, identificar um produto em uma captura de tela ou comparar imagens parecidas. Confira o recorte no painel lateral do Chrome e envie-o aos serviços de busca escolhidos.\n\n11 mecanismos de pesquisa, 4 ativados por padrão\n✅ Google Lens, Bing Visual Search, Yandex Images e TinEye são habilitados e selecionados em uma nova instalação.\n✅ Abra “Settings” e escolha “Mais mecanismos de pesquisa” para habilitar qualquer um dos sete provedores opcionais para sua primeira pesquisa.\n✅ Experimente Baidu ou Sogou para pesquisar um índice diferente ou use SauceNAO para rastrear uma ilustração até sua origem.\n✅ Experimente Pinterest para ter ideias e verifique SHEIN e Wildberries para produtos que se parecem com um item em uma foto.\n✅ Ative ou desative os mecanismos de pesquisa e reordene-os em “Settings”. Suas preferências são mantidas após a atualização.\n✅ Escolha um, vários ou todos os motores habilitados. Cada um abre os resultados em sua própria guia para que você possa compará-los.\n\nPesquisa por imagem com o botão direito\n⚡ Clique com o botão direito em uma imagem em uma página da web e selecione um mecanismo no menu de extensão para pesquisá-lo.\n⚡ Escolha “All enabled engines” para executar a mesma pesquisa com todos os provedores habilitados no submenu.\n⚡ Escolha “Open image” para inspecionar a imagem sozinha em uma guia separada antes de executar uma pesquisa.\n⚡ Na configuração inicial, a extensão também procura imagens próximas à foto selecionada e versões da mesma foto em outros tamanhos.\n\nPesquisa com captura de tela\n✂️ Clique no ícone da extensão na barra de ferramentas para abrir o painel lateral do Chrome próximo à página atual.\n✂️ Escolha “Capture area” e desenhe um retângulo ao redor da parte da página visível que deseja verificar.\n✂️ Deixe de lado legendas, menus e desordem para manter o recorte focado no item que você deseja pesquisar.\n✂️ Selecione “Use capture”, verifique a visualização do corte e clique em “Pesquisar por imagem” após escolher seus motores.\n✂️ Se “Capture area” estiver faltando, cole ou carregue uma captura de tela que você tirou e pesquise no painel.\n\nPesquise por foto, área de transferência ou URL\n⬆️ Clique em “Choose file” para adicionar uma imagem ou captura de tela salva. Verifique a visualização e escolha os provedores que deseja usar.\n⬆️ Arraste e solte até três arquivos no painel lateral. Clique nas miniaturas para revisá-las antes de fazer uma pesquisa.\n⬆️ Cole uma imagem copiada ou link direto da sua área de transferência. O botão “Paste” pode solicitar acesso à sua área de transferência.\n⬆️ Insira um endereço HTTP ou HTTPS direto em “Image link” e selecione “Visualizar imagem” para confirmar que é a imagem correta.\n⬆️ Se a visualização do link não carregar, você ainda poderá pesquisar por URL com um provedor que suporte esse tipo de link.\n⬆️ Se um mecanismo estiver marcado como “Upload only”, salve a imagem e clique em “Choose file” para executar uma verificação com o mesmo provedor.\n\nO que procurar nos resultados\n⭐ Para descobrir de onde veio uma imagem, confira as datas de publicação, legendas e créditos nas páginas com a mesma foto.\n⭐ Siga o crédito de um editor ou criador e verifique como eles descrevem, datam e apresentam a imagem.\n⭐ Encontre uma imagem de alta resolução comparando as dimensões das cópias em várias páginas e listagens correspondentes.\n⭐ Encontre imagens semelhantes e observe se as correspondências mostram o mesmo assunto, um corte alternativo ou uma segunda visualização.\n⭐ Experimente um segundo provedor se o primeiro conjunto de resultados mostrar poucas correspondências ou perder detalhes de seu interesse.\n⭐ Use a pesquisa de produtos por imagem para encontrar um item a partir de uma foto salva, da imagem de um anúncio ou de uma captura de tela recortada.\n⭐ Compare o formato e o padrão de um produto entre os fornecedores para saber qual é a correspondência exata com o item exato que você procura.\n⭐ Veja onde uma imagem foi reutilizada. Compare datas e legendas para verificar como cada editor apresentou a imagem.\n\nO que é enviado aos provedores\nℹ️ Os provedores escolhidos recebem a imagem ou seu URL quando você faz uma pesquisa, dependendo da entrada.\nℹ️ Ao escolher o ChatGPT, a imagem e um pedido de pesquisa na web são enviados à OpenAI.\nℹ️ A extensão pode armazenar temporariamente o arquivo em seu navegador enquanto o prepara para o provedor.\nℹ️ A visualização de um link direto de imagem pode entrar em contato com o site que o veicula antes de iniciar sua pesquisa.\nℹ️ Cada provedor lida com suas informações de acordo com suas próprias regras. Verifique a visualização antes de enviar o arquivo.\n\nComece no Chrome\n▶️ Selecione Adicionar ao Chrome e abra o menu Extensões para fixar esta extensão em sua barra de ferramentas.\n▶️ Abra o painel lateral e insira uma imagem salva para experimentar esta extensão com sua própria foto.\n▶️ Escolha dois provedores e compare os resultados nas abas que se abrem na sua primeira pesquisa."
   },
   "extensionName": {
     "message": "Pesquisa por imagem",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Faça uma busca por imagem no Chrome com o botão direito ou uma captura de tela. Compare imagens semelhantes em 10 buscadores.",
+    "message": "Faça uma busca por imagem no Chrome com o botão direito ou uma captura de tela. Compare imagens semelhantes em 11 buscadores.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Selecione menos imagens. Podem ser carregadas até três imagens ao mesmo tempo.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "O Sogou não conseguiu carregar este link de imagem. Tente enviar o arquivo de imagem."
+  },
   "error_engine": {
     "message": "Não foi possível pesquisar a imagem com $ENGINE$.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Algo correu mal. Abra o console do navegador para mais detalhes.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Configurações"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Adicionar um comando para compartilhar imagens no menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Idioma da interface"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Aplica-se ao perfil atual do navegador."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Usar o idioma do navegador"
   },
   "settings_preferences": {
     "message": "Preferências"

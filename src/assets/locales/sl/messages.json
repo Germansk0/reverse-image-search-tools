@@ -41,14 +41,14 @@
     "message": "Napiši mnenje v Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Uporabite to razširitev Chrome za povratno iskanje slik, da izsledite fotografijo do njenega vira, prepoznate izdelek na posnetku zaslona ali primerjate vizualna ujemanja. Predoglejte si obrezovanje na stranski plošči Chroma in ga pošljite ponudnikom, ki jih izberete.\n\n10 iskalnikov, 4 privzeto omogočeni\n✅ Google Lens, Bing Visual Search, Yandex Images in TinEye so omogočeni in izbrani pri novi namestitvi.\n✅ Odprite “Settings” in izberite “Več iskalnikov”, da omogočite katerega koli od šestih izbirnih ponudnikov za vaše prvo iskanje.\n✅ Poskusite Baidu ali Sogou za iskanje po drugem kazalu ali uporabite SauceNAO za sledenje ilustracije do vira.\n✅ Preizkusite Pinterest za ideje in preverite SHEIN in Wildberries za izdelke, ki izgledajo kot predmet na fotografiji.\n✅ Vklopite ali izklopite iskalnike in jih preuredite v “Settings”. Vaše nastavitve se prenesejo po posodobitvi.\n✅ Izberite enega, več ali vse omogočene motorje. Vsak odpre rezultate v svojem zavihku, da jih lahko primerjate.\n\nIskanje po sliki z desnim klikom\n⚡ Z desno miškino tipko kliknite sliko na spletni strani in v meniju razširitev izberite motor, da ga poiščete.\n⚡ Izberite “All enabled engines”, da zaženete isto iskanje z vsemi omogočenimi ponudniki v podmeniju.\n⚡ Izberite “Open image”, da pregledate sliko samo na ločenem zavihku, preden zaženete iskanje.\n⚡ Pri novi namestitvi razširitev poišče bližnje slike in velikosti fotografije, ki ste jo kliknili.\n\nIskanje s posnetkom zaslona\n✂️ Kliknite ikono razširitve v orodni vrstici, da odprete stransko ploščo Chroma poleg trenutne strani.\n✂️ Izberite “Capture area” in narišite pravokotnik okrog dela vidne strani, ki ga želite preveriti.\n✂️ Opustite napise, menije in navlako, da bo obrezek osredotočen na element, ki ga želite iskati.\n✂️ Izberite “Use capture”, preverite predogled obrezovanja in po izbiri motorjev kliknite “Išči po sliki”.\n✂️ Če “Capture area” manjka, prilepite ali naložite posnetek zaslona, ​​ki ste ga naredili, in ga poiščite na plošči.\n\nIščite po fotografiji, odložišču ali URL-ju\n⬆️ Kliknite “Choose file”, da dodate shranjeno sliko ali posnetek zaslona. Preverite predogled in izberite ponudnike, ki jih želite uporabiti.\n⬆️ Povlecite in spustite do tri datoteke na stransko ploščo. Kliknite sličice, da jih pregledate, preden zaženete iskanje.\n⬆️ Prilepite kopirano sliko ali neposredno povezavo iz odložišča. Gumb “Paste” lahko zahteva dostop do vašega odložišča.\n⬆️ V “Image link” vnesite neposredni naslov HTTP ali HTTPS, nato izberite “Predogled slike”, da potrdite, da je prava slika.\n⬆️ Če se predogled povezave ne naloži, lahko še vedno iščete po URL-ju pri ponudniku, ki podpira to vrsto povezave.\n⬆️ Če je motor označen z “Upload only”, shranite sliko in kliknite “Choose file”, da izvedete preverjanje pri istem ponudniku.\n\nKaj iskati v rezultatih\n⭐ Poiščite vir slike tako, da preverite datume strani, napise in avtorje na straneh, ki prikazujejo isto fotografijo.\n⭐ Sledite zaslugam nazaj do založnika ali ustvarjalca in preverite, kako opisujejo, datirajo in predstavljajo sliko.\n⭐ Poiščite sliko višje ločljivosti tako, da primerjate dimenzije kopij na več ujemajočih se straneh in seznamih.\n⭐ Poiščite podobne slike in upoštevajte, ali ujemanja prikazujejo isti predmet, nadomestni obrez ali drugi pogled.\n⭐ Poskusite z drugim ponudnikom, če prvi niz rezultatov kaže premalo ujemanj ali manjka podrobnosti, ki vas zanimajo.\n⭐ Uporabite iskanje izdelkov po sliki, da ujemate izdelek s shranjene fotografije, slike seznama ali obrezanega posnetka zaslona.\n⭐ Primerjajte obliko in vzorec izdelka pri različnih prodajalcih, da ugotovite tesno ujemanje z natančnim izdelkom, ki ga iščete.\n⭐ Oglejte si, kje je bila slika ponovno uporabljena. Primerjajte datume in napise, da preverite, kako je vsak založnik predstavil sliko.\n\nKaj se pošlje ponudnikom\nℹ️ Vaši izbrani ponudniki prejmejo sliko ali njen URL, ko zaženete iskanje, odvisno od vnosa.\nℹ️ Razširitev lahko začasno shrani datoteko v vaš brskalnik, medtem ko jo pripravlja za ponudnika.\nℹ️ Predogled neposredne povezave do slike lahko vzpostavi stik s spletnim mestom, ki jo ponuja, preden začnete iskanje.\nℹ️ Vsak ponudnik obravnava vaš vnos po svojih pravilih. Preverite predogled, preden pošljete datoteko.\n\nZačnite uporabljati Chrome\n▶️ Izberite Dodaj v Chrome in odprite meni Razširitve, da to razširitev pripnete v orodno vrstico.\n▶️ Odprite stransko ploščo in spustite shranjeno sliko, da preizkusite to razširitev s svojo fotografijo.\n▶️ Izberite dva ponudnika in primerjajte rezultate v zavihkih, ki se odprejo pri prvem iskanju."
+    "message": "Uporabite to razširitev Chrome za povratno iskanje slik, da izsledite fotografijo do njenega vira, prepoznate izdelek na posnetku zaslona ali primerjate vizualna ujemanja. Predoglejte si obrezovanje na stranski plošči Chroma in ga pošljite ponudnikom, ki jih izberete.\n\n11 iskalnikov, 4 privzeto omogočeni\n✅ Google Lens, Bing Visual Search, Yandex Images in TinEye so omogočeni in izbrani pri novi namestitvi.\n✅ Odprite “Settings” in izberite “Več iskalnikov”, da omogočite katerega koli od sedmih izbirnih ponudnikov za vaše prvo iskanje.\n✅ Poskusite Baidu ali Sogou za iskanje po drugem kazalu ali uporabite SauceNAO za sledenje ilustracije do vira.\n✅ Preizkusite Pinterest za ideje in preverite SHEIN in Wildberries za izdelke, ki izgledajo kot predmet na fotografiji.\n✅ Vklopite ali izklopite iskalnike in jih preuredite v “Settings”. Vaše nastavitve se prenesejo po posodobitvi.\n✅ Izberite enega, več ali vse omogočene motorje. Vsak odpre rezultate v svojem zavihku, da jih lahko primerjate.\n\nIskanje po sliki z desnim klikom\n⚡ Z desno miškino tipko kliknite sliko na spletni strani in v meniju razširitev izberite motor, da ga poiščete.\n⚡ Izberite “All enabled engines”, da zaženete isto iskanje z vsemi omogočenimi ponudniki v podmeniju.\n⚡ Izberite “Open image”, da pregledate sliko samo na ločenem zavihku, preden zaženete iskanje.\n⚡ Pri novi namestitvi razširitev poišče bližnje slike in velikosti fotografije, ki ste jo kliknili.\n\nIskanje s posnetkom zaslona\n✂️ Kliknite ikono razširitve v orodni vrstici, da odprete stransko ploščo Chroma poleg trenutne strani.\n✂️ Izberite “Capture area” in narišite pravokotnik okrog dela vidne strani, ki ga želite preveriti.\n✂️ Opustite napise, menije in navlako, da bo obrezek osredotočen na element, ki ga želite iskati.\n✂️ Izberite “Use capture”, preverite predogled obrezovanja in po izbiri motorjev kliknite “Išči po sliki”.\n✂️ Če “Capture area” manjka, prilepite ali naložite posnetek zaslona, ​​ki ste ga naredili, in ga poiščite na plošči.\n\nIščite po fotografiji, odložišču ali URL-ju\n⬆️ Kliknite “Choose file”, da dodate shranjeno sliko ali posnetek zaslona. Preverite predogled in izberite ponudnike, ki jih želite uporabiti.\n⬆️ Povlecite in spustite do tri datoteke na stransko ploščo. Kliknite sličice, da jih pregledate, preden zaženete iskanje.\n⬆️ Prilepite kopirano sliko ali neposredno povezavo iz odložišča. Gumb “Paste” lahko zahteva dostop do vašega odložišča.\n⬆️ V “Image link” vnesite neposredni naslov HTTP ali HTTPS, nato izberite “Predogled slike”, da potrdite, da je prava slika.\n⬆️ Če se predogled povezave ne naloži, lahko še vedno iščete po URL-ju pri ponudniku, ki podpira to vrsto povezave.\n⬆️ Če je motor označen z “Upload only”, shranite sliko in kliknite “Choose file”, da izvedete preverjanje pri istem ponudniku.\n\nKaj iskati v rezultatih\n⭐ Poiščite vir slike tako, da preverite datume strani, napise in avtorje na straneh, ki prikazujejo isto fotografijo.\n⭐ Sledite zaslugam nazaj do založnika ali ustvarjalca in preverite, kako opisujejo, datirajo in predstavljajo sliko.\n⭐ Poiščite sliko višje ločljivosti tako, da primerjate dimenzije kopij na več ujemajočih se straneh in seznamih.\n⭐ Poiščite podobne slike in upoštevajte, ali ujemanja prikazujejo isti predmet, nadomestni obrez ali drugi pogled.\n⭐ Poskusite z drugim ponudnikom, če prvi niz rezultatov kaže premalo ujemanj ali manjka podrobnosti, ki vas zanimajo.\n⭐ Uporabite iskanje izdelkov po sliki, da ujemate izdelek s shranjene fotografije, slike seznama ali obrezanega posnetka zaslona.\n⭐ Primerjajte obliko in vzorec izdelka pri različnih prodajalcih, da ugotovite tesno ujemanje z natančnim izdelkom, ki ga iščete.\n⭐ Oglejte si, kje je bila slika ponovno uporabljena. Primerjajte datume in napise, da preverite, kako je vsak založnik predstavil sliko.\n\nKaj se pošlje ponudnikom\nℹ️ Vaši izbrani ponudniki prejmejo sliko ali njen URL, ko zaženete iskanje, odvisno od vnosa.\nℹ️ Če izberete ChatGPT, se slika in zahteva za spletno iskanje pošljeta podjetju OpenAI.\nℹ️ Razširitev lahko začasno shrani datoteko v vaš brskalnik, medtem ko jo pripravlja za ponudnika.\nℹ️ Predogled neposredne povezave do slike lahko vzpostavi stik s spletnim mestom, ki jo ponuja, preden začnete iskanje.\nℹ️ Vsak ponudnik obravnava vaš vnos po svojih pravilih. Preverite predogled, preden pošljete datoteko.\n\nZačnite uporabljati Chrome\n▶️ Izberite Dodaj v Chrome in odprite meni Razširitve, da to razširitev pripnete v orodno vrstico.\n▶️ Odprite stransko ploščo in spustite shranjeno sliko, da preizkusite to razširitev s svojo fotografijo.\n▶️ Izberite dva ponudnika in primerjajte rezultate v zavihkih, ki se odprejo pri prvem iskanju."
   },
   "extensionName": {
     "message": "Iskanje po sliki",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Poiščite podobne slike v Chromu z desnim klikom ali posnetkom zaslona. Primerjajte zadetke iz 10 iskalnikov.",
+    "message": "Poiščite podobne slike v Chromu z desnim klikom ali posnetkom zaslona. Primerjajte zadetke iz 11 iskalnikov.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Izberite manj slik. Na voljo je do treh slik hkrati.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou ni mogel naložiti te povezave do slike. Poskusite naložiti slikovno datoteko."
+  },
   "error_engine": {
     "message": "Iskanje slike z iskalnikom $ENGINE$ ni uspelo.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Nekaj se je zgodilo. Odpri konzolo za več podrobnosti.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Nastavitve"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "V menije dodajte ukaz za izmenjavo slik"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Jezik vmesnika"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Velja za trenutni profil brskalnika."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Uporabi jezik brskalnika"
   },
   "settings_preferences": {
     "message": "Nastavitve"

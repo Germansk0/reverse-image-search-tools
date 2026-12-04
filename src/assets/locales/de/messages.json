@@ -41,14 +41,14 @@
     "message": "Im Chrome Web Store bewerten"
   },
   "storeDesc": {
-    "message": "Mit dieser Chrome-Erweiterung für die umgekehrte Bildersuche finden Sie die Quelle eines Fotos, erkennen Produkte auf Screenshots oder vergleichen ähnliche Bilder. Prüfen Sie den gewählten Ausschnitt in der Chrome-Seitenleiste und senden Sie ihn an die Suchdienste Ihrer Wahl.\n\n10 Suchmaschinen, 4 standardmäßig aktiviert\n✅ Google Lens, Bing Visual Search, Yandex Images und TinEye werden bei einer Neuinstallation aktiviert und ausgewählt.\n✅ Öffnen Sie “Settings” und wählen Sie “Weitere Suchmaschinen”, um einen der sechs optionalen Anbieter für Ihre erste Suche zu aktivieren.\n✅ Versuchen Sie Baidu oder Sogou, um einen anderen Index zu durchsuchen, oder verwenden Sie SauceNAO, um eine Illustration bis zu ihrer Quelle zurückzuverfolgen.\n✅ Probieren Sie Pinterest aus, um Ideen zu erhalten, und prüfen Sie SHEIN und Wildberries auf Produkte, die wie ein Artikel auf einem Foto aussehen.\n✅ Schalten Sie Suchmaschinen ein oder aus und ordnen Sie sie in “Settings” neu. Ihre Einstellungen werden nach der Aktualisierung übernommen.\n✅ Wählen Sie eine, mehrere oder alle aktiven Suchmaschinen. Die Ergebnisse jeder Suchmaschine öffnen sich in einem eigenen Tab und lassen sich so vergleichen.\n\nUmgekehrte Bildersuche per Rechtsklick\n⚡ Klicken Sie mit der rechten Maustaste auf ein Bild auf einer Webseite und wählen Sie im Erweiterungsmenü eine Suchmaschine aus, um es zu durchsuchen.\n⚡ Wählen Sie “All enabled engines” aus dem Untermenü, um die gleiche Suche mit allen aktivierten Anbietern durchzuführen.\n⚡ Wählen Sie “Open image”, um das Bild einzeln in einer separaten Registerkarte zu überprüfen, bevor Sie eine Suche durchführen.\n⚡ In der Standardeinstellung berücksichtigt die Erweiterung auch Bilder in der Nähe des angeklickten Fotos und Varianten desselben Fotos in anderen Größen.\n\nBildersuche mit einem Screenshot\n✂️ Klicken Sie auf das Erweiterungssymbol in der Symbolleiste, um den Chrome-Seitenbereich neben der aktuellen Seite zu öffnen.\n✂️ Wählen Sie “Capture area” und zeichnen Sie ein Rechteck um den Teil der sichtbaren Seite, den Sie überprüfen möchten.\n✂️ Lassen Sie Beschriftungen, Menüs und Unordnung weg, damit sich der Zuschnitt auf das Element konzentriert, nach dem Sie suchen möchten.\n✂️ Wählen Sie “Use capture” aus, überprüfen Sie die Zuschnittvorschau und klicken Sie nach Auswahl Ihrer Engines auf “Mit Bild suchen”.\n✂️ Wenn “Capture area” fehlt, fügen Sie einen von Ihnen aufgenommenen Screenshot ein oder laden Sie ihn hoch und suchen Sie ihn im Bedienfeld.\n\nSuchen Sie nach Foto, Zwischenablage oder URL\n⬆️ Klicken Sie auf “Choose file”, um ein gespeichertes Bild oder einen Screenshot hinzuzufügen. Schauen Sie sich die Vorschau an und wählen Sie die Anbieter aus, die Sie nutzen möchten.\n⬆️ Ziehen Sie bis zu drei Dateien per Drag & Drop in die Seitenleiste. Klicken Sie auf die Miniaturansichten, um sie zu überprüfen, bevor Sie eine Suche durchführen.\n⬆️ Fügen Sie ein kopiertes Bild oder einen direkten Link aus Ihrer Zwischenablage ein. Über die Schaltfläche “Paste” werden Sie möglicherweise um Zugriff auf Ihre Zwischenablage gebeten.\n⬆️ Geben Sie in “Image link” eine direkte HTTP- oder HTTPS-Adresse ein und wählen Sie dann “Vorschau anzeigen” aus, um zu bestätigen, dass es sich um das richtige Bild handelt.\n⬆️ Wenn die Linkvorschau nicht geladen werden kann, können Sie bei einem Anbieter, der diese Art von Link unterstützt, trotzdem nach URL suchen.\n⬆️ Wenn eine Engine mit “Upload only” gekennzeichnet ist, speichern Sie das Bild und klicken Sie auf “Choose file”, um eine Prüfung beim gleichen Anbieter durchzuführen.\n\nWorauf Sie bei den Ergebnissen achten sollten\n⭐ Finden Sie die Quelle eines Bildes, indem Sie Seitendaten, Bildunterschriften und Quellennachweise auf Seiten überprüfen, auf denen dasselbe Foto angezeigt wird.\n⭐ Verfolgen Sie die Quellenangabe an einen Herausgeber oder Urheber und prüfen Sie, wie dieser das Bild beschreibt, datiert und präsentiert.\n⭐ Finden Sie ein Bild mit höherer Auflösung, indem Sie die Abmessungen der Kopien auf mehreren passenden Seiten und Auflistungen vergleichen.\n⭐ Suchen Sie nach ähnlichen Bildern und achten Sie darauf, ob die Übereinstimmungen dasselbe Motiv, einen anderen Ausschnitt oder eine zweite Ansicht zeigen.\n⭐ Versuchen Sie es mit einem zweiten Anbieter, wenn die ersten Ergebnisse zu wenige Übereinstimmungen anzeigen oder Details übersehen, die Sie interessieren.\n⭐ Verwenden Sie die Produktsuche nach Bild, um einen Artikel aus einem gespeicherten Foto, einem Angebotsbild oder einem zugeschnittenen Screenshot zuzuordnen.\n⭐ Vergleichen Sie die Form und das Muster eines Produkts bei verschiedenen Anbietern, um eine genaue Übereinstimmung mit dem genauen Artikel festzustellen, nach dem Sie suchen.\n⭐ Sehen Sie, wo ein Bild wiederverwendet wurde. Vergleichen Sie Daten und Bildunterschriften, um zu überprüfen, wie jeder Herausgeber das Bild präsentiert hat.\n\nWas wird an Anbieter gesendet?\nℹ️ Ihre ausgewählten Anbieter erhalten je nach Eingabe das Bild oder dessen URL, wenn Sie eine Suche durchführen.\nℹ️ Die Erweiterung speichert die Datei möglicherweise vorübergehend in Ihrem Browser, während sie für den Anbieter vorbereitet wird.\nℹ️ Durch die Vorschau eines direkten Bildlinks können Sie die Website kontaktieren, die ihn bereitstellt, bevor Sie Ihre Suche starten.\nℹ️ Jeder Anbieter behandelt Ihre Eingaben nach seinen eigenen Regeln. Überprüfen Sie die Vorschau, bevor Sie die Datei senden.\n\nBeginnen Sie mit Chrome\n▶️ Wählen Sie „Zu Chrome hinzufügen“ und öffnen Sie das Menü „Erweiterungen“, um diese Erweiterung an Ihre Symbolleiste anzuheften.\n▶️ Öffnen Sie das Seitenfenster und fügen Sie ein gespeichertes Bild ein, um diese Erweiterung mit Ihrem eigenen Foto auszuprobieren.\n▶️ Wählen Sie zwei Anbieter aus und vergleichen Sie die Ergebnisse in den Tabs, die sich bei Ihrer ersten Suche öffnen."
+    "message": "Mit dieser Chrome-Erweiterung für die umgekehrte Bildersuche finden Sie die Quelle eines Fotos, erkennen Produkte auf Screenshots oder vergleichen ähnliche Bilder. Prüfen Sie den gewählten Ausschnitt in der Chrome-Seitenleiste und senden Sie ihn an die Suchdienste Ihrer Wahl.\n\n11 Suchmaschinen, 4 standardmäßig aktiviert\n✅ Google Lens, Bing Visual Search, Yandex Images und TinEye werden bei einer Neuinstallation aktiviert und ausgewählt.\n✅ Öffnen Sie “Settings” und wählen Sie “Weitere Suchmaschinen”, um einen der sieben optionalen Anbieter für Ihre erste Suche zu aktivieren.\n✅ Versuchen Sie Baidu oder Sogou, um einen anderen Index zu durchsuchen, oder verwenden Sie SauceNAO, um eine Illustration bis zu ihrer Quelle zurückzuverfolgen.\n✅ Probieren Sie Pinterest aus, um Ideen zu erhalten, und prüfen Sie SHEIN und Wildberries auf Produkte, die wie ein Artikel auf einem Foto aussehen.\n✅ Schalten Sie Suchmaschinen ein oder aus und ordnen Sie sie in “Settings” neu. Ihre Einstellungen werden nach der Aktualisierung übernommen.\n✅ Wählen Sie eine, mehrere oder alle aktiven Suchmaschinen. Die Ergebnisse jeder Suchmaschine öffnen sich in einem eigenen Tab und lassen sich so vergleichen.\n\nUmgekehrte Bildersuche per Rechtsklick\n⚡ Klicken Sie mit der rechten Maustaste auf ein Bild auf einer Webseite und wählen Sie im Erweiterungsmenü eine Suchmaschine aus, um es zu durchsuchen.\n⚡ Wählen Sie “All enabled engines” aus dem Untermenü, um die gleiche Suche mit allen aktivierten Anbietern durchzuführen.\n⚡ Wählen Sie “Open image”, um das Bild einzeln in einer separaten Registerkarte zu überprüfen, bevor Sie eine Suche durchführen.\n⚡ In der Standardeinstellung berücksichtigt die Erweiterung auch Bilder in der Nähe des angeklickten Fotos und Varianten desselben Fotos in anderen Größen.\n\nBildersuche mit einem Screenshot\n✂️ Klicken Sie auf das Erweiterungssymbol in der Symbolleiste, um den Chrome-Seitenbereich neben der aktuellen Seite zu öffnen.\n✂️ Wählen Sie “Capture area” und zeichnen Sie ein Rechteck um den Teil der sichtbaren Seite, den Sie überprüfen möchten.\n✂️ Lassen Sie Beschriftungen, Menüs und Unordnung weg, damit sich der Zuschnitt auf das Element konzentriert, nach dem Sie suchen möchten.\n✂️ Wählen Sie “Use capture” aus, überprüfen Sie die Zuschnittvorschau und klicken Sie nach Auswahl Ihrer Engines auf “Mit Bild suchen”.\n✂️ Wenn “Capture area” fehlt, fügen Sie einen von Ihnen aufgenommenen Screenshot ein oder laden Sie ihn hoch und suchen Sie ihn im Bedienfeld.\n\nSuchen Sie nach Foto, Zwischenablage oder URL\n⬆️ Klicken Sie auf “Choose file”, um ein gespeichertes Bild oder einen Screenshot hinzuzufügen. Schauen Sie sich die Vorschau an und wählen Sie die Anbieter aus, die Sie nutzen möchten.\n⬆️ Ziehen Sie bis zu drei Dateien per Drag & Drop in die Seitenleiste. Klicken Sie auf die Miniaturansichten, um sie zu überprüfen, bevor Sie eine Suche durchführen.\n⬆️ Fügen Sie ein kopiertes Bild oder einen direkten Link aus Ihrer Zwischenablage ein. Über die Schaltfläche “Paste” werden Sie möglicherweise um Zugriff auf Ihre Zwischenablage gebeten.\n⬆️ Geben Sie in “Image link” eine direkte HTTP- oder HTTPS-Adresse ein und wählen Sie dann “Vorschau anzeigen” aus, um zu bestätigen, dass es sich um das richtige Bild handelt.\n⬆️ Wenn die Linkvorschau nicht geladen werden kann, können Sie bei einem Anbieter, der diese Art von Link unterstützt, trotzdem nach URL suchen.\n⬆️ Wenn eine Engine mit “Upload only” gekennzeichnet ist, speichern Sie das Bild und klicken Sie auf “Choose file”, um eine Prüfung beim gleichen Anbieter durchzuführen.\n\nWorauf Sie bei den Ergebnissen achten sollten\n⭐ Finden Sie die Quelle eines Bildes, indem Sie Seitendaten, Bildunterschriften und Quellennachweise auf Seiten überprüfen, auf denen dasselbe Foto angezeigt wird.\n⭐ Verfolgen Sie die Quellenangabe an einen Herausgeber oder Urheber und prüfen Sie, wie dieser das Bild beschreibt, datiert und präsentiert.\n⭐ Finden Sie ein Bild mit höherer Auflösung, indem Sie die Abmessungen der Kopien auf mehreren passenden Seiten und Auflistungen vergleichen.\n⭐ Suchen Sie nach ähnlichen Bildern und achten Sie darauf, ob die Übereinstimmungen dasselbe Motiv, einen anderen Ausschnitt oder eine zweite Ansicht zeigen.\n⭐ Versuchen Sie es mit einem zweiten Anbieter, wenn die ersten Ergebnisse zu wenige Übereinstimmungen anzeigen oder Details übersehen, die Sie interessieren.\n⭐ Verwenden Sie die Produktsuche nach Bild, um einen Artikel aus einem gespeicherten Foto, einem Angebotsbild oder einem zugeschnittenen Screenshot zuzuordnen.\n⭐ Vergleichen Sie die Form und das Muster eines Produkts bei verschiedenen Anbietern, um eine genaue Übereinstimmung mit dem genauen Artikel festzustellen, nach dem Sie suchen.\n⭐ Sehen Sie, wo ein Bild wiederverwendet wurde. Vergleichen Sie Daten und Bildunterschriften, um zu überprüfen, wie jeder Herausgeber das Bild präsentiert hat.\n\nWas wird an Anbieter gesendet?\nℹ️ Ihre ausgewählten Anbieter erhalten je nach Eingabe das Bild oder dessen URL, wenn Sie eine Suche durchführen.\nℹ️ Wenn Sie ChatGPT auswählen, erhält OpenAI das Bild und einen Auftrag zur Websuche.\nℹ️ Die Erweiterung speichert die Datei möglicherweise vorübergehend in Ihrem Browser, während sie für den Anbieter vorbereitet wird.\nℹ️ Durch die Vorschau eines direkten Bildlinks können Sie die Website kontaktieren, die ihn bereitstellt, bevor Sie Ihre Suche starten.\nℹ️ Jeder Anbieter behandelt Ihre Eingaben nach seinen eigenen Regeln. Überprüfen Sie die Vorschau, bevor Sie die Datei senden.\n\nBeginnen Sie mit Chrome\n▶️ Wählen Sie „Zu Chrome hinzufügen“ und öffnen Sie das Menü „Erweiterungen“, um diese Erweiterung an Ihre Symbolleiste anzuheften.\n▶️ Öffnen Sie das Seitenfenster und fügen Sie ein gespeichertes Bild ein, um diese Erweiterung mit Ihrem eigenen Foto auszuprobieren.\n▶️ Wählen Sie zwei Anbieter aus und vergleichen Sie die Ergebnisse in den Tabs, die sich bei Ihrer ersten Suche öffnen."
   },
   "extensionName": {
     "message": "Bildersuche rückwärts",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Ähnliche Bilder finden in Chrome. Suche per Rechtsklick oder Screenshot in 10 Suchmaschinen, 4 davon standardmäßig aktiv.",
+    "message": "Ähnliche Bilder finden in Chrome. Suche per Rechtsklick oder Screenshot in 11 Suchmaschinen, 4 davon standardmäßig aktiv.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Wählen Sie weniger Bilder aus. Bis zu drei Bilder können gleichzeitig hochgeladen werden.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou konnte diesen Bildlink nicht laden. Versuche, die Bilddatei hochzuladen."
+  },
   "error_engine": {
     "message": "Die Bildsuche mit $ENGINE$ ist fehlgeschlagen.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Irgendwas ist nicht gut. Öffnen Sie die Browserkonsole für weitere Details.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Einstellungen"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Hinzufügen eines Befehls zum Teilen von Bildern in das Menü"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Sprache der Benutzeroberfläche"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Gilt für das aktuelle Browserprofil."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Browsersprache verwenden"
   },
   "settings_preferences": {
     "message": "Allgemein"

@@ -41,14 +41,14 @@
     "message": "Napsat recenzi v Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Toto rozšíření pro Chrome umožňuje vyhledávání podle obrázku. Najděte zdroj fotografie, rozpoznejte produkt ze snímku obrazovky nebo porovnejte podobné obrázky. Zkontrolujte výřez v postranním panelu Chromu a odešlete ho do vybraných vyhledávačů.\n\n10 vyhledávačů, 4 ve výchozím nastavení povoleny\n✅ Google Lens, Bing Visual Search, Yandex Images a TinEye jsou povoleny a vybrány při nové instalaci.\n✅ Otevřete “Settings” a vyberte “Další vyhledávače” pro povolení kteréhokoli ze šesti volitelných poskytovatelů pro vaše první vyhledávání.\n✅ Vyzkoušejte Baidu nebo Sogou k prohledání jiného indexu nebo použijte SauceNAO k dohledání ilustrace k jejímu zdroji.\n✅ Vyzkoušejte Pinterest pro nápady a zkontrolujte SHEIN a Wildberries pro produkty, které vypadají jako položka na fotografii.\n✅ Zapněte nebo vypněte vyhledávače a změňte jejich pořadí v “Settings”. Vaše preference se po aktualizaci přenesou.\n✅ Vyberte jeden, několik nebo všechny povolené motory. Každý otevře výsledky na své vlastní kartě, takže je můžete porovnat.\n\nVyhledávání podle obrázku pravým tlačítkem\n⚡ Klepněte pravým tlačítkem myši na obrázek na webové stránce a v nabídce rozšíření vyberte vyhledávač, který chcete vyhledat.\n⚡ Chcete-li spustit stejné vyhledávání se všemi povolenými poskytovateli z podnabídky, vyberte “All enabled engines”.\n⚡ Zvolte “Open image”, abyste si před spuštěním vyhledávání prohlédli samotný obrázek na samostatné kartě.\n⚡ Při nové instalaci hledá rozšíření blízké obrázky a velikosti fotografie, na kterou jste klikli.\n\nVyhledávání pomocí snímku obrazovky\n✂️ Kliknutím na ikonu rozšíření na panelu nástrojů otevřete boční panel Chrome vedle aktuální stránky.\n✂️ Vyberte “Capture area” a nakreslete obdélník kolem části viditelné stránky, kterou chcete zkontrolovat.\n✂️ Vynechejte titulky, nabídky a nepořádek, aby se výřez zaměřil na položku, kterou chcete hledat.\n✂️ Vyberte “Use capture”, zkontrolujte náhled oříznutí a po výběru motorů klikněte na “Hledat podle obrázku”.\n✂️ Pokud “Capture area” chybí, vložte nebo nahrajte snímek obrazovky, který jste pořídili, a vyhledejte jej na panelu.\n\nVyhledávání podle fotografie, schránky nebo adresy URL\n⬆️ Kliknutím na “Choose file” přidáte uložený obrázek nebo snímek obrazovky. Zkontrolujte náhled a vyberte poskytovatele, které chcete použít.\n⬆️ Přetáhněte až tři soubory na boční panel. Před spuštěním vyhledávání klikněte na miniatury a zkontrolujte je.\n⬆️ Vložte zkopírovaný obrázek nebo přímý odkaz ze schránky. Tlačítko “Paste” může vyžadovat přístup do vaší schránky.\n⬆️ Zadejte přímou adresu HTTP nebo HTTPS do “Image link” a poté vyberte “Zobrazit náhled”, abyste potvrdili, že se jedná o správný obrázek.\n⬆️ Pokud se nepodaří načíst náhled odkazu, stále můžete vyhledávat podle URL u poskytovatele, který tento typ odkazu podporuje.\n⬆️ Pokud je motor označen “Upload only”, uložte obrázek a kliknutím na “Choose file” spusťte kontrolu u stejného poskytovatele.\n\nCo hledat ve výsledcích\n⭐ Chcete-li zjistit, odkud snímek pochází, zkontrolujte data zveřejnění, popisky a údaje o autorství na stránkách se stejnou fotografií.\n⭐ Sledujte poděkování zpět vydavateli nebo tvůrci a zkontrolujte, jak obrázek popisují, datují a prezentují.\n⭐ Najděte obrázek ve vyšším rozlišení porovnáním rozměrů kopií na několika odpovídajících stránkách a seznamech.\n⭐ Porovnejte snímky a ověřte, zda zachycují stejný objekt, jiný výřez nebo pohled z jiného úhlu.\n⭐ Pokud první sada výsledků ukazuje příliš málo shod nebo chybí podrobnosti, které vás zajímají, vyzkoušejte druhého poskytovatele.\n⭐ Použijte vyhledávání produktů podle obrázku k nalezení položky z uložené fotografie, obrázku seznamu nebo oříznutého snímku obrazovky.\n⭐ Porovnejte tvar a vzor produktu u různých prodejců, abyste poznali blízkou shodu s přesnou položkou, kterou hledáte.\n⭐ Podívejte se, kde byl obrázek znovu použit. Porovnejte data a popisky, abyste zjistili, jak jednotliví vydavatelé obrázek prezentovali.\n\nCo se odesílá poskytovatelům\nℹ️ Vaši vybraní poskytovatelé obdrží obrázek nebo jeho URL, když spustíte vyhledávání, v závislosti na zadání.\nℹ️ Rozšíření může dočasně uložit soubor ve vašem prohlížeči, zatímco jej připravuje pro poskytovatele.\nℹ️ Zobrazení náhledu přímého odkazu na obrázek může před spuštěním vyhledávání kontaktovat web, který jej zobrazuje.\nℹ️ Každý poskytovatel zpracovává váš vstup podle vlastních pravidel. Před odesláním souboru zkontrolujte náhled.\n\nZačněte v Chromu\n▶️ Vyberte Přidat do Chromu a otevřete nabídku Rozšíření a připněte toto rozšíření na lištu nástrojů.\n▶️ Otevřete boční panel a vložte uložený obrázek a vyzkoušejte toto rozšíření s vlastní fotografií.\n▶️ Vyberte dva poskytovatele a porovnejte výsledky na kartách, které se otevřou z vašeho prvního vyhledávání."
+    "message": "Toto rozšíření pro Chrome umožňuje vyhledávání podle obrázku. Najděte zdroj fotografie, rozpoznejte produkt ze snímku obrazovky nebo porovnejte podobné obrázky. Zkontrolujte výřez v postranním panelu Chromu a odešlete ho do vybraných vyhledávačů.\n\n11 vyhledávačů, 4 ve výchozím nastavení povoleny\n✅ Google Lens, Bing Visual Search, Yandex Images a TinEye jsou povoleny a vybrány při nové instalaci.\n✅ Otevřete “Settings” a vyberte “Další vyhledávače” pro povolení kteréhokoli ze sedmi volitelných poskytovatelů pro vaše první vyhledávání.\n✅ Vyzkoušejte Baidu nebo Sogou k prohledání jiného indexu nebo použijte SauceNAO k dohledání ilustrace k jejímu zdroji.\n✅ Vyzkoušejte Pinterest pro nápady a zkontrolujte SHEIN a Wildberries pro produkty, které vypadají jako položka na fotografii.\n✅ Zapněte nebo vypněte vyhledávače a změňte jejich pořadí v “Settings”. Vaše preference se po aktualizaci přenesou.\n✅ Vyberte jeden, několik nebo všechny povolené motory. Každý otevře výsledky na své vlastní kartě, takže je můžete porovnat.\n\nVyhledávání podle obrázku pravým tlačítkem\n⚡ Klepněte pravým tlačítkem myši na obrázek na webové stránce a v nabídce rozšíření vyberte vyhledávač, který chcete vyhledat.\n⚡ Chcete-li spustit stejné vyhledávání se všemi povolenými poskytovateli z podnabídky, vyberte “All enabled engines”.\n⚡ Zvolte “Open image”, abyste si před spuštěním vyhledávání prohlédli samotný obrázek na samostatné kartě.\n⚡ Při nové instalaci hledá rozšíření blízké obrázky a velikosti fotografie, na kterou jste klikli.\n\nVyhledávání pomocí snímku obrazovky\n✂️ Kliknutím na ikonu rozšíření na panelu nástrojů otevřete boční panel Chrome vedle aktuální stránky.\n✂️ Vyberte “Capture area” a nakreslete obdélník kolem části viditelné stránky, kterou chcete zkontrolovat.\n✂️ Vynechejte titulky, nabídky a nepořádek, aby se výřez zaměřil na položku, kterou chcete hledat.\n✂️ Vyberte “Use capture”, zkontrolujte náhled oříznutí a po výběru motorů klikněte na “Hledat podle obrázku”.\n✂️ Pokud “Capture area” chybí, vložte nebo nahrajte snímek obrazovky, který jste pořídili, a vyhledejte jej na panelu.\n\nVyhledávání podle fotografie, schránky nebo adresy URL\n⬆️ Kliknutím na “Choose file” přidáte uložený obrázek nebo snímek obrazovky. Zkontrolujte náhled a vyberte poskytovatele, které chcete použít.\n⬆️ Přetáhněte až tři soubory na boční panel. Před spuštěním vyhledávání klikněte na miniatury a zkontrolujte je.\n⬆️ Vložte zkopírovaný obrázek nebo přímý odkaz ze schránky. Tlačítko “Paste” může vyžadovat přístup do vaší schránky.\n⬆️ Zadejte přímou adresu HTTP nebo HTTPS do “Image link” a poté vyberte “Zobrazit náhled”, abyste potvrdili, že se jedná o správný obrázek.\n⬆️ Pokud se nepodaří načíst náhled odkazu, stále můžete vyhledávat podle URL u poskytovatele, který tento typ odkazu podporuje.\n⬆️ Pokud je motor označen “Upload only”, uložte obrázek a kliknutím na “Choose file” spusťte kontrolu u stejného poskytovatele.\n\nCo hledat ve výsledcích\n⭐ Chcete-li zjistit, odkud snímek pochází, zkontrolujte data zveřejnění, popisky a údaje o autorství na stránkách se stejnou fotografií.\n⭐ Sledujte poděkování zpět vydavateli nebo tvůrci a zkontrolujte, jak obrázek popisují, datují a prezentují.\n⭐ Najděte obrázek ve vyšším rozlišení porovnáním rozměrů kopií na několika odpovídajících stránkách a seznamech.\n⭐ Porovnejte snímky a ověřte, zda zachycují stejný objekt, jiný výřez nebo pohled z jiného úhlu.\n⭐ Pokud první sada výsledků ukazuje příliš málo shod nebo chybí podrobnosti, které vás zajímají, vyzkoušejte druhého poskytovatele.\n⭐ Použijte vyhledávání produktů podle obrázku k nalezení položky z uložené fotografie, obrázku seznamu nebo oříznutého snímku obrazovky.\n⭐ Porovnejte tvar a vzor produktu u různých prodejců, abyste poznali blízkou shodu s přesnou položkou, kterou hledáte.\n⭐ Podívejte se, kde byl obrázek znovu použit. Porovnejte data a popisky, abyste zjistili, jak jednotliví vydavatelé obrázek prezentovali.\n\nCo se odesílá poskytovatelům\nℹ️ Vaši vybraní poskytovatelé obdrží obrázek nebo jeho URL, když spustíte vyhledávání, v závislosti na zadání.\nℹ️ Pokud vyberete ChatGPT, OpenAI obdrží obrázek a pokyn k vyhledávání na webu.\nℹ️ Rozšíření může dočasně uložit soubor ve vašem prohlížeči, zatímco jej připravuje pro poskytovatele.\nℹ️ Zobrazení náhledu přímého odkazu na obrázek může před spuštěním vyhledávání kontaktovat web, který jej zobrazuje.\nℹ️ Každý poskytovatel zpracovává váš vstup podle vlastních pravidel. Před odesláním souboru zkontrolujte náhled.\n\nZačněte v Chromu\n▶️ Vyberte Přidat do Chromu a otevřete nabídku Rozšíření a připněte toto rozšíření na lištu nástrojů.\n▶️ Otevřete boční panel a vložte uložený obrázek a vyzkoušejte toto rozšíření s vlastní fotografií.\n▶️ Vyberte dva poskytovatele a porovnejte výsledky na kartách, které se otevřou z vašeho prvního vyhledávání."
   },
   "extensionName": {
     "message": "Vyhledávání podle fotky",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Hledejte podle obrázku v Chromu. Pravým kliknutím nebo ze snímku obrazovky najdete podobné fotky v 10 vyhledávačích.",
+    "message": "Hledejte podle obrázku v Chromu. Pravým kliknutím nebo ze snímku obrazovky najdete podobné fotky v 11 vyhledávačích.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Vyberte méně obrázků. Navíc je možné nahrát současně až tři obrázky.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou nemohl načíst tento odkaz na obrázek. Zkuste nahrát soubor s obrázkem."
+  },
   "error_engine": {
     "message": "Obrázek se nepodařilo vyhledat pomocí $ENGINE$.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Něco se to pokazilo. Otevři konzolu pro více detailů.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Nastavení"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Přidejte příkaz pro sdílení obrázků do menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Jazyk rozhraní"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Platí pro aktuální profil prohlížeče."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Použít jazyk prohlížeče"
   },
   "settings_preferences": {
     "message": "Předvolby"

@@ -41,14 +41,14 @@
     "message": "Tulis ulasan di Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Dengan ekstensi Chrome ini, Anda bisa mencari sumber foto, mengenali produk dari tangkapan layar, atau membandingkan gambar serupa. Lihat pratinjau bagian yang dipotong di panel samping Chrome, lalu kirim ke layanan pencarian yang Anda pilih.\n\n10 mesin pencari, 4 diaktifkan secara default\n✅ Google Lens, Bing Visual Search, Yandex Images, dan TinEye diaktifkan dan dipilih pada instalasi baru.\n✅ Buka “Settings” dan pilih “Mesin telusur lainnya” untuk mengaktifkan salah satu dari enam penyedia opsional untuk pencarian pertama Anda.\n✅ Coba Baidu atau Sogou untuk mencari indeks lain, atau gunakan SauceNAO untuk menelusuri ilustrasi ke sumbernya.\n✅ Coba Pinterest untuk mendapatkan ide dan periksa SHEIN dan Wildberries untuk produk yang terlihat seperti barang di foto.\n✅ Menghidupkan atau mematikan mesin pencari dan menyusun ulang di “Settings”. Preferensi Anda terbawa setelah pembaruan.\n✅ Pilih satu, beberapa, atau semua mesin yang diaktifkan. Masing-masing membuka hasil di tabnya sendiri sehingga Anda dapat membandingkannya.\n\nCari dengan gambar lewat klik kanan\n⚡ Klik kanan gambar di halaman web dan pilih mesin dari menu ekstensi untuk mencarinya.\n⚡ Pilih “All enabled engines” untuk menjalankan pencarian yang sama dengan semua penyedia yang diaktifkan dari submenu.\n⚡ Pilih “Open image” untuk memeriksa gambar itu sendiri di tab terpisah sebelum menjalankan pencarian.\n⚡ Saat pemasangan baru, ekstensi mencari gambar terdekat dan ukuran foto yang Anda klik.\n\nCari dengan tangkapan layar\n✂️ Klik ikon ekstensi di toolbar untuk membuka panel samping Chrome di sebelah halaman saat ini.\n✂️ Pilih “Capture area” dan gambar persegi panjang di sekitar bagian halaman terlihat yang ingin Anda periksa.\n✂️ Hilangkan keterangan, menu, dan kekacauan agar pemotongan tetap fokus pada item yang ingin Anda cari.\n✂️ Pilih “Use capture”, periksa pratinjau krop, dan klik “Telusuri dengan gambar” setelah memilih mesin Anda.\n✂️ Jika “Capture area” hilang, tempel atau unggah tangkapan layar yang Anda ambil dan cari dari panel.\n\nTelusuri berdasarkan foto, papan klip, atau URL\n⬆️ Klik “Choose file” untuk menambahkan gambar atau tangkapan layar yang disimpan. Periksa pratinjau dan pilih penyedia yang ingin Anda gunakan.\n⬆️ Seret dan lepas hingga tiga file di panel samping. Klik thumbnail untuk meninjaunya sebelum Anda melakukan pencarian.\n⬆️ Tempelkan gambar yang disalin atau tautan langsung dari papan klip Anda. Tombol “Paste” mungkin meminta akses ke clipboard Anda.\n⬆️ Masukkan alamat HTTP atau HTTPS langsung di “Image link”, lalu pilih “Pratinjau gambar” untuk mengonfirmasi bahwa itu gambar yang benar.\n⬆️ Jika pratinjau tautan gagal dimuat, Anda masih dapat mencari berdasarkan URL dengan penyedia yang mendukung jenis tautan ini.\n⬆️ Jika mesin bertanda “Upload only”, simpan gambar dan klik “Choose file” untuk menjalankan pemeriksaan dengan penyedia yang sama.\n\nApa yang harus dicari dalam hasilnya\n⭐ Temukan sumber gambar dengan memeriksa tanggal halaman, keterangan, dan kredit pada halaman yang menampilkan foto yang sama.\n⭐ Ikuti kredit kembali ke penerbit atau pencipta dan periksa bagaimana mereka mendeskripsikan, memberi tanggal, dan menyajikan gambar tersebut.\n⭐ Temukan gambar beresolusi lebih tinggi dengan membandingkan dimensi salinan pada beberapa halaman dan daftar yang cocok.\n⭐ Temukan gambar serupa dan catat apakah kecocokannya menunjukkan subjek yang sama, potongan alternatif, atau tampilan kedua.\n⭐ Coba penyedia kedua jika rangkaian hasil pertama menunjukkan terlalu sedikit kecocokan atau ada detail yang Anda minati.\n⭐ Gunakan pencarian produk berdasarkan gambar untuk mencocokkan item dari foto yang disimpan, gambar daftar, atau tangkapan layar yang dipotong.\n⭐ Bandingkan bentuk dan pola produk antar vendor untuk mengetahui kecocokan yang mirip dengan barang yang Anda cari.\n⭐ Lihat di mana gambar digunakan kembali. Bandingkan tanggal dan keterangan untuk memeriksa bagaimana masing-masing penerbit menyajikan gambar tersebut.\n\nApa yang dikirim ke penyedia\nℹ️ Penyedia pilihan Anda menerima gambar atau URL-nya saat Anda menjalankan pencarian, bergantung pada masukan.\nℹ️ Ekstensi mungkin menyimpan file untuk sementara di browser Anda sambil mempersiapkannya untuk penyedia.\nℹ️ Pratinjau tautan gambar langsung dapat menghubungi situs yang menyajikannya sebelum Anda meluncurkan pencarian.\nℹ️ Setiap penyedia menangani masukan Anda berdasarkan aturannya sendiri. Periksa pratinjau sebelum Anda mengirim file.\n\nMemulai di Chrome\n▶️ Pilih Tambahkan ke Chrome dan buka menu Ekstensi untuk menyematkan ekstensi ini ke toolbar Anda.\n▶️ Buka panel samping dan masukkan gambar yang disimpan untuk mencoba ekstensi ini dengan foto Anda sendiri.\n▶️ Pilih dua penyedia dan bandingkan hasilnya di tab yang terbuka dari pencarian pertama Anda."
+    "message": "Dengan ekstensi Chrome ini, Anda bisa mencari sumber foto, mengenali produk dari tangkapan layar, atau membandingkan gambar serupa. Lihat pratinjau bagian yang dipotong di panel samping Chrome, lalu kirim ke layanan pencarian yang Anda pilih.\n\n11 mesin pencari, 4 diaktifkan secara default\n✅ Google Lens, Bing Visual Search, Yandex Images, dan TinEye diaktifkan dan dipilih pada instalasi baru.\n✅ Buka “Settings” dan pilih “Mesin telusur lainnya” untuk mengaktifkan salah satu dari tujuh penyedia opsional untuk pencarian pertama Anda.\n✅ Coba Baidu atau Sogou untuk mencari indeks lain, atau gunakan SauceNAO untuk menelusuri ilustrasi ke sumbernya.\n✅ Coba Pinterest untuk mendapatkan ide dan periksa SHEIN dan Wildberries untuk produk yang terlihat seperti barang di foto.\n✅ Menghidupkan atau mematikan mesin pencari dan menyusun ulang di “Settings”. Preferensi Anda terbawa setelah pembaruan.\n✅ Pilih satu, beberapa, atau semua mesin yang diaktifkan. Masing-masing membuka hasil di tabnya sendiri sehingga Anda dapat membandingkannya.\n\nCari dengan gambar lewat klik kanan\n⚡ Klik kanan gambar di halaman web dan pilih mesin dari menu ekstensi untuk mencarinya.\n⚡ Pilih “All enabled engines” untuk menjalankan pencarian yang sama dengan semua penyedia yang diaktifkan dari submenu.\n⚡ Pilih “Open image” untuk memeriksa gambar itu sendiri di tab terpisah sebelum menjalankan pencarian.\n⚡ Saat pemasangan baru, ekstensi mencari gambar terdekat dan ukuran foto yang Anda klik.\n\nCari dengan tangkapan layar\n✂️ Klik ikon ekstensi di toolbar untuk membuka panel samping Chrome di sebelah halaman saat ini.\n✂️ Pilih “Capture area” dan gambar persegi panjang di sekitar bagian halaman terlihat yang ingin Anda periksa.\n✂️ Hilangkan keterangan, menu, dan kekacauan agar pemotongan tetap fokus pada item yang ingin Anda cari.\n✂️ Pilih “Use capture”, periksa pratinjau krop, dan klik “Telusuri dengan gambar” setelah memilih mesin Anda.\n✂️ Jika “Capture area” hilang, tempel atau unggah tangkapan layar yang Anda ambil dan cari dari panel.\n\nTelusuri berdasarkan foto, papan klip, atau URL\n⬆️ Klik “Choose file” untuk menambahkan gambar atau tangkapan layar yang disimpan. Periksa pratinjau dan pilih penyedia yang ingin Anda gunakan.\n⬆️ Seret dan lepas hingga tiga file di panel samping. Klik thumbnail untuk meninjaunya sebelum Anda melakukan pencarian.\n⬆️ Tempelkan gambar yang disalin atau tautan langsung dari papan klip Anda. Tombol “Paste” mungkin meminta akses ke clipboard Anda.\n⬆️ Masukkan alamat HTTP atau HTTPS langsung di “Image link”, lalu pilih “Pratinjau gambar” untuk mengonfirmasi bahwa itu gambar yang benar.\n⬆️ Jika pratinjau tautan gagal dimuat, Anda masih dapat mencari berdasarkan URL dengan penyedia yang mendukung jenis tautan ini.\n⬆️ Jika mesin bertanda “Upload only”, simpan gambar dan klik “Choose file” untuk menjalankan pemeriksaan dengan penyedia yang sama.\n\nApa yang harus dicari dalam hasilnya\n⭐ Temukan sumber gambar dengan memeriksa tanggal halaman, keterangan, dan kredit pada halaman yang menampilkan foto yang sama.\n⭐ Ikuti kredit kembali ke penerbit atau pencipta dan periksa bagaimana mereka mendeskripsikan, memberi tanggal, dan menyajikan gambar tersebut.\n⭐ Temukan gambar beresolusi lebih tinggi dengan membandingkan dimensi salinan pada beberapa halaman dan daftar yang cocok.\n⭐ Temukan gambar serupa dan catat apakah kecocokannya menunjukkan subjek yang sama, potongan alternatif, atau tampilan kedua.\n⭐ Coba penyedia kedua jika rangkaian hasil pertama menunjukkan terlalu sedikit kecocokan atau ada detail yang Anda minati.\n⭐ Gunakan pencarian produk berdasarkan gambar untuk mencocokkan item dari foto yang disimpan, gambar daftar, atau tangkapan layar yang dipotong.\n⭐ Bandingkan bentuk dan pola produk antar vendor untuk mengetahui kecocokan yang mirip dengan barang yang Anda cari.\n⭐ Lihat di mana gambar digunakan kembali. Bandingkan tanggal dan keterangan untuk memeriksa bagaimana masing-masing penerbit menyajikan gambar tersebut.\n\nApa yang dikirim ke penyedia\nℹ️ Penyedia pilihan Anda menerima gambar atau URL-nya saat Anda menjalankan pencarian, bergantung pada masukan.\nℹ️ Jika Anda memilih ChatGPT, gambar dan permintaan pencarian web dikirim ke OpenAI.\nℹ️ Ekstensi mungkin menyimpan file untuk sementara di browser Anda sambil mempersiapkannya untuk penyedia.\nℹ️ Pratinjau tautan gambar langsung dapat menghubungi situs yang menyajikannya sebelum Anda meluncurkan pencarian.\nℹ️ Setiap penyedia menangani masukan Anda berdasarkan aturannya sendiri. Periksa pratinjau sebelum Anda mengirim file.\n\nMemulai di Chrome\n▶️ Pilih Tambahkan ke Chrome dan buka menu Ekstensi untuk menyematkan ekstensi ini ke toolbar Anda.\n▶️ Buka panel samping dan masukkan gambar yang disimpan untuk mencoba ekstensi ini dengan foto Anda sendiri.\n▶️ Pilih dua penyedia dan bandingkan hasilnya di tab yang terbuka dari pencarian pertama Anda."
   },
   "extensionName": {
     "message": "Cari Gambar Serupa",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Cari gambar dengan foto di Chrome. Klik kanan atau gunakan tangkapan layar untuk membandingkan hasil dari 10 mesin pencari.",
+    "message": "Cari gambar dengan foto di Chrome. Klik kanan atau gunakan tangkapan layar untuk membandingkan hasil dari 11 mesin pencari.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Pilih gambar yang lebih sedikit. Sampai tiga gambar dapat diunggah sekaligus.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou tidak dapat memuat tautan gambar ini. Coba unggah file gambar."
+  },
   "error_engine": {
     "message": "Penelusuran gambar dengan $ENGINE$ gagal.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Ada yang salah. Buka konsol browser untuk lebih banyak detail.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Setelan"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Tambahkan perintah untuk berbagi gambar ke menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Bahasa antarmuka"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Berlaku untuk profil browser saat ini."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Gunakan bahasa browser"
   },
   "settings_preferences": {
     "message": "Preferensi"

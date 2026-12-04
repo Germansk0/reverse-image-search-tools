@@ -63,6 +63,10 @@ const engines = {
       isExec: true
     }
   },
+  chatgpt: {
+    image: {target: 'https://chatgpt.com/', isExec: true},
+    url: {target: 'https://chatgpt.com/', isExec: true}
+  },
   sogou: {
     url: {
       target: 'https://pic.sogou.com/',
@@ -641,6 +645,7 @@ const gifEngineSupport = [
 ];
 
 const maxImageUploadSize = {
+  chatgpt: {ui: 20 * 1024 * 1024},
   bing: {api: 600 * 1024, ui: 20 * 1024 * 1024},
   yandex: {api: 5 * 1024 * 1024, ui: Infinity},
   baidu: {ui: Infinity},

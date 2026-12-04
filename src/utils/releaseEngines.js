@@ -8,5 +8,6 @@ export const releaseEngines = [
   'pinterest',
   'saucenao',
   'shein',
-  'wildberries'
+  'wildberries',
+  ...(process.env.TARGET_ENV === 'chrome' ? ['chatgpt'] : [])
 ];

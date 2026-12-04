@@ -14,7 +14,7 @@
 import {App, Snackbar} from 'vueton';
 
 import {validateId} from 'utils/app';
-import {getText} from 'utils/common';
+import {getText} from 'utils/uiLocale';
 
 export default {
   components: {
@@ -36,8 +36,6 @@ export default {
     getText,
 
     setup: async function () {
-      document.title = getText('snackbarMessage_imageSelection');
-      document.documentElement.lang = browser.i18n.getUILanguage() || 'en';
       if (this.$env.isFirefox) {
         browser.runtime.onMessage.addListener(this.onMessage);
 
@@ -136,6 +134,7 @@ export default {
   },
 
   mounted: function () {
+    this.$watch(() => getText('snackbarMessage_imageSelection'), title => { document.title = title; }, {immediate: true});
     window.addEventListener('keydown', this.onEscape, true);
     this.setup();
   },

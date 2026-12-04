@@ -41,14 +41,14 @@
     "message": "Napiši recenziju u Chrome Web Storeu"
   },
   "storeDesc": {
-    "message": "Upotrijebite ovo Chromeovo proširenje za obrnuto pretraživanje slika da biste pratili fotografiju do njenog izvora, identificirali proizvod na snimci zaslona ili usporedili vizualna podudaranja. Pregledajte obrezivanje na bočnoj ploči Chromea i pošaljite ga davateljima usluga koje odaberete.\n\n10 tražilica, 4 omogućene prema zadanim postavkama\n✅ Google Lens, Bing Visual Search, Yandex Images i TinEye su omogućeni i odabrani pri novoj instalaciji.\n✅ Otvorite “Settings” i odaberite “Više tražilica” kako biste omogućili bilo kojeg od šest opcijskih pružatelja za svoju prvu pretragu.\n✅ Pokušajte Baidu ili Sogou za pretraživanje drugog indeksa ili koristite SauceNAO za praćenje ilustracije do izvora.\n✅ Isprobajte Pinterest za ideje i pogledajte SHEIN i Wildberries za proizvode koji izgledaju kao predmet na fotografiji.\n✅ Uključite ili isključite tražilice i promijenite im redoslijed u “Settings”. Vaše se postavke prenose nakon ažuriranja.\n✅ Odaberite jedan, nekoliko ili sve omogućene motore. Svaki otvara rezultate u vlastitoj kartici kako biste ih mogli usporediti.\n\nPretraživanje po slici desnim klikom\n⚡ Desnom tipkom miša kliknite sliku na web-stranici i odaberite motor iz izbornika proširenja da biste je pretražili.\n⚡ Odaberite “All enabled engines” za pokretanje istog pretraživanja sa svim omogućenim pružateljima iz podizbornika.\n⚡ Odaberite “Open image” da pregledate sliku samu u zasebnoj kartici prije pokretanja pretraživanja.\n⚡ Prilikom nove instalacije, proširenje traži slike u blizini i veličine fotografije koju ste kliknuli.\n\nPretraživanje po snimci zaslona\n✂️ Kliknite ikonu proširenja na alatnoj traci da biste otvorili bočnu ploču Chromea pored trenutne stranice.\n✂️ Odaberite “Capture area” i nacrtajte pravokutnik oko dijela vidljive stranice koji želite provjeriti.\n✂️ Izostavite naslove, izbornike i nered kako bi obrezivanje ostalo fokusirano na stavku koju želite pretraživati.\n✂️ Odaberite “Use capture”, provjerite pregled obrezivanja i kliknite “Pretraži slikom” nakon odabira motora.\n✂️ Ako “Capture area” nedostaje, zalijepite ili prenesite snimku zaslona koju ste snimili i pretražite je s ploče.\n\nPretražujte prema fotografiji, međuspremniku ili URL-u\n⬆️ Kliknite “Choose file” da dodate spremljenu sliku ili snimku zaslona. Provjerite pregled i odaberite pružatelje usluga koje želite koristiti.\n⬆️ Povucite i ispustite do tri datoteke na bočnoj ploči. Pritisnite minijature da biste ih pregledali prije nego što pokrenete pretragu.\n⬆️ Zalijepite kopiranu sliku ili izravnu vezu iz međuspremnika. Gumb “Paste” može tražiti pristup vašem međuspremniku.\n⬆️ Unesite izravnu HTTP ili HTTPS adresu u “Image link”, zatim odaberite “Pregledaj sliku” kako biste potvrdili da je to prava slika.\n⬆️ Ako se pregled veze ne uspije učitati, još uvijek možete pretraživati ​​po URL-u kod pružatelja usluga koji podržava ovu vrstu veze.\n⬆️ Ako je motor označen kao “Upload only”, spremite sliku i kliknite “Choose file” da pokrenete provjeru kod istog pružatelja usluga.\n\nŠto tražiti u rezultatima\n⭐ Pronađite izvor slike provjerom datuma stranice, naslova i imena na stranicama koje prikazuju istu fotografiju.\n⭐ Slijedite zasluge izdavača ili kreatora i provjerite kako opisuju, datiraju i predstavljaju sliku.\n⭐ Pronađite sliku više rezolucije uspoređujući dimenzije kopija na nekoliko podudarnih stranica i popisa.\n⭐ Pronađite slične slike i zabilježite pokazuju li podudaranja isti subjekt, alternativno izrezivanje ili drugi prikaz.\n⭐ Pokušajte s drugim pružateljem usluga ako prvi skup rezultata pokazuje premalo podudaranja ili nedostaju detalji koji vas zanimaju.\n⭐ Upotrijebite pretraživanje proizvoda prema slici kako biste pronašli stavku sa spremljene fotografije, slike popisa ili obrezane snimke zaslona.\n⭐ Usporedite oblik i uzorak proizvoda među prodavačima kako biste prepoznali blisko podudaranje s točnim artiklom koji tražite.\n⭐ Pogledajte gdje je slika ponovno korištena. Usporedite datume i naslove kako biste provjerili kako je svaki izdavač predstavio sliku.\n\nŠto se šalje pružateljima usluga\nℹ️ Vaši odabrani pružatelji primaju sliku ili njen URL kada pokrenete pretragu, ovisno o unosu.\nℹ️ Ekstenzija može privremeno pohraniti datoteku u vaš preglednik dok je priprema za davatelja.\nℹ️ Pretpregled izravne slikovne veze može kontaktirati stranicu koja je poslužuje prije nego što pokrenete pretragu.\nℹ️ Svaki pružatelj rukuje vašim unosom prema vlastitim pravilima. Prije slanja datoteke provjerite pregled.\n\nZapočnite s Chromeom\n▶️ Odaberite Dodaj u Chrome i otvorite izbornik Proširenja da prikvačite ovo proširenje na svoju alatnu traku.\n▶️ Otvorite bočnu ploču i ispustite spremljenu sliku kako biste isprobali ovo proširenje s vlastitom fotografijom.\n▶️ Odaberite dva pružatelja usluga i usporedite rezultate na karticama koje se otvaraju nakon vašeg prvog pretraživanja."
+    "message": "Upotrijebite ovo Chromeovo proširenje za obrnuto pretraživanje slika da biste pratili fotografiju do njenog izvora, identificirali proizvod na snimci zaslona ili usporedili vizualna podudaranja. Pregledajte obrezivanje na bočnoj ploči Chromea i pošaljite ga davateljima usluga koje odaberete.\n\n11 tražilica, 4 omogućene prema zadanim postavkama\n✅ Google Lens, Bing Visual Search, Yandex Images i TinEye su omogućeni i odabrani pri novoj instalaciji.\n✅ Otvorite “Settings” i odaberite “Više tražilica” kako biste omogućili bilo kojeg od sedam opcijskih pružatelja za svoju prvu pretragu.\n✅ Pokušajte Baidu ili Sogou za pretraživanje drugog indeksa ili koristite SauceNAO za praćenje ilustracije do izvora.\n✅ Isprobajte Pinterest za ideje i pogledajte SHEIN i Wildberries za proizvode koji izgledaju kao predmet na fotografiji.\n✅ Uključite ili isključite tražilice i promijenite im redoslijed u “Settings”. Vaše se postavke prenose nakon ažuriranja.\n✅ Odaberite jedan, nekoliko ili sve omogućene motore. Svaki otvara rezultate u vlastitoj kartici kako biste ih mogli usporediti.\n\nPretraživanje po slici desnim klikom\n⚡ Desnom tipkom miša kliknite sliku na web-stranici i odaberite motor iz izbornika proširenja da biste je pretražili.\n⚡ Odaberite “All enabled engines” za pokretanje istog pretraživanja sa svim omogućenim pružateljima iz podizbornika.\n⚡ Odaberite “Open image” da pregledate sliku samu u zasebnoj kartici prije pokretanja pretraživanja.\n⚡ Prilikom nove instalacije, proširenje traži slike u blizini i veličine fotografije koju ste kliknuli.\n\nPretraživanje po snimci zaslona\n✂️ Kliknite ikonu proširenja na alatnoj traci da biste otvorili bočnu ploču Chromea pored trenutne stranice.\n✂️ Odaberite “Capture area” i nacrtajte pravokutnik oko dijela vidljive stranice koji želite provjeriti.\n✂️ Izostavite naslove, izbornike i nered kako bi obrezivanje ostalo fokusirano na stavku koju želite pretraživati.\n✂️ Odaberite “Use capture”, provjerite pregled obrezivanja i kliknite “Pretraži slikom” nakon odabira motora.\n✂️ Ako “Capture area” nedostaje, zalijepite ili prenesite snimku zaslona koju ste snimili i pretražite je s ploče.\n\nPretražujte prema fotografiji, međuspremniku ili URL-u\n⬆️ Kliknite “Choose file” da dodate spremljenu sliku ili snimku zaslona. Provjerite pregled i odaberite pružatelje usluga koje želite koristiti.\n⬆️ Povucite i ispustite do tri datoteke na bočnoj ploči. Pritisnite minijature da biste ih pregledali prije nego što pokrenete pretragu.\n⬆️ Zalijepite kopiranu sliku ili izravnu vezu iz međuspremnika. Gumb “Paste” može tražiti pristup vašem međuspremniku.\n⬆️ Unesite izravnu HTTP ili HTTPS adresu u “Image link”, zatim odaberite “Pregledaj sliku” kako biste potvrdili da je to prava slika.\n⬆️ Ako se pregled veze ne uspije učitati, još uvijek možete pretraživati ​​po URL-u kod pružatelja usluga koji podržava ovu vrstu veze.\n⬆️ Ako je motor označen kao “Upload only”, spremite sliku i kliknite “Choose file” da pokrenete provjeru kod istog pružatelja usluga.\n\nŠto tražiti u rezultatima\n⭐ Pronađite izvor slike provjerom datuma stranice, naslova i imena na stranicama koje prikazuju istu fotografiju.\n⭐ Slijedite zasluge izdavača ili kreatora i provjerite kako opisuju, datiraju i predstavljaju sliku.\n⭐ Pronađite sliku više rezolucije uspoređujući dimenzije kopija na nekoliko podudarnih stranica i popisa.\n⭐ Pronađite slične slike i zabilježite pokazuju li podudaranja isti subjekt, alternativno izrezivanje ili drugi prikaz.\n⭐ Pokušajte s drugim pružateljem usluga ako prvi skup rezultata pokazuje premalo podudaranja ili nedostaju detalji koji vas zanimaju.\n⭐ Upotrijebite pretraživanje proizvoda prema slici kako biste pronašli stavku sa spremljene fotografije, slike popisa ili obrezane snimke zaslona.\n⭐ Usporedite oblik i uzorak proizvoda među prodavačima kako biste prepoznali blisko podudaranje s točnim artiklom koji tražite.\n⭐ Pogledajte gdje je slika ponovno korištena. Usporedite datume i naslove kako biste provjerili kako je svaki izdavač predstavio sliku.\n\nŠto se šalje pružateljima usluga\nℹ️ Vaši odabrani pružatelji primaju sliku ili njen URL kada pokrenete pretragu, ovisno o unosu.\nℹ️ Ako odaberete ChatGPT, OpenAI prima sliku i zahtjev za pretraživanje weba.\nℹ️ Ekstenzija može privremeno pohraniti datoteku u vaš preglednik dok je priprema za davatelja.\nℹ️ Pretpregled izravne slikovne veze može kontaktirati stranicu koja je poslužuje prije nego što pokrenete pretragu.\nℹ️ Svaki pružatelj rukuje vašim unosom prema vlastitim pravilima. Prije slanja datoteke provjerite pregled.\n\nZapočnite s Chromeom\n▶️ Odaberite Dodaj u Chrome i otvorite izbornik Proširenja da prikvačite ovo proširenje na svoju alatnu traku.\n▶️ Otvorite bočnu ploču i ispustite spremljenu sliku kako biste isprobali ovo proširenje s vlastitom fotografijom.\n▶️ Odaberite dva pružatelja usluga i usporedite rezultate na karticama koje se otvaraju nakon vašeg prvog pretraživanja."
   },
   "extensionName": {
     "message": "Pretraživanje po slici",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Pretražujte po slici u Chromeu desnim klikom ili snimkom zaslona. Pronađite slične slike u 10 tražilica.",
+    "message": "Pretražujte po slici u Chromeu desnim klikom ili snimkom zaslona. Pronađite slične slike u 11 tražilica.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Izaberite manje slika. Do tri slike mogu se učitati istovremeno.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou nije mogao učitati ovu poveznicu na sliku. Pokušajte prenijeti slikovnu datoteku."
+  },
   "error_engine": {
     "message": "Pretraživanje slike tražilicom $ENGINE$ nije uspjelo.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Nešto nije u redu. Otvori konzolu za više detalja.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Postavke"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Dodajte komandu za dijeljenje slika u meni"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Jezik sučelja"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Primjenjuje se na trenutačni profil preglednika."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Koristi jezik preglednika"
   },
   "settings_preferences": {
     "message": "Osobne postavke"

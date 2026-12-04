@@ -308,21 +308,19 @@ async function getTaskRegistryItem({taskId, tabId} = {}) {
   }
 }
 
-async function deleteTaskRegistryItem({taskId} = {}) {
-  await registryQueue.add(async function () {
+async function deleteTaskRegistryItem({taskId, tabId} = {}) {
+  return registryQueue.add(async function () {
     const {taskRegistry} = await storage.get('taskRegistry');
     const taskIndex = taskRegistry.tasks[taskId];
+    if (!taskIndex || (tabId !== undefined && taskIndex.tabId !== tabId)) return false;
 
-    if (taskIndex) {
-      const tabIndex = taskRegistry.tabs[taskIndex.tabId];
-      if (tabIndex && tabIndex.taskId === taskId) {
-        delete taskRegistry.tabs[taskIndex.tabId];
-      }
+    const tabIndex = taskRegistry.tabs[taskIndex.tabId];
+    if (tabIndex?.taskId === taskId) {
+      delete taskRegistry.tabs[taskIndex.tabId];
     }
-
     delete taskRegistry.tasks[taskId];
-
     await storage.set({taskRegistry});
+    return true;
   });
 }
 
@@ -370,5 +368,6 @@ export default {
   saveStorageItemReceipt,
   addTaskRegistryItem,
   getTaskRegistryItem,
+  deleteTaskRegistryItem,
   cleanupRegistry
 };

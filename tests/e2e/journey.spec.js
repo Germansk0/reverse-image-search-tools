@@ -6,7 +6,7 @@ import {
   imageUrl,
   test
 } from './extension.js';
-import {openNativePanel} from './native-panel.js';
+import {openNativePanel, selectCaptureArea} from './native-panel.js';
 
 const engineButton = page => page.locator('#engine-selector-button');
 const engineChoice = (page, name) =>
@@ -96,13 +96,7 @@ test('the native side panel captures real pixels from the active page', async ({
       })
     )
     .toBe(true);
-  const dragBox = frame.locator('.cropper-drag-box');
-  await expect(dragBox).toBeVisible();
-  const {x, y, width, height} = await dragBox.boundingBox();
-  await source.mouse.move(x + width * 0.45, y + height * 0.25);
-  await source.mouse.down();
-  await source.mouse.move(x + width * 0.7, y + height * 0.5, {steps: 8});
-  await source.mouse.up();
+  await selectCaptureArea(source, frame);
   await expect(useCapture).toBeEnabled();
   await screenshot(source, testInfo, 'capture-toolbar');
   await useCapture.click();
@@ -126,6 +120,35 @@ test('the native side panel captures real pixels from the active page', async ({
     body: await panel.screenshot(),
     contentType: 'image/png'
   });
+});
+
+test('right-click capture sends the selected webpage pixels to the search engine', async ({extension}) => {
+  await extension.worker.evaluate(() => chrome.storage.local.set({searchModeContextMenu: 'capture'}));
+  const source = await extension.context.newPage();
+  await source.goto(fixtureOrigin);
+  await source.bringToFront();
+
+  const frameOpened = source.waitForEvent('framenavigated', {
+    predicate: frame => frame.url().startsWith(extension.url('capture'))
+  });
+  await extension.worker.evaluate(async url => {
+    const [tab] = await chrome.tabs.query({url});
+    chrome.contextMenus.onClicked.dispatch({menuItemId: 'search_tineye_1', pageUrl: url, frameId: 0}, tab);
+  }, source.url());
+
+  const frame = await frameOpened;
+  await selectCaptureArea(source, frame);
+  const resultOpened = extension.context.waitForEvent('page');
+  await frame.getByRole('button', {name: 'Search', exact: true}).click();
+  const result = await resultOpened;
+  await expect(result).toHaveURL(/^https:\/\/www\.tineye\.com\//);
+  await expect.poll(() => result.locator('input#upload-box').evaluate(async input => {
+    if (!input.files.length) return null;
+    const image = await createImageBitmap(input.files[0]);
+    const context = new OffscreenCanvas(1, 1).getContext('2d');
+    context.drawImage(image, 0, 0, 1, 1);
+    return [...context.getImageData(0, 0, 1, 1).data];
+  })).toEqual([0, 128, 0, 255]);
 });
 
 test('first-use chooser and Settings fit the intended viewports', async ({
@@ -621,8 +644,8 @@ test('upgrading removes Lenso from the saved engine list, selection, and menus',
       extension.readOptions(['engines', 'disabledEngines', 'sidebarEngineSelection'])
     )
     .toEqual({
-      engines: ['pinterest', 'tineye', 'bing'],
-      disabledEngines: ['bing'],
+      engines: ['pinterest', 'tineye', 'bing', 'chatgpt'],
+      disabledEngines: ['bing', 'chatgpt'],
       sidebarEngineSelection: {mode: 'custom', engines: ['pinterest']}
     });
   await expect

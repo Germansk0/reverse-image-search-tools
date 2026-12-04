@@ -12,7 +12,7 @@
           <a class="ui-button ui-link" :href="previewImage.imageUrl" :title="previewImage.imageUrl">{{ getText('buttonLabel_openOriginal') }}</a>
           <button type="button" class="ui-button" @click="copyImageUrl">{{ getText('buttonLabel_copyLink') }}</button>
         </div>
-        <p v-if="previewImage.imageUrl" class="copy-status" :class="{'is-error': copyFailed}" role="status">{{ copyStatus }}</p>
+        <p v-if="previewImage.imageUrl" class="copy-status" :class="{'is-error': copyFailed}" role="status">{{ copyStatus ? getText(copyStatus) : '' }}</p>
       </header>
 
       <picture v-show="!previewUnavailable" class="image-preview">
@@ -30,7 +30,7 @@
 
     <main v-else-if="showError" class="error-content">
       <h1>{{ getText('pageTitle_view') }}</h1>
-      <p role="status">{{ showError }}</p>
+      <p role="status">{{ getText(showError) }}</p>
     </main>
   </vn-app>
 </template>
@@ -44,7 +44,7 @@ import {
   isPreviewImageValid,
   sendLargeMessage
 } from 'utils/app';
-import {getText} from 'utils/common';
+import {getText} from 'utils/uiLocale';
 
 export default {
   components: {
@@ -73,7 +73,7 @@ export default {
       try {
         await this.setup();
       } catch (err) {
-        this.showError = getText('error_internalError');
+        this.showError = 'error_internalError';
 
         throw err;
       } finally {
@@ -82,7 +82,6 @@ export default {
     },
 
     setup: async function () {
-      document.documentElement.lang = browser.i18n.getUILanguage() || 'en';
       const storageId = new URL(window.location.href).searchParams.get('id');
 
       if (validateId(storageId)) {
@@ -99,16 +98,11 @@ export default {
 
         if (image) {
           this.previewImage = image;
-
-          document.title = getText('pageTitle', [
-            image.imageFilename || getText('pageTitle_view'),
-            getText('extensionName')
-          ]);
         } else {
-          this.showError = getText('error_sessionExpired');
+          this.showError = 'error_sessionExpired';
         }
       } else {
-        this.showError = getText('error_invalidPageUrl');
+        this.showError = 'error_invalidPageUrl';
       }
     },
 
@@ -150,15 +144,19 @@ export default {
       try {
         await navigator.clipboard.writeText(this.previewImage.imageUrl);
         this.copyFailed = false;
-        this.copyStatus = getText('status_imageLinkCopied');
+        this.copyStatus = 'status_imageLinkCopied';
       } catch {
         this.copyFailed = true;
-        this.copyStatus = getText('error_copyImageLink');
+        this.copyStatus = 'error_copyImageLink';
       }
     }
   },
 
   created: function () {
+    this.$watch(() => getText('pageTitle', [
+      this.previewImage?.imageFilename || getText('pageTitle_view'),
+      getText('extensionName')
+    ]), title => { document.title = title; }, {immediate: true});
     this.initSetup();
   }
 };

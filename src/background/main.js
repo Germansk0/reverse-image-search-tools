@@ -30,6 +30,7 @@ import {
   getStartupState,
   getNetRequestRuleIds,
   getAppTheme,
+  getLargeImageMessage,
   showPage,
   getOpenerTabId,
   addTabRevision
@@ -58,6 +59,7 @@ import {optionKeys, engines, chromeMobileUA, chromeDesktopUA} from 'utils/data';
 import {targetEnv, mv3, releaseBuild} from 'utils/config';
 import {releaseEngines} from 'utils/releaseEngines';
 import {createFeedbackController} from 'utils/feedback';
+import {prepareInterfaceLanguage} from 'utils/localization';
 
 const queue = new Queue({concurrency: 1});
 const feedback = createFeedbackController({
@@ -415,6 +417,7 @@ async function removeAllMenuItems() {
 }
 
 async function createMenu() {
+  await prepareInterfaceLanguage();
   const context = {
     name: 'private',
     active: browser.extension.inIncognitoContext
@@ -618,10 +621,10 @@ async function getMenuItems() {
   return items;
 }
 
-async function openContentView(message, view, {notifyOnUnavailable = true} = {}) {
+async function openContentView(message, view, {notifyOnUnavailable = true, ensureBase = false} = {}) {
   const tabId = message.session.sourceTabId;
 
-  if (!(await hasModule({tabId, module: 'base'}))) {
+  if (!(await hasModule({tabId, module: 'base', insert: ensureBase}))) {
     if (notifyOnUnavailable) await showNotification({messageId: 'error_scriptsNotAllowed'});
     return false;
   }
@@ -630,27 +633,45 @@ async function openContentView(message, view, {notifyOnUnavailable = true} = {})
     await executeScript({files: ['/src/content/script.js'], tabId});
   }
 
+  const request = {id: 'openView', ...message, view};
+  if (ensureBase) {
+    await browser.tabs.sendMessage(tabId, request, {frameId: 0});
+    return true;
+  }
+
   await sendLargeMessage({
     target: 'tab',
     tabId,
     frameId: 0,
-    message: {
-      id: 'openView',
-      ...message,
-      view
-    }
+    message: request
   });
   return true;
 }
+
+const pendingPanelCaptures = new Map();
 
 async function startPanelCapture({captureRequestId, tabId}, sender) {
   if (sender.url !== browser.runtime.getURL('/src/sidepanel/index.html')) return false;
   const tab = await browser.tabs.get(tabId);
   if (!tab.active || !/^(https?|file):/.test(tab.url || '')) return false;
 
-  return openContentView({
-    session: {sourceTabId: tab.id, captureRequestId, capturePageUrl: tab.url}
-  }, 'capture', {notifyOnUnavailable: false});
+  const attempt = {tabId, cancelled: false};
+  const ready = new Promise(resolve => { attempt.ready = resolve; });
+  pendingPanelCaptures.set(captureRequestId, attempt);
+  const timeout = setTimeout(() => attempt.ready(false), 2500);
+  try {
+    const session = {sourceTabId: tabId, captureRequestId, capturePageUrl: tab.url};
+    const opened = await openContentView({session}, 'capture', {
+      ensureBase: true, notifyOnUnavailable: false
+    }).catch(() => false);
+    if (!opened) return false;
+    if (await ready && !attempt.cancelled) return true;
+    await closeCaptureView(tabId, captureRequestId, {messageView: true});
+    return false;
+  } finally {
+    clearTimeout(timeout);
+    pendingPanelCaptures.delete(captureRequestId);
+  }
 }
 
 async function closeCaptureView(tabId, captureRequestId, {messageView = false} = {}) {
@@ -663,33 +684,69 @@ async function sendPanelCaptureResult(captureRequestId, result) {
   await browser.runtime.sendMessage({id: 'panelCaptureResult', captureRequestId, ...result}).catch(() => {});
 }
 
-async function finishPanelCapture({area, session}, tabId) {
+async function prepareCaptureView(tabId, captureRequestId) {
+  return browser.tabs.sendMessage(tabId, {id: 'prepareCapture', captureRequestId}, {frameId: 0});
+}
+
+async function storePanelCapture(image) {
+  return registry.addStorageItem(image, {
+    area: 'memory', expiryTime: 1, receipts: {expected: 1, received: 0}
+  });
+}
+
+async function captureSelectedArea({area, session}, tabId) {
   const {captureRequestId, sourceTabId, capturePageUrl} = session;
   if (tabId !== sourceTabId) return;
-  await closeCaptureView(tabId, captureRequestId);
+
+  const tab = await browser.tabs.get(tabId).catch(() => null);
+  if (!tab?.active || (capturePageUrl && tab.url !== capturePageUrl)) {
+    await closeCaptureView(tabId, captureRequestId);
+    return;
+  }
+
+  try {
+    return await captureFromActiveTab(tab, async sourceIsActive => {
+      const ready = await prepareCaptureView(tabId, captureRequestId);
+      if (ready && await sourceIsActive()) return captureImage(area, tabId, tab.windowId);
+    });
+  } catch (error) {
+    console.warn('Could not capture the selected area', error);
+  }
+}
+
+async function captureFromActiveTab(tab, capture) {
+  let tabChanged = false;
+  const onActivated = info => {
+    if (info.windowId === tab.windowId && info.tabId !== tab.id) tabChanged = true;
+  };
+  async function sourceIsActive() {
+    const current = await browser.tabs.get(tab.id);
+    return !tabChanged && current.active && current.windowId === tab.windowId && current.url === tab.url &&
+      (!current.pendingUrl || current.pendingUrl === tab.url);
+  }
+
+  browser.tabs.onActivated.addListener(onActivated);
+  try {
+    if (!(await sourceIsActive())) return;
+    const image = await capture(sourceIsActive);
+    if (image && await sourceIsActive()) return image;
+  } finally {
+    browser.tabs.onActivated.removeListener(onActivated);
+  }
+}
+
+async function finishPanelCapture(request, tabId) {
+  const {captureRequestId, sourceTabId} = request.session;
+  if (tabId !== sourceTabId) return;
 
   let result = {error: true};
-  let tabChanged = false;
-  const tab = await browser.tabs.get(tabId).catch(() => null);
-  if (tab?.active && tab.url === capturePageUrl) {
-    const onActivated = info => {
-      if (info.windowId === tab.windowId && info.tabId !== tabId) tabChanged = true;
-    };
-    browser.tabs.onActivated.addListener(onActivated);
+  const image = await captureSelectedArea(request, tabId);
+  if (image?.imageDataUrl) {
     try {
-      const image = await captureImage(area, tabId, tab.windowId);
-      const current = await browser.tabs.get(tabId);
-      if (image?.imageDataUrl && !tabChanged && current.active &&
-          current.windowId === tab.windowId && current.url === capturePageUrl) {
-        const storageId = await registry.addStorageItem(image, {
-          area: 'memory', expiryTime: 1, receipts: {expected: 1, received: 0}
-        });
-        result = {storageId};
-      }
+      const storageId = await storePanelCapture(image);
+      result = {storageId};
     } catch (error) {
-      console.warn('Could not capture the selected area', error);
-    } finally {
-      browser.tabs.onActivated.removeListener(onActivated);
+      console.warn('Could not store the selected area', error);
     }
   }
   await sendPanelCaptureResult(captureRequestId, result);
@@ -1113,7 +1170,7 @@ async function getRequiredUserAgent({engine, assetType} = {}) {
   }
 }
 
-async function execEngine(tabId, engine, taskId) {
+async function execEngine(tabId, engine, taskId, documentId) {
   if (['bing'].includes(engine)) {
     await insertCSS({files: [`/src/engines/css/${engine}.css`], tabId});
   }
@@ -1122,10 +1179,10 @@ async function execEngine(tabId, engine, taskId) {
     func: taskId => (self.taskId = taskId),
     args: [taskId],
     code: `self.taskId = '${taskId}'`,
-    tabId
+    tabId, documentId
   });
-  await executeScript({files: ['/src/commons-engine/script.js'], tabId});
-  await executeScript({files: [`/src/engines/${engine}/script.js`], tabId});
+  await executeScript({files: ['/src/commons-engine/script.js'], tabId, documentId});
+  await executeScript({files: [`/src/engines/${engine}/script.js`], tabId, documentId});
 }
 
 async function searchClickTarget(session, {onUnavailable} = {}) {
@@ -1245,7 +1302,7 @@ async function onContextMenuItemClick(info, tab) {
       ) {
         await showNotification({messageId: 'error_scriptsNotAllowed'});
       } else {
-        await openContentView({session}, 'capture');
+        await openContentView({session: {...session, capturePageUrl: tab.url}}, 'capture');
       }
     } else {
       await searchContextImage(info, session);
@@ -1387,11 +1444,13 @@ async function setContextMenu() {
 }
 
 async function setBrowserAction() {
+  await prepareInterfaceLanguage();
   const action = mv3 ? browser.action : browser.browserAction;
   await action.setPopup({popup: ''});
   await action.setTitle({title: getText('extensionName')});
   if (globalThis.chrome?.sidePanel?.setPanelBehavior) {
-    await chrome.sidePanel.setPanelBehavior({openPanelOnActionClick: true});
+    // Let action.onClicked grant activeTab before it opens the side panel.
+    await chrome.sidePanel.setPanelBehavior({openPanelOnActionClick: false});
   }
 }
 
@@ -1433,8 +1492,19 @@ async function processMessage(request, sender) {
     );
   } else if (request.id === 'startPanelCapture') {
     return startPanelCapture(request, sender).catch(() => false);
+  } else if (request.id === 'panelCaptureReady') {
+    const attempt = pendingPanelCaptures.get(request.captureRequestId);
+    if (attempt && attempt.tabId === sender.tab?.id && sender.frameId > 0 &&
+        new URL(sender.url).pathname === '/src/capture/index.html') {
+      attempt.ready(true);
+    }
   } else if (request.id === 'cancelPanelCapture') {
     if (sender.url === browser.runtime.getURL('/src/sidepanel/index.html')) {
+      const attempt = pendingPanelCaptures.get(request.captureRequestId);
+      if (attempt && attempt.tabId === request.tabId) {
+        attempt.cancelled = true;
+        attempt.ready(false);
+      }
       await closeCaptureView(request.tabId, request.captureRequestId, {messageView: true});
     }
   } else if (request.id === 'cancelView') {
@@ -1483,15 +1553,13 @@ async function processMessage(request, sender) {
       await finishPanelCapture(request, tabId);
       return;
     }
-    browser.tabs.sendMessage(
-      tabId,
-      {id: 'closeView', view: 'capture'},
-      {frameId: 0}
-    );
 
-    const image = await captureImage(request.area, tabId);
-
-    initSearch(request.session, image);
+    const image = await captureSelectedArea(request, tabId);
+    if (image) {
+      await initSearch(request.session, image);
+    } else {
+      await showNotification({messageId: 'panel_captureFailed'});
+    }
   } else if (request.id === 'pageParseSubmit') {
     if (
       request.session.sessionOrigin === 'action' &&
@@ -1537,9 +1605,16 @@ async function processMessage(request, sender) {
     const imageDataUrl = imageBlob && (await blobToDataUrl(imageBlob));
     return Promise.resolve(imageDataUrl);
   } else if (request.id === 'notification') {
-    showNotification({
-      message: request.message,
-      messageId: request.messageId,
+    let message = request.message;
+    if (request.engine && request.messageId) {
+      await prepareInterfaceLanguage();
+      message = request.messageId === 'error_invalidImageSize'
+        ? getLargeImageMessage(request.engine, request.maxSize)
+        : getText(request.messageId, getText(`engineName_${request.engine}`));
+    }
+    await showNotification({
+      message,
+      messageId: request.engine ? undefined : request.messageId,
       title: request.title,
       type: request.type
     });
@@ -1593,7 +1668,31 @@ async function processMessage(request, sender) {
       const task = await registry.getStorageItem({storageId: taskIndex.taskId});
       if (task?.search.isExec && engines[task.search.engine] &&
           getAvailableEngines([task.search.engine]).length) {
-        execEngine(sender.tab.id, task.search.engine, taskIndex.taskId);
+        if (task.search.engine === 'chatgpt') {
+          if (sender.frameId !== 0 || !await registry.deleteTaskRegistryItem({
+            taskId: taskIndex.taskId, tabId: sender.tab.id
+          })) return;
+          // Claim the destination document once, even across a reload or worker restart.
+          const destination = new URL(sender.url);
+          const freshChat = destination.origin === 'https://chatgpt.com' && destination.pathname === '/';
+          if (freshChat && sender.documentId) {
+            try {
+              await execEngine(sender.tab.id, task.search.engine, taskIndex.taskId, sender.documentId);
+              return;
+            } catch {
+              // The destination may have closed or navigated before injection.
+            }
+          }
+          for (const storageId of [taskIndex.taskId, task.imageId, task.tabSetupDataId]) {
+            await registry.saveStorageItemReceipt({storageId});
+          }
+          await showNotification({
+            message: getText(freshChat ? 'error_engine' : 'error_engineSignIn', 'ChatGPT'),
+            type: 'chatgptError'
+          });
+        } else {
+          execEngine(sender.tab.id, task.search.engine, taskIndex.taskId);
+        }
       }
     }
   } else if (request.id === 'optionChange') {
@@ -1678,6 +1777,9 @@ async function onOptionChange() {
 }
 
 async function onStorageChange(changes, area) {
+  if (area === 'local' && changes.interfaceLanguage) {
+    await setupUI({notifyOtherInstance: false});
+  }
   if (await isStorageReady({area: mv3 ? 'session' : 'local'})) {
     const menuChangeEvent = encodeStorageData('menuChangeEvent', {
       name: 'private',
@@ -1813,11 +1915,11 @@ function addTabReplacedListener() {
   }
 }
 
-async function setupUI() {
+async function setupUI({notifyOtherInstance = true} = {}) {
   const items = [setBrowserAction];
 
   if (await isContextMenuSupported()) {
-    items.push(setContextMenu);
+    items.push(notifyOtherInstance ? setContextMenu : createMenu);
   }
 
   await queue.addAll(items);
@@ -1863,6 +1965,7 @@ async function setup({event = ''} = {}) {
 }
 
 function init() {
+  prepareInterfaceLanguage();
   addContextMenuListener();
   addActionListener();
   addMessageListener();

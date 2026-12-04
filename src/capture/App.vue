@@ -1,7 +1,7 @@
 <template>
   <vn-app :class="appClasses">
     <div class="capture-layout">
-      <div ref="canvasWrap" class="canvas-wrap">
+      <div class="canvas-wrap">
         <canvas id="canvas"></canvas>
       </div>
       <div v-if="captureOpen" class="capture-toolbar" role="group" :aria-label="getText('snackbarMessage_imageCapture')">
@@ -22,7 +22,7 @@ import Cropper from 'cropperjs';
 import {App} from 'vueton';
 
 import {validateId} from 'utils/app';
-import {getText} from 'utils/common';
+import {getText} from 'utils/uiLocale';
 
 export default {
   components: {
@@ -54,8 +54,6 @@ export default {
     getText,
 
     setup: async function () {
-      document.title = getText('snackbarMessage_imageCapture');
-      document.documentElement.lang = browser.i18n.getUILanguage() || 'en';
       if (this.$env.isFirefox) {
         browser.runtime.onMessage.addListener(this.onMessage);
 
@@ -142,19 +140,8 @@ export default {
         return;
       }
 
-      this.$refs.canvasWrap.addEventListener(
-        'transitionend',
-        () => {
-          browser.runtime.sendMessage({
-            id: 'imageCaptureSubmit',
-            session,
-            area
-          });
-        },
-        {capture: true, once: true}
-      );
-
       this.hideCapture();
+      browser.runtime.sendMessage({id: 'imageCaptureSubmit', session, area});
     },
 
     getCaptureArea: function () {
@@ -164,6 +151,13 @@ export default {
       area.left += 4;
 
       return area;
+    },
+
+    notifyCaptureReady() {
+      if (!this.captureOpen || !this.forPanel) return;
+      browser.runtime.sendMessage({
+        id: 'panelCaptureReady', captureRequestId: this.$options.rawData.session.captureRequestId
+      }).catch(() => {});
     },
 
     showCapture: function () {
@@ -186,11 +180,14 @@ export default {
           toggleDragModeOnDblclick: false,
           minCropBoxWidth: 1,
           minCropBoxHeight: 1,
+          ready: this.notifyCaptureReady,
           crop: () => {
             const area = this.cropper?.getCropBoxData();
             this.hasCaptureArea = Boolean(area?.width && area.height);
           }
         });
+      } else if (this.cropper.ready) {
+        this.$nextTick(this.notifyCaptureReady);
       }
     },
 
@@ -205,6 +202,7 @@ export default {
   },
 
   mounted: function () {
+    this.$watch(() => getText('snackbarMessage_imageCapture'), title => { document.title = title; }, {immediate: true});
     window.addEventListener('keydown', this.onEscape, true);
     this.setup();
   },
@@ -284,7 +282,6 @@ body {
 }
 
 .canvas-hidden .canvas-wrap {
-  transition: opacity 0.001s;
   opacity: 0;
 }
 

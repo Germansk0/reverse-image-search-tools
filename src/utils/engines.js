@@ -3,11 +3,9 @@ import {v4 as uuidv4} from 'uuid';
 import {
   convertProcessedImage,
   getMaxImageUploadSize,
-  getLargeImageMessage,
   sendLargeMessage
 } from 'utils/app';
 import {
-  getText,
   dataUrlToBlob,
   waitForDocumentLoad,
   makeDocumentVisible,
@@ -69,14 +67,12 @@ async function unsetUserAgent(storageIds) {
   });
 }
 
-function showEngineError({message, errorId, engine}) {
-  if (!message) {
-    message = getText(errorId, getText(`engineName_${engine}`));
-  }
-
+function showEngineError({errorId, engine, maxSize}) {
   browser.runtime.sendMessage({
     id: 'notification',
-    message,
+    messageId: errorId,
+    engine,
+    maxSize,
     type: `${engine}Error`
   });
 }
@@ -178,7 +174,8 @@ async function initSearch(
 
       const params = {engine};
       if (err.name === 'EngineError') {
-        params.message = err.message;
+        params.errorId = err.message;
+        params.maxSize = err.maxSize;
       } else {
         params.errorId = 'error_engine';
       }
@@ -275,9 +272,10 @@ async function searchPinterest({image, bookmark} = {}) {
 }
 
 class EngineError extends Error {
-  constructor(message) {
-    super(message);
+  constructor(errorId, {maxSize} = {}) {
+    super(errorId);
     this.name = 'EngineError';
+    this.maxSize = maxSize;
   }
 }
 
@@ -295,7 +293,7 @@ async function prepareImageForUpload({
       image = await convertProcessedImage(image, {newType, maxSize, setBlob});
 
       if (!image) {
-        throw new EngineError(getLargeImageMessage(engine, maxSize));
+        throw new EngineError('error_invalidImageSize', {maxSize});
       }
     } else {
       if (setBlob) {
@@ -347,11 +345,7 @@ async function waitForCanvasAccess({
             id: 'showOverlay',
             message: {
               overlayType: 'dialog',
-              dialogTitle: getText('dialogTitle_permissionNeeded'),
-              dialogText: getText(
-                'dialogText_CanvasAccessNeeded',
-                getText(`engineName_${engine}`)
-              )
+              engine
             }
           });
         }
@@ -361,11 +355,7 @@ async function waitForCanvasAccess({
         cleanup();
 
         if (throwError) {
-          reject(
-            new EngineError(
-              getText('error_noCanvasAccess', getText(`engineName_${engine}`))
-            )
-          );
+          reject(new EngineError('error_noCanvasAccess'));
         } else {
           resolve();
         }

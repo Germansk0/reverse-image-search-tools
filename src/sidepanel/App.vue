@@ -22,7 +22,7 @@
         </div>
         <p id="drop-hint" class="sidebar-privacy">{{ getText('panel_dropHint') }}</p>
 
-        <p v-if="!hasSource" :class="sourceStatusClass" role="status">{{ sourceProgress || selectionNotice }}</p>
+        <p v-if="!hasSource" :class="sourceStatusClass" role="status">{{ sourceStatus }}</p>
 
         <form class="image-link-form" @submit.prevent="submitImageUrl">
           <label for="sidebar-image-url">{{ getText('panel_imageLink') }}</label>
@@ -55,8 +55,8 @@
         </div>
       </section>
 
-      <p v-if="hasSource" :class="sourceStatusClass" role="status">{{ sourceProgress || selectionNotice }}</p>
-      <p v-if="settingsError" class="selection-notice" role="status">{{ settingsError }}</p>
+      <p v-if="hasSource" :class="sourceStatusClass" role="status">{{ sourceStatus }}</p>
+      <p v-if="settingsError" class="selection-notice" role="status">{{ getText('panel_openSettingsFailed') }}</p>
       <div v-show="hasSource" class="sidebar-controls">
         <button v-if="engines.length" id="engine-selector-button" ref="selectorButton" type="button" class="ui-button engine-selector-button" :class="{'ui-primary recovery-button': !searchableEngines.length && !uploadInstead}" :disabled="processing" aria-haspopup="dialog" @click="openSelector">
           <span v-if="!selectedEngines.length">{{ getText('panel_chooseEngines') }}</span>
@@ -81,7 +81,7 @@
           <p id="bulk-confirm-title" role="status">{{ getText('panel_confirmTabs', String(maxSearchTabs)) }}</p>
           <div><button type="button" class="ui-button ui-quiet" @click="cancelBulkSearch">{{ getText('buttonLabel_cancel') }}</button><button ref="confirmBulkButton" type="button" class="ui-button ui-primary" @click="startSearch">{{ getText('panel_openTabs') }}</button></div>
         </div>
-        <p class="search-feedback" :class="{'is-error': searchFeedbackIsError, 'visually-hidden': !searchFeedback}" role="status">{{ searchFeedback || (searchInProgress ? getText('status_searchingImages') : '') }}</p>
+        <p class="search-feedback" :class="{'is-error': searchFeedbackIsError, 'visually-hidden': !searchFeedback}" role="status">{{ searchFeedbackText || (searchInProgress ? getText('status_searchingImages') : '') }}</p>
         <a v-if="$env.isChrome && searchFeedbackIsError" class="ui-button ui-link report-problem" :href="feedbackUrl" target="_blank" rel="noopener noreferrer">{{ getText('feedback_reportProblem') }}</a>
         <p v-if="searchableEngines.length && !searchComplete && !bulkConfirmOpen" id="sidebar-privacy" class="sidebar-privacy">
           <span v-if="maxSearchTabs > 1">{{ getText('panel_upToTabs', String(maxSearchTabs)) }} · </span>{{ getText('panel_searchPrivacy') }}
@@ -100,7 +100,7 @@
       <label v-if="engineSearchVisible" for="engine-search" class="visually-hidden">{{ getText('panel_filterEnabled') }}</label>
       <input v-if="engineSearchVisible" id="engine-search" ref="engineSearch" v-model="engineQuery" class="ui-input engine-search" type="search" :placeholder="getText('panel_filterEngines')" autocomplete="off" @input="$refs.engineChoices.scrollTop = 0" />
       <p v-if="selectionSaveFailed" class="selection-save-error" role="status">{{ getText('panel_selectionNotSaved') }} <button type="button" class="ui-button ui-link" @click="retrySelection">{{ getText('ui_retry') }}</button></p>
-      <p v-if="settingsError" class="selection-save-error" role="status">{{ settingsError }}</p>
+      <p v-if="settingsError" class="selection-save-error" role="status">{{ getText('panel_openSettingsFailed') }}</p>
       <label v-if="engines.length > 1" class="engine-row select-all"><input ref="allEnginesControl" class="ui-check" type="checkbox" :checked="allSelected" :indeterminate.prop="someSelected" @change="setAllEngines($event.target.checked)" /><span>{{ getText('optionValue_searchAllEnginesContextMenu_main') }}</span><span v-if="engineQuery.trim()" class="row-count">{{ engines.length }}</span></label>
       <div ref="engineChoices" class="engine-choices" role="group" :aria-label="getText('panel_availableEngines')">
         <div v-if="!visibleEngines.length" class="engine-no-results">
@@ -113,7 +113,10 @@
             <input class="ui-check" type="checkbox" :checked="selectedEngines.includes(engine)" :aria-describedby="unavailableLinkEngines.includes(engine) ? `link-requirement-${engine}` : undefined" @change="setEngineSelected(engine, $event.target.checked)" />
             <img :src="getEngineIcon(engine, {variant:theme})" alt="" @error="$event.target.hidden = true" />
             <span class="engine-label">
-              <span class="engine-name">{{ getText(`menuItemTitle_${engine}`) }}</span>
+              <span class="engine-title">
+                <span class="engine-name">{{ getText(`menuItemTitle_${engine}`) }}</span>
+                <small v-if="engine === 'chatgpt'" class="ui-beta-badge">{{ getText('ui_beta') }}</small>
+              </span>
               <small v-if="unavailableLinkEngines.includes(engine)" :id="`link-requirement-${engine}`" class="engine-requirement" aria-hidden="true">{{ getText('panel_uploadOnly') }}</small>
             </span>
           </label>
@@ -143,8 +146,8 @@ import {
   getAppTheme,
   requestClipboardReadPermission
 } from 'utils/app';
+import {getText} from 'utils/uiLocale';
 import {
-  getText,
   getActiveTab,
   getBrowserVersion,
   dataUrlToBlob
@@ -188,11 +191,11 @@ export default {
       urlPreviewController: null,
       previewImages: null,
       previewIndex: 0,
-      selectionNotice: '',
+      selectionNotice: null,
       sourceProgress: '',
       settingsOpening: false,
-      settingsError: '',
-      searchFeedback: '',
+      settingsError: false,
+      searchFeedback: null,
       searchFeedbackIsError: false,
       lastSearchEngines: [],
       bulkConfirmOpen: false,
@@ -312,6 +315,24 @@ export default {
       if (this.sourceProgress) return 'source-progress';
       return this.selectionNotice ? 'selection-notice' : 'visually-hidden';
     },
+    sourceStatus: function () {
+      if (this.sourceProgress) return this.getText(this.sourceProgress);
+      if (!this.selectionNotice) return '';
+      const {key, skipped, hasPrevious} = this.selectionNotice;
+      const notice = this.getText(key, skipped ? String(skipped) : undefined);
+      return hasPrevious ? `${notice} ${this.getText('panel_previousSelection')}` : notice;
+    },
+    searchFeedbackText: function () {
+      if (!this.searchFeedback) return '';
+      const {key, openedKey, count, incomplete = []} = this.searchFeedback;
+      const opened = openedKey ? this.getText(openedKey, String(count)) : '';
+      if (!incomplete.length) return opened || this.getText(key);
+      const names = incomplete.map(engine => this.getText(`engineName_${engine}`));
+      const incompleteLabel = names.length > 2
+        ? this.formatEngineList([...names.slice(0, 2), this.getText('ui_moreCount', String(names.length - 2))])
+        : this.formatEngineList(names);
+      return this.getText(key, opened ? [opened, incompleteLabel] : incompleteLabel);
+    },
     searchComplete: function () {
       return this.lastSearchEngines.length > 0 &&
         this.lastSearchEngines.length === this.searchableEngines.length &&
@@ -340,27 +361,28 @@ export default {
       if (!this.startProcessing()) return;
       const id = crypto.randomUUID();
       this.panelCapture = {id, stage: 'opening'};
-      this.selectionNotice = '';
+      this.selectionNotice = null;
       this.$nextTick(() => this.$refs.captureCancelButton?.focus());
 
       const tab = await getActiveTab({currentWindow: true}).catch(() => null);
       if (this.panelCapture?.id !== id) return;
       if (!Number.isInteger(tab?.id) || tab.id < 0) {
-        this.finishPanelCapture(id, this.getText('panel_captureNoPage'));
+        this.finishPanelCapture(id, 'panel_captureNoPage');
         return;
       }
       this.panelCapture.tabId = tab.id;
       this.panelCapture.windowId = tab.windowId;
+      this.panelCapture.pageUrl = tab.url;
 
       const opened = await browser.runtime.sendMessage({
         id: 'startPanelCapture', captureRequestId: id, tabId: tab.id
       }).catch(() => false);
       if (this.panelCapture?.id !== id) {
-        if (opened) this.requestCaptureClose(id, tab.id);
+        if (opened === true) this.requestCaptureClose(id, tab.id);
         return;
       }
       if (!opened) {
-        this.finishPanelCapture(id, this.getText('panel_captureUnavailable'));
+        this.finishPanelCapture(id, 'panel_captureUnavailable');
         return;
       }
       if (this.panelCapture.stage === 'opening') this.panelCapture.stage = 'selecting';
@@ -384,25 +406,27 @@ export default {
       if (this.panelCapture?.id !== id) return;
       this.panelCapture = null;
       this.stopProcessing();
-      this.selectionNotice = notice;
+      this.setSelectionNotice(notice);
       this.$nextTick(() => this.$refs.captureSourceButton?.focus());
     },
 
     onCaptureTabActivated: function ({tabId, windowId}) {
       const capture = this.panelCapture;
       if (capture && capture.windowId === windowId && capture.tabId !== tabId) {
-        this.cancelPanelCapture(this.getText('panel_captureTabChanged'));
+        this.cancelPanelCapture('panel_captureTabChanged');
       }
     },
 
     onCaptureTabUpdated: function (tabId, changes) {
-      if (this.panelCapture?.tabId === tabId && (changes.url || changes.status === 'loading')) {
-        this.cancelPanelCapture(this.getText('panel_capturePageChanged'));
+      const capture = this.panelCapture;
+      if (capture?.tabId === tabId && ((changes.url && changes.url !== capture.pageUrl) ||
+          (changes.status === 'loading' && capture.stage === 'selecting'))) {
+        this.cancelPanelCapture('panel_capturePageChanged');
       }
     },
 
     onCaptureTabRemoved: function (tabId) {
-      if (this.panelCapture?.tabId === tabId) this.cancelPanelCapture(this.getText('panel_captureTabClosed'));
+      if (this.panelCapture?.tabId === tabId) this.cancelPanelCapture('panel_captureTabClosed');
     },
 
     onCapturePageHide: function () {
@@ -434,12 +458,12 @@ export default {
         this.showPreviewImages([new File([blob], `${this.getText('panel_pageCapture')}.png`, {type: blob.type})]);
         this.$nextTick(this.focusReadyAction);
       } catch {
-        this.finishPanelCapture(id, this.getText('panel_captureFailed'));
+        this.finishPanelCapture(id, 'panel_captureFailed');
       }
     },
 
     resetSearchFeedback: function ({keepLastSearch = false} = {}) {
-      this.searchFeedback = '';
+      this.searchFeedback = null;
       this.searchFeedbackIsError = false;
       if (!keepLastSearch) this.lastSearchEngines = [];
     },
@@ -453,7 +477,7 @@ export default {
         const tab = await getActiveTab({currentWindow: true}).catch(() => null);
         if (!Number.isInteger(tab?.id) || tab.id < 0) {
           this.searchFeedbackIsError = true;
-          this.searchFeedback = this.getText('panel_noActiveTab');
+          this.searchFeedback = {key: 'panel_noActiveTab'};
           return;
         }
         const sourceTabId = tab.id;
@@ -471,7 +495,7 @@ export default {
             images = await processImages(files);
             if (!images || images.length !== files.length) {
               this.searchFeedbackIsError = true;
-              this.searchFeedback = this.getText('panel_prepareFailed');
+              this.searchFeedback = {key: 'panel_prepareFailed'};
               return;
             }
           }
@@ -490,33 +514,29 @@ export default {
         });
 
         const incomplete = [...new Set([...(result?.failed || []), ...(result?.unsupported || [])])];
-        const names = incomplete.map(item => this.getText(`engineName_${item}`));
-        const incompleteLabel = names.length > 2 ? this.formatEngineList([...names.slice(0, 2), this.getText('ui_moreCount', String(names.length - 2))]) : this.formatEngineList(names);
         if (result?.accepted === false) {
           this.searchFeedbackIsError = true;
-          this.searchFeedback = incompleteLabel
-            ? this.getText('panel_enginesUnconfirmed', incompleteLabel)
-            : this.getText('panel_searchFailed');
+          this.searchFeedback = {key: incomplete.length ? 'panel_enginesUnconfirmed' : 'panel_searchFailed', incomplete};
           return;
         }
         if (typeof result?.openedCount === 'number') {
           const count = result.openedCount;
           if (count > 0) this.lastSearchEngines = [...engine];
-          const opened = this.getText(result.grouped ? (count === 1 ? 'panel_openedOneGrouped' : 'panel_openedGrouped') : (count === 1 ? 'panel_openedOne' : 'panel_openedTabs'), String(count));
-          if (incompleteLabel) {
-            this.searchFeedbackIsError = true;
-            this.searchFeedback = this.getText('panel_partialResults', [opened, incompleteLabel]);
-          } else {
-            this.searchFeedback = opened;
-          }
+          const openedKey = result.grouped ? (count === 1 ? 'panel_openedOneGrouped' : 'panel_openedGrouped') : (count === 1 ? 'panel_openedOne' : 'panel_openedTabs');
+          this.searchFeedbackIsError = incomplete.length > 0;
+          this.searchFeedback = {key: 'panel_partialResults', openedKey, count, incomplete};
         } else {
-          this.searchFeedback = this.getText('panel_searchRequested');
+          this.searchFeedback = {key: 'panel_searchRequested'};
         }
       } catch (err) {
         this.searchFeedbackIsError = true;
-        this.searchFeedback = this.getText('panel_searchUnconfirmed');
+        this.searchFeedback = {key: 'panel_searchUnconfirmed'};
         console.error('Could not send search', err);
       }
+    },
+
+    setSelectionNotice: function (key, {skipped = 0, hasPrevious = false} = {}) {
+      this.selectionNotice = key ? {key, skipped, hasPrevious} : null;
     },
 
     startProcessing: function (progress = '') {
@@ -560,7 +580,7 @@ export default {
       if (url) {
         this.acceptImageUrl(url);
       } else {
-        this.selectionNotice = this.getText('panel_dropFailed');
+        this.setSelectionNotice('panel_dropFailed');
       }
     },
 
@@ -594,21 +614,21 @@ export default {
     },
 
     onPasteButtonClick: async function () {
-      if (!this.startProcessing(this.getText('panel_readingClipboard'))) return;
+      if (!this.startProcessing('panel_readingClipboard')) return;
       let content;
-      this.selectionNotice = '';
+      this.selectionNotice = null;
       try {
         if (!(await requestClipboardReadPermission())) {
-          this.selectionNotice = this.getText('panel_clipboardDenied');
+          this.setSelectionNotice('panel_clipboardDenied');
           return;
         }
         // Read one extra file so an oversized batch can be reported.
         content = await getClipboardContent({maxFiles: 4, includeText: true});
         if (!content?.files.length && !isValidWebUrl(content?.text)) {
-          this.selectionNotice = this.getText('panel_clipboardEmpty');
+          this.setSelectionNotice('panel_clipboardEmpty');
         }
       } catch {
-        this.selectionNotice = this.getText('panel_clipboardFailed');
+        this.setSelectionNotice('panel_clipboardFailed');
       } finally {
         this.stopProcessing();
         if (this.selectionNotice && document.activeElement === document.body) {
@@ -780,7 +800,7 @@ export default {
     },
 
     acceptFiles: async function (files) {
-      if (!files.length || !this.startProcessing(this.getText('panel_preparingImages'))) return;
+      if (!files.length || !this.startProcessing('panel_preparingImages')) return;
       const previous = this.previewImages;
       const uploadButton = this.$refs.uploadInsteadButton;
       const usingUploadButton = document.activeElement === uploadButton;
@@ -800,10 +820,10 @@ export default {
       try {
         if (!files.length) return;
         this.bulkConfirmOpen = false;
-        this.selectionNotice = '';
-        const previousSelection = this.hasSource ? ` ${this.getText('panel_previousSelection')}` : '';
+        this.selectionNotice = null;
+        const hasPrevious = this.hasSource;
         if (files.length > 3) {
-          this.selectionNotice = this.getText('panel_maxImages') + previousSelection;
+          this.setSelectionNotice('panel_maxImages', {hasPrevious});
           return;
         }
 
@@ -812,28 +832,28 @@ export default {
 
         if (images && images.length < files.length) {
           const skipped = files.length - images.length;
-          this.selectionNotice = this.getText(skipped === 1 ? 'panel_skippedOne' : 'panel_skippedFiles', String(skipped));
+          this.setSelectionNotice(skipped === 1 ? 'panel_skippedOne' : 'panel_skippedFiles', {skipped});
         }
 
         if (!images) {
           const message = [...files].some(file => file.size > 300 * 1024 * 1024)
-            ? this.getText('panel_imageTooLarge')
-            : this.getText('panel_invalidFile');
-          this.selectionNotice = message + previousSelection;
+            ? 'panel_imageTooLarge'
+            : 'panel_invalidFile';
+          this.setSelectionNotice(message, {hasPrevious});
         }
       } catch (err) {
-        this.selectionNotice = this.getText('panel_readFilesFailed');
+        this.setSelectionNotice('panel_readFilesFailed');
       }
     },
 
     showOptions: async function () {
       if (this.settingsOpening) return;
       this.settingsOpening = true;
-      this.settingsError = '';
+      this.settingsError = false;
       try {
         await showOptionsPage({reuseTab: true});
       } catch (error) {
-        this.settingsError = this.getText('panel_openSettingsFailed');
+        this.settingsError = true;
         console.error('Could not open Settings', error);
       } finally {
         this.settingsOpening = false;
@@ -847,7 +867,7 @@ export default {
         this.urlDraft = '';
         this.resetSearchFeedback();
         this.addPreviewImages(images);
-        this.selectionNotice = '';
+        this.selectionNotice = null;
       }
     },
 
@@ -880,7 +900,7 @@ export default {
 
     useImageUrl: function (url) {
       if (this.processing) return;
-      this.selectionNotice = '';
+      this.selectionNotice = null;
       if (url) this.removePreviewImages();
       this.imageUrl = url;
       this.searchModeAction = url ? 'url' : 'browse';
@@ -928,8 +948,8 @@ export default {
       this.bulkConfirmOpen = false;
       this.urlDraft = '';
       this.linkValidationRequested = false;
-      this.selectionNotice = '';
-      this.settingsError = '';
+      this.selectionNotice = null;
+      this.settingsError = false;
       this.$nextTick(() => {
         if (clearingLink) this.focusImageUrlInput();
         else this.$refs.chooseImageButton?.focus();
@@ -1024,7 +1044,9 @@ export default {
   },
 
   created: function () {
-    document.title = getText('extensionName');
+    this.$watch(() => getText('extensionName'), title => {
+      document.title = title;
+    }, {immediate: true});
     this.urlPreviewController = markRaw(createUrlPreviewController({
       onState: ({src, status}) => {
         this.urlPreviewSrc = src;
@@ -1309,7 +1331,8 @@ html, body {
 .engine-row:focus-within {background: var(--ui-subtle)}
 .engine-row:has(input:checked) {background: var(--ui-hover)}
 .engine-row img {width: 16px; height: 16px; object-fit: contain; flex: none}
-.engine-name {display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; line-height: 1.2}
+.engine-title {display: flex; align-items: center; flex-wrap: wrap; gap: 2px 6px}
+.engine-name {max-width: 100%; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; line-height: 1.2}
 .row-count {margin-inline-start: auto; white-space: nowrap; color: var(--ui-muted); font-size: 12px}
 .select-all {flex: none; background: var(--ui-subtle)}
 .engine-requirement {display: block; color: var(--ui-muted); font-size: 11px; line-height: 1.25}
@@ -1326,6 +1349,7 @@ html, body {
 .engine-search ~ .engine-choices {flex: 1}
 .engine-choice-grid {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: var(--ui-control-height); gap: 4px}
 .engine-choice-grid:has(.engine-requirement) {grid-auto-rows: calc(var(--ui-control-height) + 6px)}
+.engine-choice-grid:has(.ui-beta-badge) {grid-auto-rows: minmax(var(--ui-control-height), 1fr)}
 .engine-choice-grid.single-choice {grid-template-columns: minmax(0, 1fr)}
 .engine-choice-grid .engine-row {min-width: 0; padding-block: 4px}
 .dialog-done {flex: none}

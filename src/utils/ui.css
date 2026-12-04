@@ -34,6 +34,17 @@
   --ui-notice: #ffcfaa;
 }
 
+.ui-beta-badge {
+  flex: none;
+  padding: 1px 5px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: var(--ui-surface);
+  color: var(--ui-accent);
+  font: 650 11px/1.2 var(--ui-font);
+  white-space: nowrap;
+}
+
 .ui-button,
 .ui-input {
   box-sizing: border-box;

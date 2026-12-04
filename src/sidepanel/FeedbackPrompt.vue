@@ -66,14 +66,14 @@
       role="status"
     >
       {{
-        error || getText(pendingScore ? 'feedback_opening' : 'feedback_saving')
+        getText(error || (pendingScore ? 'feedback_opening' : 'feedback_saving'))
       }}
     </p>
   </section>
 </template>
 
 <script>
-import {getText} from 'utils/common';
+import {getText} from 'utils/uiLocale';
 
 export default {
   emits: ['dismissed'],
@@ -166,7 +166,7 @@ export default {
         if (!opened) throw new Error('Destination unavailable');
         this.candidate = false;
       } catch {
-        this.error = getText('feedback_openError');
+        this.error = 'feedback_openError';
       } finally {
         this.busy = false;
         this.pendingScore = 0;
@@ -192,7 +192,7 @@ export default {
         this.candidate = false;
         this.$emit('dismissed');
       } catch {
-        this.error = getText('feedback_saveError');
+        this.error = 'feedback_saveError';
       } finally {
         this.busy = false;
         if (this.error)

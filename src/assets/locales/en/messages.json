@@ -41,14 +41,14 @@
     "message": "Write a Chrome Web Store review"
   },
   "storeDesc": {
-    "message": "Use this reverse image search Chrome extension to trace a photo to its source, identify a product from a screenshot, or compare visual matches. Preview a crop in the Chrome side panel and send it to the providers you choose.\n\n10 search engines, 4 enabled by default\n✅ Google Lens, Bing Visual Search, Yandex Images, and TinEye are enabled and selected on a fresh install.\n✅ Open Settings and choose More search engines to enable any of the six optional providers for your first search.\n✅ Try Baidu or Sogou to search a different index, or use SauceNAO to trace an illustration to its source.\n✅ Try Pinterest for ideas and check SHEIN and Wildberries for products that look like an item in a photo.\n✅ Turn search engines on or off and reorder them in Settings. Your preferences carry over after updating.\n✅ Choose one, several, or all enabled engines. Each opens results in its own tab so you can compare them.\n\nSearch by picture with a right-click\n⚡ Right-click an image on a web page and select an engine from the extension menu to search it.\n⚡ Choose Search all engines to run the same lookup with all enabled providers from the submenu.\n⚡ Choose Open image to inspect the picture by itself in a separate tab before running a lookup.\n⚡ On a fresh install, the extension looks for nearby images and sizes of the photo you clicked.\n\nScreenshot image search\n✂️ Click the extension icon in the toolbar to open the Chrome side panel next to the current page.\n✂️ Choose Capture area and draw a rectangle around the part of the visible page you want to check.\n✂️ Leave out captions, menus, and clutter to keep the crop focused on the item you want to search.\n✂️ Select Use screenshot, check the crop preview, and click Search by image after choosing your engines.\n✂️ If Capture area is missing, paste or upload a screenshot you took and search it from the panel.\n\nSearch by photo, clipboard, or URL\n⬆️ Click Choose file to add a saved image or screenshot. Check the preview and pick the providers you want to use.\n⬆️ Drag and drop up to three files in the side panel. Click the thumbnails to review them before you run a search.\n⬆️ Paste a copied image or direct link from your clipboard. The Paste button may ask for access to your clipboard.\n⬆️ Enter a direct HTTP or HTTPS address in Image link, then select Preview image to confirm it’s the right picture.\n⬆️ If the link preview fails to load, you can still search by URL with a provider that supports this type of link.\n⬆️ If an engine is marked Image file only, save the image and click Choose file to run a check with the same provider.\n\nWhat to look for in the results\n⭐ Find the source of an image by checking page dates, captions, and credits on pages that show the same photo.\n⭐ Follow the credit back to a publisher or creator and check how they describe, date, and present the picture.\n⭐ Find a higher-resolution image by comparing the dimensions of copies on several matching pages and listings.\n⭐ Find similar images and note whether the matches show the same subject, an alternate crop, or a second view.\n⭐ Try a second provider if the first set of results shows too few matches or misses details that interest you.\n⭐ Use product search by image to match an item from a saved photo, a listing picture, or a cropped screenshot.\n⭐ Compare a product’s shape and pattern across vendors to tell a close match from the exact item you’re after.\n⭐ See where an image was reused. Compare dates and captions to check how each publisher presented the picture.\n\nWhat gets sent to providers\nℹ️ Your chosen providers receive the image or its URL when you run a search, depending on the input.\nℹ️ The extension may temporarily store the file in your browser while preparing it for the provider.\nℹ️ Previewing a direct image link can contact the site that serves it before you launch your search.\nℹ️ Each provider handles your input under its own rules. Check the preview before you send the file.\n\nGet started in Chrome\n▶️ Select Add to Chrome and open the Extensions menu to pin this extension to your toolbar.\n▶️ Open the side panel and drop in a saved image to try this extension with your own photo.\n▶️ Pick two providers and compare the results in the tabs that open from your first search."
+    "message": "Use this reverse image search Chrome extension to trace a photo to its source, identify a product from a screenshot, or compare visual matches. Preview a crop in the Chrome side panel and send it to the providers you choose.\n\n11 search engines, 4 enabled by default\n✅ Google Lens, Bing Visual Search, Yandex Images, and TinEye are enabled and selected on a fresh install.\n✅ Open Settings and choose More search engines to enable any of the seven optional providers for your first search.\n✅ Try Baidu or Sogou to search a different index, or use SauceNAO to trace an illustration to its source.\n✅ Try Pinterest for ideas and check SHEIN and Wildberries for products that look like an item in a photo.\n✅ Turn search engines on or off and reorder them in Settings. Your preferences carry over after updating.\n✅ Choose one, several, or all enabled engines. Each opens results in its own tab so you can compare them.\n\nSearch by picture with a right-click\n⚡ Right-click an image on a web page and select an engine from the extension menu to search it.\n⚡ Choose Search all engines to run the same lookup with all enabled providers from the submenu.\n⚡ Choose Open image to inspect the picture by itself in a separate tab before running a lookup.\n⚡ On a fresh install, the extension looks for nearby images and sizes of the photo you clicked.\n\nScreenshot image search\n✂️ Click the extension icon in the toolbar to open the Chrome side panel next to the current page.\n✂️ Choose Capture area and draw a rectangle around the part of the visible page you want to check.\n✂️ Leave out captions, menus, and clutter to keep the crop focused on the item you want to search.\n✂️ Select Use screenshot, check the crop preview, and click Search by image after choosing your engines.\n✂️ If Capture area is missing, paste or upload a screenshot you took and search it from the panel.\n\nSearch by photo, clipboard, or URL\n⬆️ Click Choose file to add a saved image or screenshot. Check the preview and pick the providers you want to use.\n⬆️ Drag and drop up to three files in the side panel. Click the thumbnails to review them before you run a search.\n⬆️ Paste a copied image or direct link from your clipboard. The Paste button may ask for access to your clipboard.\n⬆️ Enter a direct HTTP or HTTPS address in Image link, then select Preview image to confirm it’s the right picture.\n⬆️ If the link preview fails to load, you can still search by URL with a provider that supports this type of link.\n⬆️ If an engine is marked Image file only, save the image and click Choose file to run a check with the same provider.\n\nWhat to look for in the results\n⭐ Find the source of an image by checking page dates, captions, and credits on pages that show the same photo.\n⭐ Follow the credit back to a publisher or creator and check how they describe, date, and present the picture.\n⭐ Find a higher-resolution image by comparing the dimensions of copies on several matching pages and listings.\n⭐ Find similar images and note whether the matches show the same subject, an alternate crop, or a second view.\n⭐ Try a second provider if the first set of results shows too few matches or misses details that interest you.\n⭐ Use product search by image to match an item from a saved photo, a listing picture, or a cropped screenshot.\n⭐ Compare a product’s shape and pattern across vendors to tell a close match from the exact item you’re after.\n⭐ See where an image was reused. Compare dates and captions to check how each publisher presented the picture.\n\nWhat gets sent to providers\nℹ️ Your chosen providers receive the image or its URL when you run a search, depending on the input.\nℹ️ Choosing ChatGPT sends the image and a web search prompt to OpenAI.\nℹ️ The extension may temporarily store the file in your browser while preparing it for the provider.\nℹ️ Previewing a direct image link can contact the site that serves it before you launch your search.\nℹ️ Each provider handles your input under its own rules. Check the preview before you send the file.\n\nGet started in Chrome\n▶️ Select Add to Chrome and open the Extensions menu to pin this extension to your toolbar.\n▶️ Open the side panel and drop in a saved image to try this extension with your own photo.\n▶️ Pick two providers and compare the results in the tabs that open from your first search."
   },
   "extensionName": {
     "message": "Reverse Image Search Tools",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Search by image in Chrome. Right-click photos or use screenshots to find similar images across 10 engines, four enabled by default.",
+    "message": "Search by image in Chrome. Right-click photos or use screenshots to find similar images across 11 engines, four enabled by default.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "You can upload up to 3 images at a time.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou could not load this image link. Try uploading the image file."
+  },
   "error_engine": {
     "message": "The image search on $ENGINE$ failed.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Something went wrong. Check the browser console for details.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Settings"
@@ -1486,6 +1501,15 @@
   },
   "settings_addShareImage": {
     "message": "Add ‘Share image’ to menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Interface language"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Applies to the current browser profile."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Use browser language"
   },
   "settings_preferences": {
     "message": "Preferences"

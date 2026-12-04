@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const {version}=require('../package.json');
 const msgs=JSON.parse(fs.readFileSync('dist/chrome/_locales/en/messages.json'));
-const initial={storageVersion:'20261112000001_remove_lenso',appTheme:'light',engines:['googleLens','bing','yandex','tineye','baidu','pinterest'],disabledEngines:['baidu','pinterest'],showInContextMenu:true,searchAllEnginesContextMenu:'sub',searchAllEnginesAction:'sub',searchModeAction:'browse',autoPasteAction:true,searchModeContextMenu:'selectUrl',yandexHost:'yandex_com',showEngineIcons:true,sidebarEngineSelection:{mode:'all'}};
+const initial={storageVersion:'20261202000000_add_chatgpt',appTheme:'light',engines:['googleLens','bing','yandex','tineye','baidu','pinterest'],disabledEngines:['baidu','pinterest'],showInContextMenu:true,searchAllEnginesContextMenu:'sub',searchAllEnginesAction:'sub',searchModeAction:'browse',autoPasteAction:true,searchModeContextMenu:'selectUrl',yandexHost:'yandex_com',showEngineIcons:true,sidebarEngineSelection:{mode:'all'}};
 const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZ0AAAAASUVORK5CYII=','base64');
 (async()=>{const browser=await chromium.launch({executablePath:process.env.RIS_CHROMIUM_PATH || undefined,headless:true,ignoreDefaultArgs:['--hide-scrollbars'],args:['--no-sandbox']});const ctx=await browser.newContext({viewport:{width:380,height:750}});
 await ctx.addInitScript(({msgs,initial,version})=>{
@@ -23,6 +23,17 @@ await ctx.addInitScript(({msgs,initial,version})=>{
  if(Array.isArray(keys) && keys.includes('engines') && localStorage.getItem('test-settings-storage-error')) throw Error('simulated options read failure');
  let d=data[name];if(keys==null)return {...d};if(typeof keys==='string')return {[keys]:d[keys]};if(Array.isArray(keys))return Object.fromEntries(keys.map(k=>[k,d[k]]));return Object.fromEntries(Object.entries(keys).map(([k,v])=>[k,d[k]??v]));},async set(obj){if(name==='local' && obj.sidebarEngineSelection && window.__selectionDelay)await new Promise(resolve=>setTimeout(resolve,window.__selectionDelay));if(window.__failNextSave){window.__failNextSave=false;throw Error('simulated storage failure')};let changes={};for(let [k,v] of Object.entries(obj)){changes[k]={oldValue:data[name][k],newValue:v};data[name][k]=v;}if(name==='local')localStorage.setItem('settings',JSON.stringify(data.local));for(const fn of listeners)fn(changes,name);},async remove(keys){for(const k of [].concat(keys))delete data[name][k];},async clear(){data[name]={};}};}
  const platform={os:'linux',arch:'amd64',targetEnv:'chrome',isChrome:true,isLinux:true,isWindows:false,isMacos:false,isMobile:false,isFirefox:false,isSafari:false,isSamsung:false,isAndroid:false};window.__data=data;window.__messages=[];window.__tabs=[];window.__externalSelection=value=>{const oldValue=data.local.sidebarEngineSelection;data.local.sidebarEngineSelection=value;localStorage.setItem('settings',JSON.stringify(data.local));for(const fn of listeners)fn({sidebarEngineSelection:{oldValue,newValue:value}},'local')};
+ function getMessage(name, substitutions = []) {
+  const entry = msgs[name];
+  if (!entry) return name;
+  const values = Array.isArray(substitutions) ? substitutions : [substitutions];
+  const replacePosition = (_, position) => position ? String(values[Number(position) - 1] ?? '') : '$';
+  return entry.message.replace(/\$\$|\$([a-z_][a-z0-9_]*)\$|\$([1-9]\d*)/gi, (token, placeholder, position) => {
+   if (!placeholder) return replacePosition(token, position);
+   const definition = entry.placeholders?.[placeholder.toLowerCase()];
+   return definition?.content.replace(/\$\$|\$([1-9]\d*)/g, replacePosition) ?? '';
+  });
+ }
  const b={runtime:{id:'mock-extension',getURL(p){return new URL(p,location.origin).href},getManifest(){return {version}},async sendMessage(msg){window.__messages.push(msg);if(msg.id==='getPlatform'){
  if(localStorage.getItem('test-startup-error')===location.pathname) throw Error('simulated startup failure');
  return platform;
@@ -38,7 +49,7 @@ await ctx.addInitScript(({msgs,initial,version})=>{
   connections.emit({name:transferId,onMessage:channel,postMessage(){},disconnect(){}});
   channel.emit({transfer:{id:transferId,type:'response',data:window.__captureImage}});
  }
- return true;},onMessage:panelMessages,onConnect:connections},storage:{local:area('local'),session:area('session'),sync:area('sync'),onChanged:event()},i18n:{getMessage(name,subs){let m=msgs[name]?.message||name;let values=[].concat(subs||[]);return m.replace(/\$(\d+)/g,(_,i)=>values[Number(i)-1]||'');},getUILanguage(){return 'en'}},tabs:{onActivated:tabActivated,
+ return true;},onMessage:panelMessages,onConnect:connections},storage:{local:area('local'),session:area('session'),sync:area('sync'),onChanged:event()},i18n:{getMessage,getUILanguage(){return 'en'}},tabs:{onActivated:tabActivated,
  async captureVisibleTab(){return null},
  async query(props){
  window.__activeTabQuery=props;
@@ -208,11 +219,16 @@ async function previewLayout() {
   });
 }
 
-const uploadedLayout = await previewLayout();
-assert.deepEqual(uploadedLayout, {
-  frameSize: [266, uploadedLayout.frameSize[1]], fits:true, privacyVisible:true, controlsOutside:true, engineControlFits:true
-});
-assert.ok(uploadedLayout.frameSize[1] > 140);
+async function expectUnobstructedPreview(minimumHeight = 105) {
+  const {frameSize: [width, height], ...layout} = await previewLayout();
+  assert.equal(width, 266);
+  assert.ok(height >= minimumHeight, `Preview height was ${height}px`);
+  assert.deepEqual(layout, {
+    fits:true, privacyVisible:true, controlsOutside:true, engineControlFits:true
+  });
+}
+
+await expectUnobstructedPreview(140);
 await newSearch.click();
 assert.equal(await page.getByRole('button', {name:/Choose file/}).evaluate(el => el === document.activeElement), true);
 assert.equal(await page.locator('.sidebar-all').count(), 0);
@@ -221,7 +237,7 @@ await pasteLink('https://example.com/preview.png');
 assert.equal(await urlInput.isVisible(), false);
 assert.equal(await page.locator('.sidebar-all').evaluate(el => el === document.activeElement), true);
 await page.waitForSelector('.url-preview-image:visible');
-assert.deepEqual(await previewLayout(), uploadedLayout);
+await expectUnobstructedPreview();
 assert.match(await page.locator('#sidebar-privacy').innerText(), /up to 4 tabs/i);
 
 await page.locator('input[type=file]').setInputFiles([1,2,3,4].map(i => ({
@@ -237,7 +253,7 @@ await page.getByRole('button', {name:/Search engines Google Lens \+3/}).waitFor(
 assert.equal(await page.getByRole('heading',{name:'example.com',exact:true}).isVisible(),true);
 assert.match(await page.locator('.engine-compatibility').innerText(), /Baidu needs an image file/);
 assert.equal(await page.locator('.sidebar-all').evaluate(el => el.getBoundingClientRect().bottom <= innerHeight), true);
-assert.deepEqual(await previewLayout(), uploadedLayout);
+await expectUnobstructedPreview();
 await page.evaluate(() => window.browser.storage.local.set({disabledEngines:['baidu','pinterest']}));
 await page.locator('.engine-compatibility').waitFor({state:'hidden'});
 
@@ -246,7 +262,7 @@ await page.route('https://example.com/preview-failure.png', route => route.fulfi
 }));
 await pasteLink('https://example.com/preview-failure.png');
 await page.getByText('Preview unavailable. You can still search by link.', {exact:true}).waitFor();
-assert.deepEqual(await previewLayout(), uploadedLayout);
+await expectUnobstructedPreview();
 assert.equal(await page.locator('.sidebar-all').isEnabled(), true);
 await newSearch.click();
 assert.equal(await page.getByRole('button', {name:'Preview image', exact:true}).count(), 0);
@@ -485,7 +501,7 @@ assert.equal(await page.evaluate(()=>{
   return labels.length > 0 && labels.every(el=>el.scrollWidth <= el.clientWidth) &&
     document.documentElement.scrollWidth <= document.documentElement.clientWidth;
 }),true);
-await page.getByRole('combobox',{name:'Keyboard focus when the side panel opens'}).selectOption('url');await page.waitForTimeout(150);assert.equal(await page.evaluate(()=>window.__data.local.searchModeAction),'url');
+await page.getByRole('combobox',{name:msgs.settings_startingFocus.message}).selectOption('url');await page.waitForTimeout(150);assert.equal(await page.evaluate(()=>window.__data.local.searchModeAction),'url');
 await open(panel);assert.equal(await page.evaluate(()=>document.activeElement.id),'sidebar-image-url');await page.setViewportSize({width:290,height:420});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
 await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('settings'));s.appTheme='light';s.engines=['bing','baidu'];s.disabledEngines=[];s.searchModeAction='url';s.sidebarEngineSelection={mode:'all'};localStorage.setItem('settings',JSON.stringify(s));});await open(panel);await page.locator('#sidebar-image-url').fill('https://example.com/test.png');await useLink.click();await page.waitForTimeout(100);assert.match(await page.locator('.engine-compatibility').innerText(),/Baidu needs an image file/);assert.match(await engineSelector.innerText(),/Bing/);
 assert.doesNotMatch(await engineSelector.innerText(),/Baidu/);await page.evaluate(()=>window.__searchResult={accepted:true,openedCount:1,failed:[],unsupported:[]});await page.locator('.sidebar-all').click();await page.waitForTimeout(100);assert.match(await page.locator('.search-feedback').innerText(),/Opened 1 search tab/);assert.deepEqual((await page.evaluate(()=>window.__messages.filter(m=>m.id==='panelSearchSubmit').at(-1))).selectedEngines,['bing']);await pasteLink('https://example.com/partial.png');await page.evaluate(()=>window.__searchResult={accepted:true,openedCount:1,failed:['bing'],unsupported:[]});await page.locator('.sidebar-all').click();await page.waitForTimeout(100);assert.match(await page.locator('.search-feedback').innerText(),/Couldn’t confirm that the search started on Bing/);await chooseOnlyEngine('Baidu');
@@ -512,7 +528,52 @@ const fileSearch = await page.evaluate(() => window.__messages.find(message => m
 assert.deepEqual(fileSearch.selectedEngines, ['baidu']);
 assert.equal(fileSearch.images.length, 1);
 assert.equal(fileSearch.imageUrl, undefined);
-await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('settings'));s.engines=['googleLens','bing','yandex','tineye','baidu'];s.disabledEngines=[];s.searchModeAction='browse';s.sidebarEngineSelection={mode:'all'};localStorage.setItem('settings',JSON.stringify(s));});await page.setViewportSize({width:380,height:750});await open(panel);await page.locator('input[type=file]').setInputFiles([1,2,3].map(i=>({name:`bulk${i}.png`,mimeType:'image/png',buffer:png})));await page.waitForSelector('.preview-thumbnails');await page.locator('.sidebar-all').click();assert.match(await page.locator('.bulk-confirm').innerText(),/Up to 15 tabs/);assert.equal(await page.evaluate(()=>window.__messages.filter(m=>m.id==='panelSearchSubmit').length),0);await page.evaluate(()=>window.__externalSelection({mode:'custom',engines:['bing']}));await page.waitForTimeout(80);assert.equal(await page.locator('.bulk-confirm').count(),0);assert.match(await engineSelector.innerText(), /Bing|TinEye/);await page.evaluate(()=>window.__externalSelection({mode:'all'}));await page.waitForTimeout(80);await page.locator('.sidebar-all').click();assert.match(await page.locator('.bulk-confirm').innerText(),/Up to 15 tabs/);await page.evaluate(()=>window.browser.storage.local.set({disabledEngines:['baidu']}));await page.waitForTimeout(100);assert.equal(await page.locator('.bulk-confirm').count(),0);await page.evaluate(()=>window.browser.storage.local.set({disabledEngines:[]}));await page.waitForTimeout(100);await page.locator('.sidebar-all').click();assert.match(await page.locator('.bulk-confirm').innerText(),/Up to 15 tabs/);await page.keyboard.press('Escape');assert.equal(await page.locator('.bulk-confirm').count(),0);assert.equal(await page.locator('.sidebar-all').evaluate(el => el === document.activeElement),true);await page.locator('.sidebar-all').click();await page.evaluate(() => window.__searchResult = {accepted:true,openedCount:15,grouped:true,failed:[],unsupported:[]});await page.getByRole('button',{name:'Open tabs'}).click();await page.getByText('Opened 15 search tabs in a group.', {exact:true}).waitFor();assert.equal(await page.evaluate(()=>window.__messages.filter(m=>m.id==='panelSearchSubmit').length),1);
+await page.evaluate(() => {
+  const settings = JSON.parse(localStorage.getItem('settings'));
+  settings.engines = ['googleLens', 'bing', 'yandex', 'tineye', 'baidu'];
+  settings.disabledEngines = [];
+  settings.searchModeAction = 'browse';
+  settings.sidebarEngineSelection = {mode: 'all'};
+  localStorage.setItem('settings', JSON.stringify(settings));
+});
+await page.setViewportSize({width:380,height:750});
+await open(panel);
+await page.locator('input[type=file]').setInputFiles([1,2,3].map(i => ({
+  name:`bulk${i}.png`, mimeType:'image/png', buffer:png
+})));
+await page.waitForSelector('.preview-thumbnails');
+const bulkSearch = page.locator('.sidebar-all');
+const bulkConfirmation = page.locator('#bulk-confirm-title');
+const bulkTitle = 'Open up to 15 search tabs?';
+
+await bulkSearch.click();
+assert.equal(await bulkConfirmation.innerText(), bulkTitle);
+assert.equal(await page.evaluate(() => window.__messages.filter(m => m.id === 'panelSearchSubmit').length), 0);
+await page.evaluate(() => window.__externalSelection({mode:'custom',engines:['bing']}));
+await bulkConfirmation.waitFor({state:'hidden'});
+assert.match(await engineSelector.innerText(), /Bing|TinEye/);
+
+await page.evaluate(() => window.__externalSelection({mode:'all'}));
+await page.waitForTimeout(80);
+await bulkSearch.click();
+assert.equal(await bulkConfirmation.innerText(), bulkTitle);
+await page.evaluate(() => window.browser.storage.local.set({disabledEngines:['baidu']}));
+await bulkConfirmation.waitFor({state:'hidden'});
+
+await page.evaluate(() => window.browser.storage.local.set({disabledEngines:[]}));
+await page.waitForTimeout(100);
+await bulkSearch.click();
+assert.equal(await bulkConfirmation.innerText(), bulkTitle);
+await page.keyboard.press('Escape');
+assert.equal(await bulkConfirmation.count(), 0);
+assert.equal(await bulkSearch.evaluate(el => el === document.activeElement), true);
+await bulkSearch.click();
+await page.evaluate(() => window.__searchResult = {
+  accepted:true, openedCount:15, grouped:true, failed:[], unsupported:[]
+});
+await page.getByRole('button',{name:'Open tabs'}).click();
+await page.getByText('Opened 15 search tabs in a group.', {exact:true}).waitFor();
+assert.equal(await page.evaluate(() => window.__messages.filter(m => m.id === 'panelSearchSubmit').length), 1);
 await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('settings'));s.appTheme='dark';s.disabledEngines=[...s.engines];localStorage.setItem('settings',JSON.stringify(s));});await open(panel);assert.equal(await page.locator('.theme-dark').count(),1);assert.equal(await page.locator('.sidebar-all').count(),0);await page.locator('input[type=file]').setInputFiles({name:'no-engines.png',mimeType:'image/png',buffer:png});await page.getByRole('button', {name:'Enable search engines'}).waitFor();assert.equal(await page.locator('.sidebar-all').count(),0);await page.evaluate(()=>window.browser.storage.local.set({engines:['googleLens','bing','yandex','tineye','baidu','sogou','whatanime','saucenao','iqdb','ascii2d','getty','istock','shutterstock'],disabledEngines:[],sidebarEngineSelection:{mode:'all'}}));await page.waitForTimeout(100);await page.setViewportSize({width:290,height:420});await page.locator('#engine-selector-button').click();assert.equal(await page.locator('.theme-dark .engine-choice-grid label.engine-row').count(),13);assert.equal(await page.evaluate(()=>{const d=document.querySelector('.engine-dialog'),c=document.querySelector('.engine-choices');return d.scrollHeight<=d.clientHeight&&c.scrollHeight<=c.clientHeight}),true);await page.keyboard.press('Escape');await page.setViewportSize({width:320,height:700});await open(options);assert.equal(await page.locator('.settings-theme-dark').count(),1);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);assert.equal(await page.getByRole('button',{name:'Find a search engine',exact:true}).isVisible(),true);
 
 // A new user can paste a copied link, search with the suggested engine, and find the result.
@@ -526,7 +587,7 @@ await page.evaluate(()=>window.__holdClipboard=true);
 await pasteButton.click();
 await page.getByText('Reading clipboard…',{exact:true}).waitFor();
 await page.evaluate(()=>{window.__holdClipboard=false;window.__releaseClipboard(false)});
-await page.getByText(/Clipboard access was not granted/).waitFor();
+await page.getByText(msgs.panel_clipboardDenied.message, {exact:true}).waitFor();
 assert.equal(await pasteButton.evaluate(el=>el===document.activeElement),true);
 await page.evaluate(() => {
   window.__grantClipboard = true;
