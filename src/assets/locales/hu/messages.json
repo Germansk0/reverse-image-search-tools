@@ -41,14 +41,14 @@
     "message": "Értékelés írása a Chrome Web Store-ban"
   },
   "storeDesc": {
-    "message": "Használja ezt a fordított képkereső Chrome-bővítményt egy fotó forrásának nyomon követésére, termék azonosítására egy képernyőkép alapján, vagy vizuális egyezések összehasonlítására. Tekintse meg a kivágás előnézetét a Chrome oldalpaneljén, és küldje el a kiválasztott szolgáltatóknak.\n\n10 keresőmotor, 4 alapértelmezés szerint engedélyezve\n✅ A Google Lens, Bing Visual Search, Yandex Images és TinEye engedélyezve van, és új telepítéskor kiválasztásra kerül.\n✅ Nyissa meg a “Settings”-t, és válassza a “További keresőmotorok” lehetőséget, hogy engedélyezze a hat választható szolgáltató bármelyikét az első kereséshez.\n✅ Próbálkozzon a Baidu vagy Sogou használatával egy másik indexben való kereséshez, vagy használja a SauceNAO-t az illusztráció nyomon követéséhez annak forrásáig.\n✅ Ötletekért próbálja ki a Pinterest-t, és nézze meg a SHEIN és a Wildberries olyan termékeket, amelyek úgy néznek ki, mint egy tétel a fotón.\n✅ Kapcsolja be vagy ki a keresőmotorokat, és rendezze át őket a “Settings”-ban. A beállítások a frissítés után is megmaradnak.\n✅ Válasszon egy, több vagy az összes engedélyezett motort. Mindegyik saját lapon nyitja meg az eredményeket, így összehasonlíthatja őket.\n\nKép alapján keresés a jobb egérgombbal\n⚡ Kattintson a jobb gombbal egy képre egy weboldalon, és válasszon egy motort a bővítménymenüből a kereséshez.\n⚡ Válassza a “All enabled engines” lehetőséget, ha ugyanazt a keresést szeretné futtatni az összes engedélyezett szolgáltatóval az almenüből.\n⚡ Válassza a “Open image” lehetőséget, ha egy külön lapon szeretné megvizsgálni a képet, mielőtt lekérdezné.\n⚡ Új telepítéskor a bővítmény megkeresi a közelben lévő képeket és a rákattintott fotó méretét.\n\nKeresés képernyőkép alapján\n✂️ Kattintson a bővítmény ikonra az eszköztáron a Chrome oldalpaneljének megnyitásához az aktuális oldal mellett.\n✂️ Válassza a “Capture area” lehetőséget, és rajzoljon egy téglalapot a látható oldal ellenőrizni kívánt része köré.\n✂️ Hagyja el a feliratokat, menüket és a rendetlenséget, hogy a keresni kívánt elemre összpontosítson.\n✂️ Válassza ki a “Use capture”-t, ellenőrizze a kivágás előnézetét, majd a motorok kiválasztása után kattintson a “Keresés képpel” gombra.\n✂️ Ha hiányzik a “Capture area”, illesszen be vagy töltsön fel egy készített képernyőképet, és keressen rá a panelről.\n\nKeresés fotó, vágólap vagy URL alapján\n⬆️ Kattintson a “Choose file” elemre mentett kép vagy képernyőkép hozzáadásához. Ellenőrizze az előnézetet, és válassza ki a használni kívánt szolgáltatókat.\n⬆️ Húzzon akár három fájlt az oldalsó panelen. Kattintson a bélyegképekre, hogy áttekintse azokat, mielőtt keresést indítana.\n⬆️ Illesszen be egy másolt képet vagy közvetlen hivatkozást a vágólapról. A “Paste” gomb hozzáférést kérhet a vágólaphoz.\n⬆️ Írjon be egy közvetlen HTTP- vagy HTTPS-címet a “Image link”-ba, majd válassza a “Kép előnézete” lehetőséget, hogy megerősítse, hogy a megfelelő kép.\n⬆️ Ha a hivatkozás előnézete nem töltődik be, továbbra is kereshet URL alapján olyan szolgáltatónál, amely támogatja az ilyen típusú hivatkozásokat.\n⬆️ Ha egy motoron “Upload only” jelzés van, mentse el a képet, és kattintson a “Choose file” lehetőségre, hogy ellenőrzést hajtson végre ugyanazon szolgáltatónál.\n\nMit kell keresni az eredmények között\n⭐ Keresse meg a kép forrását az oldaldátumok, a feliratok és az ugyanazt a fényképet mutató oldalakon található kreditek ellenőrzésével.\n⭐ Kövesse vissza a jóváírást egy kiadóhoz vagy alkotóhoz, és ellenőrizze, hogyan írják le, dátumozzák és mutatják be a képet.\n⭐ Keressen nagyobb felbontású képet, ha összehasonlítja a másolatok méreteit több egyező oldalon és listán.\n⭐ Keressen hasonló képeket, és vegye figyelembe, hogy az egyezések ugyanazt a témát, alternatív kivágást vagy második nézetet mutatnak-e.\n⭐ Próbáljon ki egy második szolgáltatót, ha az első találati csoport túl kevés egyezést mutat, vagy hiányzik az Önt érdeklő részletek.\n⭐ Használja a termékkeresőt kép alapján, hogy egy elmentett fotón, listán szereplő képen vagy levágott képernyőképen találjon egy tételt.\n⭐ Hasonlítsa össze a termék formáját és mintáját a különböző szállítók között, hogy meg tudja állapítani, hogy a termék pontosan megegyezik a keresett termékkel.\n⭐ Nézze meg, hol használtak fel újra egy képet. Hasonlítsa össze a dátumokat és a feliratokat, és ellenőrizze, hogy az egyes kiadók hogyan mutatták be a képet.\n\nAmit elküldenek a szolgáltatóknak\nℹ️ A kiválasztott szolgáltatók a bemenettől függően megkapják a képet vagy annak URL-címét, amikor keresést végez.\nℹ️ A kiterjesztés átmenetileg tárolhatja a fájlt a böngészőjében, miközben előkészíti a szolgáltató számára.\nℹ️ A közvetlen képhivatkozás előnézete a keresés elindítása előtt kapcsolatba léphet az azt kiszolgáló oldallal.\nℹ️ Minden szolgáltató a saját szabályai szerint kezeli az Ön bevitelét. A fájl elküldése előtt ellenőrizze az előnézetet.\n\nKezdje el a Chrome-ot\n▶️ Válassza a Hozzáadás a Chrome-hoz lehetőséget, és nyissa meg a Bővítmények menüt a bővítmény eszköztárához rögzítéséhez.\n▶️ Nyissa ki az oldalsó panelt, és dobjon be egy mentett képet, hogy kipróbálhassa ezt a bővítményt saját fényképével.\n▶️ Válasszon ki két szolgáltatót, és hasonlítsa össze az eredményeket az első kereséskor megnyíló lapokon."
+    "message": "Használja ezt a fordított képkereső Chrome-bővítményt egy fotó forrásának nyomon követésére, termék azonosítására egy képernyőkép alapján, vagy vizuális egyezések összehasonlítására. Tekintse meg a kivágás előnézetét a Chrome oldalpaneljén, és küldje el a kiválasztott szolgáltatóknak.\n\n11 keresőmotor, 4 alapértelmezés szerint engedélyezve\n✅ A Google Lens, Bing Visual Search, Yandex Images és TinEye engedélyezve van, és új telepítéskor kiválasztásra kerül.\n✅ Nyissa meg a “Settings”-t, és válassza a “További keresőmotorok” lehetőséget, hogy engedélyezze a hét választható szolgáltató bármelyikét az első kereséshez.\n✅ Próbálkozzon a Baidu vagy Sogou használatával egy másik indexben való kereséshez, vagy használja a SauceNAO-t az illusztráció nyomon követéséhez annak forrásáig.\n✅ Ötletekért próbálja ki a Pinterest-t, és nézze meg a SHEIN és a Wildberries olyan termékeket, amelyek úgy néznek ki, mint egy tétel a fotón.\n✅ Kapcsolja be vagy ki a keresőmotorokat, és rendezze át őket a “Settings”-ban. A beállítások a frissítés után is megmaradnak.\n✅ Válasszon egy, több vagy az összes engedélyezett motort. Mindegyik saját lapon nyitja meg az eredményeket, így összehasonlíthatja őket.\n\nKép alapján keresés a jobb egérgombbal\n⚡ Kattintson a jobb gombbal egy képre egy weboldalon, és válasszon egy motort a bővítménymenüből a kereséshez.\n⚡ Válassza a “All enabled engines” lehetőséget, ha ugyanazt a keresést szeretné futtatni az összes engedélyezett szolgáltatóval az almenüből.\n⚡ Válassza a “Open image” lehetőséget, ha egy külön lapon szeretné megvizsgálni a képet, mielőtt lekérdezné.\n⚡ Új telepítéskor a bővítmény megkeresi a közelben lévő képeket és a rákattintott fotó méretét.\n\nKeresés képernyőkép alapján\n✂️ Kattintson a bővítmény ikonra az eszköztáron a Chrome oldalpaneljének megnyitásához az aktuális oldal mellett.\n✂️ Válassza a “Capture area” lehetőséget, és rajzoljon egy téglalapot a látható oldal ellenőrizni kívánt része köré.\n✂️ Hagyja el a feliratokat, menüket és a rendetlenséget, hogy a keresni kívánt elemre összpontosítson.\n✂️ Válassza ki a “Use capture”-t, ellenőrizze a kivágás előnézetét, majd a motorok kiválasztása után kattintson a “Keresés képpel” gombra.\n✂️ Ha hiányzik a “Capture area”, illesszen be vagy töltsön fel egy készített képernyőképet, és keressen rá a panelről.\n\nKeresés fotó, vágólap vagy URL alapján\n⬆️ Kattintson a “Choose file” elemre mentett kép vagy képernyőkép hozzáadásához. Ellenőrizze az előnézetet, és válassza ki a használni kívánt szolgáltatókat.\n⬆️ Húzzon akár három fájlt az oldalsó panelen. Kattintson a bélyegképekre, hogy áttekintse azokat, mielőtt keresést indítana.\n⬆️ Illesszen be egy másolt képet vagy közvetlen hivatkozást a vágólapról. A “Paste” gomb hozzáférést kérhet a vágólaphoz.\n⬆️ Írjon be egy közvetlen HTTP- vagy HTTPS-címet a “Image link”-ba, majd válassza a “Kép előnézete” lehetőséget, hogy megerősítse, hogy a megfelelő kép.\n⬆️ Ha a hivatkozás előnézete nem töltődik be, továbbra is kereshet URL alapján olyan szolgáltatónál, amely támogatja az ilyen típusú hivatkozásokat.\n⬆️ Ha egy motoron “Upload only” jelzés van, mentse el a képet, és kattintson a “Choose file” lehetőségre, hogy ellenőrzést hajtson végre ugyanazon szolgáltatónál.\n\nMit kell keresni az eredmények között\n⭐ Keresse meg a kép forrását az oldaldátumok, a feliratok és az ugyanazt a fényképet mutató oldalakon található kreditek ellenőrzésével.\n⭐ Kövesse vissza a jóváírást egy kiadóhoz vagy alkotóhoz, és ellenőrizze, hogyan írják le, dátumozzák és mutatják be a képet.\n⭐ Keressen nagyobb felbontású képet, ha összehasonlítja a másolatok méreteit több egyező oldalon és listán.\n⭐ Keressen hasonló képeket, és vegye figyelembe, hogy az egyezések ugyanazt a témát, alternatív kivágást vagy második nézetet mutatnak-e.\n⭐ Próbáljon ki egy második szolgáltatót, ha az első találati csoport túl kevés egyezést mutat, vagy hiányzik az Önt érdeklő részletek.\n⭐ Használja a termékkeresőt kép alapján, hogy egy elmentett fotón, listán szereplő képen vagy levágott képernyőképen találjon egy tételt.\n⭐ Hasonlítsa össze a termék formáját és mintáját a különböző szállítók között, hogy meg tudja állapítani, hogy a termék pontosan megegyezik a keresett termékkel.\n⭐ Nézze meg, hol használtak fel újra egy képet. Hasonlítsa össze a dátumokat és a feliratokat, és ellenőrizze, hogy az egyes kiadók hogyan mutatták be a képet.\n\nAmit elküldenek a szolgáltatóknak\nℹ️ A kiválasztott szolgáltatók a bemenettől függően megkapják a képet vagy annak URL-címét, amikor keresést végez.\nℹ️ Ha a ChatGPT-t választja, az OpenAI megkapja a képet és a webes keresésre vonatkozó kérést.\nℹ️ A kiterjesztés átmenetileg tárolhatja a fájlt a böngészőjében, miközben előkészíti a szolgáltató számára.\nℹ️ A közvetlen képhivatkozás előnézete a keresés elindítása előtt kapcsolatba léphet az azt kiszolgáló oldallal.\nℹ️ Minden szolgáltató a saját szabályai szerint kezeli az Ön bevitelét. A fájl elküldése előtt ellenőrizze az előnézetet.\n\nKezdje el a Chrome-ot\n▶️ Válassza a Hozzáadás a Chrome-hoz lehetőséget, és nyissa meg a Bővítmények menüt a bővítmény eszköztárához rögzítéséhez.\n▶️ Nyissa ki az oldalsó panelt, és dobjon be egy mentett képet, hogy kipróbálhassa ezt a bővítményt saját fényképével.\n▶️ Válasszon ki két szolgáltatót, és hasonlítsa össze az eredményeket az első kereséskor megnyíló lapokon."
   },
   "extensionName": {
     "message": "Keresés kép alapján",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Keress képpel a Chrome-ban jobb kattintással vagy képernyőképpel. Hasonlíts össze hasonló képeket 10 kereső találatai között.",
+    "message": "Keress képpel a Chrome-ban jobb kattintással vagy képernyőképpel. Hasonlíts össze hasonló képeket 11 kereső találatai között.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Válassza ki kevesebb képet. Három kép lehet egyszerre feltölteni.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "A Sogou nem tudta betölteni ezt a képlinket. Próbáld meg feltölteni a képfájlt."
+  },
   "error_engine": {
     "message": "Nem sikerült a képkeresés ezzel: $ENGINE$.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Valami rosszul ment. Nyissa ki a böngészőkonzolot a további részletekért.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Béta"
   },
   "ui_settings": {
     "message": "Beállítások"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Adjon be képet megosztó parancsot a menübe"
+  },
+  "settings_interfaceLanguage": {
+    "message": "A felület nyelve"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Az aktuális böngészőprofilra vonatkozik."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "A böngésző nyelvének használata"
   },
   "settings_preferences": {
     "message": "Általános"

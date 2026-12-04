@@ -41,14 +41,14 @@
     "message": "Scrivi una recensione sul Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Usa questa estensione di Chrome per la ricerca per immagini: risali all’origine di una foto, identifica un prodotto da uno screenshot o confronta immagini simili. Controlla il ritaglio nel pannello laterale di Chrome e invialo ai motori di tua scelta.\n\n10 motori di ricerca, 4 abilitati di default\n✅ Google Lens, Bing Visual Search, Yandex Images e TinEye sono abilitati e selezionati in una nuova installazione.\n✅ Apri “Settings” e scegli “Altri motori di ricerca” per abilitare uno dei sei provider opzionali per la tua prima ricerca.\n✅ Prova Baidu o Sogou per cercare in un indice diverso oppure utilizza SauceNAO per risalire alla fonte di un'illustrazione.\n✅ Prova Pinterest per trovare idee e controlla SHEIN e Wildberries per prodotti che assomigliano a un articolo in una foto.\n✅ Attiva o disattiva i motori di ricerca e riordinali in “Settings”. Le tue preferenze vengono mantenute dopo l'aggiornamento.\n✅ Scegli uno, più o tutti i motori abilitati. Ciascuno apre i risultati nella propria scheda in modo da poterli confrontare.\n\nRicerca per immagini con il tasto destro\n⚡ Fai clic con il pulsante destro del mouse su un'immagine in una pagina Web e seleziona un motore dal menu delle estensioni per cercarlo.\n⚡ Scegli “All enabled engines” per eseguire la stessa ricerca con tutti i provider abilitati dal sottomenu.\n⚡ Scegli “Open image” per esaminare l'immagine da sola in una scheda separata prima di eseguire una ricerca.\n⚡ In una nuova installazione, l'estensione cerca immagini e dimensioni vicine alla foto su cui hai fatto clic.\n\nRicerca con uno screenshot\n✂️ Fai clic sull'icona dell'estensione nella barra degli strumenti per aprire il pannello laterale di Chrome accanto alla pagina corrente.\n✂️ Scegli “Capture area” e disegna un rettangolo attorno alla parte della pagina visibile che desideri controllare.\n✂️ Elimina didascalie, menu e confusione per mantenere il ritaglio concentrato sull'elemento che desideri cercare.\n✂️ Seleziona “Use capture”, controlla l'anteprima del ritaglio e fai clic su “Cerca per immagine” dopo aver scelto i motori.\n✂️ Se manca “Capture area”, incolla o carica uno screenshot che hai acquisito e cercalo dal pannello.\n\nCerca per foto, appunti o URL\n⬆️ Fai clic su “Choose file” per aggiungere un'immagine o uno screenshot salvato. Controlla l'anteprima e scegli i fornitori che desideri utilizzare.\n⬆️ Trascina e rilascia fino a tre file nel pannello laterale. Fare clic sulle miniature per esaminarle prima di eseguire una ricerca.\n⬆️ Incolla un'immagine copiata o un collegamento diretto dai tuoi appunti. Il pulsante “Paste” potrebbe richiedere l'accesso agli appunti.\n⬆️ Inserisci un indirizzo HTTP o HTTPS diretto in “Image link”, quindi seleziona “Mostra anteprima” per confermare che è l'immagine giusta.\n⬆️ Se l'anteprima del collegamento non viene caricata, puoi comunque effettuare la ricerca per URL con un provider che supporta questo tipo di collegamento.\n⬆️ Se un motore è contrassegnato come “Upload only”, salva l'immagine e fai clic su “Choose file” per eseguire un controllo con lo stesso fornitore.\n\nCosa cercare nei risultati\n⭐ Trova la fonte di un'immagine controllando le date delle pagine, le didascalie e i crediti sulle pagine che mostrano la stessa foto.\n⭐ Segui i crediti fino a un editore o creatore e controlla come descrivono, datano e presentano l'immagine.\n⭐ Trova un'immagine ad alta risoluzione confrontando le dimensioni delle copie su diverse pagine ed elenchi corrispondenti.\n⭐ Trova immagini simili e nota se le corrispondenze mostrano lo stesso soggetto, un ritaglio alternativo o una seconda vista.\n⭐ Prova un secondo fornitore se la prima serie di risultati mostra troppo poche corrispondenze o mancano dettagli che ti interessano.\n⭐ Utilizza la ricerca del prodotto per immagine per trovare un articolo da una foto salvata, un'immagine dell'inserzione o uno screenshot ritagliato.\n⭐ Confronta la forma e il modello di un prodotto tra i vari fornitori per individuare una corrispondenza ravvicinata con l'articolo esatto che stai cercando.\n⭐ Scopri dove è stata riutilizzata un'immagine. Confronta date e didascalie per verificare come ciascun editore ha presentato l'immagine.\n\nCosa viene inviato ai fornitori\nℹ️ I fornitori scelti ricevono l'immagine o il suo URL quando esegui una ricerca, a seconda dell'input.\nℹ️ L'estensione potrebbe memorizzare temporaneamente il file nel tuo browser mentre lo prepara per il provider.\nℹ️ Visualizzando in anteprima un collegamento diretto all'immagine puoi contattare il sito che lo serve prima di avviare la ricerca.\nℹ️ Ogni fornitore gestisce i tuoi input secondo le proprie regole. Controlla l'anteprima prima di inviare il file.\n\nInizia con Chrome\n▶️ Seleziona Aggiungi a Chrome e apri il menu Estensioni per aggiungere questa estensione alla barra degli strumenti.\n▶️ Apri il pannello laterale e inserisci un'immagine salvata per provare questa estensione con la tua foto.\n▶️ Scegli due fornitori e confronta i risultati nelle schede che si aprono dalla tua prima ricerca."
+    "message": "Usa questa estensione di Chrome per la ricerca per immagini: risali all’origine di una foto, identifica un prodotto da uno screenshot o confronta immagini simili. Controlla il ritaglio nel pannello laterale di Chrome e invialo ai motori di tua scelta.\n\n11 motori di ricerca, 4 abilitati di default\n✅ Google Lens, Bing Visual Search, Yandex Images e TinEye sono abilitati e selezionati in una nuova installazione.\n✅ Apri “Settings” e scegli “Altri motori di ricerca” per abilitare uno dei sette provider opzionali per la tua prima ricerca.\n✅ Prova Baidu o Sogou per cercare in un indice diverso oppure utilizza SauceNAO per risalire alla fonte di un'illustrazione.\n✅ Prova Pinterest per trovare idee e controlla SHEIN e Wildberries per prodotti che assomigliano a un articolo in una foto.\n✅ Attiva o disattiva i motori di ricerca e riordinali in “Settings”. Le tue preferenze vengono mantenute dopo l'aggiornamento.\n✅ Scegli uno, più o tutti i motori abilitati. Ciascuno apre i risultati nella propria scheda in modo da poterli confrontare.\n\nRicerca per immagini con il tasto destro\n⚡ Fai clic con il pulsante destro del mouse su un'immagine in una pagina Web e seleziona un motore dal menu delle estensioni per cercarlo.\n⚡ Scegli “All enabled engines” per eseguire la stessa ricerca con tutti i provider abilitati dal sottomenu.\n⚡ Scegli “Open image” per esaminare l'immagine da sola in una scheda separata prima di eseguire una ricerca.\n⚡ In una nuova installazione, l'estensione cerca immagini e dimensioni vicine alla foto su cui hai fatto clic.\n\nRicerca con uno screenshot\n✂️ Fai clic sull'icona dell'estensione nella barra degli strumenti per aprire il pannello laterale di Chrome accanto alla pagina corrente.\n✂️ Scegli “Capture area” e disegna un rettangolo attorno alla parte della pagina visibile che desideri controllare.\n✂️ Elimina didascalie, menu e confusione per mantenere il ritaglio concentrato sull'elemento che desideri cercare.\n✂️ Seleziona “Use capture”, controlla l'anteprima del ritaglio e fai clic su “Cerca per immagine” dopo aver scelto i motori.\n✂️ Se manca “Capture area”, incolla o carica uno screenshot che hai acquisito e cercalo dal pannello.\n\nCerca per foto, appunti o URL\n⬆️ Fai clic su “Choose file” per aggiungere un'immagine o uno screenshot salvato. Controlla l'anteprima e scegli i fornitori che desideri utilizzare.\n⬆️ Trascina e rilascia fino a tre file nel pannello laterale. Fare clic sulle miniature per esaminarle prima di eseguire una ricerca.\n⬆️ Incolla un'immagine copiata o un collegamento diretto dai tuoi appunti. Il pulsante “Paste” potrebbe richiedere l'accesso agli appunti.\n⬆️ Inserisci un indirizzo HTTP o HTTPS diretto in “Image link”, quindi seleziona “Mostra anteprima” per confermare che è l'immagine giusta.\n⬆️ Se l'anteprima del collegamento non viene caricata, puoi comunque effettuare la ricerca per URL con un provider che supporta questo tipo di collegamento.\n⬆️ Se un motore è contrassegnato come “Upload only”, salva l'immagine e fai clic su “Choose file” per eseguire un controllo con lo stesso fornitore.\n\nCosa cercare nei risultati\n⭐ Trova la fonte di un'immagine controllando le date delle pagine, le didascalie e i crediti sulle pagine che mostrano la stessa foto.\n⭐ Segui i crediti fino a un editore o creatore e controlla come descrivono, datano e presentano l'immagine.\n⭐ Trova un'immagine ad alta risoluzione confrontando le dimensioni delle copie su diverse pagine ed elenchi corrispondenti.\n⭐ Trova immagini simili e nota se le corrispondenze mostrano lo stesso soggetto, un ritaglio alternativo o una seconda vista.\n⭐ Prova un secondo fornitore se la prima serie di risultati mostra troppo poche corrispondenze o mancano dettagli che ti interessano.\n⭐ Utilizza la ricerca del prodotto per immagine per trovare un articolo da una foto salvata, un'immagine dell'inserzione o uno screenshot ritagliato.\n⭐ Confronta la forma e il modello di un prodotto tra i vari fornitori per individuare una corrispondenza ravvicinata con l'articolo esatto che stai cercando.\n⭐ Scopri dove è stata riutilizzata un'immagine. Confronta date e didascalie per verificare come ciascun editore ha presentato l'immagine.\n\nCosa viene inviato ai fornitori\nℹ️ I fornitori scelti ricevono l'immagine o il suo URL quando esegui una ricerca, a seconda dell'input.\nℹ️ Se scegli ChatGPT, l’immagine e la richiesta di ricerca sul web vengono inviate a OpenAI.\nℹ️ L'estensione potrebbe memorizzare temporaneamente il file nel tuo browser mentre lo prepara per il provider.\nℹ️ Visualizzando in anteprima un collegamento diretto all'immagine puoi contattare il sito che lo serve prima di avviare la ricerca.\nℹ️ Ogni fornitore gestisce i tuoi input secondo le proprie regole. Controlla l'anteprima prima di inviare il file.\n\nInizia con Chrome\n▶️ Seleziona Aggiungi a Chrome e apri il menu Estensioni per aggiungere questa estensione alla barra degli strumenti.\n▶️ Apri il pannello laterale e inserisci un'immagine salvata per provare questa estensione con la tua foto.\n▶️ Scegli due fornitori e confronta i risultati nelle schede che si aprono dalla tua prima ricerca."
   },
   "extensionName": {
     "message": "Ricerca per immagini",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Cerca immagini simili in Chrome con il tasto destro o uno screenshot. Confronta i risultati di 10 motori di ricerca.",
+    "message": "Cerca immagini simili in Chrome con il tasto destro o uno screenshot. Confronta i risultati di 11 motori di ricerca.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Selezionare meno immagini. Si possono caricare fino a tre immagini contemporaneamente.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou non è riuscito a caricare questo link all’immagine. Prova a caricare il file immagine."
+  },
   "error_engine": {
     "message": "La ricerca dell’immagine con $ENGINE$ non è riuscita.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Qualcosa non va. Aprire la console del browser per maggiori dettagli.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Impostazioni"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Aggiungere un comando per condividere le immagini al menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Lingua dell’interfaccia"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Si applica al profilo del browser in uso."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Usa la lingua del browser"
   },
   "settings_preferences": {
     "message": "Preferenze"

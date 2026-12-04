@@ -196,7 +196,14 @@ test('panel capture is one-off and only returns a preview for the originating ta
   const calls = [];
   let activationListener;
   let switchDuringCapture = false;
+  let overlayReady = true;
+  let areaFails = false;
+  const pendingPanelCaptures = new Map();
   const context = {
+    console: {warn() {}},
+    pendingPanelCaptures,
+    setTimeout,
+    clearTimeout,
     browser: {
       runtime: {
         getURL: path => 'chrome-extension://fixture' + path,
@@ -204,7 +211,10 @@ test('panel capture is one-off and only returns a preview for the originating ta
       },
       tabs: {
         get: async () => tab,
-        sendMessage: async (id, message) => calls.push(['close', id, message]),
+        sendMessage: async (id, message) => {
+          calls.push([message.id, id, message]);
+          return message.id === 'prepareCapture' && overlayReady;
+        },
         onActivated: {
           addListener(listener) { activationListener = listener; },
           removeListener(listener) {
@@ -216,11 +226,13 @@ test('panel capture is one-off and only returns a preview for the originating ta
     },
     openContentView: async (message, view) => {
       calls.push(['open', view, message.session]);
+      pendingPanelCaptures.get(message.session.captureRequestId).ready(true);
       return true;
     },
     captureImage: async (area, tabId, windowId) => {
       calls.push(['capture', area, tabId, windowId]);
       if (switchDuringCapture) activationListener({windowId, tabId: 99});
+      if (areaFails) throw new Error('Crop failed');
       return {imageDataUrl: 'data:image/png;base64,test'};
     },
     registry: {
@@ -238,6 +250,11 @@ test('panel capture is one-off and only returns a preview for the originating ta
   );
   const request = {tabId: tab.id, captureRequestId: 'capture-id'};
   assert.equal(await startPanelCapture(request, {url:'https://example.com/'}), false);
+  const normalUrl = tab.url;
+  tab.url = 'chrome://version/';
+  assert.equal(await startPanelCapture(request, {url: panelUrl}), false);
+  assert.equal(calls.length, 0);
+  tab.url = normalUrl;
   assert.equal(await startPanelCapture(request, {url: panelUrl}), true);
   const session = calls[0][2];
   assert.equal(session.sourceTabId, tab.id);
@@ -250,22 +267,37 @@ test('panel capture is one-off and only returns a preview for the originating ta
   assert.equal(calls.length, 0);
 
   await finishPanelCapture({area, session}, tab.id);
-  assert.deepEqual(calls.map(call => call[0]), ['close', 'capture', 'store', 'result']);
+  assert.deepEqual(calls.map(call => call[0]), ['prepareCapture', 'capture', 'store', 'result']);
+  assert.equal(calls[0][2].captureRequestId, request.captureRequestId);
   assert.deepEqual(calls[1], ['capture', area, 7, 3]);
   assert.equal(calls[3][1].storageId, 'image-id');
   assert.equal(calls[3][1].captureRequestId, request.captureRequestId);
   assert.equal(activationListener, undefined);
 
   calls.length = 0;
+  areaFails = true;
+  await finishPanelCapture({area, session}, tab.id);
+  assert.deepEqual(calls.map(call => call[0]), ['prepareCapture', 'capture', 'result']);
+  assert.equal(calls[2][1].error, true);
+  areaFails = false;
+
+  calls.length = 0;
   switchDuringCapture = true;
   await finishPanelCapture({area, session}, tab.id);
-  assert.deepEqual(calls.map(call => call[0]), ['close', 'capture', 'result']);
+  assert.deepEqual(calls.map(call => call[0]), ['prepareCapture', 'capture', 'result']);
   assert.equal(calls[2][1].error, true);
+  assert.equal(activationListener, undefined);
+
+  calls.length = 0;
+  overlayReady = false;
+  await finishPanelCapture({area, session}, tab.id);
+  assert.deepEqual(calls.map(call => call[0]), ['prepareCapture', 'result']);
+  assert.equal(calls[1][1].error, true);
   assert.equal(activationListener, undefined);
 
   calls.length = 0;
   tab.url = 'https://example.com/different-page';
   await finishPanelCapture({area, session}, tab.id);
-  assert.deepEqual(calls.map(call => call[0]), ['close', 'result']);
+  assert.deepEqual(calls.map(call => call[0]), ['closeView', 'result']);
   assert.equal(calls[1][1].error, true);
 });

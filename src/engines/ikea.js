@@ -1,4 +1,4 @@
-import {findNode, getText, processNode, runOnce} from 'utils/common';
+import {findNode, processNode, runOnce} from 'utils/common';
 import {EngineError, initSearch, sendReceipt, setFileInputData, showEngineError} from 'utils/engines';
 
 const engine = 'ikea';
@@ -23,7 +23,7 @@ async function search({session, search, image, storageIds} = {}) {
     validateFn: node => node.getClientRects().length > 0
   });
   if (!camera) {
-    throw new EngineError(getText('error_ikeaCameraUnavailable'));
+    throw new EngineError('error_ikeaCameraUnavailable');
   }
   camera.click();
 

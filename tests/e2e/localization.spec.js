@@ -1,14 +1,13 @@
 import {readFile} from 'node:fs/promises';
-import {expect, imageBytes, test} from './extension.js';
+import {expect, fixtureOrigin, imageBytes, test} from './extension.js';
+import {selectCaptureArea} from './native-panel.js';
 
 const locales = ['am', 'ar', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el', 'en', 'es', 'es_419', 'et', 'fa', 'fi', 'fil', 'fr', 'gu', 'hi', 'hr', 'hu', 'id', 'it', 'iw', 'ja', 'kn', 'ko', 'lt', 'lv', 'ml', 'mr', 'ms', 'nl', 'no', 'pl', 'pt_BR', 'pt_PT', 'ro', 'ru', 'sk', 'sl', 'sr', 'sv', 'sw', 'ta', 'te', 'th', 'tr', 'uk', 'vi', 'zh_CN', 'zh_TW'];
 const catalogs = Object.fromEntries(await Promise.all(locales.map(async locale => [
   locale, JSON.parse(await readFile(new URL(`../../src/assets/locales/${locale}/messages.json`, import.meta.url)))
 ])));
 
-// Supply each shipped catalog to the real extension UI without changing the
-// test machine's browser language. Storage, messages, tabs, and providers keep
-// using the native extension APIs.
+// Test browser-language mode independently of the test machine's language.
 async function localizedPage(extension, locale, viewport) {
   const page = await extension.context.newPage();
   await page.setViewportSize(viewport);
@@ -43,7 +42,9 @@ for (let start = 0; start < locales.length; start += 6) {
   test(`localized panel and Settings fit narrow screens: ${batch.join(', ')}`, async ({extension}, testInfo) => {
     for (const locale of batch) {
       const catalog = catalogs[locale];
-      const panel = await localizedPage(extension, locale, {width: 290, height: 680});
+      await extension.worker.evaluate(interfaceLanguage => chrome.storage.local.set({interfaceLanguage}), locale);
+      const panel = await extension.context.newPage();
+      await panel.setViewportSize({width: 290, height: 680});
       await panel.goto(extension.url('sidepanel'));
       await expect(panel.getByRole('heading', {name: catalog.panel_findMatches.message})).toBeVisible();
       await expect(panel.getByRole('button', {name: catalog.panel_chooseFile.message, exact: true})).toBeVisible();
@@ -60,9 +61,13 @@ for (let start = 0; start < locales.length; start += 6) {
       await panel.close();
 
       await extension.worker.evaluate(() => chrome.storage.local.set({appTheme: 'auto'}));
-      const settings = await localizedPage(extension, locale, {width: 360, height: 900});
+      const settings = await extension.context.newPage();
+      await settings.setViewportSize({width: 360, height: 900});
       await settings.goto(extension.url('options'));
       await expect(settings.getByRole('heading', {name: catalog.ui_settings.message, level: 1, exact: true})).toBeVisible();
+      const language = settings.getByRole('combobox', {name: catalog.settings_interfaceLanguage.message});
+      await expect(language).toHaveValue(locale);
+      await expect(language).toHaveAccessibleDescription(catalog.settings_interfaceLanguageHelp.message);
       await expect(settings.getByRole('link', {name: catalog.feedback_writeReview.message})).toBeVisible();
       await settings.locator('#setting-appTheme').selectOption('dark');
       await expect(settings.getByText(catalog.settings_saved.message, {exact: true})).toBeVisible();
@@ -76,6 +81,7 @@ for (let start = 0; start < locales.length; start += 6) {
 test('Arabic rating controls follow the visual keyboard direction', async ({extension}, testInfo) => {
   const day = 24 * 60 * 60 * 1000;
   await extension.worker.evaluate(({day}) => chrome.storage.local.set({
+    interfaceLanguage: 'ar',
     feedbackPromptState: {
       searchCount: 5,
       firstSearchAt: Date.now() - 8 * day,
@@ -87,17 +93,117 @@ test('Arabic rating controls follow the visual keyboard direction', async ({exte
       dismissed: false
     }
   }), {day});
-  const panel = await localizedPage(extension, 'ar', {width: 290, height: 680});
+  const panel = await extension.context.newPage();
+  await panel.setViewportSize({width: 290, height: 680});
   await panel.goto(extension.url('sidepanel'));
   const stars = panel.locator('.feedback-star');
   await expect(stars).toHaveCount(5);
+  await expect(panel.locator('.feedback-card')).not.toHaveAttribute('inert', '');
   expect((await stars.nth(0).boundingBox()).x).toBeGreaterThan((await stars.nth(4).boundingBox()).x);
   await expect(panel.locator('#feedback-question')).toHaveText(catalogs.ar.feedback_question.message);
   await stars.nth(2).focus();
+  await expect(stars.nth(2)).toBeFocused();
   await stars.nth(2).press('ArrowLeft');
   await expect(stars.nth(3)).toBeFocused();
   await stars.nth(3).press('Home');
   await expect(stars.nth(0)).toBeFocused();
   await expectNoHorizontalOverflow(panel);
   await panel.screenshot({path: testInfo.outputPath('ar-rating.png')});
+});
+
+test('choosing a language updates open pages and right-click commands and survives restart', async ({extension}) => {
+  const panel = await extension.openPanel();
+  await panel.locator('input[type=file]').setInputFiles({name: 'keep-this.png', mimeType: 'image/png', buffer: imageBytes});
+  await expect(panel.getByRole('heading', {name: 'keep-this.png'})).toBeVisible();
+  const settings = await extension.context.newPage();
+  await settings.goto(extension.url('options'));
+  const picker = settings.locator('#setting-interfaceLanguage');
+  await expect(picker).toHaveValue('auto');
+  await expect(picker.locator('option')).toHaveCount(53);
+
+  await extension.worker.evaluate(() => {
+    self.localizedMenuTitles = {};
+    const apis = new Set([chrome.contextMenus, globalThis.browser?.contextMenus].filter(Boolean));
+    for (const api of apis) {
+      const create = api.create.bind(api);
+      api.create = function (item, callback) {
+        self.localizedMenuTitles[item.id] = item.title;
+        return create(item, callback);
+      };
+    }
+    self.localizedNotification = '';
+    const notificationAPIs = new Set([chrome.notifications, globalThis.browser?.notifications].filter(Boolean));
+    for (const api of notificationAPIs) {
+      const create = api.create.bind(api);
+      api.create = function (id, options, callback) {
+        self.localizedNotification = options.message;
+        return callback ? create(id, options, callback) : create(id, options);
+      };
+    }
+  });
+
+  await picker.selectOption('ar');
+  await expect(settings.getByRole('heading', {name: catalogs.ar.ui_settings.message, level: 1})).toBeVisible();
+  await expect(settings.getByRole('status').first()).toHaveText(catalogs.ar.settings_saved.message);
+  await expect(settings.locator('html')).toHaveAttribute('lang', 'ar');
+  await expect(panel.locator('html')).toHaveAttribute('dir', 'rtl');
+  await expect(panel.getByRole('heading', {name: 'keep-this.png'})).toBeVisible();
+  await expect(panel.getByRole('button', {name: catalogs.ar.panel_searchImage.message, exact: true})).toBeEnabled();
+  await expect.poll(() => extension.worker.evaluate(() => Object.values(self.localizedMenuTitles))).toContain(catalogs.ar.menuItemTitle_viewImage.message);
+
+  await settings.evaluate(() => chrome.runtime.sendMessage({id: 'notification', engine: 'sogou', messageId: 'error_sogouImageLink'}));
+  await expect.poll(() => extension.worker.evaluate(() => self.localizedNotification)).toBe(catalogs.ar.error_sogouImageLink.message);
+
+  await extension.restart();
+  const reopened = await extension.context.newPage();
+  await reopened.goto(extension.url('options'));
+  await expect(reopened.getByRole('combobox', {name: catalogs.ar.settings_interfaceLanguage.message})).toHaveValue('ar');
+
+  const followsBrowser = await localizedPage(extension, 'fr', {width: 640, height: 900});
+  await followsBrowser.goto(extension.url('options'));
+  await followsBrowser.locator('#setting-interfaceLanguage').selectOption('auto');
+  await expect(followsBrowser.getByRole('heading', {name: catalogs.fr.ui_settings.message, level: 1})).toBeVisible();
+  await expect(followsBrowser.locator('html')).toHaveAttribute('dir', 'ltr');
+  await expect.poll(() => extension.readOptions('interfaceLanguage')).toEqual({interfaceLanguage: 'auto'});
+});
+
+test('localized webpage capture completes without an overlay transition', async ({extension}) => {
+  await extension.worker.evaluate(() => chrome.storage.local.set({interfaceLanguage: 'pl'}));
+  const source = await extension.context.newPage();
+  await source.goto(fixtureOrigin);
+  const panel = await extension.context.newPage();
+  await panel.goto(extension.url('sidepanel'));
+  await expect(panel.getByRole('heading', {name: catalogs.pl.panel_findMatches.message})).toBeVisible();
+  await source.bringToFront();
+  const frameOpened = source.waitForEvent('framenavigated', {
+    predicate: frame => frame.url().startsWith(extension.url('capture'))
+  });
+  const capture = panel.getByRole('button', {name: catalogs.pl.panel_captureArea.message, exact: true});
+  await capture.evaluate(button => button.click());
+  const frame = await frameOpened;
+  const useCapture = frame.getByRole('button', {name: catalogs.pl.buttonLabel_useCapture.message});
+  await expect(useCapture).toBeDisabled();
+  await expect(frame.locator('html')).toHaveAttribute('lang', 'pl');
+  await frame.addStyleTag({content: '.canvas-wrap { transition: none !important; }'});
+
+  const filename = `${catalogs.pl.panel_pageCapture.message}.png`;
+  const preview = panel.getByRole('heading', {name: filename});
+  async function completeCapture() {
+    await selectCaptureArea(source, frame);
+    await useCapture.click();
+    await expect(preview).toBeVisible();
+    await expect.poll(() => panel.locator('.preview-image').evaluate(image => {
+      if (!image.naturalWidth) return null;
+      const context = new OffscreenCanvas(1, 1).getContext('2d');
+      context.drawImage(image, 0, 0, 1, 1);
+      return [...context.getImageData(0, 0, 1, 1).data];
+    })).toEqual([0, 128, 0, 255]);
+  }
+
+  await completeCapture();
+  await panel.getByRole('button', {name: catalogs.pl.panel_newSearch.message}).evaluate(button => button.click());
+  await expect(preview).toHaveCount(0);
+  await capture.evaluate(button => button.click());
+  await expect(useCapture).toBeDisabled();
+  await completeCapture();
 });

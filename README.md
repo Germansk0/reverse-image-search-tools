@@ -46,9 +46,11 @@ Right-click a photo on a webpage and choose **Reverse Image Search Tools**. Pick
 
 Pick one engine for a quick lookup, or select several to compare results in separate tabs. Google Lens, Bing Visual Search, Yandex Images, and TinEye are selected by default on a fresh install.
 
-Use **Add engines** in Settings to enable Baidu, Sogou, Pinterest, SauceNAO, SHEIN, and Wildberries.
+Use **More search engines** in Settings to enable Baidu, Sogou, Pinterest, SauceNAO, SHEIN, Wildberries, and ChatGPT.
 
-![Search engine picker showing ten providers with Google Lens, Bing, Yandex, and TinEye selected](docs/images/choose-search-engines.png)
+**ChatGPT Beta** starts disabled. When a search includes ChatGPT, the extension sends the image and a verification prompt to OpenAI and opens the results in ChatGPT.
+
+![Search engine picker with Google Lens, Bing, Yandex, and TinEye selected](docs/images/choose-search-engines.png)
 
 *Choose which of your enabled engines to use for each search.*
 

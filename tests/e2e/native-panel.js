@@ -1,5 +1,15 @@
 import {expect} from '@playwright/test';
 
+export async function selectCaptureArea(page, frame) {
+  const dragBox = frame.locator('.cropper-drag-box');
+  await expect(dragBox).toBeVisible();
+  const {x, y, width, height} = await dragBox.boundingBox();
+  await page.mouse.move(x + width * 0.45, y + height * 0.25);
+  await page.mouse.down();
+  await page.mouse.move(x + width * 0.7, y + height * 0.5, {steps: 8});
+  await page.mouse.up();
+}
+
 export async function openNativePanel(extension) {
   const opener = await extension.context.newPage();
   await opener.goto(extension.url('options'));

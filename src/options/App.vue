@@ -4,7 +4,7 @@
     <header class="options-header">
       <h1 ref="settingsHeading" class="ui-focus" tabindex="-1">{{ getText('ui_settings') }}</h1>
       <p class="save-status" :class="{'is-error': saveFailures.length}">
-        <span role="status">{{ saveStatus }}</span>
+        <span role="status">{{ saveStatus ? getText(saveStatus) : '' }}</span>
         <button v-if="saveFailures.length" ref="retrySaveButton" type="button" class="ui-button ui-link" :disabled="pendingSaves > 0" @click="retryFailedSaves">{{ getText('ui_retry') }}</button>
       </p>
     </header>
@@ -48,6 +48,7 @@
             <label class="engine-toggle">
               <input class="ui-check" type="checkbox" :checked="engineEnabled(element)" @change="setEngineState(element, $event.target.checked)" />
               <span>{{ getText(`engineName_${element}`) }}</span>
+              <small v-if="element === 'chatgpt'" class="ui-beta-badge">{{ getText('ui_beta') }}</small>
             </label>
             <div v-if="visibleEngineCount > 1" class="move-actions">
               <button type="button" class="ui-button ui-quiet ui-icon-button" data-move="-1" :title="getText('settings_moveUp')" :disabled="visibleEngines.indexOf(element) === 0" :aria-label="getText('settings_moveEngineUp', getText(`engineName_${element}`))" @click="moveEngine(element, -1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5m-5 5 5-5 5 5"/></svg></button>
@@ -151,6 +152,14 @@
     <section class="section-misc settings-card">
       <h2 class="section-title">{{ getText('settings_preferences') }}</h2>
       <div class="option-wrap">
+        <div class="setting-select">
+          <label for="setting-interfaceLanguage">{{ getText('settings_interfaceLanguage') }}</label>
+          <select id="setting-interfaceLanguage" aria-describedby="help-interfaceLanguage" class="ui-input" v-model="options.interfaceLanguage" @change="queueOptionSave('interfaceLanguage', $event.target.value)">
+            <option value="auto">{{ getText('settings_useBrowserLanguage') }}</option>
+            <option v-for="language in interfaceLanguages" :key="language.value" :value="language.value" :lang="language.lang" dir="auto">{{ language.name }}</option>
+          </select>
+          <p id="help-interfaceLanguage" class="setting-detail">{{ getText('settings_interfaceLanguageHelp') }}</p>
+        </div>
         <div class="setting-select">
           <label for="setting-appTheme">{{ getText('optionTitle_appTheme') }}</label>
           <select id="setting-appTheme" aria-describedby="help-appTheme" class="ui-input" v-model="options.appTheme">
@@ -261,9 +270,10 @@ import {
   canShare,
   getAppTheme
 } from 'utils/app';
-import {getText} from 'utils/common';
 import {optionKeys} from 'utils/data';
 import {feedbackUrl, reviewUrl} from 'utils/feedback';
+import {interfaceLanguages, prepareInterfaceLanguage} from 'utils/localization';
+import {getLanguagePreference, getText} from 'utils/uiLocale';
 
 export default {
   emits: ['ready', 'startupError'],
@@ -274,17 +284,9 @@ export default {
   },
 
   data: function () {
-    let searchModeContextMenu = ['selectUrl', 'selectImage', 'capture'];
-    if (this.$env.isSamsung || (this.$env.isSafari && this.$env.isMobile)) {
-      // Samsung Internet 13: tabs.captureVisibleTab fails.
-      // Safari 15: captured tab image is padded on mobile.
-      searchModeContextMenu = searchModeContextMenu.filter(
-        item => item !== 'capture'
-      );
-    }
-
     return {
       dataLoaded: false,
+      interfaceLanguages,
       feedbackUrl,
       reviewUrl,
       engineCatalogOpen: false,
@@ -297,31 +299,6 @@ export default {
       saveFailures: [],
       failedSaveControl: null,
       saveStatus: '',
-
-      listItems: {
-        ...getListItems(
-          {
-            searchAllEnginesContextMenu: this.$env.isChrome ? ['sub', 'main', 'false'] : ['main', 'sub', 'false']
-          },
-          {
-            scope: this.$env.isChrome
-              ? 'optionValue_chromeContextMenu'
-              : 'optionValue_searchAllEnginesContextMenu'
-          }
-        ),
-        ...getListItems(
-          {searchModeContextMenu},
-          {scope: 'optionValue_searchModeContextMenu'}
-        ),
-        ...getListItems(
-          {appTheme: ['auto', 'light', 'dark']},
-          {scope: 'optionValue_appTheme'}
-        ),
-        ...getListItems(
-          {yandexHost: ['yandex_com', 'yandex_ru']},
-          {scope: 'optionValue_yandexHost'}
-        )
-      },
 
       contextMenuEnabled: true,
       searchAllEnginesEnabled: true,
@@ -345,12 +322,29 @@ export default {
         viewImageContextMenu: false,
         viewImageUseViewer: false,
         appTheme: '',
+        interfaceLanguage: getLanguagePreference(),
         yandexHost: ''
       }
     };
   },
 
   computed: {
+    listItems: function () {
+      const translate = this.getText;
+      const searchAllEnginesContextMenu = this.$env.isChrome ? ['sub', 'main', 'false'] : ['main', 'sub', 'false'];
+      const menuScope = this.$env.isChrome ? 'optionValue_chromeContextMenu' : 'optionValue_searchAllEnginesContextMenu';
+      const searchModeContextMenu = ['selectUrl', 'selectImage'];
+      // Capture fails on Samsung Internet 13 and is padded on mobile Safari 15.
+      if (!this.$env.isSamsung && !(this.$env.isSafari && this.$env.isMobile)) {
+        searchModeContextMenu.push('capture');
+      }
+      return {
+        ...getListItems({searchAllEnginesContextMenu}, {scope: menuScope, translate}),
+        ...getListItems({searchModeContextMenu}, {scope: 'optionValue_searchModeContextMenu', translate}),
+        ...getListItems({appTheme: ['auto', 'light', 'dark']}, {scope: 'optionValue_appTheme', translate}),
+        ...getListItems({yandexHost: ['yandex_com', 'yandex_ru']}, {scope: 'optionValue_yandexHost', translate})
+      };
+    },
     availableEngines: function () { return getAvailableEngines(this.options.engines); },
     enabledEngines: function () { return this.availableEngines.filter(this.engineEnabled); },
     enabledEngineCount: function () { return this.enabledEngines.length; },
@@ -410,6 +404,7 @@ export default {
       const options = await storage.get(optionKeys);
 
       for (const option of Object.keys(this.options)) {
+        if (option === 'interfaceLanguage') continue;
         this.options[option] = options[option];
 
         this.$watch(
@@ -491,11 +486,15 @@ export default {
       const snapshot = raw === undefined ? null : JSON.parse(JSON.stringify(raw));
       const control = document.activeElement;
       this.pendingSaves += 1;
-      this.saveStatus = this.getText('settings_saving');
+      this.saveStatus = 'settings_saving';
       this.saveQueue = (this.saveQueue || Promise.resolve()).then(async () => {
         try {
           await storage.set({[option]: snapshot});
-          await browser.runtime.sendMessage({id: 'optionChange'});
+          if (option === 'interfaceLanguage') {
+            await prepareInterfaceLanguage();
+          } else {
+            await browser.runtime.sendMessage({id: 'optionChange'});
+          }
           this.saveFailures = this.saveFailures.filter(item => item !== option);
           if (!this.saveFailures.length) this.failedSaveControl = null;
         } catch (err) {
@@ -504,8 +503,15 @@ export default {
           console.error('Could not save setting', option, err);
         }
         this.pendingSaves -= 1;
-        this.saveStatus = this.pendingSaves ? this.getText('settings_saving') : (this.saveFailures.length ? this.getText('settings_saveFailed') : this.getText('settings_saved'));
+        this.syncLanguagePicker();
+        this.saveStatus = this.pendingSaves ? 'settings_saving' : (this.saveFailures.length ? 'settings_saveFailed' : 'settings_saved');
       });
+    },
+
+    syncLanguagePicker: function () {
+      if (!this.pendingSaves && !this.saveFailures.includes('interfaceLanguage')) {
+        this.options.interfaceLanguage = getLanguagePreference();
+      }
     },
 
     retryFailedSaves: async function () {
@@ -550,10 +556,10 @@ export default {
   },
 
   created: async function () {
-    document.title = getText('pageTitle', [
-      getText('ui_settings'),
-      getText('extensionName')
-    ]);
+    this.$watch(() => getText('pageTitle', [getText('ui_settings'), getText('extensionName')]), title => {
+      document.title = title;
+    }, {immediate: true});
+    this.$watch(getLanguagePreference, this.syncLanguagePicker);
 
     this.setup()
       .then(() => this.$emit('ready'))

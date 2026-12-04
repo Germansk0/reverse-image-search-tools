@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readdirSync, readFileSync} from 'node:fs';
 import {parse} from '@vue/compiler-sfc';
 import {baseParse} from '@vue/compiler-dom';
-import {configureDocumentLocale} from '../src/utils/localization.js';
+import {configureDocumentLocale, formatCatalogMessage, getText, interfaceLanguages, normalizeInterfaceLanguage} from '../src/utils/localization.js';
 
 const root = new URL('../src/assets/locales/', import.meta.url);
 const locales = readdirSync(root, {withFileTypes: true})
@@ -14,6 +14,7 @@ const tokens = text => [...text.matchAll(/\$[A-Z_]+\$|\$\d+/g)].map(match => mat
 
 test('all 52 locale catalogs cover the UI and preserve substitution definitions', () => {
   assert.equal(locales.length, 52);
+  assert.deepEqual(interfaceLanguages.map(language => language.value).sort(), [...locales].sort());
   for (const locale of locales) {
     const data = readCatalog(locale);
     assert.deepEqual(Object.keys(data).sort(), Object.keys(english).sort(), `${locale}: catalog keys`);
@@ -29,6 +30,29 @@ test('all 52 locale catalogs cover the UI and preserve substitution definitions'
       }
     }
   }
+});
+
+test('manual language selection rejects unsupported preferences', () => {
+  assert.equal(normalizeInterfaceLanguage('es_419'), 'es_419');
+  assert.equal(normalizeInterfaceLanguage(undefined), 'auto');
+  assert.equal(normalizeInterfaceLanguage('../en'), 'auto');
+});
+
+test('manual translations handle numbered and named substitutions without rewriting inserted text', () => {
+  const entry = {
+    message: '$NAME$ · $$ · $2 · $name$ · $3',
+    placeholders: {name: {content: 'Photo $1'}}
+  };
+  assert.equal(formatCatalogMessage(entry, ['has $2 and $NAME$', '2']), 'Photo has $2 and $NAME$ · $ · 2 · Photo has $2 and $NAME$ · ');
+  assert.equal(formatCatalogMessage({message: 'Image $1'}, '3'), 'Image 3');
+});
+
+test('a missing manual translation falls back to the packaged English message', () => {
+  const catalog = {settings_interfaceLanguage: {message: 'Język interfejsu'}};
+  const locale = {catalog, fallback: english};
+  assert.equal(getText('settings_interfaceLanguage', undefined, locale), 'Język interfejsu');
+  assert.equal(getText('settings_useBrowserLanguage', undefined, locale), 'Use browser language');
+  assert.equal(getText('unknownMessage', undefined, locale), '');
 });
 
 test('primary screens and accessible labels use locale messages instead of static UI copy', () => {

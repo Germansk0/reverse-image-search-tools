@@ -41,14 +41,14 @@
     "message": "Rakstīt atsauksmi Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Izmantojiet šo apgrieztās attēlu meklēšanas Chrome paplašinājumu, lai izsekotu fotoattēlam līdz tā avotam, identificētu produktu no ekrānuzņēmuma vai salīdzinātu vizuālās atbilstības. Priekšskatiet apgriešanu Chrome sānu panelī un nosūtiet to izvēlētajiem pakalpojumu sniedzējiem.\n\n10 meklētājprogrammas, 4 iespējotas pēc noklusējuma\n✅ Google Lens, Bing Visual Search, Yandex Images un TinEye ir iespējoti un atlasīti, veicot jaunu instalēšanu.\n✅ Atveriet “Settings” un izvēlieties “Citas meklētājprogrammas”, lai iespējotu kādu no sešiem izvēles pakalpojumu sniedzējiem pirmajai meklēšanai.\n✅ Izmēģiniet Baidu vai Sogou, lai meklētu citā rādītājā, vai izmantojiet SauceNAO, lai izsekotu ilustrācijai līdz tā avotam.\n✅ Izmēģiniet Pinterest, lai iegūtu idejas, un pārbaudiet SHEIN un Wildberries produktus, kas fotoattēlā izskatās kā prece.\n✅ Ieslēdziet vai izslēdziet meklētājprogrammas un pārkārtojiet tās pakalpojumā “Settings”. Jūsu preferences tiks saglabātas pēc atjaunināšanas.\n✅ Izvēlieties vienu, vairākus vai visus iespējotos dzinējus. Katrs no tiem atver rezultātus savā cilnē, lai jūs varētu tos salīdzināt.\n\nMeklēšana pēc attēla ar peles labo pogu\n⚡ Ar peles labo pogu noklikšķiniet uz attēla tīmekļa lapā un paplašinājuma izvēlnē atlasiet programmu, lai to meklētu.\n⚡ Izvēlieties “All enabled engines”, lai apakšizvēlnē palaistu to pašu meklēšanu ar visiem iespējotajiem pakalpojumu sniedzējiem.\n⚡ Izvēlieties “Open image”, lai pirms uzmeklēšanas pārbaudītu attēlu atsevišķā cilnē.\n⚡ Jaunas instalēšanas laikā paplašinājums meklē tuvumā esošos attēlus un tā fotoattēla izmērus, uz kuriem noklikšķinājāt.\n\nMeklēšana pēc ekrānuzņēmuma\n✂️ Rīkjoslā noklikšķiniet uz paplašinājuma ikonas, lai blakus pašreizējai lapai atvērtu Chrome sānu paneli.\n✂️ Izvēlieties “Capture area” un uzzīmējiet taisnstūri ap to redzamās lapas daļu, kuru vēlaties pārbaudīt.\n✂️ Atstājiet parakstus, izvēlnes un jucekli, lai saglabātu fokusu uz vienumu, kuru vēlaties meklēt.\n✂️ Atlasiet “Use capture”, pārbaudiet apgriešanas priekšskatījumu un pēc dzinēju izvēles noklikšķiniet uz “Meklēt pēc attēla”.\n✂️ Ja trūkst “Capture area”, ielīmējiet vai augšupielādējiet uzņemto ekrānuzņēmumu un meklējiet to panelī.\n\nMeklējiet pēc fotoattēla, starpliktuves vai URL\n⬆️ Noklikšķiniet uz “Choose file”, lai pievienotu saglabātu attēlu vai ekrānuzņēmumu. Pārbaudiet priekšskatījumu un izvēlieties pakalpojumu sniedzējus, kurus vēlaties izmantot.\n⬆️ Sānu panelī velciet un nometiet līdz trim failiem. Noklikšķiniet uz sīktēliem, lai tos pārskatītu pirms meklēšanas.\n⬆️ Ielīmējiet nokopētu attēlu vai tiešo saiti no starpliktuves. “Paste” poga var lūgt piekļuvi jūsu starpliktuvei.\n⬆️ Ievadiet tiešo HTTP vai HTTPS adresi “Image link”, pēc tam atlasiet “Skatīt attēla priekšskatījumu”, lai apstiprinātu, ka attēls ir pareizais.\n⬆️ Ja saites priekšskatījumu neizdodas ielādēt, joprojām varat meklēt pēc URL, izmantojot pakalpojumu sniedzēju, kas atbalsta šāda veida saites.\n⬆️ Ja dzinējs ir apzīmēts ar “Upload only”, saglabājiet attēlu un noklikšķiniet uz “Choose file”, lai veiktu pārbaudi ar to pašu pakalpojumu sniedzēju.\n\nKo meklēt rezultātos\n⭐ Atrodiet attēla avotu, pārbaudot lappušu datumus, parakstus un titrus lapās, kurās redzams viens un tas pats fotoattēls.\n⭐ Sekojiet līdzi izdevējam vai satura veidotājam un pārbaudiet, kā viņi apraksta, datē un parāda attēlu.\n⭐ Atrodiet augstākas izšķirtspējas attēlu, salīdzinot kopiju izmērus vairākās atbilstošās lapās un sarakstos.\n⭐ Atrodiet līdzīgus attēlus un atzīmējiet, vai atbilstības parāda vienu un to pašu tēmu, alternatīvu apgriešanu vai otru skatu.\n⭐ Izmēģiniet otru pakalpojumu sniedzēju, ja pirmajā rezultātu kopā ir pārāk maz atbilstības vai trūkst informāciju, kas jūs interesē.\n⭐ Izmantojiet produktu meklēšanu pēc attēla, lai atrastu vienumu no saglabātā fotoattēla, saraksta attēla vai apgriezta ekrānuzņēmuma.\n⭐ Salīdziniet produktu formu un rakstu starp pārdevējiem, lai noteiktu precīzu atbilstību konkrētajai precei.\n⭐ Skatiet, kur attēls tika atkārtoti izmantots. Salīdziniet datumus un parakstus, lai pārbaudītu, kā katrs izdevējs attēlo attēlu.\n\nKas tiek nosūtīts pakalpojumu sniedzējiem\nℹ️ Atkarībā no ievades jūsu izvēlētie pakalpojumu sniedzēji saņem attēlu vai tā URL, kad veicat meklēšanu.\nℹ️ Paplašinājums var īslaicīgi saglabāt failu jūsu pārlūkprogrammā, kamēr tas tiek sagatavots pakalpojumu sniedzējam.\nℹ️ Priekšskatot tiešo attēla saiti, var sazināties ar vietni, kas to apkalpo, pirms sākat meklēšanu.\nℹ️ Katrs pakalpojumu sniedzējs apstrādā jūsu ievadi saskaņā ar saviem noteikumiem. Pirms faila nosūtīšanas pārbaudiet priekšskatījumu.\n\nSāciet darbu pārlūkā Chrome\n▶️ Atlasiet Pievienot pārlūkam Chrome un atveriet izvēlni Paplašinājumi, lai piespraustu šo paplašinājumu savai rīkjoslai.\n▶️ Atveriet sānu paneli un ievietojiet saglabāto attēlu, lai izmēģinātu šo paplašinājumu ar savu fotoattēlu.\n▶️ Izvēlieties divus pakalpojumu sniedzējus un salīdziniet rezultātus cilnēs, kas tiek atvērtas pēc pirmās meklēšanas reizes."
+    "message": "Izmantojiet šo apgrieztās attēlu meklēšanas Chrome paplašinājumu, lai izsekotu fotoattēlam līdz tā avotam, identificētu produktu no ekrānuzņēmuma vai salīdzinātu vizuālās atbilstības. Priekšskatiet apgriešanu Chrome sānu panelī un nosūtiet to izvēlētajiem pakalpojumu sniedzējiem.\n\n11 meklētājprogrammas, 4 iespējotas pēc noklusējuma\n✅ Google Lens, Bing Visual Search, Yandex Images un TinEye ir iespējoti un atlasīti, veicot jaunu instalēšanu.\n✅ Atveriet “Settings” un izvēlieties “Citas meklētājprogrammas”, lai iespējotu kādu no septiņiem izvēles pakalpojumu sniedzējiem pirmajai meklēšanai.\n✅ Izmēģiniet Baidu vai Sogou, lai meklētu citā rādītājā, vai izmantojiet SauceNAO, lai izsekotu ilustrācijai līdz tā avotam.\n✅ Izmēģiniet Pinterest, lai iegūtu idejas, un pārbaudiet SHEIN un Wildberries produktus, kas fotoattēlā izskatās kā prece.\n✅ Ieslēdziet vai izslēdziet meklētājprogrammas un pārkārtojiet tās pakalpojumā “Settings”. Jūsu preferences tiks saglabātas pēc atjaunināšanas.\n✅ Izvēlieties vienu, vairākus vai visus iespējotos dzinējus. Katrs no tiem atver rezultātus savā cilnē, lai jūs varētu tos salīdzināt.\n\nMeklēšana pēc attēla ar peles labo pogu\n⚡ Ar peles labo pogu noklikšķiniet uz attēla tīmekļa lapā un paplašinājuma izvēlnē atlasiet programmu, lai to meklētu.\n⚡ Izvēlieties “All enabled engines”, lai apakšizvēlnē palaistu to pašu meklēšanu ar visiem iespējotajiem pakalpojumu sniedzējiem.\n⚡ Izvēlieties “Open image”, lai pirms uzmeklēšanas pārbaudītu attēlu atsevišķā cilnē.\n⚡ Jaunas instalēšanas laikā paplašinājums meklē tuvumā esošos attēlus un tā fotoattēla izmērus, uz kuriem noklikšķinājāt.\n\nMeklēšana pēc ekrānuzņēmuma\n✂️ Rīkjoslā noklikšķiniet uz paplašinājuma ikonas, lai blakus pašreizējai lapai atvērtu Chrome sānu paneli.\n✂️ Izvēlieties “Capture area” un uzzīmējiet taisnstūri ap to redzamās lapas daļu, kuru vēlaties pārbaudīt.\n✂️ Atstājiet parakstus, izvēlnes un jucekli, lai saglabātu fokusu uz vienumu, kuru vēlaties meklēt.\n✂️ Atlasiet “Use capture”, pārbaudiet apgriešanas priekšskatījumu un pēc dzinēju izvēles noklikšķiniet uz “Meklēt pēc attēla”.\n✂️ Ja trūkst “Capture area”, ielīmējiet vai augšupielādējiet uzņemto ekrānuzņēmumu un meklējiet to panelī.\n\nMeklējiet pēc fotoattēla, starpliktuves vai URL\n⬆️ Noklikšķiniet uz “Choose file”, lai pievienotu saglabātu attēlu vai ekrānuzņēmumu. Pārbaudiet priekšskatījumu un izvēlieties pakalpojumu sniedzējus, kurus vēlaties izmantot.\n⬆️ Sānu panelī velciet un nometiet līdz trim failiem. Noklikšķiniet uz sīktēliem, lai tos pārskatītu pirms meklēšanas.\n⬆️ Ielīmējiet nokopētu attēlu vai tiešo saiti no starpliktuves. “Paste” poga var lūgt piekļuvi jūsu starpliktuvei.\n⬆️ Ievadiet tiešo HTTP vai HTTPS adresi “Image link”, pēc tam atlasiet “Skatīt attēla priekšskatījumu”, lai apstiprinātu, ka attēls ir pareizais.\n⬆️ Ja saites priekšskatījumu neizdodas ielādēt, joprojām varat meklēt pēc URL, izmantojot pakalpojumu sniedzēju, kas atbalsta šāda veida saites.\n⬆️ Ja dzinējs ir apzīmēts ar “Upload only”, saglabājiet attēlu un noklikšķiniet uz “Choose file”, lai veiktu pārbaudi ar to pašu pakalpojumu sniedzēju.\n\nKo meklēt rezultātos\n⭐ Atrodiet attēla avotu, pārbaudot lappušu datumus, parakstus un titrus lapās, kurās redzams viens un tas pats fotoattēls.\n⭐ Sekojiet līdzi izdevējam vai satura veidotājam un pārbaudiet, kā viņi apraksta, datē un parāda attēlu.\n⭐ Atrodiet augstākas izšķirtspējas attēlu, salīdzinot kopiju izmērus vairākās atbilstošās lapās un sarakstos.\n⭐ Atrodiet līdzīgus attēlus un atzīmējiet, vai atbilstības parāda vienu un to pašu tēmu, alternatīvu apgriešanu vai otru skatu.\n⭐ Izmēģiniet otru pakalpojumu sniedzēju, ja pirmajā rezultātu kopā ir pārāk maz atbilstības vai trūkst informāciju, kas jūs interesē.\n⭐ Izmantojiet produktu meklēšanu pēc attēla, lai atrastu vienumu no saglabātā fotoattēla, saraksta attēla vai apgriezta ekrānuzņēmuma.\n⭐ Salīdziniet produktu formu un rakstu starp pārdevējiem, lai noteiktu precīzu atbilstību konkrētajai precei.\n⭐ Skatiet, kur attēls tika atkārtoti izmantots. Salīdziniet datumus un parakstus, lai pārbaudītu, kā katrs izdevējs attēlo attēlu.\n\nKas tiek nosūtīts pakalpojumu sniedzējiem\nℹ️ Atkarībā no ievades jūsu izvēlētie pakalpojumu sniedzēji saņem attēlu vai tā URL, kad veicat meklēšanu.\nℹ️ Izvēloties ChatGPT, attēls un pieprasījums meklēt tīmeklī tiek nosūtīti OpenAI.\nℹ️ Paplašinājums var īslaicīgi saglabāt failu jūsu pārlūkprogrammā, kamēr tas tiek sagatavots pakalpojumu sniedzējam.\nℹ️ Priekšskatot tiešo attēla saiti, var sazināties ar vietni, kas to apkalpo, pirms sākat meklēšanu.\nℹ️ Katrs pakalpojumu sniedzējs apstrādā jūsu ievadi saskaņā ar saviem noteikumiem. Pirms faila nosūtīšanas pārbaudiet priekšskatījumu.\n\nSāciet darbu pārlūkā Chrome\n▶️ Atlasiet Pievienot pārlūkam Chrome un atveriet izvēlni Paplašinājumi, lai piespraustu šo paplašinājumu savai rīkjoslai.\n▶️ Atveriet sānu paneli un ievietojiet saglabāto attēlu, lai izmēģinātu šo paplašinājumu ar savu fotoattēlu.\n▶️ Izvēlieties divus pakalpojumu sniedzējus un salīdziniet rezultātus cilnēs, kas tiek atvērtas pēc pirmās meklēšanas reizes."
   },
   "extensionName": {
     "message": "Meklēt pēc attēla",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Meklē pēc attēla pārlūkā Chrome ar labo peles pogu vai no ekrānuzņēmuma. Salīdzini līdzīgus attēlus 10 meklētājos.",
+    "message": "Meklē pēc attēla pārlūkā Chrome ar labo peles pogu vai no ekrānuzņēmuma. Salīdzini līdzīgus attēlus 11 meklētājos.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Izvēli mazāk attēlu. Vienlaicīgi var uzlabojot līdz trīs attēlus.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou neizdevās ielādēt šo attēla saiti. Mēģiniet augšupielādēt attēla failu."
+  },
   "error_engine": {
     "message": "Attēla meklēšana ar $ENGINE$ neizdevās.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Koga nav kārtībā. Atvērt pārlūkošanas konsolu, lai uzzinātu vairāk.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Iestatījumi"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Pievieno komandu attēlu dalībai menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Saskarnes valoda"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Attiecas uz pašreizējo pārlūka profilu."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Izmantot pārlūka valodu"
   },
   "settings_preferences": {
     "message": "Vispārīgi"

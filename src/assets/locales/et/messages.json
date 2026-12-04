@@ -41,14 +41,14 @@
     "message": "Kirjuta arvustus Chrome Web Store'is"
   },
   "storeDesc": {
-    "message": "Kasutage seda pöördkujutise otsimise Chrome'i laiendust, et leida fotol selle allikas, tuvastada toode ekraanipildilt või võrrelda visuaalseid vasteid. Vaadake kärpimise eelvaadet Chrome'i külgpaneelil ja saatke see valitud pakkujatele.\n\n10 otsingumootorit, 4 vaikimisi lubatud\n✅ Google Lens, Bing Visual Search, Yandex Images ja TinEye on lubatud ja valitud värske installi korral.\n✅ Avage “Settings” ja valige “Rohkem otsingumootoreid”, et lubada oma esimeseks otsinguks mõni kuuest valikulisest pakkujast.\n✅ Proovige Baidu või Sogou, et otsida teisest registrist, või kasutage SauceNAO, et leida illustratsioon selle allikani.\n✅ Ideede saamiseks proovige Pinterest-d ja vaadake SHEIN ja Wildberries tooteid, mis näevad fotol välja nagu üksus.\n✅ Lülitage otsingumootorid sisse või välja ja järjestage need “Settings”-s ümber. Teie eelistused kantakse pärast värskendamist edasi.\n✅ Valige üks, mitu või kõik lubatud mootorid. Igaüks neist avab tulemused oma vahekaardil, et saaksite neid võrrelda.\n\nTagurpidi pildiotsing paremklõpsuga\n⚡ Paremklõpsake veebilehel oleval pildil ja valige selle otsimiseks laiendusmenüüst mootor.\n⚡ Valige “All enabled engines”, et käivitada alammenüüst sama otsing kõigi lubatud pakkujatega.\n⚡ Valige “Open image”, et enne otsingu käivitamist vaadata pilti eraldi vahekaardil.\n⚡ Värskel installimisel otsib laiendus läheduses olevaid pilte ja fotode suurusi, millel klõpsasite.\n\nOtsing kuvatõmmise järgi\n✂️ Klõpsake tööriistaribal laienduse ikoonil, et avada Chrome'i külgpaneel praeguse lehe kõrval.\n✂️ Valige “Capture area” ja joonistage ristkülik nähtava lehe selle osa ümber, mida soovite kontrollida.\n✂️ Jäta välja pealdised, menüüd ja segadused, et hoida kärpimise fookuses üksus, mida soovite otsida.\n✂️ Valige “Use capture”, kontrollige kärpimise eelvaadet ja klõpsake pärast mootorite valimist nuppu “Otsi pildi järgi”.\n✂️ Kui “Capture area” puudub, kleepige või laadige üles tehtud ekraanipilt ja otsige seda paneelilt.\n\nOtsige foto, lõikelaua või URL-i järgi\n⬆️ Salvestatud pildi või ekraanipildi lisamiseks klõpsake nuppu “Choose file”. Kontrollige eelvaadet ja valige teenusepakkujad, mida soovite kasutada.\n⬆️ Pukseerige külgpaneelil kuni kolm faili. Klõpsake pisipiltidel, et need enne otsingu käivitamist üle vaadata.\n⬆️ Kleepige lõikelaualt kopeeritud pilt või otselink. Nupp “Paste” võib paluda juurdepääsu teie lõikelauale.\n⬆️ Sisestage “Image link” otse HTTP- või HTTPS-aadress, seejärel valige õige pildi kinnitamiseks “Pildi eelvaade”.\n⬆️ Kui lingi eelvaate laadimine ebaõnnestub, saate siiski otsida URL-i järgi seda tüüpi linke toetava teenusepakkuja juures.\n⬆️ Kui mootor on märgistatud “Upload only”, salvestage pilt ja klõpsake sama pakkuja juures kontrollimiseks nuppu “Choose file”.\n\nMida tulemustes otsida\n⭐ Leidke pildi allikas, kontrollides lehekülgede kuupäevi, pealdisi ja tiitreid lehtedel, mis näitavad sama fotot.\n⭐ Järgige kirjastaja või looja krediiti ja kontrollige, kuidas nad pilti kirjeldavad, kuupäevastavad ja esitavad.\n⭐ Leidke suurema eraldusvõimega pilt, võrreldes mitmel sobival lehel ja kirjel olevate koopiate mõõtmeid.\n⭐ Otsige sarnaseid pilte ja märkige, kas vasted näitavad sama objekti, alternatiivset kärpimist või teist vaadet.\n⭐ Proovige teist pakkujat, kui esimene tulemuste komplekt näitab liiga vähe vasteid või jätab tähelepanuta teid huvitavad üksikasjad.\n⭐ Kasutage tooteotsingut pildi järgi, et leida üksus salvestatud fotost, loendi pildist või kärbitud ekraanipildist.\n⭐ Võrrelge toote kuju ja mustrit tarnijate lõikes, et teha kindlaks, kas see vastab täpselt soovitud kaubale.\n⭐ Vaadake, kus pilti uuesti kasutati. Võrrelge kuupäevi ja pealdisi, et kontrollida, kuidas iga väljaandja pilti esitas.\n\nMis saadetakse pakkujatele\nℹ️ Teie valitud pakkujad saavad pildi või selle URL-i, kui käivitate otsingu, olenevalt sisendist.\nℹ️ Laiendus võib faili ajutiselt teie brauserisse salvestada, samal ajal kui see pakkuja jaoks ette valmistab.\nℹ️ Otsese pildilingi eelvaate kuvamine võib enne otsingu käivitamist ühendust võtta saidiga, mis seda teenindab.\nℹ️ Iga teenusepakkuja käsitleb teie sisendit oma reeglite kohaselt. Enne faili saatmist kontrollige eelvaadet.\n\nAlustage Chrome'iga\n▶️ Valige Lisa Chrome'i ja avage menüü Laiendused, et kinnitada see laiendus oma tööriistaribale.\n▶️ Avage külgpaneel ja sisestage salvestatud pilt, et proovida seda laiendust oma fotoga.\n▶️ Valige kaks pakkujat ja võrrelge tulemusi vahekaartidel, mis avanevad teie esimesest otsingust."
+    "message": "Kasutage seda pöördkujutise otsimise Chrome'i laiendust, et leida fotol selle allikas, tuvastada toode ekraanipildilt või võrrelda visuaalseid vasteid. Vaadake kärpimise eelvaadet Chrome'i külgpaneelil ja saatke see valitud pakkujatele.\n\n11 otsingumootorit, 4 vaikimisi lubatud\n✅ Google Lens, Bing Visual Search, Yandex Images ja TinEye on lubatud ja valitud värske installi korral.\n✅ Avage “Settings” ja valige “Rohkem otsingumootoreid”, et lubada oma esimeseks otsinguks mõni seitsmest valikulisest pakkujast.\n✅ Proovige Baidu või Sogou, et otsida teisest registrist, või kasutage SauceNAO, et leida illustratsioon selle allikani.\n✅ Ideede saamiseks proovige Pinterest-d ja vaadake SHEIN ja Wildberries tooteid, mis näevad fotol välja nagu üksus.\n✅ Lülitage otsingumootorid sisse või välja ja järjestage need “Settings”-s ümber. Teie eelistused kantakse pärast värskendamist edasi.\n✅ Valige üks, mitu või kõik lubatud mootorid. Igaüks neist avab tulemused oma vahekaardil, et saaksite neid võrrelda.\n\nTagurpidi pildiotsing paremklõpsuga\n⚡ Paremklõpsake veebilehel oleval pildil ja valige selle otsimiseks laiendusmenüüst mootor.\n⚡ Valige “All enabled engines”, et käivitada alammenüüst sama otsing kõigi lubatud pakkujatega.\n⚡ Valige “Open image”, et enne otsingu käivitamist vaadata pilti eraldi vahekaardil.\n⚡ Värskel installimisel otsib laiendus läheduses olevaid pilte ja fotode suurusi, millel klõpsasite.\n\nOtsing kuvatõmmise järgi\n✂️ Klõpsake tööriistaribal laienduse ikoonil, et avada Chrome'i külgpaneel praeguse lehe kõrval.\n✂️ Valige “Capture area” ja joonistage ristkülik nähtava lehe selle osa ümber, mida soovite kontrollida.\n✂️ Jäta välja pealdised, menüüd ja segadused, et hoida kärpimise fookuses üksus, mida soovite otsida.\n✂️ Valige “Use capture”, kontrollige kärpimise eelvaadet ja klõpsake pärast mootorite valimist nuppu “Otsi pildi järgi”.\n✂️ Kui “Capture area” puudub, kleepige või laadige üles tehtud ekraanipilt ja otsige seda paneelilt.\n\nOtsige foto, lõikelaua või URL-i järgi\n⬆️ Salvestatud pildi või ekraanipildi lisamiseks klõpsake nuppu “Choose file”. Kontrollige eelvaadet ja valige teenusepakkujad, mida soovite kasutada.\n⬆️ Pukseerige külgpaneelil kuni kolm faili. Klõpsake pisipiltidel, et need enne otsingu käivitamist üle vaadata.\n⬆️ Kleepige lõikelaualt kopeeritud pilt või otselink. Nupp “Paste” võib paluda juurdepääsu teie lõikelauale.\n⬆️ Sisestage “Image link” otse HTTP- või HTTPS-aadress, seejärel valige õige pildi kinnitamiseks “Pildi eelvaade”.\n⬆️ Kui lingi eelvaate laadimine ebaõnnestub, saate siiski otsida URL-i järgi seda tüüpi linke toetava teenusepakkuja juures.\n⬆️ Kui mootor on märgistatud “Upload only”, salvestage pilt ja klõpsake sama pakkuja juures kontrollimiseks nuppu “Choose file”.\n\nMida tulemustes otsida\n⭐ Leidke pildi allikas, kontrollides lehekülgede kuupäevi, pealdisi ja tiitreid lehtedel, mis näitavad sama fotot.\n⭐ Järgige kirjastaja või looja krediiti ja kontrollige, kuidas nad pilti kirjeldavad, kuupäevastavad ja esitavad.\n⭐ Leidke suurema eraldusvõimega pilt, võrreldes mitmel sobival lehel ja kirjel olevate koopiate mõõtmeid.\n⭐ Otsige sarnaseid pilte ja märkige, kas vasted näitavad sama objekti, alternatiivset kärpimist või teist vaadet.\n⭐ Proovige teist pakkujat, kui esimene tulemuste komplekt näitab liiga vähe vasteid või jätab tähelepanuta teid huvitavad üksikasjad.\n⭐ Kasutage tooteotsingut pildi järgi, et leida üksus salvestatud fotost, loendi pildist või kärbitud ekraanipildist.\n⭐ Võrrelge toote kuju ja mustrit tarnijate lõikes, et teha kindlaks, kas see vastab täpselt soovitud kaubale.\n⭐ Vaadake, kus pilti uuesti kasutati. Võrrelge kuupäevi ja pealdisi, et kontrollida, kuidas iga väljaandja pilti esitas.\n\nMis saadetakse pakkujatele\nℹ️ Teie valitud pakkujad saavad pildi või selle URL-i, kui käivitate otsingu, olenevalt sisendist.\nℹ️ Kui valid ChatGPT, saadetakse pilt ja veebiotsingu juhis OpenAI-le.\nℹ️ Laiendus võib faili ajutiselt teie brauserisse salvestada, samal ajal kui see pakkuja jaoks ette valmistab.\nℹ️ Otsese pildilingi eelvaate kuvamine võib enne otsingu käivitamist ühendust võtta saidiga, mis seda teenindab.\nℹ️ Iga teenusepakkuja käsitleb teie sisendit oma reeglite kohaselt. Enne faili saatmist kontrollige eelvaadet.\n\nAlustage Chrome'iga\n▶️ Valige Lisa Chrome'i ja avage menüü Laiendused, et kinnitada see laiendus oma tööriistaribale.\n▶️ Avage külgpaneel ja sisestage salvestatud pilt, et proovida seda laiendust oma fotoga.\n▶️ Valige kaks pakkujat ja võrrelge tulemusi vahekaartidel, mis avanevad teie esimesest otsingust."
   },
   "extensionName": {
     "message": "Pildi järgi otsing",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Otsi Chrome’is foto või kuvatõmmise järgi. Tee pildil paremklõps ja võrdle sarnaseid pilte 10 otsimootoris.",
+    "message": "Otsi Chrome’is foto või kuvatõmmise järgi. Tee pildil paremklõps ja võrdle sarnaseid pilte 11 otsimootoris.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Vali vähem pilte. Ühtel korral saab üles laadida kuni kolm pilti.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou ei saanud seda pildilinki laadida. Proovi pildifail üles laadida."
+  },
   "error_engine": {
     "message": "Pildiotsing otsingumootoriga $ENGINE$ ebaõnnestus.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Midagi läks valesti. Avage brauseri konsool, et saada rohkem üksikasju.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beeta"
   },
   "ui_settings": {
     "message": "Seaded"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Lisage menüüsse piltide jagamise komand"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Kasutajaliidese keel"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Kehtib praeguse brauseriprofiili kohta."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Kasuta brauseri keelt"
   },
   "settings_preferences": {
     "message": "Eelistused"

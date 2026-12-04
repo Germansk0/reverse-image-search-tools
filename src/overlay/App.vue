@@ -42,7 +42,7 @@ import {
 } from 'vueton';
 
 import {getAppTheme, validateId} from 'utils/app';
-import {getText} from 'utils/common';
+import {getText} from 'utils/uiLocale';
 
 export default {
   components: {
@@ -62,14 +62,21 @@ export default {
 
       isDialog: false,
 
-      dialogTitle: '',
-      dialogText: '',
+      dialogEngine: '',
 
       theme: ''
     };
   },
 
   computed: {
+    dialogTitle: function () {
+      return this.getText('dialogTitle_permissionNeeded');
+    },
+    dialogText: function () {
+      return this.dialogEngine
+        ? this.getText('dialogText_CanvasAccessNeeded', this.getText(`engineName_${this.dialogEngine}`))
+        : '';
+    },
     separatorClasses: function () {
       return {
         visible: this.hasScrollBar
@@ -138,14 +145,11 @@ export default {
 
         this.initResizeObservers();
 
-        this.dialogTitle = message.dialogTitle;
-        this.dialogText = message.dialogText;
-        document.title = this.dialogTitle;
+        this.dialogEngine = message.engine;
       }
     },
 
     init: async function () {
-      document.documentElement.lang = browser.i18n.getUILanguage() || 'en';
       if (this.$env.isFirefox) {
         browser.runtime.onMessage.addListener(this.onMessage);
 
@@ -209,6 +213,7 @@ export default {
   },
 
   mounted: function () {
+    this.$watch('dialogTitle', title => { document.title = title; }, {immediate: true});
     this.init();
   }
 };

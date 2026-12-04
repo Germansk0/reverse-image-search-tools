@@ -41,14 +41,14 @@
     "message": "Scrie o recenzie în Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Utilizați această extensie Chrome de căutare inversă a imaginilor pentru a urmări o fotografie până la sursa acesteia, pentru a identifica un produs dintr-o captură de ecran sau pentru a compara potrivirile vizuale. Previzualizați o decupare în panoul lateral Chrome și trimiteți-o furnizorilor pe care îi alegeți.\n\n10 motoare de căutare, 4 activate implicit\n✅ Google Lens, Bing Visual Search, Yandex Images și TinEye sunt activate și selectate la o nouă instalare.\n✅ Deschideți “Settings” și alegeți “Mai multe motoare de căutare” pentru a activa oricare dintre cei șase furnizori opționali pentru prima dvs. căutare.\n✅ Încercați Baidu sau Sogou pentru a căuta un alt index sau utilizați SauceNAO pentru a urmări o ilustrație până la sursa acesteia.\n✅ Încercați Pinterest pentru idei și verificați SHEIN și Wildberries pentru produse care arată ca un articol dintr-o fotografie.\n✅ Porniți sau dezactivați motoarele de căutare și reordonați-le în “Settings”. Preferințele dvs. se păstrează după actualizare.\n✅ Alegeți unul, mai multe sau toate motoarele activate. Fiecare deschide rezultatele în propria filă, astfel încât să le puteți compara.\n\nCăutare după imagine cu clic dreapta\n⚡ Faceți clic dreapta pe o imagine de pe o pagină web și selectați un motor din meniul de extensii pentru a o căuta.\n⚡ Alegeți “All enabled engines” pentru a rula aceeași căutare cu toți furnizorii activați din submeniu.\n⚡ Alegeți “Open image” pentru a inspecta singur fotografia într-o filă separată înainte de a efectua o căutare.\n⚡ La o instalare nouă, extensia caută imagini din apropiere și dimensiuni ale fotografiei pe care ați dat clic.\n\nCăutare folosind o captură de ecran\n✂️ Faceți clic pe pictograma extensiei din bara de instrumente pentru a deschide panoul lateral Chrome de lângă pagina curentă.\n✂️ Alegeți “Capture area” și desenați un dreptunghi în jurul părții vizibile a paginii pe care doriți să o verificați.\n✂️ Lăsați subtitrările, meniurile și dezordinea pentru a menține decuparea concentrată pe elementul pe care doriți să îl căutați.\n✂️ Selectați “Use capture”, verificați previzualizarea decupării și faceți clic pe “Caută după imagine” după ce ați ales motoarele.\n✂️ Dacă “Capture area” lipsește, inserați sau încărcați o captură de ecran pe care ați făcut-o și căutați-o din panou.\n\nCăutați după fotografie, clipboard sau URL\n⬆️ Faceți clic pe “Choose file” pentru a adăuga o imagine sau o captură de ecran salvată. Verificați previzualizarea și alegeți furnizorii pe care doriți să îi utilizați.\n⬆️ Trageți și plasați până la trei fișiere în panoul lateral. Faceți clic pe miniaturi pentru a le examina înainte de a efectua o căutare.\n⬆️ Lipiți o imagine copiată sau un link direct din clipboard. Butonul “Paste” poate solicita accesul la clipboard.\n⬆️ Introduceți o adresă HTTP sau HTTPS directă în “Image link”, apoi selectați “Vezi previzualizarea” pentru a confirma că este imaginea potrivită.\n⬆️ Dacă previzualizarea linkului nu reușește să se încarce, puteți căuta în continuare după URL cu un furnizor care acceptă acest tip de link.\n⬆️ Dacă un motor este marcat “Upload only”, salvați imaginea și faceți clic pe “Choose file” pentru a efectua o verificare la același furnizor.\n\nCe să cauți în rezultate\n⭐ Găsiți sursa unei imagini verificând datele paginii, subtitrările și creditele de pe paginile care arată aceeași fotografie.\n⭐ Urmăriți creditul către un editor sau un creator și verificați cum descriu, datează și prezintă imaginea.\n⭐ Găsiți o imagine cu rezoluție mai mare comparând dimensiunile copiilor pe mai multe pagini și listări care se potrivesc.\n⭐ Găsiți imagini similare și observați dacă potrivirile arată același subiect, o decupare alternativă sau o a doua vizualizare.\n⭐ Încercați un al doilea furnizor dacă primul set de rezultate arată prea puține potriviri sau lipsește detalii care vă interesează.\n⭐ Utilizați căutarea de produse după imagine pentru a potrivi un articol dintr-o fotografie salvată, o imagine de listă sau o captură de ecran decupată.\n⭐ Comparați forma și modelul unui produs de la furnizori pentru a identifica o potrivire strânsă cu articolul exact pe care îl căutați.\n⭐ Vedeți unde a fost reutilizată o imagine. Comparați datele și legendele pentru a verifica modul în care fiecare editor a prezentat imaginea.\n\nCeea ce este trimis furnizorilor\nℹ️ Furnizorii aleși de dvs. primesc imaginea sau adresa URL a acesteia atunci când efectuați o căutare, în funcție de intrare.\nℹ️ Extensia poate stoca temporar fișierul în browser în timp ce îl pregătește pentru furnizor.\nℹ️ Previzualizarea unui link direct de imagine poate contacta site-ul care îl deservește înainte de a lansa căutarea.\nℹ️ Fiecare furnizor se ocupă de intrarea dvs. conform propriilor reguli. Verificați previzualizarea înainte de a trimite fișierul.\n\nÎncepeți în Chrome\n▶️ Selectați Adăugați în Chrome și deschideți meniul Extensii pentru a fixa această extensie în bara de instrumente.\n▶️ Deschide panoul lateral și plasează o imagine salvată pentru a încerca această extensie cu propria ta fotografie.\n▶️ Alegeți doi furnizori și comparați rezultatele din filele care se deschid de la prima căutare."
+    "message": "Utilizați această extensie Chrome de căutare inversă a imaginilor pentru a urmări o fotografie până la sursa acesteia, pentru a identifica un produs dintr-o captură de ecran sau pentru a compara potrivirile vizuale. Previzualizați o decupare în panoul lateral Chrome și trimiteți-o furnizorilor pe care îi alegeți.\n\n11 motoare de căutare, 4 activate implicit\n✅ Google Lens, Bing Visual Search, Yandex Images și TinEye sunt activate și selectate la o nouă instalare.\n✅ Deschideți “Settings” și alegeți “Mai multe motoare de căutare” pentru a activa oricare dintre cei șapte furnizori opționali pentru prima dvs. căutare.\n✅ Încercați Baidu sau Sogou pentru a căuta un alt index sau utilizați SauceNAO pentru a urmări o ilustrație până la sursa acesteia.\n✅ Încercați Pinterest pentru idei și verificați SHEIN și Wildberries pentru produse care arată ca un articol dintr-o fotografie.\n✅ Porniți sau dezactivați motoarele de căutare și reordonați-le în “Settings”. Preferințele dvs. se păstrează după actualizare.\n✅ Alegeți unul, mai multe sau toate motoarele activate. Fiecare deschide rezultatele în propria filă, astfel încât să le puteți compara.\n\nCăutare după imagine cu clic dreapta\n⚡ Faceți clic dreapta pe o imagine de pe o pagină web și selectați un motor din meniul de extensii pentru a o căuta.\n⚡ Alegeți “All enabled engines” pentru a rula aceeași căutare cu toți furnizorii activați din submeniu.\n⚡ Alegeți “Open image” pentru a inspecta singur fotografia într-o filă separată înainte de a efectua o căutare.\n⚡ La o instalare nouă, extensia caută imagini din apropiere și dimensiuni ale fotografiei pe care ați dat clic.\n\nCăutare folosind o captură de ecran\n✂️ Faceți clic pe pictograma extensiei din bara de instrumente pentru a deschide panoul lateral Chrome de lângă pagina curentă.\n✂️ Alegeți “Capture area” și desenați un dreptunghi în jurul părții vizibile a paginii pe care doriți să o verificați.\n✂️ Lăsați subtitrările, meniurile și dezordinea pentru a menține decuparea concentrată pe elementul pe care doriți să îl căutați.\n✂️ Selectați “Use capture”, verificați previzualizarea decupării și faceți clic pe “Caută după imagine” după ce ați ales motoarele.\n✂️ Dacă “Capture area” lipsește, inserați sau încărcați o captură de ecran pe care ați făcut-o și căutați-o din panou.\n\nCăutați după fotografie, clipboard sau URL\n⬆️ Faceți clic pe “Choose file” pentru a adăuga o imagine sau o captură de ecran salvată. Verificați previzualizarea și alegeți furnizorii pe care doriți să îi utilizați.\n⬆️ Trageți și plasați până la trei fișiere în panoul lateral. Faceți clic pe miniaturi pentru a le examina înainte de a efectua o căutare.\n⬆️ Lipiți o imagine copiată sau un link direct din clipboard. Butonul “Paste” poate solicita accesul la clipboard.\n⬆️ Introduceți o adresă HTTP sau HTTPS directă în “Image link”, apoi selectați “Vezi previzualizarea” pentru a confirma că este imaginea potrivită.\n⬆️ Dacă previzualizarea linkului nu reușește să se încarce, puteți căuta în continuare după URL cu un furnizor care acceptă acest tip de link.\n⬆️ Dacă un motor este marcat “Upload only”, salvați imaginea și faceți clic pe “Choose file” pentru a efectua o verificare la același furnizor.\n\nCe să cauți în rezultate\n⭐ Găsiți sursa unei imagini verificând datele paginii, subtitrările și creditele de pe paginile care arată aceeași fotografie.\n⭐ Urmăriți creditul către un editor sau un creator și verificați cum descriu, datează și prezintă imaginea.\n⭐ Găsiți o imagine cu rezoluție mai mare comparând dimensiunile copiilor pe mai multe pagini și listări care se potrivesc.\n⭐ Găsiți imagini similare și observați dacă potrivirile arată același subiect, o decupare alternativă sau o a doua vizualizare.\n⭐ Încercați un al doilea furnizor dacă primul set de rezultate arată prea puține potriviri sau lipsește detalii care vă interesează.\n⭐ Utilizați căutarea de produse după imagine pentru a potrivi un articol dintr-o fotografie salvată, o imagine de listă sau o captură de ecran decupată.\n⭐ Comparați forma și modelul unui produs de la furnizori pentru a identifica o potrivire strânsă cu articolul exact pe care îl căutați.\n⭐ Vedeți unde a fost reutilizată o imagine. Comparați datele și legendele pentru a verifica modul în care fiecare editor a prezentat imaginea.\n\nCeea ce este trimis furnizorilor\nℹ️ Furnizorii aleși de dvs. primesc imaginea sau adresa URL a acesteia atunci când efectuați o căutare, în funcție de intrare.\nℹ️ Dacă alegeți ChatGPT, OpenAI primește imaginea și o cerere de căutare pe web.\nℹ️ Extensia poate stoca temporar fișierul în browser în timp ce îl pregătește pentru furnizor.\nℹ️ Previzualizarea unui link direct de imagine poate contacta site-ul care îl deservește înainte de a lansa căutarea.\nℹ️ Fiecare furnizor se ocupă de intrarea dvs. conform propriilor reguli. Verificați previzualizarea înainte de a trimite fișierul.\n\nÎncepeți în Chrome\n▶️ Selectați Adăugați în Chrome și deschideți meniul Extensii pentru a fixa această extensie în bara de instrumente.\n▶️ Deschide panoul lateral și plasează o imagine salvată pentru a încerca această extensie cu propria ta fotografie.\n▶️ Alegeți doi furnizori și comparați rezultatele din filele care se deschid de la prima căutare."
   },
   "extensionName": {
     "message": "Caută după poză",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Caută după imagine în Chrome cu clic dreapta sau dintr-o captură de ecran. Compară imagini similare din 10 motoare de căutare.",
+    "message": "Caută după imagine în Chrome cu clic dreapta sau dintr-o captură de ecran. Compară imagini similare din 11 motoare de căutare.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Selectează mai puţine imagini. Până la trei imagini pot fi încărcate simultan.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou nu a putut încărca acest link către imagine. Încearcă să încarci fișierul imagine."
+  },
   "error_engine": {
     "message": "Căutarea imaginii cu $ENGINE$ nu a reușit.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Ceva a mers prost. Deschideţi consola browserului pentru mai multe detalii.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Setări"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Adăugaţi o comandă pentru a împărtăşi imagini în meniu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Limba interfeței"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Se aplică profilului actual din browser."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Folosește limba browserului"
   },
   "settings_preferences": {
     "message": "Preferințe"

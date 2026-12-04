@@ -7,6 +7,7 @@ import {
 } from 'utils/app';
 import {addCssClass, runOnce} from 'utils/common';
 import {targetEnv} from 'utils/config';
+import overlayStyles from './style.css?inline';
 
 const contentStorage = {
   viewFrame: null,
@@ -20,23 +21,29 @@ function addViewFrame() {
   const shadowHost = document.createElement('div');
   const shadowRoot = shadowHost.attachShadow({mode: 'closed'});
 
-  const css = document.createElement('link');
-  css.setAttribute('rel', 'stylesheet');
-  css.setAttribute('href', browser.runtime.getURL('/src/content/style.css'));
-  shadowRoot.appendChild(css);
-
   const viewFrame = document.createElement('iframe');
   viewFrame.setAttribute('allow', 'web-share');
   viewFrame.classList.add('hidden');
 
-  css.addEventListener(
-    'load',
-    async function () {
-      await configTheme(viewFrame);
-      shadowRoot.appendChild(viewFrame);
-    },
-    {once: true}
-  );
+  function attachView() {
+    configTheme(viewFrame).catch(error => console.warn('Could not set the overlay theme', error));
+    shadowRoot.appendChild(viewFrame);
+  }
+
+  if ('adoptedStyleSheets' in shadowRoot && typeof globalThis.CSSStyleSheet?.prototype.replaceSync === 'function') {
+    // Load the bundled styles directly into the shadow root. Some sites refuse
+    // the external stylesheet URL even where the extension can run scripts.
+    const sheet = new CSSStyleSheet();
+    sheet.replaceSync(overlayStyles);
+    shadowRoot.adoptedStyleSheets = [sheet];
+    attachView();
+  } else {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = browser.runtime.getURL('/src/content/style.css');
+    css.addEventListener('load', attachView, {once: true});
+    shadowRoot.appendChild(css);
+  }
 
   document.body.appendChild(shadowHost);
 
@@ -79,6 +86,35 @@ function hideView(view) {
       document.body.focus();
     }
   }, 300);
+}
+
+async function prepareCapture(captureRequestId) {
+  const {viewFrame} = contentStorage;
+  const isCurrentCapture = () => viewFrame.id === 'capture' &&
+    captureRequestId === contentStorage.captureRequestId;
+  if (!isCurrentCapture()) return false;
+
+  if (contentStorage.queuedMessage?.session?.captureRequestId === captureRequestId) {
+    contentStorage.queuedMessage = null;
+  }
+  viewFrame.classList.add('hidden');
+  document.body.focus({preventScroll: true});
+
+  // Give the page a render opportunity with the overlay hidden. A tab that
+  // stops rendering must release the pending capture instead of hanging.
+  return new Promise(resolve => {
+    let frameId;
+    const timeoutId = window.setTimeout(() => {
+      window.cancelAnimationFrame(frameId);
+      resolve(false);
+    }, 1000);
+    frameId = window.requestAnimationFrame(() => {
+      frameId = window.requestAnimationFrame(() => {
+        window.clearTimeout(timeoutId);
+        resolve(isCurrentCapture() && viewFrame.classList.contains('hidden'));
+      });
+    });
+  });
 }
 
 async function sendQueuedMessage() {
@@ -129,8 +165,21 @@ async function processMessage(request, sender) {
     contentStorage.captureRequestId = request.session?.captureRequestId;
     showView(request.view);
     await messageView(request);
+  } else if (request.id === 'prepareCapture') {
+    return prepareCapture(request.captureRequestId);
   } else if (request.id === 'closeView') {
-    if (request.captureRequestId && request.captureRequestId !== contentStorage.captureRequestId) return;
+    if (request.view === 'capture' && request.captureRequestId) {
+      if (request.captureRequestId !== contentStorage.captureRequestId) return;
+      contentStorage.viewFrame.classList.add('hidden');
+      if (contentStorage.queuedMessage?.session?.captureRequestId === request.captureRequestId) {
+        contentStorage.queuedMessage = null;
+      }
+      if (request.messageView && (contentStorage.viewFrameId || contentStorage.viewMessagePort)) {
+        await messageView({id: request.id, captureRequestId: request.captureRequestId});
+      }
+      document.body.focus({preventScroll: true});
+      return;
+    }
     if (request.messageView) {
       await messageView({id: request.id, captureRequestId: request.captureRequestId});
     }

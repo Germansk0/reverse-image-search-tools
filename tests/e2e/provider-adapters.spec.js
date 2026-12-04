@@ -36,11 +36,14 @@ async function searchWithUpload(extension, engine) {
 async function collectProviderNotices(extension) {
   await extension.worker.evaluate(() => {
     self.providerNotices = [];
-    chrome.runtime.onMessage.addListener(request => {
-      if (request.id === 'notification' && request.message) {
-        self.providerNotices.push(request.message);
-      }
-    });
+    const apis = new Set([chrome.notifications, globalThis.browser?.notifications].filter(Boolean));
+    for (const api of apis) {
+      const create = api.create.bind(api);
+      api.create = function (id, options, callback) {
+        self.providerNotices.push(options.message);
+        return callback ? create(id, options, callback) : create(id, options);
+      };
+    }
   });
   return () => extension.worker.evaluate(() => self.providerNotices);
 }

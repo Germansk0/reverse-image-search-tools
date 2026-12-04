@@ -41,14 +41,14 @@
     "message": "Viết bài đánh giá trên Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Tiện ích Chrome này cho phép tìm kiếm bằng hình ảnh để tìm nguồn của ảnh, nhận diện sản phẩm từ ảnh chụp màn hình hoặc so sánh các ảnh tương tự. Xem trước phần đã cắt trong bảng điều khiển bên của Chrome rồi gửi đến dịch vụ tìm kiếm bạn chọn.\n\n10 công cụ tìm kiếm, 4 công cụ được bật theo mặc định\n✅ Google Lens, Bing Visual Search, Yandex Images và TinEye được bật và chọn khi cài đặt mới.\n✅ Mở “Cài đặt” rồi chọn “Các công cụ tìm kiếm khác” để kích hoạt bất kỳ nhà cung cấp nào trong số sáu nhà cung cấp tùy chọn cho lần tìm kiếm đầu tiên của bạn.\n✅ Hãy thử Baidu hoặc Sogou để tìm kiếm một chỉ mục khác hoặc sử dụng SauceNAO để truy tìm nguồn của hình minh họa.\n✅ Dùng thử Pinterest để lấy ý tưởng và kiểm tra SHEIN và Wildberries để tìm các sản phẩm trông giống vật phẩm trong ảnh.\n✅ Bật hoặc tắt công cụ tìm kiếm và sắp xếp lại chúng trong “Settings”. Tùy chọn của bạn sẽ tiếp tục sau khi cập nhật.\n✅ Chọn một, một số hoặc tất cả các công cụ được kích hoạt. Mỗi kết quả sẽ mở ra trong tab riêng để bạn có thể so sánh chúng.\n\nTìm kiếm bằng hình ảnh qua menu chuột phải\n⚡ Nhấp chuột phải vào hình ảnh trên trang web và chọn công cụ từ menu tiện ích mở rộng để tìm kiếm nó.\n⚡ Chọn “All enabled engines” để chạy tra cứu tương tự với tất cả các nhà cung cấp được bật từ menu phụ.\n⚡ Chọn “Open image” để tự kiểm tra ảnh trong tab riêng trước khi tra cứu.\n⚡ Khi cài đặt mới, tiện ích mở rộng sẽ tìm kiếm các hình ảnh và kích thước lân cận của ảnh bạn đã nhấp vào.\n\nTìm kiếm bằng ảnh chụp màn hình\n✂️ Nhấp vào biểu tượng tiện ích mở rộng trên thanh công cụ để mở bảng điều khiển bên Chrome bên cạnh trang hiện tại.\n✂️ Chọn “Capture area” và vẽ một hình chữ nhật xung quanh phần trang hiển thị mà bạn muốn kiểm tra.\n✂️ Loại bỏ chú thích, menu và nội dung lộn xộn để tập trung vào mục bạn muốn tìm kiếm.\n✂️ Chọn “Use capture”, kiểm tra bản xem trước cắt xén và nhấp vào “Tìm bằng hình ảnh” sau khi chọn công cụ của bạn.\n✂️ Nếu thiếu “Capture area”, hãy dán hoặc tải lên ảnh chụp màn hình bạn đã chụp và tìm kiếm nó từ bảng điều khiển.\n\nTìm kiếm theo ảnh, bảng nhớ tạm hoặc URL\n⬆️ Nhấp vào “Choose file” để thêm hình ảnh hoặc ảnh chụp màn hình đã lưu. Kiểm tra bản xem trước và chọn nhà cung cấp bạn muốn sử dụng.\n⬆️ Kéo và thả tối đa ba tệp vào bảng điều khiển bên cạnh. Nhấp vào hình thu nhỏ để xem lại trước khi bạn thực hiện tìm kiếm.\n⬆️ Dán hình ảnh đã sao chép hoặc liên kết trực tiếp từ khay nhớ tạm của bạn. Nút “Paste” có thể yêu cầu quyền truy cập vào khay nhớ tạm của bạn.\n⬆️ Nhập địa chỉ HTTP hoặc HTTPS trực tiếp vào “Image link”, sau đó chọn “Xem trước ảnh” để xác nhận đó là hình ảnh phù hợp.\n⬆️ Nếu bản xem trước liên kết không tải được, bạn vẫn có thể tìm kiếm theo URL với nhà cung cấp hỗ trợ loại liên kết này.\n⬆️ Nếu một công cụ được đánh dấu “Upload only”, hãy lưu hình ảnh và nhấp vào “Choose file” để tiến hành kiểm tra với cùng một nhà cung cấp.\n\nNhững gì cần tìm kiếm trong kết quả\n⭐ Để biết ảnh xuất phát từ đâu, hãy đối chiếu ngày đăng, chú thích và thông tin ghi công trên những trang có cùng ảnh.\n⭐ Theo dõi phần ghi công cho nhà xuất bản hoặc người sáng tạo và kiểm tra cách họ mô tả, ghi ngày tháng và trình bày bức ảnh.\n⭐ Tìm hình ảnh có độ phân giải cao hơn bằng cách so sánh kích thước của bản sao trên một số trang và danh sách phù hợp.\n⭐ So sánh các kết quả để xem chúng có cùng chủ thể, cách cắt khác hay một góc nhìn khác.\n⭐ Hãy thử nhà cung cấp thứ hai nếu nhóm kết quả đầu tiên hiển thị quá ít kết quả trùng khớp hoặc bỏ lỡ các chi tiết mà bạn quan tâm.\n⭐ Sử dụng tìm kiếm sản phẩm bằng hình ảnh để khớp một mặt hàng từ ảnh đã lưu, ảnh danh sách hoặc ảnh chụp màn hình đã cắt.\n⭐ So sánh hình dạng và kiểu dáng của sản phẩm giữa các nhà cung cấp để biết sự trùng khớp gần đúng với mặt hàng chính xác mà bạn đang theo đuổi.\n⭐ Xem nơi hình ảnh được sử dụng lại. So sánh ngày tháng và chú thích để kiểm tra xem mỗi nhà xuất bản trình bày bức tranh như thế nào.\n\nNhững gì được gửi đến nhà cung cấp\nℹ️ Nhà cung cấp mà bạn đã chọn sẽ nhận được hình ảnh hoặc URL của nó khi bạn thực hiện tìm kiếm, tùy thuộc vào đầu vào.\nℹ️ Tiện ích mở rộng có thể lưu trữ tạm thời tệp trong trình duyệt của bạn trong khi chuẩn bị cho nhà cung cấp.\nℹ️ Việc xem trước liên kết hình ảnh trực tiếp có thể liên hệ với trang web cung cấp liên kết đó trước khi bạn bắt đầu tìm kiếm.\nℹ️ Mỗi nhà cung cấp xử lý thông tin đầu vào của bạn theo các quy tắc riêng. Kiểm tra bản xem trước trước khi bạn gửi tệp.\n\nBắt đầu trong Chrome\n▶️ ♥️ Chọn Thêm vào Chrome và mở menu Tiện ích mở rộng để ghim tiện ích mở rộng này vào thanh công cụ của bạn.\n▶️ ♥️ Mở bảng điều khiển bên cạnh và thả hình ảnh đã lưu vào để thử tiện ích mở rộng này với ảnh của chính bạn.\n▶️ ♥️ Chọn hai nhà cung cấp và so sánh kết quả trong các tab mở ra từ lần tìm kiếm đầu tiên của bạn."
+    "message": "Tiện ích Chrome này cho phép tìm kiếm bằng hình ảnh để tìm nguồn của ảnh, nhận diện sản phẩm từ ảnh chụp màn hình hoặc so sánh các ảnh tương tự. Xem trước phần đã cắt trong bảng điều khiển bên của Chrome rồi gửi đến dịch vụ tìm kiếm bạn chọn.\n\n11 công cụ tìm kiếm, 4 công cụ được bật theo mặc định\n✅ Google Lens, Bing Visual Search, Yandex Images và TinEye được bật và chọn khi cài đặt mới.\n✅ Mở “Cài đặt” rồi chọn “Các công cụ tìm kiếm khác” để kích hoạt bất kỳ nhà cung cấp nào trong số bảy nhà cung cấp tùy chọn cho lần tìm kiếm đầu tiên của bạn.\n✅ Hãy thử Baidu hoặc Sogou để tìm kiếm một chỉ mục khác hoặc sử dụng SauceNAO để truy tìm nguồn của hình minh họa.\n✅ Dùng thử Pinterest để lấy ý tưởng và kiểm tra SHEIN và Wildberries để tìm các sản phẩm trông giống vật phẩm trong ảnh.\n✅ Bật hoặc tắt công cụ tìm kiếm và sắp xếp lại chúng trong “Settings”. Tùy chọn của bạn sẽ tiếp tục sau khi cập nhật.\n✅ Chọn một, một số hoặc tất cả các công cụ được kích hoạt. Mỗi kết quả sẽ mở ra trong tab riêng để bạn có thể so sánh chúng.\n\nTìm kiếm bằng hình ảnh qua menu chuột phải\n⚡ Nhấp chuột phải vào hình ảnh trên trang web và chọn công cụ từ menu tiện ích mở rộng để tìm kiếm nó.\n⚡ Chọn “All enabled engines” để chạy tra cứu tương tự với tất cả các nhà cung cấp được bật từ menu phụ.\n⚡ Chọn “Open image” để tự kiểm tra ảnh trong tab riêng trước khi tra cứu.\n⚡ Khi cài đặt mới, tiện ích mở rộng sẽ tìm kiếm các hình ảnh và kích thước lân cận của ảnh bạn đã nhấp vào.\n\nTìm kiếm bằng ảnh chụp màn hình\n✂️ Nhấp vào biểu tượng tiện ích mở rộng trên thanh công cụ để mở bảng điều khiển bên Chrome bên cạnh trang hiện tại.\n✂️ Chọn “Capture area” và vẽ một hình chữ nhật xung quanh phần trang hiển thị mà bạn muốn kiểm tra.\n✂️ Loại bỏ chú thích, menu và nội dung lộn xộn để tập trung vào mục bạn muốn tìm kiếm.\n✂️ Chọn “Use capture”, kiểm tra bản xem trước cắt xén và nhấp vào “Tìm bằng hình ảnh” sau khi chọn công cụ của bạn.\n✂️ Nếu thiếu “Capture area”, hãy dán hoặc tải lên ảnh chụp màn hình bạn đã chụp và tìm kiếm nó từ bảng điều khiển.\n\nTìm kiếm theo ảnh, bảng nhớ tạm hoặc URL\n⬆️ Nhấp vào “Choose file” để thêm hình ảnh hoặc ảnh chụp màn hình đã lưu. Kiểm tra bản xem trước và chọn nhà cung cấp bạn muốn sử dụng.\n⬆️ Kéo và thả tối đa ba tệp vào bảng điều khiển bên cạnh. Nhấp vào hình thu nhỏ để xem lại trước khi bạn thực hiện tìm kiếm.\n⬆️ Dán hình ảnh đã sao chép hoặc liên kết trực tiếp từ khay nhớ tạm của bạn. Nút “Paste” có thể yêu cầu quyền truy cập vào khay nhớ tạm của bạn.\n⬆️ Nhập địa chỉ HTTP hoặc HTTPS trực tiếp vào “Image link”, sau đó chọn “Xem trước ảnh” để xác nhận đó là hình ảnh phù hợp.\n⬆️ Nếu bản xem trước liên kết không tải được, bạn vẫn có thể tìm kiếm theo URL với nhà cung cấp hỗ trợ loại liên kết này.\n⬆️ Nếu một công cụ được đánh dấu “Upload only”, hãy lưu hình ảnh và nhấp vào “Choose file” để tiến hành kiểm tra với cùng một nhà cung cấp.\n\nNhững gì cần tìm kiếm trong kết quả\n⭐ Để biết ảnh xuất phát từ đâu, hãy đối chiếu ngày đăng, chú thích và thông tin ghi công trên những trang có cùng ảnh.\n⭐ Theo dõi phần ghi công cho nhà xuất bản hoặc người sáng tạo và kiểm tra cách họ mô tả, ghi ngày tháng và trình bày bức ảnh.\n⭐ Tìm hình ảnh có độ phân giải cao hơn bằng cách so sánh kích thước của bản sao trên một số trang và danh sách phù hợp.\n⭐ So sánh các kết quả để xem chúng có cùng chủ thể, cách cắt khác hay một góc nhìn khác.\n⭐ Hãy thử nhà cung cấp thứ hai nếu nhóm kết quả đầu tiên hiển thị quá ít kết quả trùng khớp hoặc bỏ lỡ các chi tiết mà bạn quan tâm.\n⭐ Sử dụng tìm kiếm sản phẩm bằng hình ảnh để khớp một mặt hàng từ ảnh đã lưu, ảnh danh sách hoặc ảnh chụp màn hình đã cắt.\n⭐ So sánh hình dạng và kiểu dáng của sản phẩm giữa các nhà cung cấp để biết sự trùng khớp gần đúng với mặt hàng chính xác mà bạn đang theo đuổi.\n⭐ Xem nơi hình ảnh được sử dụng lại. So sánh ngày tháng và chú thích để kiểm tra xem mỗi nhà xuất bản trình bày bức tranh như thế nào.\n\nNhững gì được gửi đến nhà cung cấp\nℹ️ Nhà cung cấp mà bạn đã chọn sẽ nhận được hình ảnh hoặc URL của nó khi bạn thực hiện tìm kiếm, tùy thuộc vào đầu vào.\nℹ️ Khi bạn chọn ChatGPT, hình ảnh và yêu cầu tìm kiếm trên web sẽ được gửi đến OpenAI.\nℹ️ Tiện ích mở rộng có thể lưu trữ tạm thời tệp trong trình duyệt của bạn trong khi chuẩn bị cho nhà cung cấp.\nℹ️ Việc xem trước liên kết hình ảnh trực tiếp có thể liên hệ với trang web cung cấp liên kết đó trước khi bạn bắt đầu tìm kiếm.\nℹ️ Mỗi nhà cung cấp xử lý thông tin đầu vào của bạn theo các quy tắc riêng. Kiểm tra bản xem trước trước khi bạn gửi tệp.\n\nBắt đầu trong Chrome\n▶️ ♥️ Chọn Thêm vào Chrome và mở menu Tiện ích mở rộng để ghim tiện ích mở rộng này vào thanh công cụ của bạn.\n▶️ ♥️ Mở bảng điều khiển bên cạnh và thả hình ảnh đã lưu vào để thử tiện ích mở rộng này với ảnh của chính bạn.\n▶️ ♥️ Chọn hai nhà cung cấp và so sánh kết quả trong các tab mở ra từ lần tìm kiếm đầu tiên của bạn."
   },
   "extensionName": {
     "message": "Tìm kiếm bằng hình ảnh",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Tìm ảnh tương tự trong Chrome bằng cách nhấp chuột phải hoặc dùng ảnh chụp màn hình. So sánh kết quả từ 10 công cụ tìm kiếm.",
+    "message": "Tìm ảnh tương tự trong Chrome bằng cách nhấp chuột phải hoặc dùng ảnh chụp màn hình. So sánh kết quả từ 11 công cụ tìm kiếm.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Chọn ít hình ảnh hơn. Có thể tải lên tới ba hình ảnh cùng một lúc.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou không tải được liên kết hình ảnh này. Hãy thử tải tệp ảnh lên."
+  },
   "error_engine": {
     "message": "Không thể tìm kiếm ảnh bằng $ENGINE$.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Có chuyện gì đó sai. Mở máy điều khiển trình duyệt để biết thêm chi tiết.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Cài đặt"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Thêm lệnh chia sẻ hình ảnh vào menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Ngôn ngữ giao diện"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Áp dụng cho hồ sơ trình duyệt hiện tại."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Dùng ngôn ngữ của trình duyệt"
   },
   "settings_preferences": {
     "message": "Tùy chọn"

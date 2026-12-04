@@ -41,14 +41,14 @@
     "message": "Rašyti atsiliepimą Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Naudokite šį atvirkštinės vaizdų paieškos „Chrome“ plėtinį, kad atsektumėte nuotrauką iki jos šaltinio, atpažintumėte produktą iš ekrano kopijos arba palygintumėte vaizdines atitiktis. Peržiūrėkite apkarpymą „Chrome“ šoniniame skydelyje ir nusiųskite jį pasirinktiems teikėjams.\n\n10 paieškos variklių, 4 įjungtos pagal numatytuosius nustatymus\n✅ Google Lens, Bing Visual Search, Yandex Images ir TinEye įgalinti ir pasirinkti naujai įdiegus.\n✅ Atidarykite “Settings” ir pasirinkite “Daugiau paieškos sistemų”, kad įgalintumėte bet kurį iš šešių pasirenkamų teikėjų pirmajai paieškai.\n✅ Išbandykite Baidu arba Sogou, jei norite ieškoti kito indekso, arba naudokite SauceNAO, kad atsektumėte iliustraciją iki jos šaltinio.\n✅ Išbandykite Pinterest, kad gautumėte idėjų, o SHEIN ir Wildberries ieškokite produktų, kurie atrodo kaip daiktas nuotraukoje.\n✅ Įjunkite arba išjunkite paieškos variklius ir pertvarkykite juos “Settings”. Jūsų nuostatos bus perkeltos po atnaujinimo.\n✅ Pasirinkite vieną, kelis arba visus įjungtus variklius. Kiekvienas atidaro rezultatus savo skirtuke, kad galėtumėte juos palyginti.\n\nPaieška pagal vaizdą dešiniuoju pelės mygtuku\n⚡ Dešiniuoju pelės mygtuku spustelėkite vaizdą tinklalapyje ir plėtinio meniu pasirinkite variklį, kad galėtumėte jo ieškoti.\n⚡ Pasirinkite “All enabled engines”, kad submeniu paleistumėte tą pačią paiešką su visais įgalintais teikėjais.\n⚡ Pasirinkite “Open image”, kad peržiūrėtumėte paveikslėlį atskirai atskirame skirtuke prieš atlikdami paiešką.\n⚡ Iš naujo įdiegus plėtinį ieško netoliese esančių vaizdų ir nuotraukos, kurią spustelėjote, dydžių.\n\nPaieška pagal ekrano kopiją\n✂️ Spustelėkite plėtinio piktogramą įrankių juostoje, kad atidarytumėte „Chrome“ šoninį skydelį šalia dabartinio puslapio.\n✂️ Pasirinkite “Capture area” ir nubrėžkite stačiakampį aplink matomo puslapio dalį, kurią norite patikrinti.\n✂️ Nepalikite antraščių, meniu ir netvarkos, kad apkarpymas būtų sutelktas į elementą, kurio norite ieškoti.\n✂️ Pasirinkite “Use capture”, patikrinkite apkarpymo peržiūrą ir pasirinkę variklius spustelėkite “Ieškoti pagal vaizdą”.\n✂️ Jei trūksta “Capture area”, įklijuokite arba įkelkite padarytą ekrano kopiją ir ieškokite jos skydelyje.\n\nIeškokite pagal nuotrauką, iškarpinę arba URL\n⬆️ Spustelėkite “Choose file”, kad pridėtumėte išsaugotą vaizdą arba ekrano kopiją. Patikrinkite peržiūrą ir pasirinkite norimus naudoti teikėjus.\n⬆️ Nuvilkite iki trijų failų šoniniame skydelyje. Spustelėkite miniatiūras, kad peržiūrėtumėte jas prieš pradėdami paiešką.\n⬆️ Įklijuokite nukopijuotą vaizdą arba tiesioginę nuorodą iš mainų srities. Mygtukas “Paste” gali paprašyti prieigos prie mainų srities.\n⬆️ Įveskite tiesioginį HTTP arba HTTPS adresą į “Image link”, tada pasirinkite “Peržiūrėti vaizdą”, kad patvirtintumėte, jog paveikslėlis tinkamas.\n⬆️ Jei nuorodos peržiūros nepavyksta įkelti, vis tiek galite ieškoti pagal URL su teikėju, kuris palaiko šio tipo nuorodas.\n⬆️ Jei variklis pažymėtas “Upload only”, išsaugokite vaizdą ir spustelėkite “Choose file”, kad patikrintumėte su tuo pačiu teikėju.\n\nKo ieškoti rezultatuose\n⭐ Raskite vaizdo šaltinį, patikrinę puslapių datas, antraštes ir titrus puslapiuose, kuriuose rodoma ta pati nuotrauka.\n⭐ Nurodykite leidėją ar kūrėją ir patikrinkite, kaip jie aprašo, datuoja ir pateikia nuotrauką.\n⭐ Raskite didesnės raiškos vaizdą palyginę kopijų matmenis keliuose atitinkamuose puslapiuose ir sąrašuose.\n⭐ Raskite panašių vaizdų ir atkreipkite dėmesį, ar rungtynės rodo tą patį objektą, alternatyvų apkarpymą ar antrąjį vaizdą.\n⭐ Išbandykite antrą teikėją, jei pirmame rezultatų rinkinyje rodoma per mažai atitikčių arba trūksta informacijos, kuri jus domina.\n⭐ Naudokite produktų paiešką pagal vaizdą, kad atitiktumėte elementą iš išsaugotos nuotraukos, sąrašo paveikslėlio arba apkarpytos ekrano kopijos.\n⭐ Palyginkite gaminio formą ir raštą tarp pardavėjų, kad nustatytumėte, ar ji tiksliai atitinka jūsų ieškomą prekę.\n⭐ Pažiūrėkite, kur vaizdas buvo pakartotinai panaudotas. Palyginkite datas ir antraštes, kad patikrintumėte, kaip kiekvienas leidėjas pateikė paveikslėlį.\n\nKas siunčiama paslaugų teikėjams\nℹ️ Jūsų pasirinkti teikėjai gauna vaizdą arba jo URL, kai atliekate paiešką, atsižvelgiant į įvestį.\nℹ️ Plėtinys gali laikinai išsaugoti failą jūsų naršyklėje, kol jis bus paruoštas teikėjui.\nℹ️ Peržiūrėję tiesioginę vaizdo nuorodą, prieš pradėdami paiešką galite susisiekti su ją teikiančia svetaine.\nℹ️ Kiekvienas teikėjas apdoroja jūsų įvestį pagal savo taisykles. Prieš siųsdami failą patikrinkite peržiūrą.\n\nPradėkite naudoti „Chrome“.\n▶️ Pasirinkite Pridėti prie „Chrome“ ir atidarykite meniu „Plėtiniai“, kad prisegtumėte šį plėtinį prie įrankių juostos.\n▶️ Atidarykite šoninį skydelį ir įmeskite išsaugotą vaizdą, kad išbandytumėte šį plėtinį su savo nuotrauka.\n▶️ Pasirinkite du teikėjus ir palyginkite rezultatus skirtukuose, kurie atsidaro po pirmosios paieškos."
+    "message": "Naudokite šį atvirkštinės vaizdų paieškos „Chrome“ plėtinį, kad atsektumėte nuotrauką iki jos šaltinio, atpažintumėte produktą iš ekrano kopijos arba palygintumėte vaizdines atitiktis. Peržiūrėkite apkarpymą „Chrome“ šoniniame skydelyje ir nusiųskite jį pasirinktiems teikėjams.\n\n11 paieškos variklių, 4 įjungtos pagal numatytuosius nustatymus\n✅ Google Lens, Bing Visual Search, Yandex Images ir TinEye įgalinti ir pasirinkti naujai įdiegus.\n✅ Atidarykite “Settings” ir pasirinkite “Daugiau paieškos sistemų”, kad įgalintumėte bet kurį iš septynių pasirenkamų teikėjų pirmajai paieškai.\n✅ Išbandykite Baidu arba Sogou, jei norite ieškoti kito indekso, arba naudokite SauceNAO, kad atsektumėte iliustraciją iki jos šaltinio.\n✅ Išbandykite Pinterest, kad gautumėte idėjų, o SHEIN ir Wildberries ieškokite produktų, kurie atrodo kaip daiktas nuotraukoje.\n✅ Įjunkite arba išjunkite paieškos variklius ir pertvarkykite juos “Settings”. Jūsų nuostatos bus perkeltos po atnaujinimo.\n✅ Pasirinkite vieną, kelis arba visus įjungtus variklius. Kiekvienas atidaro rezultatus savo skirtuke, kad galėtumėte juos palyginti.\n\nPaieška pagal vaizdą dešiniuoju pelės mygtuku\n⚡ Dešiniuoju pelės mygtuku spustelėkite vaizdą tinklalapyje ir plėtinio meniu pasirinkite variklį, kad galėtumėte jo ieškoti.\n⚡ Pasirinkite “All enabled engines”, kad submeniu paleistumėte tą pačią paiešką su visais įgalintais teikėjais.\n⚡ Pasirinkite “Open image”, kad peržiūrėtumėte paveikslėlį atskirai atskirame skirtuke prieš atlikdami paiešką.\n⚡ Iš naujo įdiegus plėtinį ieško netoliese esančių vaizdų ir nuotraukos, kurią spustelėjote, dydžių.\n\nPaieška pagal ekrano kopiją\n✂️ Spustelėkite plėtinio piktogramą įrankių juostoje, kad atidarytumėte „Chrome“ šoninį skydelį šalia dabartinio puslapio.\n✂️ Pasirinkite “Capture area” ir nubrėžkite stačiakampį aplink matomo puslapio dalį, kurią norite patikrinti.\n✂️ Nepalikite antraščių, meniu ir netvarkos, kad apkarpymas būtų sutelktas į elementą, kurio norite ieškoti.\n✂️ Pasirinkite “Use capture”, patikrinkite apkarpymo peržiūrą ir pasirinkę variklius spustelėkite “Ieškoti pagal vaizdą”.\n✂️ Jei trūksta “Capture area”, įklijuokite arba įkelkite padarytą ekrano kopiją ir ieškokite jos skydelyje.\n\nIeškokite pagal nuotrauką, iškarpinę arba URL\n⬆️ Spustelėkite “Choose file”, kad pridėtumėte išsaugotą vaizdą arba ekrano kopiją. Patikrinkite peržiūrą ir pasirinkite norimus naudoti teikėjus.\n⬆️ Nuvilkite iki trijų failų šoniniame skydelyje. Spustelėkite miniatiūras, kad peržiūrėtumėte jas prieš pradėdami paiešką.\n⬆️ Įklijuokite nukopijuotą vaizdą arba tiesioginę nuorodą iš mainų srities. Mygtukas “Paste” gali paprašyti prieigos prie mainų srities.\n⬆️ Įveskite tiesioginį HTTP arba HTTPS adresą į “Image link”, tada pasirinkite “Peržiūrėti vaizdą”, kad patvirtintumėte, jog paveikslėlis tinkamas.\n⬆️ Jei nuorodos peržiūros nepavyksta įkelti, vis tiek galite ieškoti pagal URL su teikėju, kuris palaiko šio tipo nuorodas.\n⬆️ Jei variklis pažymėtas “Upload only”, išsaugokite vaizdą ir spustelėkite “Choose file”, kad patikrintumėte su tuo pačiu teikėju.\n\nKo ieškoti rezultatuose\n⭐ Raskite vaizdo šaltinį, patikrinę puslapių datas, antraštes ir titrus puslapiuose, kuriuose rodoma ta pati nuotrauka.\n⭐ Nurodykite leidėją ar kūrėją ir patikrinkite, kaip jie aprašo, datuoja ir pateikia nuotrauką.\n⭐ Raskite didesnės raiškos vaizdą palyginę kopijų matmenis keliuose atitinkamuose puslapiuose ir sąrašuose.\n⭐ Raskite panašių vaizdų ir atkreipkite dėmesį, ar rungtynės rodo tą patį objektą, alternatyvų apkarpymą ar antrąjį vaizdą.\n⭐ Išbandykite antrą teikėją, jei pirmame rezultatų rinkinyje rodoma per mažai atitikčių arba trūksta informacijos, kuri jus domina.\n⭐ Naudokite produktų paiešką pagal vaizdą, kad atitiktumėte elementą iš išsaugotos nuotraukos, sąrašo paveikslėlio arba apkarpytos ekrano kopijos.\n⭐ Palyginkite gaminio formą ir raštą tarp pardavėjų, kad nustatytumėte, ar ji tiksliai atitinka jūsų ieškomą prekę.\n⭐ Pažiūrėkite, kur vaizdas buvo pakartotinai panaudotas. Palyginkite datas ir antraštes, kad patikrintumėte, kaip kiekvienas leidėjas pateikė paveikslėlį.\n\nKas siunčiama paslaugų teikėjams\nℹ️ Jūsų pasirinkti teikėjai gauna vaizdą arba jo URL, kai atliekate paiešką, atsižvelgiant į įvestį.\nℹ️ Pasirinkus „ChatGPT“, vaizdas ir paieškos žiniatinklyje užklausa siunčiami „OpenAI“.\nℹ️ Plėtinys gali laikinai išsaugoti failą jūsų naršyklėje, kol jis bus paruoštas teikėjui.\nℹ️ Peržiūrėję tiesioginę vaizdo nuorodą, prieš pradėdami paiešką galite susisiekti su ją teikiančia svetaine.\nℹ️ Kiekvienas teikėjas apdoroja jūsų įvestį pagal savo taisykles. Prieš siųsdami failą patikrinkite peržiūrą.\n\nPradėkite naudoti „Chrome“.\n▶️ Pasirinkite Pridėti prie „Chrome“ ir atidarykite meniu „Plėtiniai“, kad prisegtumėte šį plėtinį prie įrankių juostos.\n▶️ Atidarykite šoninį skydelį ir įmeskite išsaugotą vaizdą, kad išbandytumėte šį plėtinį su savo nuotrauka.\n▶️ Pasirinkite du teikėjus ir palyginkite rezultatus skirtukuose, kurie atsidaro po pirmosios paieškos."
   },
   "extensionName": {
     "message": "Paieška pagal vaizdą",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Ieškokite panašių vaizdų „Chrome“ dešiniuoju pelės mygtuku arba iš ekrano kopijos. Palyginkite 10 paieškos sistemų rezultatus.",
+    "message": "Ieškokite panašių vaizdų „Chrome“ dešiniuoju pelės mygtuku arba iš ekrano kopijos. Palyginkite 11 paieškos sistemų rezultatus.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Pasirinkite mažiau nuotraukų. Gali būti įkelta iki trijų nuotraukų vienu metu.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "„Sogou“ nepavyko įkelti vaizdo iš šios nuorodos. Pabandykite įkelti vaizdo failą."
+  },
   "error_engine": {
     "message": "Nepavyko ieškoti vaizdo naudojant $ENGINE$.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Kažkas nutiko blogai. Atverti naršyklės konsolą, kad sužinotumėte daugiau detalių.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Nustatymai"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Įmenui pridėti įsakymą pasidalinti vaizdu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Sąsajos kalba"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Taikoma dabartiniam naršyklės profiliui."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Naudoti naršyklės kalbą"
   },
   "settings_preferences": {
     "message": "Nuostatos"

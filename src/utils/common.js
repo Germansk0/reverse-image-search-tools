@@ -3,10 +3,7 @@ import {v4 as uuidv4} from 'uuid';
 import storage from 'storage/storage';
 import {getScriptFunction} from 'utils/scripts';
 import {targetEnv, mv3} from 'utils/config';
-
-function getText(messageName, substitutions) {
-  return browser.i18n.getMessage(messageName, substitutions);
-}
+import {getText} from 'utils/localization';
 
 function insertCSS({
   files = null,
@@ -57,6 +54,7 @@ async function executeScript({
   args = null,
   tabId = null,
   frameIds = [0],
+  documentId = null,
   allFrames = false,
   world = 'ISOLATED',
   injectImmediately = true,
@@ -69,7 +67,9 @@ async function executeScript({
 
     // Safari 17: allFrames and frameIds cannot both be specified,
     // fixed in Safari 18.
-    if (allFrames) {
+    if (documentId) {
+      params.target.documentIds = [documentId];
+    } else if (allFrames) {
       params.target.allFrames = true;
     } else {
       params.target.frameIds = frameIds;

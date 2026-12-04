@@ -41,14 +41,14 @@
     "message": "在 Chrome 線上應用程式商店撰寫評論"
   },
   "storeDesc": {
-    "message": "使用這款 Chrome 擴充功能以圖搜圖：查找照片出處、辨識螢幕擷取畫面中的商品，或比對看起來相近的圖片。您可以在 Chrome 側邊面板預覽擷取的區域，再將圖片傳送至所選的搜尋服務。\n\n10 個搜尋引擎，預設啟用 4 個\n✅ 全新安裝時啟用並選擇 Google Lens、Bing Visual Search、Yandex Images 和 TinEye。\n✅ 開啟 「Settings」 並選擇 「更多搜尋引擎」 為您的首次搜尋啟用六個選用供應商中的任何一個。\n✅ 嘗試使用 Baidu 或 Sogou 來搜尋不同的索引，或使用 SauceNAO 來追蹤插圖的來源。\n✅ 嘗試 Pinterest 尋找創意，並檢查 SHEIN 和 Wildberries 尋找看起來像照片中的物品的產品。\n✅ 在 「Settings」 中開啟或關閉搜尋引擎並重新排序。更新後您的偏好將保留。\n✅ 可選擇一個、多個或全部已啟用的搜尋引擎。各引擎會在不同分頁開啟搜尋結果，方便比對。\n\n按一下滑鼠右鍵以圖搜圖\n⚡ 右鍵點選網頁上的圖像，然後從擴充功能選單中選擇引擎進行搜尋。\n⚡ 選擇 「All enabled engines」 對子選單中所有啟用的提供者執行相同的尋找。\n⚡ 選擇 「Open image」 在運行查找之前在單獨的分頁中單獨檢查圖片。\n⚡ 根據初始設定，擴充功能也會尋找點選照片附近的圖片，以及同一張照片的其他尺寸。\n\n使用螢幕擷取畫面搜尋圖片\n✂️ 點選工具列中的擴充功能圖示可開啟目前頁面旁的 Chrome 側邊面板。\n✂️ 選擇 「Capture area」 並在要檢查的可見頁面部分周圍繪製一個矩形。\n✂️ 省略標題、選單和雜亂內容，以使裁切集中在您要搜尋的項目上。\n✂️ 選擇「Use capture」，檢查裁切預覽，選擇引擎後點選「以圖搜圖」。\n✂️ 如果缺少 「Capture area」，請貼上或上傳您截取的螢幕擷取畫面並從面板中搜尋。\n\n按照片、剪貼簿或 URL 搜尋\n⬆️ 點選「Choose file」新增已儲存的影像或螢幕擷取畫面。檢查預覽並選擇您要使用的提供者。\n⬆️ 在側面板中最多拖放三個檔案。在運行搜尋之前，請按一下縮圖進行查看。\n⬆️ 貼上複製的圖片或剪貼簿中的直接連結。 「Paste」 按鈕可能會要求存取您的剪貼簿。\n⬆️ 在「Image link」中輸入直接HTTP或HTTPS位址，然後選擇「預覽圖片」以確認它是正確的圖片。\n⬆️ 如果連結預覽載入失敗，您仍然可以透過 URL 搜尋支援此類連結的提供者。\n⬆️ 如果引擎標記為 「Upload only」，請儲存影像並點擊 「Choose file」 以與相同提供者執行檢查。\n\n在結果中尋找什麼\n⭐ 查看刊登同一張照片的網頁，核對日期、圖片說明和署名，確認照片最初刊登在哪裡。\n⭐ 追蹤版權歸出版商或創作者所有，並檢視他們如何描述、註明日期和展示圖片。\n⭐ 透過比較幾個符合頁面和清單上的副本尺寸，找到更高解析度的圖片。\n⭐ 比較搜尋結果，看看是否為同一主體、不同裁切範圍，或從另一個角度拍攝的畫面。\n⭐ 如果第一組結果顯示的匹配項太少或遺漏了您感興趣的詳細信息，請嘗試第二個提供者。\n⭐ 使用儲存的照片、商品頁圖片或裁切後的螢幕擷取畫面來搜尋同款商品。\n⭐ 比較不同供應商產品的形狀和圖案，以區分與您想要的確切產品的密切匹配。\n⭐ 查看影像重複使用的位置。比較日期和標題，以檢查每個出版商如何呈現圖片。\n\n發送給提供者的內容\nℹ️ 當您執行搜尋時，您選擇的提供者會收到圖像或其 URL，具體取決於輸入。\nℹ️ 擴充功能可能會暫時將檔案儲存在您的瀏覽器中，同時為提供者準備檔案。\nℹ️ 預覽直接圖像連結可以在啟動搜尋之前聯繫提供該連結的網站。\nℹ️ 每個提供者都會根據自己的規則處理您的輸入。在發送文件之前檢查預覽。\n\n開始使用 Chrome\n▶️ 選擇「新增至 Chrome」並開啟「擴充功能」選單，將此擴充功能固定到您的工具列。\n▶️ 開啟側板並放入已儲存的影像，以使用您自己的照片嘗試此擴充功能。\n▶️ 選擇兩個提供者並在第一次搜尋時開啟的標籤中比較結果。"
+    "message": "使用這款 Chrome 擴充功能以圖搜圖：查找照片出處、辨識螢幕擷取畫面中的商品，或比對看起來相近的圖片。您可以在 Chrome 側邊面板預覽擷取的區域，再將圖片傳送至所選的搜尋服務。\n\n11 個搜尋引擎，預設啟用 4 個\n✅ 全新安裝時啟用並選擇 Google Lens、Bing Visual Search、Yandex Images 和 TinEye。\n✅ 開啟 「Settings」 並選擇 「更多搜尋引擎」 為您的首次搜尋啟用七個選用供應商中的任何一個。\n✅ 嘗試使用 Baidu 或 Sogou 來搜尋不同的索引，或使用 SauceNAO 來追蹤插圖的來源。\n✅ 嘗試 Pinterest 尋找創意，並檢查 SHEIN 和 Wildberries 尋找看起來像照片中的物品的產品。\n✅ 在 「Settings」 中開啟或關閉搜尋引擎並重新排序。更新後您的偏好將保留。\n✅ 可選擇一個、多個或全部已啟用的搜尋引擎。各引擎會在不同分頁開啟搜尋結果，方便比對。\n\n按一下滑鼠右鍵以圖搜圖\n⚡ 右鍵點選網頁上的圖像，然後從擴充功能選單中選擇引擎進行搜尋。\n⚡ 選擇 「All enabled engines」 對子選單中所有啟用的提供者執行相同的尋找。\n⚡ 選擇 「Open image」 在運行查找之前在單獨的分頁中單獨檢查圖片。\n⚡ 根據初始設定，擴充功能也會尋找點選照片附近的圖片，以及同一張照片的其他尺寸。\n\n使用螢幕擷取畫面搜尋圖片\n✂️ 點選工具列中的擴充功能圖示可開啟目前頁面旁的 Chrome 側邊面板。\n✂️ 選擇 「Capture area」 並在要檢查的可見頁面部分周圍繪製一個矩形。\n✂️ 省略標題、選單和雜亂內容，以使裁切集中在您要搜尋的項目上。\n✂️ 選擇「Use capture」，檢查裁切預覽，選擇引擎後點選「以圖搜圖」。\n✂️ 如果缺少 「Capture area」，請貼上或上傳您截取的螢幕擷取畫面並從面板中搜尋。\n\n按照片、剪貼簿或 URL 搜尋\n⬆️ 點選「Choose file」新增已儲存的影像或螢幕擷取畫面。檢查預覽並選擇您要使用的提供者。\n⬆️ 在側面板中最多拖放三個檔案。在運行搜尋之前，請按一下縮圖進行查看。\n⬆️ 貼上複製的圖片或剪貼簿中的直接連結。 「Paste」 按鈕可能會要求存取您的剪貼簿。\n⬆️ 在「Image link」中輸入直接HTTP或HTTPS位址，然後選擇「預覽圖片」以確認它是正確的圖片。\n⬆️ 如果連結預覽載入失敗，您仍然可以透過 URL 搜尋支援此類連結的提供者。\n⬆️ 如果引擎標記為 「Upload only」，請儲存影像並點擊 「Choose file」 以與相同提供者執行檢查。\n\n在結果中尋找什麼\n⭐ 查看刊登同一張照片的網頁，核對日期、圖片說明和署名，確認照片最初刊登在哪裡。\n⭐ 追蹤版權歸出版商或創作者所有，並檢視他們如何描述、註明日期和展示圖片。\n⭐ 透過比較幾個符合頁面和清單上的副本尺寸，找到更高解析度的圖片。\n⭐ 比較搜尋結果，看看是否為同一主體、不同裁切範圍，或從另一個角度拍攝的畫面。\n⭐ 如果第一組結果顯示的匹配項太少或遺漏了您感興趣的詳細信息，請嘗試第二個提供者。\n⭐ 使用儲存的照片、商品頁圖片或裁切後的螢幕擷取畫面來搜尋同款商品。\n⭐ 比較不同供應商產品的形狀和圖案，以區分與您想要的確切產品的密切匹配。\n⭐ 查看影像重複使用的位置。比較日期和標題，以檢查每個出版商如何呈現圖片。\n\n發送給提供者的內容\nℹ️ 當您執行搜尋時，您選擇的提供者會收到圖像或其 URL，具體取決於輸入。\nℹ️ 選擇 ChatGPT 後，擴充功能會將圖片和網路搜尋要求傳送給 OpenAI。\nℹ️ 擴充功能可能會暫時將檔案儲存在您的瀏覽器中，同時為提供者準備檔案。\nℹ️ 預覽直接圖像連結可以在啟動搜尋之前聯繫提供該連結的網站。\nℹ️ 每個提供者都會根據自己的規則處理您的輸入。在發送文件之前檢查預覽。\n\n開始使用 Chrome\n▶️ 選擇「新增至 Chrome」並開啟「擴充功能」選單，將此擴充功能固定到您的工具列。\n▶️ 開啟側板並放入已儲存的影像，以使用您自己的照片嘗試此擴充功能。\n▶️ 選擇兩個提供者並在第一次搜尋時開啟的標籤中比較結果。"
   },
   "extensionName": {
     "message": "以圖搜圖",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "在 Chrome 中以滑鼠右鍵點選圖片，或使用螢幕擷取畫面找圖。比較 10 個搜尋引擎的相似圖片結果。",
+    "message": "在 Chrome 中以滑鼠右鍵點選圖片，或使用螢幕擷取畫面找圖。比較 11 個搜尋引擎的相似圖片結果。",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "選擇更少的圖像. 您可以同時上傳多達3張圖像.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "搜狗無法載入此圖片連結。請試著上傳圖片檔案。"
+  },
   "error_engine": {
     "message": "無法使用 $ENGINE$ 搜尋這張圖片。",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "有什麼問題發生了. 打開瀏覽器控制檯查看更多細節.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "測試版"
   },
   "ui_settings": {
     "message": "設定"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "添加一個共享圖像的命令到菜單中"
+  },
+  "settings_interfaceLanguage": {
+    "message": "介面語言"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "適用於目前的瀏覽器個人資料。"
+  },
+  "settings_useBrowserLanguage": {
+    "message": "使用瀏覽器語言"
   },
   "settings_preferences": {
     "message": "偏好設定"

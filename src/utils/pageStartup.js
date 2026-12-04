@@ -1,22 +1,25 @@
-import {createApp} from 'vue';
+import {createApp, ref, watchEffect} from 'vue';
 import {configApp, loadFonts} from 'utils/app';
 import {configVuetify} from 'utils/vuetify';
-import {getText} from 'utils/common';
-import {configureDocumentLocale} from 'utils/localization';
+import {getText, initializeDocumentLocale} from 'utils/uiLocale';
 
 export async function mountExtensionPage(Component) {
-  configureDocumentLocale(document);
+  await initializeDocumentLocale();
   const startup = document.getElementById('page-startup');
+  const status = startup.querySelector('[role="status"]');
   const reloadButton = startup.querySelector('button');
   const page = startup.dataset.page;
-  startup.querySelector('[role="status"]').textContent = getText(`pageStartup_${page}Opening`);
-  reloadButton.textContent = getText('ui_reload');
+  const startupFailed = ref(false);
+  watchEffect(() => {
+    status.textContent = getText(`pageStartup_${page}${startupFailed.value ? 'Error' : 'Opening'}`);
+    reloadButton.textContent = getText('ui_reload');
+    reloadButton.hidden = !startupFailed.value;
+  });
   reloadButton.addEventListener('click', () => window.location.reload());
 
   function showError(error) {
     console.error('Could not open extension page', error);
-    startup.querySelector('[role="status"]').textContent = getText(`pageStartup_${page}Error`);
-    reloadButton.hidden = false;
+    startupFailed.value = true;
   }
 
   const app = createApp(Component, {

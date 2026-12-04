@@ -41,14 +41,14 @@
     "message": "Sumulat ng review sa Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Gamitin ang reverse image search na extension ng Chrome na ito upang i-trace ang isang larawan sa pinagmulan nito, tukuyin ang isang produkto mula sa isang screenshot, o paghambingin ang mga visual na tugma. I-preview ang isang crop sa side panel ng Chrome at ipadala ito sa mga provider na pipiliin mo.\n\n10 search engine, 4 ang pinagana bilang default\n✅ Ang Google Lens, Bing Visual Search, Yandex Images, at TinEye ay pinagana at napili sa isang bagong pag-install.\n✅ Buksan ang “Settings” at piliin ang “Iba pang search engine” upang paganahin ang alinman sa anim na opsyonal na provider para sa iyong unang paghahanap.\n✅ Subukan ang Baidu o Sogou upang maghanap ng ibang index, o gumamit ng SauceNAO upang i-trace ang isang ilustrasyon sa pinagmulan nito.\n✅ Subukan ang Pinterest para sa mga ideya at tingnan ang SHEIN at Wildberries para sa mga produktong mukhang item sa isang larawan.\n✅ I-on o i-off ang mga search engine at muling ayusin ang mga ito sa “Settings”. Ang iyong mga kagustuhan ay nagpapatuloy pagkatapos mag-update.\n✅ Pumili ng isa, marami, o lahat ng naka-enable na makina. Ang bawat isa ay nagbubukas ng mga resulta sa sarili nitong tab upang maihambing mo ang mga ito.\n\nPaghahanap gamit ang larawan sa pamamagitan ng right-click\n⚡ I-right-click ang isang larawan sa isang web page at pumili ng engine mula sa menu ng extension upang hanapin ito.\n⚡ Piliin ang “All enabled engines” upang patakbuhin ang parehong paghahanap sa lahat ng pinaganang provider mula sa submenu.\n⚡ Piliin ang “Open image” upang siyasatin ang larawan nang mag-isa sa isang hiwalay na tab bago magpatakbo ng paghahanap.\n⚡ Sa bagong pag-install, hinahanap ng extension ang mga kalapit na larawan at laki ng larawang na-click mo.\n\nPaghahanap gamit ang screenshot\n✂️ I-click ang icon ng extension sa toolbar upang buksan ang side panel ng Chrome sa tabi ng kasalukuyang page.\n✂️ Piliin ang “Capture area” at gumuhit ng parihaba sa paligid ng bahagi ng nakikitang page na gusto mong suriin.\n✂️ Iwanan ang mga caption, menu, at kalat para panatilihing nakatutok ang crop sa item na gusto mong hanapin.\n✂️ Piliin ang “Use capture”, tingnan ang crop preview, at i-click ang “Maghanap gamit ang larawan” pagkatapos piliin ang iyong mga makina.\n✂️ Kung nawawala ang “Capture area”, i-paste o i-upload ang isang screenshot na kinuha mo at hanapin ito mula sa panel.\n\nMaghanap sa pamamagitan ng larawan, clipboard, o URL\n⬆️ I-click ang “Choose file” para magdagdag ng naka-save na larawan o screenshot. Tingnan ang preview at piliin ang mga provider na gusto mong gamitin.\n⬆️ I-drag at i-drop ang hanggang tatlong file sa side panel. I-click ang mga thumbnail upang suriin ang mga ito bago ka magpatakbo ng paghahanap.\n⬆️ Mag-paste ng kinopyang larawan o direktang link mula sa iyong clipboard. Ang “Paste” button ay maaaring humingi ng access sa iyong clipboard.\n⬆️ Maglagay ng direktang HTTP o HTTPS address sa “Image link”, pagkatapos ay piliin ang “I-preview ang larawan” para kumpirmahin na ito ang tamang larawan.\n⬆️ Kung hindi ma-load ang preview ng link, maaari ka pa ring maghanap ayon sa URL sa isang provider na sumusuporta sa ganitong uri ng link.\n⬆️ Kung may markang “Upload only” ang isang makina, i-save ang larawan at i-click ang “Choose file” upang magpatakbo ng pagsusuri sa parehong provider.\n\nAno ang hahanapin sa mga resulta\n⭐ Hanapin ang pinagmulan ng isang larawan sa pamamagitan ng pagsuri sa mga petsa ng page, caption, at credit sa mga page na nagpapakita ng parehong larawan.\n⭐ Sundan ang credit pabalik sa isang publisher o creator at tingnan kung paano nila inilarawan, napetsahan, at ipinakita ang larawan.\n⭐ Maghanap ng mas mataas na resolution na larawan sa pamamagitan ng paghahambing ng mga sukat ng mga kopya sa ilang magkatugmang pahina at listahan.\n⭐ Maghanap ng mga katulad na larawan at tandaan kung ang mga tugma ay nagpapakita ng parehong paksa, isang kahaliling crop, o isang pangalawang view.\n⭐ Subukan ang pangalawang provider kung ang unang hanay ng mga resulta ay nagpapakita ng masyadong kaunting mga tugma o hindi nakuha ang mga detalye na interesado ka.\n⭐ Gumamit ng paghahanap ng produkto ayon sa larawan upang tumugma sa isang item mula sa isang naka-save na larawan, isang listahan ng larawan, o isang na-crop na screenshot.\n⭐ Paghambingin ang hugis at pattern ng isang produkto sa mga vendor para sabihin ang malapit na tugma mula sa eksaktong item na iyong hinahangad.\n⭐ Tingnan kung saan muling ginamit ang isang larawan. Paghambingin ang mga petsa at caption para malaman kung paano ipinakita ng bawat publisher ang larawan.\n\nAno ang ipinadala sa mga provider\nℹ️ Natatanggap ng iyong mga napiling provider ang larawan o ang URL nito kapag nagpatakbo ka ng paghahanap, depende sa input.\nℹ️ Maaaring pansamantalang iimbak ng extension ang file sa iyong browser habang inihahanda ito para sa provider.\nℹ️ Ang pag-preview ng direktang link ng larawan ay maaaring makipag-ugnayan sa site na naghahatid nito bago mo ilunsad ang iyong paghahanap.\nℹ️ Pinangangasiwaan ng bawat provider ang iyong input sa ilalim ng sarili nitong mga panuntunan. Suriin ang preview bago mo ipadala ang file.\n\nMagsimula sa Chrome\n▶️ Piliin ang Idagdag sa Chrome at buksan ang menu ng Mga Extension upang i-pin ang extension na ito sa iyong toolbar.\n▶️ Buksan ang side panel at ihulog ang isang naka-save na larawan upang subukan ang extension na ito gamit ang sarili mong larawan.\n▶️ Pumili ng dalawang provider at ihambing ang mga resulta sa mga tab na bubukas mula sa iyong unang paghahanap."
+    "message": "Gamitin ang reverse image search na extension ng Chrome na ito upang i-trace ang isang larawan sa pinagmulan nito, tukuyin ang isang produkto mula sa isang screenshot, o paghambingin ang mga visual na tugma. I-preview ang isang crop sa side panel ng Chrome at ipadala ito sa mga provider na pipiliin mo.\n\n11 search engine, 4 ang pinagana bilang default\n✅ Ang Google Lens, Bing Visual Search, Yandex Images, at TinEye ay pinagana at napili sa isang bagong pag-install.\n✅ Buksan ang “Settings” at piliin ang “Iba pang search engine” upang paganahin ang alinman sa pitong opsyonal na provider para sa iyong unang paghahanap.\n✅ Subukan ang Baidu o Sogou upang maghanap ng ibang index, o gumamit ng SauceNAO upang i-trace ang isang ilustrasyon sa pinagmulan nito.\n✅ Subukan ang Pinterest para sa mga ideya at tingnan ang SHEIN at Wildberries para sa mga produktong mukhang item sa isang larawan.\n✅ I-on o i-off ang mga search engine at muling ayusin ang mga ito sa “Settings”. Ang iyong mga kagustuhan ay nagpapatuloy pagkatapos mag-update.\n✅ Pumili ng isa, marami, o lahat ng naka-enable na makina. Ang bawat isa ay nagbubukas ng mga resulta sa sarili nitong tab upang maihambing mo ang mga ito.\n\nPaghahanap gamit ang larawan sa pamamagitan ng right-click\n⚡ I-right-click ang isang larawan sa isang web page at pumili ng engine mula sa menu ng extension upang hanapin ito.\n⚡ Piliin ang “All enabled engines” upang patakbuhin ang parehong paghahanap sa lahat ng pinaganang provider mula sa submenu.\n⚡ Piliin ang “Open image” upang siyasatin ang larawan nang mag-isa sa isang hiwalay na tab bago magpatakbo ng paghahanap.\n⚡ Sa bagong pag-install, hinahanap ng extension ang mga kalapit na larawan at laki ng larawang na-click mo.\n\nPaghahanap gamit ang screenshot\n✂️ I-click ang icon ng extension sa toolbar upang buksan ang side panel ng Chrome sa tabi ng kasalukuyang page.\n✂️ Piliin ang “Capture area” at gumuhit ng parihaba sa paligid ng bahagi ng nakikitang page na gusto mong suriin.\n✂️ Iwanan ang mga caption, menu, at kalat para panatilihing nakatutok ang crop sa item na gusto mong hanapin.\n✂️ Piliin ang “Use capture”, tingnan ang crop preview, at i-click ang “Maghanap gamit ang larawan” pagkatapos piliin ang iyong mga makina.\n✂️ Kung nawawala ang “Capture area”, i-paste o i-upload ang isang screenshot na kinuha mo at hanapin ito mula sa panel.\n\nMaghanap sa pamamagitan ng larawan, clipboard, o URL\n⬆️ I-click ang “Choose file” para magdagdag ng naka-save na larawan o screenshot. Tingnan ang preview at piliin ang mga provider na gusto mong gamitin.\n⬆️ I-drag at i-drop ang hanggang tatlong file sa side panel. I-click ang mga thumbnail upang suriin ang mga ito bago ka magpatakbo ng paghahanap.\n⬆️ Mag-paste ng kinopyang larawan o direktang link mula sa iyong clipboard. Ang “Paste” button ay maaaring humingi ng access sa iyong clipboard.\n⬆️ Maglagay ng direktang HTTP o HTTPS address sa “Image link”, pagkatapos ay piliin ang “I-preview ang larawan” para kumpirmahin na ito ang tamang larawan.\n⬆️ Kung hindi ma-load ang preview ng link, maaari ka pa ring maghanap ayon sa URL sa isang provider na sumusuporta sa ganitong uri ng link.\n⬆️ Kung may markang “Upload only” ang isang makina, i-save ang larawan at i-click ang “Choose file” upang magpatakbo ng pagsusuri sa parehong provider.\n\nAno ang hahanapin sa mga resulta\n⭐ Hanapin ang pinagmulan ng isang larawan sa pamamagitan ng pagsuri sa mga petsa ng page, caption, at credit sa mga page na nagpapakita ng parehong larawan.\n⭐ Sundan ang credit pabalik sa isang publisher o creator at tingnan kung paano nila inilarawan, napetsahan, at ipinakita ang larawan.\n⭐ Maghanap ng mas mataas na resolution na larawan sa pamamagitan ng paghahambing ng mga sukat ng mga kopya sa ilang magkatugmang pahina at listahan.\n⭐ Maghanap ng mga katulad na larawan at tandaan kung ang mga tugma ay nagpapakita ng parehong paksa, isang kahaliling crop, o isang pangalawang view.\n⭐ Subukan ang pangalawang provider kung ang unang hanay ng mga resulta ay nagpapakita ng masyadong kaunting mga tugma o hindi nakuha ang mga detalye na interesado ka.\n⭐ Gumamit ng paghahanap ng produkto ayon sa larawan upang tumugma sa isang item mula sa isang naka-save na larawan, isang listahan ng larawan, o isang na-crop na screenshot.\n⭐ Paghambingin ang hugis at pattern ng isang produkto sa mga vendor para sabihin ang malapit na tugma mula sa eksaktong item na iyong hinahangad.\n⭐ Tingnan kung saan muling ginamit ang isang larawan. Paghambingin ang mga petsa at caption para malaman kung paano ipinakita ng bawat publisher ang larawan.\n\nAno ang ipinadala sa mga provider\nℹ️ Natatanggap ng iyong mga napiling provider ang larawan o ang URL nito kapag nagpatakbo ka ng paghahanap, depende sa input.\nℹ️ Kapag pinili mo ang ChatGPT, ipapadala sa OpenAI ang larawan at ang kahilingang maghanap sa web.\nℹ️ Maaaring pansamantalang iimbak ng extension ang file sa iyong browser habang inihahanda ito para sa provider.\nℹ️ Ang pag-preview ng direktang link ng larawan ay maaaring makipag-ugnayan sa site na naghahatid nito bago mo ilunsad ang iyong paghahanap.\nℹ️ Pinangangasiwaan ng bawat provider ang iyong input sa ilalim ng sarili nitong mga panuntunan. Suriin ang preview bago mo ipadala ang file.\n\nMagsimula sa Chrome\n▶️ Piliin ang Idagdag sa Chrome at buksan ang menu ng Mga Extension upang i-pin ang extension na ito sa iyong toolbar.\n▶️ Buksan ang side panel at ihulog ang isang naka-save na larawan upang subukan ang extension na ito gamit ang sarili mong larawan.\n▶️ Pumili ng dalawang provider at ihambing ang mga resulta sa mga tab na bubukas mula sa iyong unang paghahanap."
   },
   "extensionName": {
     "message": "Reverse Image Search",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Maghanap gamit ang larawan sa Chrome. I-right-click ang larawan o gumamit ng screenshot. Ikumpara ang resulta ng 10 search engine.",
+    "message": "Maghanap gamit ang larawan sa Chrome. I-right-click ang larawan o gumamit ng screenshot. Ikumpara ang resulta ng 11 search engine.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Pumili ng mas kaunting mga imahe. Hanggang sa tatlong imahe ang maaaring i-upload nang sabay-sabay.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Hindi na-load ng Sogou ang link na ito ng larawan. Subukang i-upload ang file ng larawan."
+  },
   "error_engine": {
     "message": "Hindi mahanap ang larawan gamit ang $ENGINE$.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "May nagkamali. Buksan ang browser console para sa karagdagang detalye.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Mga setting"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Magdagdag ng utos para sa pagbabahagi ng mga larawan sa menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Wika ng interface"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Nalalapat sa kasalukuyang profile ng browser."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Gamitin ang wika ng browser"
   },
   "settings_preferences": {
     "message": "Mga kagustuhan"

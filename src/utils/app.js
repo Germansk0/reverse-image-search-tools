@@ -53,7 +53,7 @@ import {
   maxImageUploadSize
 } from 'utils/data';
 import {releaseEngines} from 'utils/releaseEngines';
-import {configureDocumentLocale} from 'utils/localization';
+import {prepareInterfaceLanguage} from 'utils/localization';
 
 function getAvailableEngines(orderedEngines) {
   return releaseBuild
@@ -206,6 +206,7 @@ async function showNotification({
   type = 'info',
   timeout = 0
 } = {}) {
+  await prepareInterfaceLanguage();
   if (!title) {
     title = getText('extensionName');
   }
@@ -239,7 +240,7 @@ async function showNotification({
   }
 }
 
-function getListItems(data, {scope = '', shortScope = ''} = {}) {
+function getListItems(data, {scope = '', shortScope = '', translate = getText} = {}) {
   const results = {};
 
   for (const [group, items] of Object.entries(data)) {
@@ -250,10 +251,10 @@ function getListItems(data, {scope = '', shortScope = ''} = {}) {
         item = {value: item};
       }
 
-      item.title = getText(`${scope ? scope + '_' : ''}${item.value}`);
+      item.title = translate(`${scope ? scope + '_' : ''}${item.value}`);
 
       if (shortScope) {
-        item.shortTitle = getText(`${shortScope}_${item.value}`);
+        item.shortTitle = translate(`${shortScope}_${item.value}`);
       }
 
       results[group].push(item);
@@ -325,7 +326,6 @@ async function loadFonts(fonts) {
 }
 
 async function configApp(app) {
-  configureDocumentLocale(document);
   const platform = await getPlatform();
 
   const classes = [platform.targetEnv, platform.os];

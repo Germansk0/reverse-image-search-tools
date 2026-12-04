@@ -12,7 +12,8 @@ const releaseNames = [
   'Pinterest',
   'SauceNAO',
   'SHEIN',
-  'Wildberries'
+  'Wildberries',
+  'ChatGPT'
 ];
 const releaseIds = [
   'googleLens',
@@ -24,7 +25,8 @@ const releaseIds = [
   'pinterest',
   'saucenao',
   'shein',
-  'wildberries'
+  'wildberries',
+  'chatgpt'
 ];
 
 async function previewLink(panel) {
@@ -43,7 +45,7 @@ async function individualMenuItems(extension) {
   );
 }
 
-test('Chrome release selects four default engines for the first search and offers all ten', async ({
+test('Chrome release selects four default engines for the first search and offers all eleven', async ({
   extension
 }, testInfo) => {
   const settings = await extension.context.newPage();
@@ -60,6 +62,13 @@ test('Chrome release selects four default engines for the first search and offer
     releaseNames
   );
   await expect(settings.locator('.engine-toggle input:checked')).toHaveCount(4);
+  const chatGPTSetting = settings.locator('[data-engine="chatgpt"]');
+  const chatGPTToggle = chatGPTSetting.getByRole('checkbox', {
+    name: 'ChatGPT Beta',
+    exact: true
+  });
+  await expect(chatGPTSetting.locator('.ui-beta-badge')).toHaveText('Beta');
+  await expect(chatGPTToggle).not.toBeChecked();
   await settings
     .getByRole('searchbox', {name: 'Filter search engines'})
     .fill('Taobao');
@@ -102,6 +111,7 @@ test('Chrome release selects four default engines for the first search and offer
       id
     );
   await expect.poll(() => menuItemExists('search_wildberries_1')).toBe(false);
+  expect(await menuItemExists('search_chatgpt_1')).toBe(false);
   expect(await menuItemExists('search_taobao_1')).toBe(false);
 
   await settings.getByRole('button', {name: 'Clear filter'}).click();
@@ -122,12 +132,30 @@ test('Chrome release selects four default engines for the first search and offer
   );
   expect(
     bundles.filter(entry => entry.isDirectory()).map(entry => entry.name)
-  ).toEqual(expect.arrayContaining(['bing', 'sogou', 'wildberries']));
+  ).toEqual(expect.arrayContaining(['bing', 'sogou', 'wildberries', 'chatgpt']));
   expect(
     bundles
       .filter(entry => entry.isDirectory() && entry.name !== 'css')
       .every(entry => releaseIds.includes(entry.name))
   ).toBe(true);
+
+  await chatGPTToggle.check();
+  const chatGPTChoice = dialog.getByRole('checkbox', {
+    name: 'ChatGPT Beta',
+    exact: true
+  });
+  await expect(chatGPTChoice).toBeChecked();
+  await expect(dialog.locator('.ui-beta-badge')).toHaveText('Beta');
+  await expect(dialog.locator('.engine-name').last()).toHaveText('ChatGPT');
+  await expect(dialog.locator('.ui-beta-badge')).toBeInViewport();
+  await panel.screenshot({
+    path: testInfo.outputPath('release-engine-picker-chatgpt-beta.png')
+  });
+  await expect.poll(() => menuItemExists('search_chatgpt_1')).toBe(true);
+
+  await extension.restart();
+  const {disabledEngines} = await extension.readOptions('disabledEngines');
+  expect(disabledEngines).not.toContain('chatgpt');
 });
 
 test('Chrome release preserves saved preferences and falls back from a deferred selection', async ({

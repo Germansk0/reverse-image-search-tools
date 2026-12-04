@@ -41,14 +41,14 @@
     "message": "Chrome Web Store'da yorum yaz"
   },
   "storeDesc": {
-    "message": "Bu Chrome uzantısıyla görselle arama yaparak bir fotoğrafın kaynağını bulabilir, ekran görüntüsündeki bir ürünü tanıyabilir veya benzer görselleri karşılaştırabilirsiniz. Kırptığınız alanı Chrome yan panelinde önizleyip seçtiğiniz arama hizmetlerine gönderin.\n\n10 arama motoru, 4'ü varsayılan olarak etkindir\n✅ Google Lens, Bing Visual Search, Yandex Images ve TinEye yeni kurulumda etkinleştirilir ve seçilir.\n✅ “Settings”'yu açın ve ilk aramanız için altı isteğe bağlı sağlayıcıdan herhangi birini etkinleştirmek için “Diğer arama motorları”'yu seçin.\n✅ Farklı bir dizinde arama yapmak için Baidu veya Sogou'yu deneyin veya bir çizimi kaynağına kadar izlemek için SauceNAO'yu kullanın.\n✅ Fikir almak için Pinterest'yu deneyin ve fotoğraftaki bir öğeye benzeyen ürünler için SHEIN ve Wildberries'yu kontrol edin.\n✅ Arama motorlarını açın veya kapatın ve “Settings”'da yeniden sıralayın. Tercihleriniz güncelleme sonrasında da taşınır.\n✅ Etkinleştirilen motorlardan birini, birkaçını veya tümünü seçin. Her biri sonuçları kendi sekmesinde açar, böylece karşılaştırabilirsiniz.\n\nSağ tıklayarak görselle arama\n⚡ Bir web sayfasındaki bir görsele sağ tıklayın ve arama yapmak için uzantı menüsünden bir motor seçin.\n⚡ Aynı aramayı tüm etkin sağlayıcılarla çalıştırmak için alt menüden “All enabled engines”'yu seçin.\n⚡ Aramayı çalıştırmadan önce resmi ayrı bir sekmede tek başına incelemek için “Open image”'yu seçin.\n⚡ Yeni yüklemede uzantı, tıkladığınız fotoğrafın yakınındaki görselleri ve boyutlarını arar.\n\nEkran görüntüsüyle görsel arama\n✂️ Geçerli sayfanın yanındaki Chrome yan panelini açmak için araç çubuğundaki uzantı simgesine tıklayın.\n✂️ “Capture area”'yu seçin ve görünür sayfanın kontrol etmek istediğiniz kısmının çevresine bir dikdörtgen çizin.\n✂️ Kırpmanın aramak istediğiniz öğeye odaklanmasını sağlamak için başlıkları, menüleri ve dağınıklığı dışarıda bırakın.\n✂️ “Use capture”'yu seçin, kırpma önizlemesini kontrol edin ve motorlarınızı seçtikten sonra “Görselle ara”'ya tıklayın.\n✂️ “Capture area” eksikse çektiğiniz ekran görüntüsünü yapıştırın veya yükleyin ve panelden arayın.\n\nFotoğrafa, panoya veya URL'ye göre arayın\n⬆️ Kaydedilmiş bir resim veya ekran görüntüsünü eklemek için “Choose file”'ya tıklayın. Önizlemeyi kontrol edin ve kullanmak istediğiniz sağlayıcıları seçin.\n⬆️ Yan panelde en fazla üç dosyayı sürükleyip bırakın. Bir arama yapmadan önce incelemek için küçük resimlere tıklayın.\n⬆️ Kopyalanan bir resmi veya doğrudan bağlantıyı panonuzdan yapıştırın. “Paste” düğmesi panonuza erişim isteyebilir.\n⬆️ “Image link”'ya doğrudan bir HTTP veya HTTPS adresi girin, ardından doğru resim olduğunu onaylamak için “Görseli önizle”'yu seçin.\n⬆️ Bağlantı önizlemesi yüklenemezse, bu tür bağlantıları destekleyen bir sağlayıcıyla URL'ye göre arama yapmaya devam edebilirsiniz.\n⬆️ Bir motor “Upload only” olarak işaretlenmişse görüntüyü kaydedin ve aynı sağlayıcıyla kontrol yapmak için “Choose file” seçeneğine tıklayın.\n\nSonuçlarda nelere dikkat edilmeli?\n⭐ Aynı fotoğrafı yayımlayan sayfalardaki tarihleri, fotoğraf açıklamalarını ve kaynak bilgilerini inceleyerek görselin nereden geldiğini öğrenin.\n⭐ Bir yayıncıya veya yaratıcıya verilen krediyi takip edin ve resmi nasıl tanımladıklarını, tarihlediklerini ve sunduklarını kontrol edin.\n⭐ Eşleşen birkaç sayfa ve listedeki kopyaların boyutlarını karşılaştırarak daha yüksek çözünürlüklü bir görsel bulun.\n⭐ Benzer görselleri bulun ve eşleşmelerin aynı konuyu mu, alternatif bir kırpmayı mı yoksa ikinci bir görünümü mü gösterdiğini not edin.\n⭐ İlk sonuç kümesinde çok az eşleşme görünüyorsa veya ilginizi çeken ayrıntılar kaçırılıyorsa ikinci bir sağlayıcıyı deneyin.\n⭐ Kaydedilmiş bir fotoğraftan, bir liste resminden veya kırpılmış bir ekran görüntüsünden bir öğeyi eşleştirmek için görsele göre ürün aramayı kullanın.\n⭐ Aradığınız ürünle yakın bir eşleşme olduğunu anlamak için bir ürünün şeklini ve desenini satıcılar arasında karşılaştırın.\n⭐ Bir görselin nerede yeniden kullanıldığını görün. Her yayıncının resmi nasıl sunduğunu kontrol etmek için tarihleri ​​ve altyazıları karşılaştırın.\n\nSağlayıcılara neler gönderilir?\nℹ️ Seçtiğiniz sağlayıcılar, bir arama yaptığınızda girişe bağlı olarak görseli veya görselin URL'sini alır.\nℹ️ Uzantı, dosyayı sağlayıcı için hazırlarken geçici olarak tarayıcınızda saklayabilir.\nℹ️ Doğrudan görsel bağlantısını önizleyerek, aramanızı başlatmadan önce onu sunan siteyle iletişime geçebilirsiniz.\nℹ️ Her sağlayıcı girişinizi kendi kurallarına göre yönetir. Dosyayı göndermeden önce önizlemeyi kontrol edin.\n\nChrome'u kullanmaya başlayın\n▶️ Bu uzantıyı araç çubuğunuza sabitlemek için Chrome'a Ekle'yi seçin ve Uzantılar menüsünü açın.\n▶️ Bu uzantıyı kendi fotoğrafınızla denemek için yan paneli açın ve kayıtlı bir görseli bırakın.\n▶️ İki sağlayıcı seçin ve ilk aramanızda açılan sekmelerdeki sonuçları karşılaştırın."
+    "message": "Bu Chrome uzantısıyla görselle arama yaparak bir fotoğrafın kaynağını bulabilir, ekran görüntüsündeki bir ürünü tanıyabilir veya benzer görselleri karşılaştırabilirsiniz. Kırptığınız alanı Chrome yan panelinde önizleyip seçtiğiniz arama hizmetlerine gönderin.\n\n11 arama motoru, 4'ü varsayılan olarak etkindir\n✅ Google Lens, Bing Visual Search, Yandex Images ve TinEye yeni kurulumda etkinleştirilir ve seçilir.\n✅ “Settings”'yu açın ve ilk aramanız için yedi isteğe bağlı sağlayıcıdan herhangi birini etkinleştirmek için “Diğer arama motorları”'yu seçin.\n✅ Farklı bir dizinde arama yapmak için Baidu veya Sogou'yu deneyin veya bir çizimi kaynağına kadar izlemek için SauceNAO'yu kullanın.\n✅ Fikir almak için Pinterest'yu deneyin ve fotoğraftaki bir öğeye benzeyen ürünler için SHEIN ve Wildberries'yu kontrol edin.\n✅ Arama motorlarını açın veya kapatın ve “Settings”'da yeniden sıralayın. Tercihleriniz güncelleme sonrasında da taşınır.\n✅ Etkinleştirilen motorlardan birini, birkaçını veya tümünü seçin. Her biri sonuçları kendi sekmesinde açar, böylece karşılaştırabilirsiniz.\n\nSağ tıklayarak görselle arama\n⚡ Bir web sayfasındaki bir görsele sağ tıklayın ve arama yapmak için uzantı menüsünden bir motor seçin.\n⚡ Aynı aramayı tüm etkin sağlayıcılarla çalıştırmak için alt menüden “All enabled engines”'yu seçin.\n⚡ Aramayı çalıştırmadan önce resmi ayrı bir sekmede tek başına incelemek için “Open image”'yu seçin.\n⚡ Yeni yüklemede uzantı, tıkladığınız fotoğrafın yakınındaki görselleri ve boyutlarını arar.\n\nEkran görüntüsüyle görsel arama\n✂️ Geçerli sayfanın yanındaki Chrome yan panelini açmak için araç çubuğundaki uzantı simgesine tıklayın.\n✂️ “Capture area”'yu seçin ve görünür sayfanın kontrol etmek istediğiniz kısmının çevresine bir dikdörtgen çizin.\n✂️ Kırpmanın aramak istediğiniz öğeye odaklanmasını sağlamak için başlıkları, menüleri ve dağınıklığı dışarıda bırakın.\n✂️ “Use capture”'yu seçin, kırpma önizlemesini kontrol edin ve motorlarınızı seçtikten sonra “Görselle ara”'ya tıklayın.\n✂️ “Capture area” eksikse çektiğiniz ekran görüntüsünü yapıştırın veya yükleyin ve panelden arayın.\n\nFotoğrafa, panoya veya URL'ye göre arayın\n⬆️ Kaydedilmiş bir resim veya ekran görüntüsünü eklemek için “Choose file”'ya tıklayın. Önizlemeyi kontrol edin ve kullanmak istediğiniz sağlayıcıları seçin.\n⬆️ Yan panelde en fazla üç dosyayı sürükleyip bırakın. Bir arama yapmadan önce incelemek için küçük resimlere tıklayın.\n⬆️ Kopyalanan bir resmi veya doğrudan bağlantıyı panonuzdan yapıştırın. “Paste” düğmesi panonuza erişim isteyebilir.\n⬆️ “Image link”'ya doğrudan bir HTTP veya HTTPS adresi girin, ardından doğru resim olduğunu onaylamak için “Görseli önizle”'yu seçin.\n⬆️ Bağlantı önizlemesi yüklenemezse, bu tür bağlantıları destekleyen bir sağlayıcıyla URL'ye göre arama yapmaya devam edebilirsiniz.\n⬆️ Bir motor “Upload only” olarak işaretlenmişse görüntüyü kaydedin ve aynı sağlayıcıyla kontrol yapmak için “Choose file” seçeneğine tıklayın.\n\nSonuçlarda nelere dikkat edilmeli?\n⭐ Aynı fotoğrafı yayımlayan sayfalardaki tarihleri, fotoğraf açıklamalarını ve kaynak bilgilerini inceleyerek görselin nereden geldiğini öğrenin.\n⭐ Bir yayıncıya veya yaratıcıya verilen krediyi takip edin ve resmi nasıl tanımladıklarını, tarihlediklerini ve sunduklarını kontrol edin.\n⭐ Eşleşen birkaç sayfa ve listedeki kopyaların boyutlarını karşılaştırarak daha yüksek çözünürlüklü bir görsel bulun.\n⭐ Benzer görselleri bulun ve eşleşmelerin aynı konuyu mu, alternatif bir kırpmayı mı yoksa ikinci bir görünümü mü gösterdiğini not edin.\n⭐ İlk sonuç kümesinde çok az eşleşme görünüyorsa veya ilginizi çeken ayrıntılar kaçırılıyorsa ikinci bir sağlayıcıyı deneyin.\n⭐ Kaydedilmiş bir fotoğraftan, bir liste resminden veya kırpılmış bir ekran görüntüsünden bir öğeyi eşleştirmek için görsele göre ürün aramayı kullanın.\n⭐ Aradığınız ürünle yakın bir eşleşme olduğunu anlamak için bir ürünün şeklini ve desenini satıcılar arasında karşılaştırın.\n⭐ Bir görselin nerede yeniden kullanıldığını görün. Her yayıncının resmi nasıl sunduğunu kontrol etmek için tarihleri ​​ve altyazıları karşılaştırın.\n\nSağlayıcılara neler gönderilir?\nℹ️ Seçtiğiniz sağlayıcılar, bir arama yaptığınızda girişe bağlı olarak görseli veya görselin URL'sini alır.\nℹ️ ChatGPT seçildiğinde görsel ve web araması isteği OpenAI'a gönderilir.\nℹ️ Uzantı, dosyayı sağlayıcı için hazırlarken geçici olarak tarayıcınızda saklayabilir.\nℹ️ Doğrudan görsel bağlantısını önizleyerek, aramanızı başlatmadan önce onu sunan siteyle iletişime geçebilirsiniz.\nℹ️ Her sağlayıcı girişinizi kendi kurallarına göre yönetir. Dosyayı göndermeden önce önizlemeyi kontrol edin.\n\nChrome'u kullanmaya başlayın\n▶️ Bu uzantıyı araç çubuğunuza sabitlemek için Chrome'a Ekle'yi seçin ve Uzantılar menüsünü açın.\n▶️ Bu uzantıyı kendi fotoğrafınızla denemek için yan paneli açın ve kayıtlı bir görseli bırakın.\n▶️ İki sağlayıcı seçin ve ilk aramanızda açılan sekmelerdeki sonuçları karşılaştırın."
   },
   "extensionName": {
     "message": "Görselle Arama",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Chrome’da fotoğrafla arama yapın. Sağ tıklayın veya ekran görüntüsü kullanın, 10 arama motorunda benzer görselleri karşılaştırın.",
+    "message": "Chrome’da fotoğrafla arama yapın. Sağ tıklayın veya ekran görüntüsü kullanın, 11 arama motorunda benzer görselleri karşılaştırın.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Daha az görüntü seçin. Bir seferde üç görüntüye kadar yüklenebilir.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou bu görsel bağlantısını yükleyemedi. Görsel dosyasını yüklemeyi deneyin."
+  },
   "error_engine": {
     "message": "$ENGINE$ ile görsel aranamadı.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Bir şey ters gitti. Daha fazla ayrıntı için tarayıcı konsolu açın.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Beta"
   },
   "ui_settings": {
     "message": "Ayarlar"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Menüye resim paylaşım komutu ekle"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Arayüz dili"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "Geçerli tarayıcı profiline uygulanır."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Tarayıcının dilini kullan"
   },
   "settings_preferences": {
     "message": "Tercihler"

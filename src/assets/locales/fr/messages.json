@@ -41,14 +41,14 @@
     "message": "Laisser un avis sur le Chrome Web Store"
   },
   "storeDesc": {
-    "message": "Cette extension Chrome de recherche par image vous aide à trouver l’origine d’une photo, à identifier un produit sur une capture d’écran ou à comparer des images similaires. Vérifiez le recadrage dans le panneau latéral de Chrome, puis envoyez-le aux moteurs de votre choix.\n\n10 moteurs de recherche, 4 activés par défaut\n✅ Google Lens, Bing Visual Search, Yandex Images et TinEye sont activés et sélectionnés lors d'une nouvelle installation.\n✅ Ouvrez “Settings” et choisissez “Autres moteurs de recherche” pour activer l'un des six fournisseurs facultatifs pour votre première recherche.\n✅ Essayez Baidu ou Sogou pour rechercher un index différent, ou utilisez SauceNAO pour retracer une illustration jusqu'à sa source.\n✅ Essayez Pinterest pour des idées et consultez SHEIN et Wildberries pour des produits qui ressemblent à un article sur une photo.\n✅ Activez ou désactivez les moteurs de recherche et réorganisez-les dans “Settings”. Vos préférences sont conservées après la mise à jour.\n✅ Choisissez un, plusieurs ou tous les moteurs activés. Les résultats de chaque moteur s’ouvrent dans un onglet distinct pour faciliter la comparaison.\n\nRecherche par image d’un clic droit\n⚡ Cliquez avec le bouton droit sur une image sur une page Web et sélectionnez un moteur dans le menu d'extension pour le rechercher.\n⚡ Choisissez “All enabled engines” pour exécuter la même recherche avec tous les fournisseurs activés dans le sous-menu.\n⚡ Choisissez “Open image” pour inspecter l'image seule dans un onglet séparé avant d'exécuter une recherche.\n⚡ Avec les réglages d’origine, l’extension repère aussi les images à proximité de la photo sélectionnée et les autres tailles de cette photo.\n\nRecherche à partir d’une capture d’écran\n✂️ Cliquez sur l'icône d'extension dans la barre d'outils pour ouvrir le panneau latéral de Chrome à côté de la page actuelle.\n✂️ Choisissez “Capture area” et dessinez un rectangle autour de la partie de la page visible que vous souhaitez vérifier.\n✂️ Oubliez les légendes, les menus et l'encombrement pour que le recadrage reste concentré sur l'élément que vous souhaitez rechercher.\n✂️ Sélectionnez “Use capture”, vérifiez l'aperçu du recadrage et cliquez sur “Rechercher par image” après avoir choisi vos moteurs.\n✂️ Si “Capture area” est manquant, collez ou téléchargez une capture d'écran que vous avez prise et recherchez-la depuis le panneau.\n\nRechercher par photo, presse-papiers ou URL\n⬆️ Cliquez sur “Choose file” pour ajouter une image ou une capture d'écran enregistrée. Vérifiez l'aperçu et choisissez les fournisseurs que vous souhaitez utiliser.\n⬆️ Faites glisser et déposez jusqu'à trois fichiers dans le panneau latéral. Cliquez sur les vignettes pour les consulter avant de lancer une recherche.\n⬆️ Collez une image copiée ou un lien direct depuis votre presse-papiers. Le bouton “Paste” peut demander l’accès à votre presse-papiers.\n⬆️ Entrez une adresse HTTP ou HTTPS directe dans “Image link”, puis sélectionnez “Afficher l’aperçu” pour confirmer que c'est la bonne image.\n⬆️ Si l'aperçu du lien ne parvient pas à se charger, vous pouvez toujours effectuer une recherche par URL auprès d'un fournisseur prenant en charge ce type de lien.\n⬆️ Si un moteur est marqué “Upload only”, enregistrez l'image et cliquez sur “Choose file” pour effectuer une vérification auprès du même fournisseur.\n\nQue rechercher dans les résultats\n⭐ Trouvez la source d'une image en vérifiant les dates des pages, les légendes et les crédits sur les pages qui montrent la même photo.\n⭐ Suivez le crédit d'un éditeur ou d'un créateur et vérifiez comment il décrit, date et présente l'image.\n⭐ Trouvez une image de plus haute résolution en comparant les dimensions des copies sur plusieurs pages et listes correspondantes.\n⭐ Recherchez des images similaires et notez si les correspondances montrent le même sujet, un recadrage alternatif ou une deuxième vue.\n⭐ Essayez un deuxième fournisseur si le premier ensemble de résultats montre trop peu de correspondances ou manque des détails qui vous intéressent.\n⭐ Utilisez la recherche de produits par image pour retrouver un article à partir d’une photo enregistrée, d’une image d’annonce ou d’une capture d’écran recadrée.\n⭐ Comparez la forme et le motif d'un produit parmi les fournisseurs pour déterminer une correspondance étroite avec l'article exact que vous recherchez.\n⭐ Voyez où une image a été réutilisée. Comparez les dates et les légendes pour vérifier comment chaque éditeur a présenté l'image.\n\nCe qui est envoyé aux fournisseurs\nℹ️ Les fournisseurs que vous avez choisis reçoivent l'image ou son URL lorsque vous lancez une recherche, en fonction de la saisie.\nℹ️ L'extension peut stocker temporairement le fichier dans votre navigateur pendant sa préparation pour le fournisseur.\nℹ️ L’aperçu d’un lien direct vers une image peut contacter le site qui l’héberge avant le lancement de la recherche.\nℹ️ Chaque fournisseur gère votre contribution selon ses propres règles. Vérifiez l'aperçu avant d'envoyer le fichier.\n\nDémarrer avec Chrome\n▶️ Sélectionnez Ajouter à Chrome et ouvrez le menu Extensions pour épingler cette extension à votre barre d'outils.\n▶️ Ouvrez le panneau latéral et déposez une image enregistrée pour essayer cette extension avec votre propre photo.\n▶️ Choisissez deux prestataires et comparez les résultats dans les onglets qui s'ouvrent lors de votre première recherche."
+    "message": "Cette extension Chrome de recherche par image vous aide à trouver l’origine d’une photo, à identifier un produit sur une capture d’écran ou à comparer des images similaires. Vérifiez le recadrage dans le panneau latéral de Chrome, puis envoyez-le aux moteurs de votre choix.\n\n11 moteurs de recherche, 4 activés par défaut\n✅ Google Lens, Bing Visual Search, Yandex Images et TinEye sont activés et sélectionnés lors d'une nouvelle installation.\n✅ Ouvrez “Settings” et choisissez “Autres moteurs de recherche” pour activer l'un des sept fournisseurs facultatifs pour votre première recherche.\n✅ Essayez Baidu ou Sogou pour rechercher un index différent, ou utilisez SauceNAO pour retracer une illustration jusqu'à sa source.\n✅ Essayez Pinterest pour des idées et consultez SHEIN et Wildberries pour des produits qui ressemblent à un article sur une photo.\n✅ Activez ou désactivez les moteurs de recherche et réorganisez-les dans “Settings”. Vos préférences sont conservées après la mise à jour.\n✅ Choisissez un, plusieurs ou tous les moteurs activés. Les résultats de chaque moteur s’ouvrent dans un onglet distinct pour faciliter la comparaison.\n\nRecherche par image d’un clic droit\n⚡ Cliquez avec le bouton droit sur une image sur une page Web et sélectionnez un moteur dans le menu d'extension pour le rechercher.\n⚡ Choisissez “All enabled engines” pour exécuter la même recherche avec tous les fournisseurs activés dans le sous-menu.\n⚡ Choisissez “Open image” pour inspecter l'image seule dans un onglet séparé avant d'exécuter une recherche.\n⚡ Avec les réglages d’origine, l’extension repère aussi les images à proximité de la photo sélectionnée et les autres tailles de cette photo.\n\nRecherche à partir d’une capture d’écran\n✂️ Cliquez sur l'icône d'extension dans la barre d'outils pour ouvrir le panneau latéral de Chrome à côté de la page actuelle.\n✂️ Choisissez “Capture area” et dessinez un rectangle autour de la partie de la page visible que vous souhaitez vérifier.\n✂️ Oubliez les légendes, les menus et l'encombrement pour que le recadrage reste concentré sur l'élément que vous souhaitez rechercher.\n✂️ Sélectionnez “Use capture”, vérifiez l'aperçu du recadrage et cliquez sur “Rechercher par image” après avoir choisi vos moteurs.\n✂️ Si “Capture area” est manquant, collez ou téléchargez une capture d'écran que vous avez prise et recherchez-la depuis le panneau.\n\nRechercher par photo, presse-papiers ou URL\n⬆️ Cliquez sur “Choose file” pour ajouter une image ou une capture d'écran enregistrée. Vérifiez l'aperçu et choisissez les fournisseurs que vous souhaitez utiliser.\n⬆️ Faites glisser et déposez jusqu'à trois fichiers dans le panneau latéral. Cliquez sur les vignettes pour les consulter avant de lancer une recherche.\n⬆️ Collez une image copiée ou un lien direct depuis votre presse-papiers. Le bouton “Paste” peut demander l’accès à votre presse-papiers.\n⬆️ Entrez une adresse HTTP ou HTTPS directe dans “Image link”, puis sélectionnez “Afficher l’aperçu” pour confirmer que c'est la bonne image.\n⬆️ Si l'aperçu du lien ne parvient pas à se charger, vous pouvez toujours effectuer une recherche par URL auprès d'un fournisseur prenant en charge ce type de lien.\n⬆️ Si un moteur est marqué “Upload only”, enregistrez l'image et cliquez sur “Choose file” pour effectuer une vérification auprès du même fournisseur.\n\nQue rechercher dans les résultats\n⭐ Trouvez la source d'une image en vérifiant les dates des pages, les légendes et les crédits sur les pages qui montrent la même photo.\n⭐ Suivez le crédit d'un éditeur ou d'un créateur et vérifiez comment il décrit, date et présente l'image.\n⭐ Trouvez une image de plus haute résolution en comparant les dimensions des copies sur plusieurs pages et listes correspondantes.\n⭐ Recherchez des images similaires et notez si les correspondances montrent le même sujet, un recadrage alternatif ou une deuxième vue.\n⭐ Essayez un deuxième fournisseur si le premier ensemble de résultats montre trop peu de correspondances ou manque des détails qui vous intéressent.\n⭐ Utilisez la recherche de produits par image pour retrouver un article à partir d’une photo enregistrée, d’une image d’annonce ou d’une capture d’écran recadrée.\n⭐ Comparez la forme et le motif d'un produit parmi les fournisseurs pour déterminer une correspondance étroite avec l'article exact que vous recherchez.\n⭐ Voyez où une image a été réutilisée. Comparez les dates et les légendes pour vérifier comment chaque éditeur a présenté l'image.\n\nCe qui est envoyé aux fournisseurs\nℹ️ Les fournisseurs que vous avez choisis reçoivent l'image ou son URL lorsque vous lancez une recherche, en fonction de la saisie.\nℹ️ Si vous choisissez ChatGPT, OpenAI reçoit l’image et une demande de recherche sur le Web.\nℹ️ L'extension peut stocker temporairement le fichier dans votre navigateur pendant sa préparation pour le fournisseur.\nℹ️ L’aperçu d’un lien direct vers une image peut contacter le site qui l’héberge avant le lancement de la recherche.\nℹ️ Chaque fournisseur gère votre contribution selon ses propres règles. Vérifiez l'aperçu avant d'envoyer le fichier.\n\nDémarrer avec Chrome\n▶️ Sélectionnez Ajouter à Chrome et ouvrez le menu Extensions pour épingler cette extension à votre barre d'outils.\n▶️ Ouvrez le panneau latéral et déposez une image enregistrée pour essayer cette extension avec votre propre photo.\n▶️ Choisissez deux prestataires et comparez les résultats dans les onglets qui s'ouvrent lors de votre première recherche."
   },
   "extensionName": {
     "message": "Recherche par image",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "Recherche par photo dans Chrome. Clic droit ou capture d’écran pour trouver des images similaires avec 10 moteurs.",
+    "message": "Recherche par photo dans Chrome. Clic droit ou capture d’écran pour trouver des images similaires avec 11 moteurs.",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "Sélectionnez au maximum trois images à la fois.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "Sogou n’a pas pu charger ce lien vers l’image. Essayez d’importer le fichier image."
+  },
   "error_engine": {
     "message": "La recherche sur $ENGINE$ a échoué.",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "Une erreur est survenue. Consultez la console du navigateur pour en savoir plus.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "Bêta"
   },
   "ui_settings": {
     "message": "Paramètres"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "Ajouter « Partager l’image » au menu"
+  },
+  "settings_interfaceLanguage": {
+    "message": "Langue de l’interface"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "S’applique au profil actuel du navigateur."
+  },
+  "settings_useBrowserLanguage": {
+    "message": "Utiliser la langue du navigateur"
   },
   "settings_preferences": {
     "message": "Préférences"

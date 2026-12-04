@@ -41,14 +41,14 @@
     "message": "在 Chrome 应用商店撰写评价"
   },
   "storeDesc": {
-    "message": "使用这款 Chrome 扩展以图搜图：查找照片来源、识别截图里的商品，或比较相似图片。您可以在 Chrome 侧边栏预览截取的区域，再将图片发送到所选的搜索服务。\n\n10 个搜索引擎，默认启用 4 个\n✅ 在全新安装时启用并选择 Google Lens、Bing Visual Search、Yandex Images 和 TinEye。\n✅ 打开 “Settings” 并选择 “更多搜索引擎” 为您的首次搜索启用六个可选提供商中的任何一个。\n✅ 尝试使用 Baidu 或 Sogou 来搜索不同的索引，或使用 SauceNAO 来追踪插图的来源。\n✅ 尝试 Pinterest 寻找创意，并检查 SHEIN 和 Wildberries 寻找看起来像照片中的物品的产品。\n✅ 在 “Settings” 中打开或关闭搜索引擎并重新排序。更新后您的偏好将保留。\n✅ 可选择一个、多个或全部已启用的搜索引擎。各引擎的结果会在各自的标签页中打开，便于比较。\n\n右键以图搜图\n⚡ 右键单击网页上的图像，然后从扩展菜单中选择引擎进行搜索。\n⚡ 选择 “All enabled engines” 对子菜单中所有启用的提供程序运行相同的查找。\n⚡ 选择 “Open image” 在运行查找之前在单独的选项卡中单独检查图片。\n⚡ 在初始设置下，扩展还会寻找所点击照片附近的图片，以及同一张照片的其他尺寸。\n\n使用截图搜索图片\n✂️ 单击工具栏中的扩展程序图标可打开当前页面旁边的 Chrome 侧面板。\n✂️ 选择 “Capture area” 并在要检查的可见页面部分周围绘制一个矩形。\n✂️ 省略标题、菜单和杂乱内容，以使裁剪集中在您要搜索的项目上。\n✂️ 选择“Use capture”，检查裁剪预览，选择引擎后单击“以图搜图”。\n✂️ 如果缺少 “Capture area”，请粘贴或上传您截取的屏幕截图并从面板中搜索。\n\n按照片、剪贴板或 URL 搜索\n⬆️ 点击“Choose file”添加保存的图像或屏幕截图。检查预览并选择您要使用的提供商。\n⬆️ 在侧面板中最多拖放三个文件。在运行搜索之前，请单击缩略图进行查看。\n⬆️ 粘贴复制的图像或剪贴板中的直接链接。 “Paste” 按钮可能会要求访问您的剪贴板。\n⬆️ 在“Image link”中输入直接HTTP或HTTPS地址，然后选择“预览图片”以确认它是正确的图片。\n⬆️ 如果链接预览加载失败，您仍然可以通过 URL 搜索支持此类链接的提供商。\n⬆️ 如果引擎标记为 “Upload only”，请保存图像并单击 “Choose file” 以与同一提供商运行检查。\n\n在结果中寻找什么\n⭐ 查看刊登同一张照片的页面，核对发布日期、图片说明和署名，确认它最早刊登在哪里。\n⭐ 追踪版权归出版商或创作者所有，并检查他们如何描述、注明日期和展示图片。\n⭐ 通过比较几个匹配页面和列表上的副本尺寸，找到更高分辨率的图像。\n⭐ 查找相似的图像并注意匹配的图像是否显示相同的主题、替代的裁剪或第二个视图。\n⭐ 如果第一组结果显示的匹配项太少或遗漏了您感兴趣的详细信息，请尝试第二个提供商。\n⭐ 用已保存的照片、商品页面图片或截取的屏幕画面搜同款商品。\n⭐ 比较不同供应商产品的形状和图案，以区分与您想要的确切产品的密切匹配。\n⭐ 查看图像被重复使用的位置。比较日期和标题，以检查每个出版商如何呈现图片。\n\n发送给提供商的内容\nℹ️ 当您运行搜索时，您选择的提供商会收到图像或其 URL，具体取决于输入。\nℹ️ 扩展程序可能会暂时将文件存储在您的浏览器中，同时为提供商准备文件。\nℹ️ 预览直接图像链接可以在启动搜索之前联系提供该链接的网站。\nℹ️ 每个提供商都会根据自己的规则处理您的输入。在发送文件之前检查预览。\n\n开始使用 Chrome\n▶️ 选择“添加到 Chrome”并打开“扩展程序”菜单，将此扩展程序固定到您的工具栏。\n▶️ 打开侧面板并放入保存的图像，以使用您自己的照片尝试此扩展。\n▶️ 选择两个提供商并在第一次搜索时打开的选项卡中比较结果。"
+    "message": "使用这款 Chrome 扩展以图搜图：查找照片来源、识别截图里的商品，或比较相似图片。您可以在 Chrome 侧边栏预览截取的区域，再将图片发送到所选的搜索服务。\n\n11 个搜索引擎，默认启用 4 个\n✅ 在全新安装时启用并选择 Google Lens、Bing Visual Search、Yandex Images 和 TinEye。\n✅ 打开 “Settings” 并选择 “更多搜索引擎” 为您的首次搜索启用七个可选提供商中的任何一个。\n✅ 尝试使用 Baidu 或 Sogou 来搜索不同的索引，或使用 SauceNAO 来追踪插图的来源。\n✅ 尝试 Pinterest 寻找创意，并检查 SHEIN 和 Wildberries 寻找看起来像照片中的物品的产品。\n✅ 在 “Settings” 中打开或关闭搜索引擎并重新排序。更新后您的偏好将保留。\n✅ 可选择一个、多个或全部已启用的搜索引擎。各引擎的结果会在各自的标签页中打开，便于比较。\n\n右键以图搜图\n⚡ 右键单击网页上的图像，然后从扩展菜单中选择引擎进行搜索。\n⚡ 选择 “All enabled engines” 对子菜单中所有启用的提供程序运行相同的查找。\n⚡ 选择 “Open image” 在运行查找之前在单独的选项卡中单独检查图片。\n⚡ 在初始设置下，扩展还会寻找所点击照片附近的图片，以及同一张照片的其他尺寸。\n\n使用截图搜索图片\n✂️ 单击工具栏中的扩展程序图标可打开当前页面旁边的 Chrome 侧面板。\n✂️ 选择 “Capture area” 并在要检查的可见页面部分周围绘制一个矩形。\n✂️ 省略标题、菜单和杂乱内容，以使裁剪集中在您要搜索的项目上。\n✂️ 选择“Use capture”，检查裁剪预览，选择引擎后单击“以图搜图”。\n✂️ 如果缺少 “Capture area”，请粘贴或上传您截取的屏幕截图并从面板中搜索。\n\n按照片、剪贴板或 URL 搜索\n⬆️ 点击“Choose file”添加保存的图像或屏幕截图。检查预览并选择您要使用的提供商。\n⬆️ 在侧面板中最多拖放三个文件。在运行搜索之前，请单击缩略图进行查看。\n⬆️ 粘贴复制的图像或剪贴板中的直接链接。 “Paste” 按钮可能会要求访问您的剪贴板。\n⬆️ 在“Image link”中输入直接HTTP或HTTPS地址，然后选择“预览图片”以确认它是正确的图片。\n⬆️ 如果链接预览加载失败，您仍然可以通过 URL 搜索支持此类链接的提供商。\n⬆️ 如果引擎标记为 “Upload only”，请保存图像并单击 “Choose file” 以与同一提供商运行检查。\n\n在结果中寻找什么\n⭐ 查看刊登同一张照片的页面，核对发布日期、图片说明和署名，确认它最早刊登在哪里。\n⭐ 追踪版权归出版商或创作者所有，并检查他们如何描述、注明日期和展示图片。\n⭐ 通过比较几个匹配页面和列表上的副本尺寸，找到更高分辨率的图像。\n⭐ 查找相似的图像并注意匹配的图像是否显示相同的主题、替代的裁剪或第二个视图。\n⭐ 如果第一组结果显示的匹配项太少或遗漏了您感兴趣的详细信息，请尝试第二个提供商。\n⭐ 用已保存的照片、商品页面图片或截取的屏幕画面搜同款商品。\n⭐ 比较不同供应商产品的形状和图案，以区分与您想要的确切产品的密切匹配。\n⭐ 查看图像被重复使用的位置。比较日期和标题，以检查每个出版商如何呈现图片。\n\n发送给提供商的内容\nℹ️ 当您运行搜索时，您选择的提供商会收到图像或其 URL，具体取决于输入。\nℹ️ 选择 ChatGPT 后，扩展程序会将图片和网络搜索请求发送给 OpenAI。\nℹ️ 扩展程序可能会暂时将文件存储在您的浏览器中，同时为提供商准备文件。\nℹ️ 预览直接图像链接可以在启动搜索之前联系提供该链接的网站。\nℹ️ 每个提供商都会根据自己的规则处理您的输入。在发送文件之前检查预览。\n\n开始使用 Chrome\n▶️ 选择“添加到 Chrome”并打开“扩展程序”菜单，将此扩展程序固定到您的工具栏。\n▶️ 打开侧面板并放入保存的图像，以使用您自己的照片尝试此扩展。\n▶️ 选择两个提供商并在第一次搜索时打开的选项卡中比较结果。"
   },
   "extensionName": {
     "message": "以图搜图",
     "description": "Name of the extension."
   },
   "extensionDescription": {
-    "message": "在 Chrome 右键点击图片，或用截图搜图。通过 10 个图片搜索引擎查找相似图片、比较结果。",
+    "message": "在 Chrome 右键点击图片，或用截图搜图。通过 11 个图片搜索引擎查找相似图片、比较结果。",
     "description": "Description of the extension."
   },
   "engineName_bing": {
@@ -66,6 +66,9 @@
   "engineName_tineye": {
     "message": "TinEye",
     "description": "Name of the search engine."
+  },
+  "engineName_chatgpt": {
+    "message": "ChatGPT"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -268,6 +271,9 @@
   "menuItemTitle_tineye": {
     "message": "TinEye",
     "description": "Title of the menu item."
+  },
+  "menuItemTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -486,6 +492,9 @@
   "optionTitle_tineye": {
     "message": "TinEye Reverse Image Search",
     "description": "Title of the option."
+  },
+  "optionTitle_chatgpt": {
+    "message": "ChatGPT"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1227,6 +1236,9 @@
     "message": "选择更少的图像. 您可以同时上传多达3张图像.",
     "description": "Error message."
   },
+  "error_sogouImageLink": {
+    "message": "搜狗无法加载此图片链接。请尝试上传图片文件。"
+  },
   "error_engine": {
     "message": "无法使用 $ENGINE$ 搜索这张图片。",
     "description": "Error message.",
@@ -1344,6 +1356,9 @@
   "error_internalError": {
     "message": "有什么问题发生了. 打开浏览器控制台查看更多细节.",
     "description": "Error message."
+  },
+  "ui_beta": {
+    "message": "测试版"
   },
   "ui_settings": {
     "message": "设置"
@@ -1485,6 +1500,15 @@
   },
   "settings_addShareImage": {
     "message": "添加一个共享图像的命令到菜单中"
+  },
+  "settings_interfaceLanguage": {
+    "message": "界面语言"
+  },
+  "settings_interfaceLanguageHelp": {
+    "message": "适用于当前浏览器个人资料。"
+  },
+  "settings_useBrowserLanguage": {
+    "message": "使用浏览器语言"
   },
   "settings_preferences": {
     "message": "偏好设置"

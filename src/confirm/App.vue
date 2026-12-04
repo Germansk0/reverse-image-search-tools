@@ -126,7 +126,7 @@ import {
   getAppTheme,
   validateId
 } from 'utils/app';
-import {getText} from 'utils/common';
+import {getText} from 'utils/uiLocale';
 
 export default {
   components: {
@@ -348,8 +348,6 @@ export default {
     },
 
     init: async function () {
-      document.title = getText('dialogTitle_imageConfirmation');
-      document.documentElement.lang = browser.i18n.getUILanguage() || 'en';
       if (this.$env.isFirefox) {
         browser.runtime.onMessage.addListener(this.onMessage);
 
@@ -415,6 +413,7 @@ export default {
   },
 
   mounted: function () {
+    this.$watch(() => getText('dialogTitle_imageConfirmation'), title => { document.title = title; }, {immediate: true});
     this.init();
   }
 };

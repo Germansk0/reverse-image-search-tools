@@ -86,7 +86,7 @@ export const test = base.extend({
               (await chrome.sidePanel.getPanelBehavior()).openPanelOnActionClick
           )
         )
-        .toBe(true);
+        .toBe(false);
     }
 
     async function readOptions(keys) {
