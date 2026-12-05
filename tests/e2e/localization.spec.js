@@ -42,6 +42,42 @@ async function expectNoHorizontalOverflow(page) {
 
 for (let start = 0; start < locales.length; start += 6) {
   const batch = locales.slice(start, start + 6);
+  test(`compact batch preview and confirmation fit: ${batch.join(', ')}`, {tag: '@release-panel'}, async ({extension}) => {
+    await extension.worker.evaluate(() => chrome.storage.local.set({disabledEngines: []}));
+    for (const locale of batch) {
+      await test.step(locale, async () => {
+        const catalog = catalogs[locale];
+        await extension.worker.evaluate(interfaceLanguage => chrome.storage.local.set({interfaceLanguage}), locale);
+        const panel = await extension.context.newPage();
+        await panel.setViewportSize({width: 290, height: 260});
+        await panel.goto(extension.url('sidepanel'));
+        await expect(panel.getByRole('heading', {name: catalog.panel_findMatches.message})).toBeVisible();
+        const image = {name: 'first.png', mimeType: 'image/png', buffer: imageBytes};
+        await panel.locator('input[type=file]').setInputFiles([
+          image,
+          {...image, name: 'second.png'},
+          {name: 'notes.txt', mimeType: 'text/plain', buffer: Buffer.from('Notes')}
+        ]);
+        const main = panel.getByRole('main');
+        const warning = main.locator('.panel-heading [role="status"]');
+        const feedback = main.getByRole('link', {name: catalog.feedback_sendFeedback.message});
+        const expectFit = () => expect.poll(() => main.evaluate(el =>
+          Math.max(el.scrollWidth - el.clientWidth, el.scrollHeight - el.clientHeight)
+        )).toBe(0);
+        await expect(warning).toHaveText(catalog.panel_skippedOne.message.replace(/\$COUNT\$/i, '1'));
+        await panel.evaluate(() => document.fonts.ready);
+        await expectFit();
+        await expect(feedback).toBeInViewport({ratio: 1});
+        await main.locator('.sidebar-all').press('Enter');
+        await expect(main.getByRole('button', {name: catalog.panel_openTabs.message})).toBeFocused();
+        await expectFit();
+        await expect(warning).toBeInViewport({ratio: 1});
+        await expect(feedback).toBeInViewport({ratio: 1});
+        await panel.close();
+      });
+    }
+  });
+
   test(`localized panel and Settings fit narrow screens: ${batch.join(', ')}`, async ({extension}, testInfo) => {
     for (const locale of batch) {
       const catalog = catalogs[locale];

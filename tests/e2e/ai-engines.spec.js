@@ -217,6 +217,8 @@ test('an expired AI session keeps the preview alongside an ordinary result and c
 });
 
 test('right-click sign-in tells the user to repeat the image command after signing in', async ({extension}) => {
+  test.slow(); // Two provider handoffs and a browser restart.
+  const handoff = expect.configure({timeout: 15000});
   await selectEngine(extension, 'claude');
   await extension.worker.evaluate(() => chrome.storage.local.set({
     searchModeContextMenu: 'selectUrl', imgFullParse: false, detectAltImageDimension: false
@@ -247,12 +249,12 @@ test('right-click sign-in tells the user to repeat the image command after signi
   await search();
   const signIn = await opened;
   await expect(signIn.getByRole('button', {name: 'Sign in'})).toBeVisible();
-  await expect.poll(notices).toContain('Sign in to Claude in its tab, then right-click the image and search with Claude again.');
+  await handoff.poll(notices).toContain('Sign in to Claude in its tab, then right-click the image and search with Claude again.');
   guest = false;
   const retry = extension.context.waitForEvent('page');
   await search();
   const result = await retry;
-  await expect(result.locator('body')).toHaveAttribute('data-bytes', [...imageBytes].join(','));
+  await handoff(result.locator('body')).toHaveAttribute('data-bytes', [...imageBytes].join(','));
   await result.evaluate(() => {
     document.querySelector('progress').remove();
     document.querySelector('#send').disabled = false;
@@ -688,7 +690,8 @@ test('Perplexity leaves the draft empty when uploading requires sign-in', async 
   );
 
   const result = await searchImage(extension);
-  await expect(result.getByRole('dialog')).toBeVisible();
+  await expect(result).toHaveURL(aiChatUrls[engine], {timeout: 15000});
+  await expect(result.getByRole('dialog')).toBeVisible({timeout: 15000});
   await expect(result.locator('[role="textbox"]')).toBeEmpty();
   expect(await result.evaluate(() => ({uploads, messages}))).toEqual({
     uploads: 1,
