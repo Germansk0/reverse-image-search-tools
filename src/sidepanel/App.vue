@@ -2,7 +2,10 @@
   <vn-app v-show="dataLoaded" :class="`theme-${theme}`">
     <main v-show="!selectorOpen" class="sidebar-prototype" :aria-label="getText('extensionName')" @dragover.prevent="onSidebarDragOver" @dragleave="onSidebarDragLeave" @drop.prevent="onSidebarDrop" @keydown.esc="onCaptureEscape">
       <header class="panel-header">
-        <h1 :class="{'source-heading': hasSource}" :title="hasSource ? panelTitle : undefined">{{ panelTitle }}</h1>
+        <div class="panel-heading">
+          <h1 :class="{'source-heading': hasSource}" :title="hasSource ? panelTitle : undefined">{{ panelTitle }}</h1>
+          <p v-if="hasSource" :class="sourceStatusClass" role="status">{{ sourceStatus }}</p>
+        </div>
         <button v-if="panelCapture" ref="captureCancelButton" type="button" class="ui-button ui-quiet" @click="cancelPanelCapture()">{{ getText('buttonLabel_cancel') }}</button>
         <button v-else-if="hasSource" ref="newSearchButton" type="button" class="ui-button new-search-button" :class="searchComplete ? 'ui-primary' : 'ui-quiet'" :disabled="processing" @click="clearCurrentSource">{{ getText('panel_newSearch') }}</button>
         <button v-else type="button" class="ui-button ui-quiet ui-icon-button sidebar-settings" @click="showOptions" :aria-label="getText('ui_settings')" :title="getText('ui_settings')">
@@ -55,7 +58,6 @@
         </div>
       </section>
 
-      <p v-if="hasSource" :class="sourceStatusClass" role="status">{{ sourceStatus }}</p>
       <p v-if="settingsError" class="selection-notice" role="status">{{ getText('panel_openSettingsFailed') }}</p>
       <div v-show="hasSource" class="sidebar-controls">
         <button v-if="engines.length" id="engine-selector-button" ref="selectorButton" type="button" class="ui-button engine-selector-button" :class="{'ui-primary recovery-button': !searchableEngines.length && !uploadInstead}" :disabled="processing" aria-haspopup="dialog"
@@ -1511,6 +1513,7 @@ html, body {
   gap: 8px;
 }
 .engine-dialog-header {flex-wrap: wrap}
+.panel-heading {min-width: 0}
 .panel-header h1,
 .dialog-heading {
   margin: 0;
@@ -1529,7 +1532,6 @@ html, body {
   font-size: 13px;
 }
 .panel-header .source-heading {
-  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
