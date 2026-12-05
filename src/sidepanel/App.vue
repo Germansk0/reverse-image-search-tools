@@ -1745,14 +1745,20 @@ html, body {
 @media (max-height: 280px) {
   .sidebar-prototype {padding-block: 4px; gap: 4px}
   .sidebar-prototype > .sidebar-source {--preview-min-height: 40px}
-  .sidebar-prototype:has(.source-heading) {padding: 3px 8px; gap: 2px}
+  .sidebar-prototype:has(.source-heading) {
+    --ui-action-height: 34px;
+    padding: 3px 8px;
+    gap: 2px;
+  }
+  .search-controls {gap: 3px}
+  .search-controls .sidebar-privacy {line-height: 1.25}
   .sidebar-prototype:has(.source-heading) .panel-feedback-footer .ui-link {min-height: 24px; padding: 1px 3px}
   .bulk-confirm {padding: 3px 5px}
   .bulk-confirm p {margin-bottom: 3px; font-size: 13px; line-height: 1.3}
   .bulk-confirm div {gap: 4px}
   .bulk-confirm .ui-button {padding-inline: 5px}
   .sidebar-prototype > .sidebar-source:has(.preview-thumbnails) {
-    --preview-min-height: 36px;
+    --preview-min-height: var(--ui-control-height);
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
