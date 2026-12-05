@@ -116,6 +116,38 @@ test('signed-in ChatGPT uses the desktop picker, waits for upload and Send, and 
   expect(await result.evaluate(() => messages)).toEqual([]);
 });
 
+test('ChatGPT replaces a restored desktop draft and submits the image search', async ({extension}) => {
+  const draft = 'A previous message\nthat I did not send';
+  await enableChatGPT(extension);
+  await extension.context.route('https://chatgpt.com/', route =>
+    route.fulfill({contentType: 'text/html', body: fixture.replace(
+      '  window.messages = [];',
+      `  document.querySelector('[role=textbox]').innerText = ${JSON.stringify(draft)};
+         const previous = document.createElement('div');
+         previous.className = 'composer-attachment-surface';
+         previous.setAttribute('role', 'button');
+         previous.innerHTML = '<button type="button" aria-label="Remove file">Remove file</button>';
+         previous.querySelector('button').onclick = () => previous.remove();
+         document.querySelector('form').append(previous);
+         window.messages = [];`
+    )})
+  );
+
+  const result = await startLinkSearch(extension);
+  const editor = result.getByRole('textbox');
+  await expect(editor).toContainText('Search the web for the attached image.');
+  await expect(result.locator('.composer-attachment-surface')).toHaveCount(0);
+  await expect(result.locator('form')).toHaveAttribute('data-bytes', [...imageBytes].join(','));
+  await result.evaluate(() => document.querySelector('progress').remove());
+  await expect.poll(() => result.evaluate(() => messages.map(({prompt, mode}) => ({
+    startsWithImageSearch: prompt.startsWith('Search the web for the attached image.'),
+    containsDraft: prompt.includes('A previous message'),
+    mode
+  })))).toEqual([{startsWithImageSearch: true, containsDraft: false, mode: 'web'}]);
+
+  await expect(editor).toBeEmpty();
+});
+
 const guestFixture = `<!doctype html><html><body>
 <a href="/auth/login">Log in</a>
 <form data-mobile-composer data-logged-out>
@@ -198,6 +230,25 @@ test('signed-out ChatGPT uses Add photos and clicks Send once with the image and
     .toEqual([{prompt, web: 'true'}]);
 });
 
+test('ChatGPT handles a guest draft restored while the composer is loading', async ({extension}) => {
+  const draft = 'A guest draft';
+  const result = await startGuestSearch(extension);
+  await result.evaluate(text => {
+    document.querySelector('textarea').value = text;
+    const restored = document.createElement('div');
+    restored.innerHTML = '<img data-composer-image-attachment-preview alt="old photo" width="32" height="32"><button type="button" aria-label="Remove image">Remove image</button>';
+    restored.querySelector('button').onclick = () => restored.remove();
+    document.querySelector('form').append(restored);
+    document.documentElement.dataset.octaneHomeBehaviorReady = '1';
+  }, draft);
+  await expect(result.getByRole('textbox')).toHaveValue(/^Search the web for the attached image\./);
+  await expect(result.getByAltText('old photo')).toHaveCount(0);
+  await result.locator('[data-composer-submit]').evaluate(el => el.removeAttribute('aria-disabled'));
+  await expect.poll(() => result.evaluate(() => messages.map(({prompt}) => prompt.includes('A guest draft')))).toEqual([false]);
+
+  await expect(result.getByRole('textbox')).toHaveValue('');
+});
+
 test('signed-out ChatGPT with only a login-gated attachment action leaves the chat empty', async ({
   extension
 }) => {
@@ -217,22 +268,24 @@ test('signed-out ChatGPT with only a login-gated attachment action leaves the ch
   expect(await result.evaluate(() => messages)).toEqual([]);
 });
 
-test('ChatGPT preserves a user edit made during upload', async ({
+test('ChatGPT replaces a user edit made during upload and completes the search', async ({
   extension
 }) => {
   await enableChatGPT(extension);
-  const notices = [];
-  extension.context.on('console', message => notices.push(message.text()));
   const result = await startLinkSearch(extension);
   const editor = result.getByRole('textbox');
   await expect(editor).toContainText('Search the web');
+  await expect(result.locator('form')).toHaveAttribute('data-bytes', [...imageBytes].join(','));
   await editor.fill('My own draft');
   await result.evaluate(() => document.querySelector('progress').remove());
   await expect
-    .poll(() => notices.some(value => value.includes('error_engine')))
-    .toBe(true);
-  await expect(editor).toHaveText('My own draft');
-  expect(await result.evaluate(() => messages)).toEqual([]);
+    .poll(() => result.evaluate(() => messages.map(({prompt, uploading}) => ({
+      startsWithImageSearch: prompt.startsWith('Search the web for the attached image.'),
+      containsDraft: prompt.includes('My own draft'),
+      uploading
+    }))))
+    .toEqual([{startsWithImageSearch: true, containsDraft: false, uploading: false}]);
+  await expect(editor).toBeEmpty();
 });
 
 test('ChatGPT runs for each uploaded image alongside other engines in background tabs', async ({
@@ -273,7 +326,7 @@ test('ChatGPT runs for each uploaded image alongside other engines in background
   ).toBe(2);
 });
 
-test('upgrade adds ChatGPT once and preserves the saved selection', async ({
+test('upgrade adds the AI engines and preserves the saved selection', async ({
   extension
 }) => {
   await extension.worker.evaluate(() =>
@@ -297,10 +350,18 @@ test('upgrade adds ChatGPT once and preserves the saved selection', async ({
       ])
     )
     .toEqual({
-      engines: ['tineye', 'bing', 'chatgpt'],
-      disabledEngines: ['bing', 'chatgpt'],
+      engines: ['tineye', 'bing', 'chatgpt', 'gemini', 'claude', 'perplexity'],
+      disabledEngines: ['bing', 'chatgpt', 'gemini', 'claude', 'perplexity'],
       sidebarEngineSelection: {mode: 'custom', engines: ['tineye']}
     });
+  const panel = await extension.openPanel();
+  await panel.getByRole('textbox', {name: 'Image link'}).fill(imageUrl);
+  await panel.getByRole('button', {name: 'Preview image'}).click();
+  await expect(panel.locator('#engine-selector-button')).toHaveAccessibleName('Search engines TinEye');
+  const opened = extension.context.waitForEvent('page');
+  await panel.getByRole('button', {name: 'Search by image'}).click();
+  await expect(await opened).toHaveURL(/^https:\/\/www\.tineye\.com\//);
+  await expect(panel.getByText('Opened 1 search tab.')).toBeVisible();
 });
 
 test('right-click Search all includes ChatGPT when enabled', async ({

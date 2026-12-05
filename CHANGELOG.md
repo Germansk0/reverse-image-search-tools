@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0
+
+- Added Gemini, Claude and Perplexity as optional Chrome search engines and added sign-in recovery for AI image searches.
+- Translated the new controls and messages into all 52 interface languages.
+- Added Chrome usage statistics and a switch in Preferences to turn sharing off.
+- Updated the timing of the side-panel rating prompt to count successful searches.
+
 ## 2.2.0
 
 - Added ChatGPT as an optional Chrome image search engine with a Beta badge in Settings and the engine picker.

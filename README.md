@@ -46,15 +46,23 @@ Right-click a photo on a webpage and choose **Reverse Image Search Tools**. Pick
 
 Pick one engine for a quick lookup, or select several to compare results in separate tabs. Google Lens, Bing Visual Search, Yandex Images, and TinEye are selected by default on a fresh install.
 
-Use **More search engines** in Settings to enable Baidu, Sogou, Pinterest, SauceNAO, SHEIN, Wildberries, and ChatGPT.
+Use **More search engines** in Settings to enable Baidu, Sogou, Pinterest, SauceNAO, SHEIN, and Wildberries.
 
-**ChatGPT Beta** starts disabled. When a search includes ChatGPT, the extension sends the image and a verification prompt to OpenAI and opens the results in ChatGPT.
+In Chrome, **More search engines** also includes ChatGPT, Gemini, Claude, and Perplexity as beta engines. They start disabled. To enable Gemini, Claude, or Perplexity, select its checkbox and sign in on the provider’s page. The checkbox turns on once the provider shows your account. Searching with an AI engine uploads each selected image to that provider and submits a prompt to look for its source and visual matches in a new conversation tab.
+
+When an AI engine restores an unfinished draft, starting an image search replaces its text and attachments with the search prompt and the selected image in the regular new chat.
 
 ![Search engine picker with Google Lens, Bing, Yandex, and TinEye selected](docs/images/choose-search-engines.png)
 
 *Choose which of your enabled engines to use for each search.*
 
 See the [changelog](CHANGELOG.md) for version details.
+
+## Rating the extension
+
+The Chrome side panel asks for a rating between searches after three successful search submissions. A multi-engine search counts once when at least one provider receives the search. Close the prompt with **×** or **Escape** to keep searching. A reminder requires five more successful searches and at least seven days. The panel shows at most two reminders. Choosing any star ends invitations for this Chrome profile.
+
+To preview the stars, right-click inside the extension’s side panel, choose **Inspect**, open **Console**, and run `previewRating()`. In both the preview and the regular prompt, 1–3 stars open the private feedback form and 4–5 stars open the extension’s Chrome Web Store reviews page. **×** or **Escape** closes the prompt. You can repeat the preview even after saving a rating.
 
 ## Build and test
 
@@ -68,6 +76,22 @@ Run logic tests with `node --test tests/*.test.js`. Install the Chromium
 Playwright browser with `npx playwright install chromium`, then run
 `npm run test:e2e` for the installed-extension tests. Provider responses in
 these tests use local fixtures.
+
+## Extension usage in Umami
+
+In Chrome, sharing is on by default and can be turned off under **Settings → Preferences → Share usage statistics**. Each search that opens a result tab sends one `rist_extension_search` event to the **3. RIST - feedback** website via [Umami Cloud's event API](https://docs.umami.is/docs/api/sending-stats).
+
+In **Events → Properties**, select `rist_extension_search` from **Event**. Choose `source` for launch methods, `entry_point` for right-click or side-panel use, `language` for the interface language, or `engine` for counts across all engines. Each search contributes one count to each engine that opened a result tab, including searches with multiple images. A capture started through the right-click menu has `source = capture` and `entry_point = right_click`. [Umami event properties](https://docs.umami.is/docs/event-data)
+
+Choose `version` for the installed extension version. For fresh installs, the first regular search that opens a result tab within 24 hours includes `first_search_within_24h = true`. The property's count shows how many of those first searches were recorded.
+
+Select `rist_extension_search_failed` to see failed engine attempts by `engine`, `stage`, or `version`. This includes failures preparing the image, opening a result tab, or handing off to the provider. ChatGPT, Gemini, Claude, and Perplexity can also report access, upload, and submission failures. A search can open a tab and then fail during the handoff, so its launch and failure can both appear in Umami.
+
+In Umami’s **Events → Properties**, choose `rist_extension_rating` for saved ratings or `rist_extension_rating_preview` for clicks from `previewRating()`. Select `score` to see counts for each star from 1 through 5. Both events measure the star chosen in the side panel and follow the same usage statistics setting as search events. Publishing a Chrome Web Store review is a separate action.
+
+The `engine` breakdown starts with searches made using this build. The `rist_extension_engine` event and `engine_*` properties in older date ranges are historical records.
+
+Search events use the fixed `/extension/search` path and ratings use `/extension/rating`. Chrome supplies standard network metadata to Umami. Incognito usage is excluded.
 
 ## License
 

@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Valora tu experiencia"
+    "message": "Valora esta extensión"
   },
   "feedback_oneStar": {
     "message": "Una estrella"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ le pide que verifique el acceso. Completa el chequeo en su pestaña, y luego vuelva a intentarlo si es necesario.",
+    "message": "Completa la verificación en la pestaña de $ENGINE$ y repite la búsqueda.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Ingrese a $ENGINE$ en su pestaña, y luego vuelva a intentar la búsqueda de imágenes.",
+    "message": "Inicia sesión en la pestaña de $ENGINE$ y vuelve a buscar la imagen.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ se negó el acceso a su página de búsqueda. Consulte la pestaña de proveedor para obtener detalles.",
+    "message": "$ENGINE$ ha denegado el acceso a su página de búsqueda. Consulta los detalles en su pestaña.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Ningún buscador coincide con el filtro."
   },
   "settings_enableEngine": {
-    "message": "Habilitar un motor para comenzar a buscar."
+    "message": "Activa un buscador para empezar a buscar."
   },
   "settings_enableContextEngine": {
-    "message": "Habilitar un motor de búsqueda para agregar un comando de búsquea al menú."
+    "message": "Activa un buscador para añadir una opción de búsqueda al menú contextual."
   },
   "settings_saving": {
     "message": "Guardando cambios…"

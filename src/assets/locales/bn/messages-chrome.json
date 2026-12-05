@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "ব্যবহারের পরিসংখ্যান শেয়ার করুন"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "এর মধ্যে রয়েছে আপনার ব্যবহৃত সার্চ ইঞ্জিন, ইন্টারফেসের ভাষা ও আপনার দেওয়া স্টার রেটিং।"
+  },
+  "error_engineUploadRestricted": {
+    "message": "এই ছবিটি আপলোড করতে $ENGINE$ আপনার প্ল্যান আপগ্রেড করতে বলছে।",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "খুঁজতে সাইন ইন করুন"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ খুলুন",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "এই পৃষ্ঠায় সাইন ইন করুন, তারপর পাশের প্যানেলে “$ACTION$” বেছে নিন।",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "চালু করতে সাইন ইন করুন"
+  },
+  "panel_aiOpenButton": {
+    "message": "খুলুন"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$-এর ট্যাবে সাইন ইন শেষ করুন।",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "সাইন ইন সম্পন্ন হয়নি। আবার চেষ্টা করতে এই সার্চ ইঞ্জিনটি বেছে নিন।"
+  },
+  "panel_aiSearchSent": {
+    "message": "অনুসন্ধান $ENGINES$-এ পাঠানো হয়েছে।",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$-এর ট্যাব বন্ধ হয়েছে। নতুন অনুসন্ধান শুরুর আগে কোনো ফলাফল এসেছে কি না দেখুন।",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$-এর ট্যাবে সাইন ইন করুন, তারপর ছবিতে ডান ক্লিক করে $ENGINE$ দিয়ে আবার খুঁজুন।",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

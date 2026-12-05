@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Ibahagi ang mga istatistika ng paggamit"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Kasama rito ang mga search engine na ginagamit mo, ang wika ng extension, at ang mga star rating na ibinibigay mo."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Hinihiling ng $ENGINE$ na i-upgrade ang iyong plan para ma-upload ang larawang ito.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Mag-sign in para makapaghanap"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Buksan ang $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Mag-sign in sa page na ito, pagkatapos ay piliin ang “$ACTION$” sa side panel.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Mag-sign in para i-enable"
+  },
+  "panel_aiOpenButton": {
+    "message": "Buksan"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Tapusin ang pag-sign in sa tab ng $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Hindi natapos ang pag-sign in. Piliin ang search engine na ito para subukan ulit."
+  },
+  "panel_aiSearchSent": {
+    "message": "Naipadala ang paghahanap sa $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Nagsara ang tab ng $ENGINE$. Tingnan kung may resulta bago magsimula ng bagong paghahanap.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Mag-sign in sa tab ng $ENGINE$. Pagkatapos, i-right-click ang larawan at maghanap ulit gamit ang $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

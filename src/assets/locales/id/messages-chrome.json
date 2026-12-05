@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Bagikan statistik penggunaan"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statistik ini mencakup mesin telusur yang Anda gunakan, bahasa tampilan, dan rating bintang yang Anda berikan."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ meminta Anda meningkatkan paket untuk mengunggah gambar ini.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Masuk untuk mencari"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Buka $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Masuk di halaman ini, lalu pilih “$ACTION$” di panel samping.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Masuk untuk mengaktifkan"
+  },
+  "panel_aiOpenButton": {
+    "message": "Buka"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Selesaikan proses masuk di tab $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Proses masuk belum selesai. Pilih mesin pencari ini untuk mencoba lagi."
+  },
+  "panel_aiSearchSent": {
+    "message": "Pencarian dikirim ke $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Tab $ENGINE$ telah ditutup. Periksa apakah hasilnya tersedia sebelum memulai pencarian baru.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Masuk ke $ENGINE$ di tabnya. Lalu klik kanan gambar dan telusuri lagi dengan $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

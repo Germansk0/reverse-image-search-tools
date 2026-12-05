@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Compartilhar estatísticas de uso"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Inclui os mecanismos de pesquisa que você usa, o idioma da interface e suas avaliações por estrelas."
+  },
+  "error_engineUploadRestricted": {
+    "message": "O $ENGINE$ pede a mudança para um plano superior para enviar esta imagem.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Entre para pesquisar"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Abrir $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Entre na sua conta nesta página e selecione “$ACTION$” no painel lateral.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Faça login para ativar"
+  },
+  "panel_aiOpenButton": {
+    "message": "Abrir"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Conclua o login na aba do $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "O login não foi concluído. Selecione este mecanismo de pesquisa para tentar novamente."
+  },
+  "panel_aiSearchSent": {
+    "message": "A pesquisa foi enviada para $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "A aba do $ENGINE$ foi fechada. Antes de pesquisar de novo, confira se já há um resultado.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Faça login em $ENGINE$ na aba do serviço. Depois, clique com o botão direito na imagem e pesquise novamente com $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

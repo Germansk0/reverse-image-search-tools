@@ -1,26 +1,23 @@
 <template>
-  <section
-    v-if="candidate"
-    ref="card"
+  <dialog
+    v-if="visible"
+    ref="dialog"
     class="feedback-card"
-    :class="{'feedback-pending': !visible}"
-    :inert="!visible || undefined"
-    :aria-hidden="!visible || undefined"
     aria-labelledby="feedback-question"
-    @keydown.esc.stop.prevent="dismiss"
+    @cancel.prevent="dismiss"
+    @paste.stop.prevent
+    @dragover.prevent
+    @drop.prevent
   >
     <header class="feedback-heading">
-      <h2 id="feedback-question">{{ getText('feedback_question') }}</h2>
+      <h2 id="feedback-question" tabindex="-1" autofocus>{{ getText('feedback_question') }}</h2>
       <button
-        ref="closeButton"
         class="ui-button ui-quiet ui-icon-button feedback-close"
         type="button"
-        :disabled="busy"
         :aria-label="getText('feedback_dismiss')"
         @click="dismiss"
       >
-        <span v-if="busy" class="feedback-spinner" aria-hidden="true"></span>
-        <svg v-else viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path d="m7 7 10 10M17 7 7 17" />
         </svg>
       </button>
@@ -59,35 +56,33 @@
         </svg>
       </button>
     </div>
+    <span v-if="busy" class="feedback-spinner" aria-hidden="true"></span>
     <p
       v-if="busy || error"
       class="feedback-status"
       :class="{'visually-hidden': !error}"
       role="status"
     >
-      {{
-        getText(error || (pendingScore ? 'feedback_opening' : 'feedback_saving'))
-      }}
+      {{ getText(error || 'feedback_opening') }}
     </p>
-  </section>
+  </dialog>
 </template>
 
 <script>
 import {getText} from 'utils/uiLocale';
+import {feedbackStorageKey, isFeedbackEligible} from 'utils/feedback';
 
 export default {
+  props: {preview: Boolean},
   emits: ['dismissed'],
   data() {
     return {
-      candidate: false,
       visible: false,
       busy: false,
       hoveredScore: 0,
       focusedScore: 0,
       pendingScore: 0,
       error: '',
-      observer: null,
-      claiming: false,
       disposed: false
     };
   },
@@ -118,39 +113,23 @@ export default {
     },
 
     async claimWhenVisible() {
-      if (
-        this.disposed ||
-        this.visible ||
-        this.claiming ||
-        document.visibilityState !== 'visible'
-      )
-        return;
-      const card = this.$refs.card;
-      const bounds = card?.getBoundingClientRect();
-      if (!bounds) return;
-      const viewport = card.closest('main').getBoundingClientRect();
-      const visibleTop = Math.max(0, viewport.top, bounds.top);
-      const visibleBottom = Math.min(
-        window.innerHeight,
-        viewport.bottom,
-        bounds.bottom
-      );
-      if (visibleBottom - visibleTop < bounds.height * 0.75) return;
+      if (this.disposed || this.visible || document.visibilityState !== 'visible') return;
+      const claimed = await browser.runtime.sendMessage({id: 'feedbackPromptClaim'}).catch(() => false);
+      if (!claimed || this.disposed) return;
+      await this.showDialog();
+    },
 
-      this.claiming = true;
-      try {
-        const claimed = await browser.runtime.sendMessage({
-          id: 'feedbackPromptClaim'
-        });
-        if (this.disposed) return;
-        this.visible = claimed === true;
-        this.candidate = this.visible;
-      } catch {
-        this.candidate = false;
-      } finally {
-        this.observer?.disconnect();
-        document.removeEventListener('visibilitychange', this.claimWhenVisible);
-      }
+    async showDialog() {
+      this.visible = true;
+      await this.$nextTick();
+      this.$refs.dialog?.showModal();
+    },
+
+    onStorageChange(changes, area) {
+      const state = changes[feedbackStorageKey]?.newValue;
+      if (area !== 'local' || !state) return;
+      if (state.dismissed && this.visible && !this.busy) this.close();
+      else if (isFeedbackEligible(state)) this.claimWhenVisible();
     },
 
     async rate(score) {
@@ -161,72 +140,50 @@ export default {
       try {
         const opened = await browser.runtime.sendMessage({
           id: 'feedbackRate',
-          score
+          score,
+          preview: this.preview
         });
-        if (!opened) throw new Error('Destination unavailable');
-        this.candidate = false;
+        if (!this.visible) return;
+        if (this.preview && opened === 'openFailed') {
+          this.error = 'feedback_openError';
+          return;
+        }
+        if (!opened) throw new Error('Rating choice was not saved');
+        this.close(opened === 'openFailed' ? score : undefined);
       } catch {
-        this.error = 'feedback_openError';
+        this.error = this.preview ? 'feedback_openError' : 'feedback_saveError';
       } finally {
         this.busy = false;
         this.pendingScore = 0;
-        if (this.error)
-          this.$nextTick(() => {
-            if (!this.disposed && document.activeElement === document.body) {
-              this.$refs.stars?.children[score - 1]?.focus();
-            }
-          });
+        if (this.error) this.$nextTick(() => this.$refs.stars?.children[score - 1]?.focus());
       }
     },
 
-    async dismiss() {
-      if (this.busy) return;
-      this.busy = true;
-      this.error = '';
-      try {
-        const saved = await browser.runtime.sendMessage({
-          id: 'feedbackDismiss',
-          permanent: false
-        });
-        if (!saved) throw new Error('Dismissal unavailable');
-        this.candidate = false;
-        this.$emit('dismissed');
-      } catch {
-        this.error = 'feedback_saveError';
-      } finally {
-        this.busy = false;
-        if (this.error)
-          this.$nextTick(() => {
-            if (!this.disposed && document.activeElement === document.body) {
-              this.$refs.closeButton?.focus();
-            }
-          });
-      }
+    close(failedScore) {
+      this.$refs.dialog?.close();
+      this.visible = false;
+      this.$emit('dismissed', failedScore);
+    },
+
+    dismiss() {
+      if (!this.preview) browser.runtime.sendMessage({id: 'feedbackDismiss'}).catch(() => {});
+      this.close();
     }
   },
 
-  async mounted() {
-    try {
-      const eligible = await browser.runtime.sendMessage({
-        id: 'feedbackPromptStatus'
-      });
-      if (this.disposed || !eligible) return;
-      this.candidate = true;
-      await this.$nextTick();
-      if (this.disposed) return;
-      this.observer = new IntersectionObserver(this.claimWhenVisible, {
-        threshold: 0.75
-      });
-      this.observer.observe(this.$refs.card);
-      document.addEventListener('visibilitychange', this.claimWhenVisible);
-    } catch {
-      this.candidate = false;
+  mounted() {
+    if (this.preview) {
+      this.showDialog();
+      return;
     }
+    document.addEventListener('visibilitychange', this.claimWhenVisible);
+    browser.storage.onChanged.addListener(this.onStorageChange);
+    this.claimWhenVisible();
   },
 
   beforeUnmount() {
     this.disposed = true;
-    this.observer?.disconnect();
+    browser.storage.onChanged.removeListener(this.onStorageChange);
     document.removeEventListener('visibilitychange', this.claimWhenVisible);
   }
 };
@@ -234,24 +191,29 @@ export default {
 
 <style scoped>
 .feedback-card {
-  min-width: 0;
-  padding: 12px;
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(320px, calc(100% - 24px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: 16px 12px;
+  font-family: var(--ui-font);
   border: 1px solid var(--ui-border);
   border-radius: var(--ui-surface-radius);
   background: var(--ui-surface);
   color: var(--ui-text);
   overflow-wrap: anywhere;
 }
-.feedback-pending {
-  visibility: hidden;
+.feedback-card::backdrop {
+  background: rgb(0 0 0 / 54%);
 }
 .feedback-heading {
   display: grid;
-  grid-template-columns: var(--ui-control-height) minmax(0, 1fr) var(
-      --ui-control-height
-    );
+  grid-template-columns: var(--ui-control-height) minmax(0, 1fr) var(--ui-control-height);
   align-items: center;
-  gap: 8px;
 }
 .feedback-heading h2 {
   grid-column: 2;
@@ -261,6 +223,9 @@ export default {
   font-size: 14px;
   font-weight: 600;
   line-height: 1.4;
+}
+.feedback-heading h2:focus {
+  outline: none;
 }
 .feedback-close {
   grid-column: 3;
@@ -275,7 +240,7 @@ export default {
 .feedback-stars {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  width: min(100%, 180px);
+  width: min(100%, 220px);
   margin-top: 4px;
   margin-inline: auto;
 }
@@ -301,8 +266,11 @@ export default {
   fill: currentColor;
 }
 .feedback-spinner {
-  width: 14px;
-  height: 14px;
+  position: absolute;
+  inset-block-end: 4px;
+  inset-inline-start: calc(50% - 6px);
+  width: 12px;
+  height: 12px;
   border: 2px solid var(--ui-border);
   border-top-color: var(--ui-accent);
   border-radius: 50%;

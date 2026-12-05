@@ -14,51 +14,11 @@ import {
   setFileInputData
 } from 'utils/engines';
 
+import {isAiChatDestination} from 'utils/aiProviders';
+import {prompt} from './ai/prompt';
+import {clearDraftAttachments, singleDraftAttachment} from './ai/draft';
+
 const engine = 'chatgpt';
-const prompt = `Search the web for the attached image. Find copies of the same underlying image and identify its original source or earliest verifiable publication. Prioritize accuracy over the number of results.
-
-**Search strategy**
-
-- First, examine any available filename, metadata, unique identifiers, visible text, logos, watermarks, landmarks, and distinctive visual details.
-- Use multiple relevant search strategies, including exact identifiers, quoted text, combinations of visual clues, and searches in relevant languages.
-- Follow promising results through creator websites, stock photography platforms, official catalogs, archives, and credited reposts.
-- If a candidate image is inaccessible, try alternative image URLs, CDN versions, or other publicly accessible copies when available.
-- Use actual reverse image search capabilities if available. Do not imply that you performed a reverse image search if you only used text-based searches.
-
-**Verification**
-
-Before confirming a visual match, open the result page, inspect the actual candidate image, and compare it with the attachment. Look for multiple distinctive details in the same relative positions, including shapes, lettering, small marks, reflections, shadows, and background objects.
-
-Classify each result as:
-
-- **Exact visual match:** The same framing and visible image content. Resized or compressed versions qualify. Claim pixel-for-pixel identity only after an actual pixel comparison.
-- **Edited copy:** The same underlying image with detectable changes, such as cropping, mirroring, recoloring, or added watermarks.
-- **Source attribution:** Credible evidence links the attachment to a particular source or creator through a unique identifier, filename, metadata, or documented attribution, but an independent visual comparison was not possible.
-- **Similar image:** A different image with relevant visual similarities. Identify the differences.
-- **Unverified lead:** A potentially relevant result with insufficient evidence to establish a match or source attribution.
-
-**Results**
-
-Lead with the strongest result. For each result, provide:
-
-- Direct source page link.
-- Creator or publisher, if known.
-- Verified publication date, if available.
-- Match classification.
-- Specific evidence supporting the classification.
-
-Distinguish the confirmed original source, likely original source, and earliest verified publication. Do not assume the oldest discovered copy is necessarily the original.
-
-Exclude duplicates and weak or irrelevant results. Include similar images and unverified leads only if they meaningfully help locate the original.
-
-Never invent links, dates, sources, visual details, or verification steps. Clearly distinguish observations from inferences.
-
-If no exact visual match can be confirmed, state: “No exact match verified.” If a credible source attribution exists, still present it prominently.
-
-If the original source remains unresolved, suggest three targeted follow-up searches.
-
-Keep the response concise, evidence-based, and focused on locating the original image.`;
-
 const normalizedPrompt = prompt.replace(/\s+/g, ' ');
 
 const guestEditorSelector = 'form textarea[data-mobile-composer-prompt]';
@@ -76,6 +36,8 @@ const sendSelector = 'button[data-testid="send-button"], button[type="submit"]';
 const attachmentSelector =
   '.composer-attachment-surface[role="button"], [data-testid^="attachment-"], img[alt]';
 const guestPreviewSelector = 'img[data-composer-image-attachment-preview]';
+const removeAttachmentSelector =
+  'button[data-testid="remove-attachment-button"], button[data-composer-remove-attachment], button[aria-label^="Remove file " i], button[aria-label^="Remove attachment " i], :is(.composer-attachment-surface, [data-testid^="attachment-"]) button[aria-label^="Remove" i]';
 const responseSelector =
   '[data-conversation-transcript] [data-message-role="assistant"]:not([data-conversation-recovery]), [data-conversation-role="assistant"], [data-chatgpt-assistant-response], [data-message-author-role="assistant"], [data-turn="assistant"], [data-testid="stop-button"], button[aria-label="Stop"]';
 const progressSelector = '[role="progressbar"], progress, [aria-busy="true"]';
@@ -83,18 +45,42 @@ const progressSelector = '[role="progressbar"], progress, [aria-busy="true"]';
 function newChat() {
   return (
     window === window.top &&
-    location.origin === 'https://chatgpt.com' &&
-    location.pathname === '/'
+    isAiChatDestination(engine, location.href)
   );
 }
 
-function draftText(editor) {
+function composerText(editor) {
   const content = editor.value ?? editor.innerText;
   // Read rendered line breaks and exclude the inline Web search chip.
   const pill = editor.querySelector(searchPillSelector);
-  return (
-    pill?.innerText ? content.replace(pill.innerText, '') : content
-  ).trim();
+  return (pill?.innerText ? content.replace(pill.innerText, '') : content)
+    .trim().replace(/\s+/g, ' ');
+}
+
+function replacePrompt(editor) {
+  const text = composerText(editor);
+  if (text === normalizedPrompt) return;
+
+  editor.focus();
+  if (editor.matches(guestEditorSelector)) {
+    editor.value = prompt;
+    editor.dispatchEvent(new InputEvent('input', {
+      bubbles: true,
+      inputType: 'insertText',
+      data: prompt
+    }));
+    return;
+  }
+
+  if (editor.isContentEditable) {
+    const selection = document.getSelection();
+    selection.selectAllChildren(editor);
+    if (!text) selection.collapseToEnd();
+  } else {
+    editor.select();
+  }
+  if (!document.execCommand('insertText', false, prompt))
+    throw new EngineError('error_engine');
 }
 
 async function uploadImage(assetType, image) {
@@ -127,7 +113,7 @@ async function uploadImage(assetType, image) {
 
 // The site also offers web search in the composer menu. The explicit prompt
 // works on layouts where the tool is unavailable or has a different label.
-async function selectWebSearch(form, checkDraft) {
+async function selectWebSearch(form, checkComposer) {
   const trigger = form.querySelector(
     '[data-composer-navigation-target="add-context"], [data-testid="composer-plus-btn"]'
   );
@@ -137,7 +123,7 @@ async function selectWebSearch(form, checkDraft) {
   const selector =
     'button[data-list-navigation-item], [role="menuitem"], [data-testid="web-search"]';
   await findNode(selector, {timeout: 2000, throwError: false});
-  checkDraft();
+  checkComposer();
   const names =
     /^(web search|search the web|wyszukiwanie w (?:sieci|internecie)|recherche (?:sur le )?web|buscar en (?:la )?web|búsqueda (?:en la )?web|websuche|im web suchen|pesquisar na web|cerca sul web|ウェブ検索|网页搜索|網頁搜尋)$/iu;
   const item = Array.from(document.querySelectorAll(selector)).find(
@@ -155,7 +141,7 @@ async function selectWebSearch(form, checkDraft) {
 
 // The guest composer exposes its photo input through Add photos. Its other
 // inputs include a camera and a separate, account-only Add files action.
-async function guestPhotoInput(form, checkDraft) {
+async function guestPhotoInput(form, checkComposer) {
   await findNode('html[data-octane-home-behavior-ready]', {
     timeout: 30000,
     observerOptions: {
@@ -163,7 +149,7 @@ async function guestPhotoInput(form, checkDraft) {
       attributeFilter: ['data-octane-home-behavior-ready']
     }
   });
-  checkDraft();
+  checkComposer();
   const menu = form.querySelector(
     'button[data-octane-native-image-menu-trigger]'
   );
@@ -227,113 +213,88 @@ async function search({search, image, storageIds}) {
   const form = editor.closest('form');
   const guest = editor.matches(guestEditorSelector);
   const previews = guest ? guestPreviewSelector : attachmentSelector;
-  let interrupted = false;
-  const controller = new AbortController();
-  const interrupt = event => {
-    if (event.isTrusted) interrupted = true;
-  };
-  for (const event of ['pointerdown', 'keydown', 'paste', 'drop', 'pagehide']) {
-    window.addEventListener(event, interrupt, {
-      capture: true,
-      signal: controller.signal
-    });
-  }
 
-  function checkDraft(expected = '') {
-    if (
-      interrupted ||
-      !newChat() ||
-      !editor.isConnected ||
-      draftText(editor).replace(/\s+/g, ' ') !== expected
-    ) {
+  function checkComposer() {
+    if (!newChat() || !editor.isConnected || editor.closest('form') !== form) {
       throw new EngineError('error_engine');
     }
   }
 
-  try {
-    checkDraft();
-    if (form.querySelector(previews)) throw new EngineError('error_engine');
-    let input;
-    if (guest) {
-      input = await guestPhotoInput(form, checkDraft);
-    } else {
-      await selectWebSearch(form, checkDraft);
-      await findNode(fileSelector, {rootNode: form, timeout: 10000});
-      // Desktop's Add photos & files action uses the general file input.
-      input =
-        form.querySelector(desktopFileSelector) ||
-        form.querySelector(photoFileSelector);
-    }
-    checkDraft();
-    if (form.querySelector(previews)) throw new EngineError('error_engine');
-    await setFileInputData(fileSelector, input, prepared);
-    if (guest) input.dispatchEvent(new Event('input', {bubbles: true}));
-    input.dispatchEvent(new Event('change', {bubbles: true}));
-
-    editor.focus();
-    if (guest) {
-      editor.value = prompt;
-      editor.dispatchEvent(
-        new InputEvent('input', {
-          bubbles: true,
-          inputType: 'insertText',
-          data: prompt
-        })
-      );
-    } else {
-      if (editor.isContentEditable) {
-        const selection = document.getSelection();
-        selection.selectAllChildren(editor);
-        selection.collapseToEnd();
-      }
-      if (!document.execCommand('insertText', false, prompt))
-        throw new EngineError('error_engine');
-    }
-    checkDraft(normalizedPrompt);
-
-    const deadline = Date.now() + 90000;
-    while (Date.now() < deadline) {
-      checkDraft(normalizedPrompt);
-      const send = Array.from(form.querySelectorAll(sendSelector)).find(
-        button => button.checkVisibility()
-      );
-      const preview = Array.from(form.querySelectorAll(previews)).find(
-        item =>
-          item.getAttribute('alt') === prepared.imageFilename ||
-          item.getAttribute('aria-label') === prepared.imageFilename
-      );
-      if (
-        preview &&
-        !Array.from(form.querySelectorAll(progressSelector)).some(node =>
-          node.checkVisibility()
-        ) &&
-        send &&
-        !send.disabled &&
-        send.getAttribute('aria-disabled') !== 'true'
-      ) {
-        send.click();
-        // Confirm the transition away from the draft. Never resend if the
-        // website accepted the click but its acknowledgment was lost.
-        const sentDeadline = Date.now() + 30000;
-        while (Date.now() < sentDeadline) {
-          if (
-            (document.querySelector(responseSelector) ||
-              (guest &&
-                send.dataset.stopLabel &&
-                send.getAttribute('aria-label') === send.dataset.stopLabel)) &&
-            (!editor.isConnected || !draftText(editor))
-          )
-            return;
-          await sleep(200);
-        }
-        break;
-      }
-      await sleep(200);
-    }
-    throw new EngineError('error_engine');
-  } finally {
-    controller.abort();
+  checkComposer();
+  let input;
+  if (guest) {
+    input = await guestPhotoInput(form, checkComposer);
+  } else {
+    // Replace any desktop draft before adding the optional Web search chip.
+    if (composerText(editor)) replacePrompt(editor);
+    await selectWebSearch(form, checkComposer);
+    await findNode(fileSelector, {rootNode: form, timeout: 10000});
   }
+  checkComposer();
+  await clearDraftAttachments(form, previews, removeAttachmentSelector, checkComposer);
+  if (guest) {
+    if (!input.isConnected) input = document.getElementById(input.id);
+    if (input?.form !== form) throw new EngineError('error_engine');
+  } else {
+    input = form.querySelector(desktopFileSelector) || form.querySelector(photoFileSelector);
+  }
+  if (!input?.isConnected || input.disabled)
+    throw new EngineError('error_engine');
+  await setFileInputData(fileSelector, input, prepared);
+  checkComposer();
+  if (guest) input.dispatchEvent(new Event('input', {bubbles: true}));
+  input.dispatchEvent(new Event('change', {bubbles: true}));
+  replacePrompt(editor);
+
+  const deadline = Date.now() + 90000;
+  let stage = 'upload';
+  while (Date.now() < deadline) {
+    checkComposer();
+    const card = singleDraftAttachment(form, previews);
+    const preview = card && [card, ...card.querySelectorAll(previews)].find(
+      item =>
+        item.getAttribute('alt') === prepared.imageFilename ||
+        item.getAttribute('aria-label') === prepared.imageFilename
+    );
+    const uploading = Array.from(form.querySelectorAll(progressSelector)).some(node =>
+      node.checkVisibility()
+    );
+    if (preview && !uploading) stage = 'submit';
+    if (preview && !uploading && composerText(editor) !== normalizedPrompt) {
+      // Discard edits made during upload and let the composer process the replacement.
+      replacePrompt(editor);
+      await Promise.resolve();
+      if (composerText(editor) !== normalizedPrompt) await sleep(200);
+      continue;
+    }
+    const send = Array.from(form.querySelectorAll(sendSelector)).find(
+      button => button.checkVisibility()
+    );
+    if (
+      preview && !uploading && send && !send.disabled &&
+      send.getAttribute('aria-disabled') !== 'true' &&
+      composerText(editor) === normalizedPrompt
+    ) {
+      send.click();
+      // Confirm the transition away from the draft. Never resend if the
+      // website accepted the click but its acknowledgment was lost.
+      const sentDeadline = Date.now() + 30000;
+      while (Date.now() < sentDeadline) {
+        if (
+          (document.querySelector(responseSelector) ||
+            (guest &&
+              send.dataset.stopLabel &&
+              send.getAttribute('aria-label') === send.dataset.stopLabel)) &&
+          (!editor.isConnected || !composerText(editor))
+        )
+          return;
+        await sleep(200);
+      }
+      break;
+    }
+    await sleep(200);
+  }
+  throw new EngineError('error_engine', {stage});
 }
 
 if (runOnce('search')) {

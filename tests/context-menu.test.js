@@ -99,6 +99,7 @@ test('first install refreshes the menu after default engines are selected', asyn
   const context={
     targetEnv:'chrome',
     releaseBuild:false,
+    browser:{extension:{inIncognitoContext:false}},
     setup:async ({event})=>{
       calls.push(`setup:${event}`);
       return {install};
@@ -120,6 +121,7 @@ test('first install refreshes the menu after default engines are selected', asyn
   assert.equal(calls[1].imgFullParse,true);
   assert.equal(calls[1].detectAltImageDimension,true);
   assert.equal(calls[1].searchAllEnginesContextMenu,'sub');
+  assert.ok(Number.isFinite(calls[1].pendingFirstSearchInstalledAt));
   assert.equal(calls[2],'refresh');
   assert.equal(calls[3],'pages:install');
   calls.length=0;

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Dela användningsstatistik"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Det omfattar sökmotorerna du använder, visningsspråket och de stjärnbetyg du ger."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ ber dig uppgradera abonnemanget för att ladda upp den här bilden.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Logga in för att söka"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Öppna $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Logga in på den här sidan och välj sedan ”$ACTION$” i sidopanelen.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Logga in för att aktivera"
+  },
+  "panel_aiOpenButton": {
+    "message": "Öppna"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Slutför inloggningen på fliken för $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Inloggningen slutfördes inte. Välj den här sökmotorn för att försöka igen."
+  },
+  "panel_aiSearchSent": {
+    "message": "Sökningen skickades till $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Fliken för $ENGINE$ stängdes. Kontrollera om det finns ett resultat innan du startar en ny sökning.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Logga in på $ENGINE$ på tjänstens flik. Högerklicka sedan på bilden och sök igen med $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

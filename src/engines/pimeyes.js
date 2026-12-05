@@ -6,6 +6,7 @@ const engine = 'pimeyes';
 async function search({storageIds}) {
   await sendReceipt(storageIds);
   showEngineError({errorId: 'error_pimeyesManualSearch', engine});
+  return false;
 }
 
 if (runOnce('search')) {

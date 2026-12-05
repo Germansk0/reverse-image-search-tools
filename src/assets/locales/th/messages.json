@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "ให้คะแนนประสบการณ์ของคุณ"
+    "message": "ให้คะแนนส่วนขยายนี้"
   },
   "feedback_oneStar": {
-    "message": "ดาวเดียว"
+    "message": "1 ดาว"
   },
   "feedback_stars": {
     "message": "$COUNT$ ดาว",
@@ -17,7 +17,7 @@
     "message": "ปิดคำขอให้คะแนน"
   },
   "feedback_openError": {
-    "message": "เปิดหน้าไม่ได้ เลือกดาวเพื่อให้ลองอีกครั้ง"
+    "message": "เปิดหน้าไม่ได้ เลือกดาวเพื่อลองอีกครั้ง"
   },
   "feedback_opening": {
     "message": "กำลังเปิดหน้า…"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ ขอให้คุณตรวจสอบการเข้า เติมการตรวจสอบในตารางของมัน แล้วลองอีกครั้งถ้าจําเป็น",
+    "message": "ยืนยันตัวตนในแท็บ $ENGINE$ ให้เสร็จ แล้วลองค้นหาอีกครั้ง",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "เข้าระบบที่ $ENGINE$ ในแท็บ แล้วลองค้นหาภาพใหม่",
+    "message": "ลงชื่อเข้าใช้ในแท็บ $ENGINE$ แล้วค้นหารูปภาพอีกครั้ง",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ ได้ปฏิเสธการเข้าถึงหน้าค้นหา เช็คแท็บผู้ให้บริการ เพื่อรายละเอียด",
+    "message": "$ENGINE$ ไม่อนุญาตให้เข้าถึงหน้าค้นหา เปิดแท็บของบริการเพื่อดูรายละเอียด",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "ไม่มีเครื่องมือค้นหาที่ตรงกับตัวกรอง"
   },
   "settings_enableEngine": {
-    "message": "ให้เครื่องค้นหาเริ่มค้นหา"
+    "message": "เปิดใช้เครื่องมือค้นหาเพื่อเริ่มค้นหา"
   },
   "settings_enableContextEngine": {
-    "message": "เปิดเครื่องค้นหาเพื่อเพิ่มคําสั่งค้นหาในเมนู"
+    "message": "เปิดใช้เครื่องมือค้นหาเพื่อเพิ่มตัวเลือกค้นหาในเมนูคลิกขวา"
   },
   "settings_saving": {
     "message": "กำลังบันทึกการเปลี่ยนแปลง…"

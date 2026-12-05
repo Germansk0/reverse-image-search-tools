@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "Betygsätt din upplevelse"
+    "message": "Betygsätt tillägget"
   },
   "feedback_oneStar": {
-    "message": "En stjärna."
+    "message": "En stjärna"
   },
   "feedback_stars": {
     "message": "$COUNT$ stjärnor",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ ber dig att kontrollera åtkomsten. Fyll i check i fliken och försök igen om det behövs.",
+    "message": "Slutför verifieringen på fliken för $ENGINE$ och försök sedan söka igen.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Logga in på $ENGINE$ i fliken, och försök sedan igen.",
+    "message": "Logga in på fliken för $ENGINE$ och sök sedan efter bilden igen.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ har nekat åtkomst till sin söksida. Kolla på fliken \"leverantör\" för detaljer.",
+    "message": "$ENGINE$ nekade åtkomst till söksidan. Du hittar mer information på tjänstens flik.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Inga sökmotorer matchar filtret."
   },
   "settings_enableEngine": {
-    "message": "Släpp en sökmotor."
+    "message": "Aktivera en sökmotor för att börja söka."
   },
   "settings_enableContextEngine": {
-    "message": "Aktivera en sökmotor för att lägga till en sökkommando i menyn."
+    "message": "Aktivera en sökmotor för att lägga till ett sökalternativ i högerklicksmenyn."
   },
   "settings_saving": {
     "message": "Sparar ändringar…"

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "使用状況の統計データを共有する"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "使用した検索エンジン、表示言語、送信した星の数などが含まれます。"
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ でこの画像をアップロードするには、プランのアップグレードが必要です。",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "検索するにはログインしてください"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ を開く",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "このページでログインしてから、サイドパネルの「$ACTION$」を選んでください。",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "ログインして有効にする"
+  },
+  "panel_aiOpenButton": {
+    "message": "開く"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ のタブでログインを完了してください。",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "ログインが完了しませんでした。もう一度試すには、この検索エンジンを選択してください。"
+  },
+  "panel_aiSearchSent": {
+    "message": "検索を $ENGINES$ に送信しました。",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ のタブが閉じました。新しく検索する前に結果が出ていないか確認してください。",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ のタブでログインし、画像を右クリックして $ENGINE$ で再検索してください。",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Sdílet statistiky používání"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statistiky zahrnují používané vyhledávače, jazyk rozhraní a vaše hodnocení hvězdičkami."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Pro nahrání tohoto obrázku požaduje $ENGINE$ přechod na vyšší tarif.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Přihlaste se a vyhledejte obrázek"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Otevřít $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Přihlaste se na této stránce a v bočním panelu vyberte „$ACTION$“.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Pro zapnutí se přihlaste"
+  },
+  "panel_aiOpenButton": {
+    "message": "Otevřít"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Dokončete přihlášení na kartě služby $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Přihlášení se nedokončilo. Vyberte tento vyhledávač a zkuste to znovu."
+  },
+  "panel_aiSearchSent": {
+    "message": "Vyhledávání bylo odesláno do $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Karta služby $ENGINE$ se zavřela. Než spustíte nové vyhledávání, zkontrolujte, zda máte výsledek.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Přihlaste se na kartě služby $ENGINE$, potom klikněte na obrázek pravým tlačítkem a vyhledejte jej znovu pomocí $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "আপনার অভিজ্ঞতার রেটিং দিন"
+    "message": "এই এক্সটেনশনটিকে রেটিং দিন"
   },
   "feedback_oneStar": {
     "message": "এক তারকা"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ আপনাকে অ্যাক্সেস যাচাই করতে বলছে। তার ট্যাবে চেকটি সম্পূর্ণ করুন, তারপর প্রয়োজন হলে আবার চেষ্টা করুন।",
+    "message": "$ENGINE$-এর ট্যাবে যাচাই শেষ করে আবার অনুসন্ধান করুন।",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "তার ট্যাবে $ENGINE$ এ লগইন করুন, তারপর ছবি অনুসন্ধান আবার চেষ্টা করুন.",
+    "message": "$ENGINE$-এর ট্যাবে সাইন ইন করে ছবিটি আবার খুঁজুন।",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ তার অনুসন্ধান পৃষ্ঠায় অ্যাক্সেস অস্বীকার করেছে। বিস্তারিত জানতে সরবরাহকারীর ট্যাবটি দেখুন।",
+    "message": "$ENGINE$ তার অনুসন্ধান পৃষ্ঠায় প্রবেশের অনুমতি দেয়নি। বিস্তারিত জানতে ওই ট্যাবটি দেখুন।",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "এই ফিল্টারের সঙ্গে কোনো সার্চ ইঞ্জিন মেলেনি।"
   },
   "settings_enableEngine": {
-    "message": "ইঞ্জিনকে অনুসন্ধান শুরু করতে সক্ষম করুন।"
+    "message": "অনুসন্ধান শুরু করতে একটি সার্চ ইঞ্জিন চালু করুন।"
   },
   "settings_enableContextEngine": {
-    "message": "মেনুতে একটি অনুসন্ধান কমান্ড যোগ করার জন্য একটি অনুসন্ধানের ইঞ্জিন সক্ষম করুন।"
+    "message": "ডান ক্লিকের মেনুতে অনুসন্ধানের অপশন যোগ করতে একটি সার্চ ইঞ্জিন চালু করুন।"
   },
   "settings_saving": {
     "message": "পরিবর্তন সেভ করা হচ্ছে…"

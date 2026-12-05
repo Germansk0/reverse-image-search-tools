@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Partilhar estatísticas de utilização"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Inclui os motores de pesquisa que utiliza, o idioma da interface e as suas classificações por estrelas."
+  },
+  "error_engineUploadRestricted": {
+    "message": "O $ENGINE$ pede a mudança para um plano superior para carregar esta imagem.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Inicie sessão para pesquisar"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Abrir $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Inicie sessão nesta página e selecione «$ACTION$» no painel lateral.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Inicie sessão para ativar"
+  },
+  "panel_aiOpenButton": {
+    "message": "Abrir"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Conclua o início de sessão no separador do $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "O início de sessão não foi concluído. Selecione este motor de pesquisa para tentar novamente."
+  },
+  "panel_aiSearchSent": {
+    "message": "A pesquisa foi enviada para $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "O separador de $ENGINE$ foi fechado. Verifique se existe um resultado antes de iniciar outra pesquisa.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Inicie sessão em $ENGINE$ no respetivo separador. Depois, clique com o botão direito na imagem e pesquise novamente com $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

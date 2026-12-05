@@ -4,6 +4,7 @@ The extension follows the browser's UI language by default. In Settings under
 Preferences, **Interface language** can select a bundled catalog for this browser
 profile. The choice is stored locally. Choose **Use browser language** to follow
 Chrome again. The 52 source catalogs live in `src/assets/locales/<locale>/messages.json`.
+Chrome adds the messages from each locale’s `messages-chrome.json` at build time.
 English is the fallback.
 
 All interface copy, including the side panel, Settings, feedback invitation,
@@ -26,7 +27,9 @@ Image URL fields keep left-to-right input.
 
 French and Polish have had a catalog-wide copy pass. Shared controls and the
 main search, capture, settings, and feedback flows have had a contextual copy
-pass across all catalogs. Other messages still need editorial review. Browser
+pass across all catalogs. The AI engine sign-in and retry flows, provider errors,
+usage statistics setting, and rating invitation have also had a contextual pass
+in all 52 locales. Other messages still need editorial review. Browser
 layout checks and catalog validation do not establish native fluency.
 
 When reviewing a message, open the screen or trigger the action that uses it.
@@ -41,3 +44,5 @@ Checks:
   document direction, and static copy in the primary Vue screens.
 - `npx playwright test localization.spec.js` exercises all 52 packaged catalogs
   in narrow panels and Settings, and tests changing languages in open views.
+- `npx playwright test ai-engines.spec.js` checks the retry hint against the
+  visible button in all 52 languages at 320 pixels and exercises sign-in recovery.

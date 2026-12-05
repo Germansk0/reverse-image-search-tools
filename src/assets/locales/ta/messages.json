@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "உங்கள் அனுபவத்தை மதிப்பிடுங்கள்"
+    "message": "இந்த நீட்டிப்பை மதிப்பிடுங்கள்"
   },
   "feedback_oneStar": {
     "message": "ஒரு நட்சத்திரம்"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ அணுகலை சரிபார்க்கும்படி கேட்கிறது. அதன் தாவலில் உள்ள சோதனைகளை முடிக்கவும், பின்னர் தேவைப்பட்டால் மீண்டும் முயற்சிக்கவும்.",
+    "message": "$ENGINE$ தாவலில் சரிபார்ப்பை முடித்துவிட்டு மீண்டும் தேடவும்.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "அதன் தாவலில் $ENGINE$ இல் உள்நுழைந்து, பின்னர் பட தேடலை மீண்டும் முயற்சிக்கவும்.",
+    "message": "$ENGINE$ தாவலில் உள்நுழைந்து படத்தை மீண்டும் தேடவும்.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ அதன் தேடல் பக்கத்திற்கு அணுகலை மறுத்தது. விவரங்களுக்கு வழங்குநர் தாவலைப் பார்க்கவும்.",
+    "message": "தேடல் பக்கத்தைத் திறக்க $ENGINE$ அனுமதிக்கவில்லை. விவரங்களுக்கு அந்தத் தாவலைப் பார்க்கவும்.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "இந்த வடிப்பானுக்குப் பொருந்தும் தேடுபொறிகள் இல்லை."
   },
   "settings_enableEngine": {
-    "message": "ஒரு இயந்திரம் தேடத் தொடங்கவும்."
+    "message": "தேடத் தொடங்க ஒரு தேடுபொறியை இயக்கவும்."
   },
   "settings_enableContextEngine": {
-    "message": "மெனுவில் தேடல் கட்டளை சேர்க்க தேடுபொறிக்கு உதவுங்கள்."
+    "message": "வலது கிளிக் மெனுவில் தேடல் விருப்பத்தைச் சேர்க்க ஒரு தேடுபொறியை இயக்கவும்."
   },
   "settings_saving": {
     "message": "மாற்றங்கள் சேமிக்கப்படுகின்றன…"

@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "ተሞክሮዎን ይገምግሙ"
+    "message": "ይህን ቅጥያ ይገምግሙ"
   },
   "feedback_oneStar": {
     "message": "አንድ ኮከብ"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ መዳረሻውን እንዲያረጋግጡ ይጠይቃል. በካርታው ውስጥ ያለውን ቼክ አጠናቅቅ፣ ከዚያም አስፈላጊ ከሆነ እንደገና ሞክር።",
+    "message": "በ$ENGINE$ ትር ላይ የቀረበውን ማረጋገጫ ያጠናቅቁ፣ ከዚያ ፍለጋውን እንደገና ይሞክሩ።",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "በካርታው ውስጥ ወደ $ENGINE$ ይግቡ፣ ከዚያም የምስል ፍለጋውን እንደገና ይሞክሩ።",
+    "message": "በ$ENGINE$ ትር ላይ ወደ መለያዎ ይግቡ፣ ከዚያ ምስሉን እንደገና ይፈልጉ።",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ የፍለጋ ገጹን ለመድረስ ፈቃደኛ አልሆነም። ዝርዝር መረጃ ለማግኘት የአቅራቢውን ትር ይመልከቱ።",
+    "message": "$ENGINE$ የፍለጋ ገጹን ለመክፈት አልፈቀደም። ለዝርዝሩ የአገልግሎቱን ትር ይመልከቱ።",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "ከማጣሪያው ጋር የሚዛመድ ሞተር የለም።"
   },
   "settings_enableEngine": {
-    "message": "ፍለጋውን ለመጀመር ሞተር ያስችል።"
+    "message": "መፈለግ ለመጀመር የፍለጋ ሞተር ያብሩ።"
   },
   "settings_enableContextEngine": {
-    "message": "የፍለጋ ሞተር ወደ ምናሌው የፍለጊያ ትእዛዝ ለማከል ያስችል።"
+    "message": "በቀኝ ጠቅታ ምናሌ ውስጥ የፍለጋ አማራጭ እንዲታይ የፍለጋ ሞተር ያብሩ።"
   },
   "settings_saving": {
     "message": "ለውጦችን በማስቀመጥ ላይ…"

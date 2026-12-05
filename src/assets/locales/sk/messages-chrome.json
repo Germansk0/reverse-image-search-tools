@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Zdieľať štatistiky používania"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Štatistika zahŕňa používané vyhľadávače, jazyk rozhrania a vaše hodnotenia hviezdičkami."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Na nahratie tohto obrázka vyžaduje $ENGINE$ prechod na vyššiu tarifu.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Prihláste sa a vyhľadajte obrázok"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Otvoriť $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Prihláste sa na tejto stránke a na bočnom paneli vyberte možnosť „$ACTION$“.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Ak chcete zapnúť, prihláste sa"
+  },
+  "panel_aiOpenButton": {
+    "message": "Otvoriť"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Dokončite prihlásenie na karte služby $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Prihlásenie sa nedokončilo. Ak to chcete skúsiť znova, vyberte tento vyhľadávač."
+  },
+  "panel_aiSearchSent": {
+    "message": "Vyhľadávanie bolo odoslané do $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Karta služby $ENGINE$ sa zatvorila. Pred spustením nového vyhľadávania skontrolujte, či máte výsledok.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Prihláste sa na karte služby $ENGINE$. Potom kliknite pravým tlačidlom myši na obrázok a znova ho vyhľadajte pomocou $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Share usage statistics"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Includes which search engines you use, your display language, and your star ratings."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ is asking for a plan upgrade to upload this image.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Sign in to search"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Open $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiOpenButton": {
+    "message": "Open"
+  },
+  "panel_aiSignInHint": {
+    "message": "Sign in on this page, then choose “$ACTION$” in the side panel.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Sign in to enable"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Finish signing in on the $ENGINE$ tab.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Sign-in didn’t finish. Select this engine to try again."
+  },
+  "panel_aiSearchSent": {
+    "message": "Search sent to $ENGINES$.",
+    "placeholders": {
+      "engines": {"content": "$1"}
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "The $ENGINE$ tab closed. Check for a result before starting a new search.",
+    "placeholders": {
+      "engine": {"content": "$1"}
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Sign in to $ENGINE$ in its tab, then right-click the image and search with $ENGINE$ again.",
+    "placeholders": {
+      "engine": {"content": "$1"}
+    }
+  }
+}

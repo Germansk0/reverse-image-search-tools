@@ -58,11 +58,12 @@
       <p v-if="hasSource" :class="sourceStatusClass" role="status">{{ sourceStatus }}</p>
       <p v-if="settingsError" class="selection-notice" role="status">{{ getText('panel_openSettingsFailed') }}</p>
       <div v-show="hasSource" class="sidebar-controls">
-        <button v-if="engines.length" id="engine-selector-button" ref="selectorButton" type="button" class="ui-button engine-selector-button" :class="{'ui-primary recovery-button': !searchableEngines.length && !uploadInstead}" :disabled="processing" aria-haspopup="dialog" @click="openSelector">
+        <button v-if="engines.length" id="engine-selector-button" ref="selectorButton" type="button" class="ui-button engine-selector-button" :class="{'ui-primary recovery-button': !searchableEngines.length && !uploadInstead}" :disabled="processing" aria-haspopup="dialog"
+          :aria-label="selectedEngines.length ? `${getText('optionSectionTitle_engines')} ${engineSummary.allNames}` : undefined" @click="openSelector">
           <span v-if="!selectedEngines.length">{{ getText('panel_chooseEngines') }}</span>
-          <span v-else class="engine-summary">
+          <span v-else class="engine-summary" :title="engineSummary.allNames">
             <span>{{ getText('optionSectionTitle_engines') }}</span>
-            <strong class="engine-summary-names" :title="engineSummary.names">{{ engineSummary.names }}</strong>
+            <strong class="engine-summary-names">{{ engineSummary.names }}</strong>
             <strong v-if="engineSummary.extra">+{{ engineSummary.extra }}</strong>
           </span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
@@ -72,6 +73,29 @@
         <p v-if="unavailableUrlEngines.length" id="engine-compatibility" class="engine-compatibility" role="status">{{ getText(unavailableUrlEngines.length === 1 ? 'panel_requiresUpload' : 'panel_requireUpload', unavailableUrlLabel) }}</p>
         <button v-if="uploadInstead" ref="uploadInsteadButton" type="button" class="ui-button ui-primary recovery-button" :disabled="processing" aria-describedby="engine-compatibility" @click="onBrowseButtonClick">{{ getText('optionValue_searchModeAction_browse') }}</button>
       </div>
+      <p :class="aiRetryConfirmation ? 'search-feedback' : 'visually-hidden'" role="status">{{ aiRetryConfirmation || aiRecoveryAnnouncement }}</p>
+      <section v-if="aiRecoveryRows.length" ref="aiRecovery" class="ai-recovery"
+        :aria-labelledby="aiSignInHeading ? 'ai-recovery-title' : undefined"
+        :aria-label="aiSignInHeading ? undefined : getText('buttonLabel_search')">
+        <h2 v-if="aiSignInHeading" id="ai-recovery-title">{{ aiSignInHeading }}</h2>
+        <ul>
+          <li v-for="row in aiRecoveryRows" :key="row.engine">
+            <span>{{ getText(`engineName_${row.engine}`) }}</span>
+            <button type="button" class="ui-button ui-link" :data-engine="row.engine"
+              :aria-label="getAiRecoveryLabel(row)" :aria-disabled="row.opening || Boolean(row.retrying)"
+              :aria-describedby="row.error === 'error_engineVerification' ? `ai-search-error-${row.engine}` : showAiSignInHint(row) ? 'ai-recovery-hint' : undefined"
+              @click="onAiRecoveryClick(row)">
+              {{ row.retrying ? getText('status_searchingImages') : canRetryAiSearch(row) ? getText('ui_retry') : getText('panel_aiOpenButton') }}
+            </button>
+          </li>
+        </ul>
+        <p v-if="aiRecoveryRows.some(showAiSignInHint)" id="ai-recovery-hint" class="sidebar-privacy">
+          {{ getText('panel_aiSignInHint', getText('ui_retry')) }}
+        </p>
+      </section>
+      <ul v-if="aiSearchErrors.length" class="ai-search-errors" role="status">
+        <li v-for="row in aiSearchErrors" :id="`ai-search-error-${row.engine}`" :key="row.engine">{{ getAiSearchError(row) }}</li>
+      </ul>
       <section v-if="hasSource && (searchableEngines.length || searchFeedback)" class="search-controls" :aria-label="getText('buttonLabel_search')">
         <button v-if="!bulkConfirmOpen && searchableEngines.length && !searchComplete" ref="searchButton" type="button" class="ui-button ui-primary sidebar-all" :disabled="!sidebarReady" aria-describedby="sidebar-privacy" @click="onEngineClick">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5"/></svg>
@@ -81,17 +105,17 @@
           <p id="bulk-confirm-title" role="status">{{ getText('panel_confirmTabs', String(maxSearchTabs)) }}</p>
           <div><button type="button" class="ui-button ui-quiet" @click="cancelBulkSearch">{{ getText('buttonLabel_cancel') }}</button><button ref="confirmBulkButton" type="button" class="ui-button ui-primary" @click="startSearch">{{ getText('panel_openTabs') }}</button></div>
         </div>
-        <p class="search-feedback" :class="{'is-error': searchFeedbackIsError, 'visually-hidden': !searchFeedback}" role="status">{{ searchFeedbackText || (searchInProgress ? getText('status_searchingImages') : '') }}</p>
+        <p v-if="searchFeedbackIsError || (!aiSearch?.showedRecovery && !aiSearchErrors.length)" class="search-feedback" :class="{'is-error': searchFeedbackIsError, 'visually-hidden': !searchFeedback}" role="status">{{ searchFeedbackText || (searchInProgress ? getText('status_searchingImages') : '') }}</p>
         <a v-if="$env.isChrome && searchFeedbackIsError" class="ui-button ui-link report-problem" :href="feedbackUrl" target="_blank" rel="noopener noreferrer">{{ getText('feedback_reportProblem') }}</a>
         <p v-if="searchableEngines.length && !searchComplete && !bulkConfirmOpen" id="sidebar-privacy" class="sidebar-privacy">
           <span v-if="maxSearchTabs > 1">{{ getText('panel_upToTabs', String(maxSearchTabs)) }} · </span>{{ getText('panel_searchPrivacy') }}
         </p>
       </section>
-      <feedback-prompt v-if="$env.isChrome && feedbackPromptReady" @dismissed="onFeedbackDismissed" />
       <footer v-if="$env.isChrome && !panelCapture && !(hasSource && searchFeedbackIsError)" class="panel-feedback-footer">
-        <a class="ui-button ui-link" :href="feedbackUrl" target="_blank" rel="noopener noreferrer">{{ getText('feedback_sendFeedback') }}</a>
+        <a ref="feedbackLink" class="ui-button ui-link" :href="ratingPageUnavailable >= 4 ? reviewUrl : feedbackUrl" target="_blank" rel="noopener noreferrer">{{ getText(ratingPageUnavailable >= 4 ? 'feedback_writeReview' : 'feedback_sendFeedback') }}</a>
       </footer>
     </main>
+    <feedback-prompt v-if="$env.isChrome && (feedbackPromptReady || ratingPreview)" :key="ratingPreview" :preview="ratingPreview" @dismissed="onFeedbackDismissed" />
     <section v-if="selectorOpen" class="engine-dialog" role="dialog" aria-modal="true" aria-labelledby="engine-dialog-title" @keydown="onSelectorKeydown">
       <header class="engine-dialog-header">
         <h2 id="engine-dialog-title" class="dialog-heading">{{ getText('optionSectionTitle_engines') }}</h2>
@@ -115,7 +139,7 @@
             <span class="engine-label">
               <span class="engine-title">
                 <span class="engine-name">{{ getText(`menuItemTitle_${engine}`) }}</span>
-                <small v-if="engine === 'chatgpt'" class="ui-beta-badge">{{ getText('ui_beta') }}</small>
+                <small v-if="isAiChatEngine(engine)" class="ui-beta-badge">{{ getText('ui_beta') }}</small>
               </span>
               <small v-if="unavailableLinkEngines.includes(engine)" :id="`link-requirement-${engine}`" class="engine-requirement" aria-hidden="true">{{ getText('panel_uploadOnly') }}</small>
             </span>
@@ -146,6 +170,7 @@ import {
   getAppTheme,
   requestClipboardReadPermission
 } from 'utils/app';
+import {aiChatUrls, isAiChatEngine, isAiSignInPage, supportsAiSignInRecovery} from 'utils/aiProviders';
 import {getText} from 'utils/uiLocale';
 import {
   getActiveTab,
@@ -160,7 +185,7 @@ import {consumeSelectedFiles} from './fileInput';
 import {createUrlPreviewController, isValidWebUrl, MAX_IMAGE_URL_LENGTH} from './urlPreview';
 import {getDroppedWebUrl} from './dropInput';
 import FeedbackPrompt from './FeedbackPrompt';
-import {feedbackUrl} from 'utils/feedback';
+import {feedbackUrl, reviewUrl} from 'utils/feedback';
 
 export default {
   emits: ['ready', 'startupError'],
@@ -173,6 +198,9 @@ export default {
     return {
       dataLoaded: false,
       feedbackUrl,
+      reviewUrl,
+      ratingPageUnavailable: 0,
+      ratingPreview: false,
       feedbackInvitationAllowed: true,
       processing: false,
       searchInProgress: false,
@@ -186,6 +214,7 @@ export default {
       urlDraft: '',
       linkValidationRequested: false,
       imageUrl: '',
+      imageSource: '',
       urlPreviewSrc: '',
       urlPreviewState: 'empty',
       urlPreviewController: null,
@@ -197,6 +226,7 @@ export default {
       settingsError: false,
       searchFeedback: null,
       searchFeedbackIsError: false,
+      aiSearch: null,
       lastSearchEngines: [],
       bulkConfirmOpen: false,
       isDragging: false,
@@ -272,8 +302,10 @@ export default {
     engineSummary: function () {
       const engines = this.searchableEngines.length ? this.searchableEngines : this.selectedEngines;
       const visibleNames = engines.length > 2 ? 1 : 2;
+      const names = engines.map(engine => this.getText(`menuItemTitle_${engine}`));
       return {
-        names: engines.slice(0, visibleNames).map(engine => this.getText(`menuItemTitle_${engine}`)).join(', '),
+        names: names.slice(0, visibleNames).join(', '),
+        allNames: this.formatEngineList(names),
         extra: Math.max(0, engines.length - visibleNames)
       };
     },
@@ -325,13 +357,35 @@ export default {
     searchFeedbackText: function () {
       if (!this.searchFeedback) return '';
       const {key, openedKey, count, incomplete = []} = this.searchFeedback;
-      const opened = openedKey ? this.getText(openedKey, String(count)) : '';
+      const opened = openedKey && !this.aiSearch?.showedRecovery ? this.getText(openedKey, String(count)) : '';
       if (!incomplete.length) return opened || this.getText(key);
       const names = incomplete.map(engine => this.getText(`engineName_${engine}`));
       const incompleteLabel = names.length > 2
         ? this.formatEngineList([...names.slice(0, 2), this.getText('ui_moreCount', String(names.length - 2))])
         : this.formatEngineList(names);
-      return this.getText(key, opened ? [opened, incompleteLabel] : incompleteLabel);
+      return this.getText(openedKey && !opened ? 'panel_enginesUnconfirmed' : key, opened ? [opened, incompleteLabel] : incompleteLabel);
+    },
+    aiRecoveryRows: function () {
+      return this.aiSearch?.rows.filter(row => row.retrying || row.items.some(item => item.state === 'blocked')) ?? [];
+    },
+    aiSignInHeading: function () {
+      const needsSignIn = this.aiRecoveryRows.some(row => row.items.some(item => !item.verification &&
+        (item.state === 'blocked' || (item.state === 'pending' && item.attemptId === row.retrying))));
+      return needsSignIn ? this.getText('panel_aiSignInHeading') : '';
+    },
+    aiRecoveryAnnouncement: function () {
+      const actions = this.aiRecoveryRows.filter(row => !row.retrying).map(this.getAiRecoveryLabel);
+      if (!actions.length) return '';
+      const labels = this.formatEngineList(actions);
+      return this.aiSignInHeading ? `${this.aiSignInHeading}. ${labels}` : labels;
+    },
+    aiSearchErrors: function () {
+      return this.aiSearch?.rows.filter(row => row.error) ?? [];
+    },
+    aiRetryConfirmation: function () {
+      if (!this.aiSearch?.showedRecovery || this.aiRecoveryRows.length || this.aiSearchErrors.length) return '';
+      const recovered = this.aiSearch.rows.filter(row => row.recovered).map(row => this.getText(`engineName_${row.engine}`));
+      return recovered.length ? this.getText('panel_aiSearchSent', this.formatEngineList(recovered)) : '';
     },
     searchComplete: function () {
       return this.lastSearchEngines.length > 0 &&
@@ -349,6 +403,7 @@ export default {
   },
 
   methods: {
+    isAiChatEngine,
     getText,
 
     getEngineIcon,
@@ -433,7 +488,10 @@ export default {
       this.cancelPanelCapture();
     },
 
-    onPanelMessage: function (message) {
+    onPanelMessage: function (message, sender) {
+      if (message.id === 'panelAiOutcome' && sender.id === browser.runtime.id && !sender.tab) {
+        if (this.applyAiOutcome(message)) return Promise.resolve(true);
+      }
       if (message.id === 'panelCaptureResult' && this.panelCapture?.id === message.captureRequestId) {
         this.loadPanelCapture(message);
       }
@@ -455,7 +513,7 @@ export default {
         if (!image?.imageDataUrl) throw new Error('Capture preview expired');
         const blob = dataUrlToBlob(image.imageDataUrl);
         this.finishPanelCapture(id);
-        this.showPreviewImages([new File([blob], `${this.getText('panel_pageCapture')}.png`, {type: blob.type})]);
+        this.showPreviewImages([new File([blob], `${this.getText('panel_pageCapture')}.png`, {type: blob.type})], 'capture');
         this.$nextTick(this.focusReadyAction);
       } catch {
         this.finishPanelCapture(id, 'panel_captureFailed');
@@ -463,14 +521,249 @@ export default {
     },
 
     resetSearchFeedback: function ({keepLastSearch = false} = {}) {
+      this.clearAiSearch();
       this.searchFeedback = null;
       this.searchFeedbackIsError = false;
       if (!keepLastSearch) this.lastSearchEngines = [];
     },
 
+    clearAiSearch: function () {
+      if (!this.aiSearch) return;
+      for (const timer of this.aiSearch.timers) clearTimeout(timer);
+      this.aiSearch = null;
+    },
+
+    startAiOutcomeTimer: function (scope, attemptId, isRetry = false) {
+      const timer = setTimeout(() => {
+        scope.timers.delete(timer);
+        if (this.aiSearch !== scope) return;
+        this.settleAiLaunch(scope, attemptId, [], 'panel_enginesUnconfirmed', isRetry);
+      }, 300000);
+      scope.timers.add(timer);
+    },
+
+    settleAiLaunch: function (scope, attemptId, launches, error, isRetry = false) {
+      for (const row of scope.rows) {
+        for (const item of row.items) {
+          if (item.state !== 'pending' || item.attemptId !== attemptId) continue;
+          const launch = launches.find(entry => entry.engine === row.engine && entry.index === item.index);
+          if (launch) {
+            item.tabId = launch.tabId;
+            this.checkAiTabSignIn(launch.tabId);
+          } else {
+            item.state = 'finished';
+            if (isRetry || error === 'panel_enginesUnconfirmed') row.error = error;
+          }
+        }
+        this.finishAiRetry(row);
+      }
+    },
+
+    isAiRecoveryPage: function (engine, url) {
+      return url && (new URL(url).origin === new URL(aiChatUrls[engine]).origin || isAiSignInPage(engine, url));
+    },
+
+    canRetryAiSearch: function (row) {
+      return Boolean(this.isAiRecoveryPage(row.engine, this.aiSearch?.activeTabUrl));
+    },
+
+    showAiSignInHint: function (row) {
+      return !row.retrying && this.canRetryAiSearch(row) &&
+        row.items.some(item => item.state === 'blocked' && !item.verification);
+    },
+
+    getAiRecoveryLabel: function (row) {
+      const engine = this.getText(`engineName_${row.engine}`);
+      if (row.retrying) return `${this.getText('status_searchingImages')} · ${engine}`;
+      return this.canRetryAiSearch(row) ? `${this.getText('ui_retry')} · ${engine}` : this.getText('panel_aiOpenEngine', engine);
+    },
+
+    getAiSearchError: function (row) {
+      return this.getText(row.error, this.getText(`engineName_${row.engine}`));
+    },
+
+    finishAiRetry: function (row) {
+      if (!row.retrying || row.items.some(item => item.attemptId === row.retrying && item.state === 'pending')) return;
+      row.retrying = null;
+      const focus = document.activeElement;
+      if (focus?.dataset.engine === row.engine && this.$refs.aiRecovery?.contains(focus)) {
+        this.$nextTick(() => {
+          if (!focus.isConnected && document.activeElement === document.body) {
+            (this.$refs.aiRecovery?.querySelector('button[aria-disabled="false"]') || this.$refs.newSearchButton)?.focus();
+          }
+        });
+      }
+    },
+
+    checkAiTabSignIn: function (tabId) {
+      const scope = this.aiSearch;
+      browser.tabs.get(tabId).then(tab => {
+        if (this.aiSearch === scope) this.onAiTabUpdated(tab.id, {url: tab.url}, tab);
+      }).catch(() => {
+        if (this.aiSearch === scope) this.onAiTabRemoved(tabId);
+      });
+    },
+
+    refreshAiActiveTab: async function (windowId) {
+      const scope = this.aiSearch;
+      if (!scope || scope.windowId !== windowId) return;
+      const request = ++scope.activeTabRequest;
+      const [tab] = await browser.tabs.query({windowId, active: true}).catch(() => []);
+      if (this.aiSearch === scope && scope.activeTabRequest === request) {
+        scope.activeTabUrl = tab?.url;
+      }
+    },
+
+    onAiTabActivated: function ({windowId}) {
+      this.refreshAiActiveTab(windowId);
+    },
+
+    onAiTabUpdated: function (tabId, {url}, tab) {
+      if (!url || !this.aiSearch) return;
+      if (tab?.active) this.refreshAiActiveTab(tab.windowId);
+      for (const row of this.aiSearch.rows) {
+        const item = row.items.find(entry => entry.tabId === tabId &&
+          (entry.state === 'pending' || entry.state === 'preSubmitFailed' ||
+            (entry.state === 'blocked' && entry.verification)));
+        if (item && isAiSignInPage(row.engine, url)) {
+          this.applyAiOutcome({
+            engine: row.engine, panelAttempt: {id: item.attemptId, index: item.index},
+            tabId,
+            errorId: item.submitting ? 'error_engine' : 'error_engineSignIn',
+            stage: item.submitting ? 'submit' : 'access'
+          });
+          return;
+        }
+      }
+    },
+
+    onAiTabRemoved: function (tabId) {
+      for (const row of this.aiSearch?.rows ?? []) {
+        const item = row.items.find(entry => entry.tabId === tabId && entry.state === 'pending');
+        if (!item) continue;
+        this.applyAiOutcome({
+          engine: row.engine, panelAttempt: {id: item.attemptId, index: item.index},
+          tabId, errorId: 'panel_aiTabClosed'
+        });
+        return;
+      }
+    },
+
+    applyAiOutcome: function ({engine, panelAttempt, tabId, errorId, stage, submitting}) {
+      const scope = this.aiSearch;
+      const row = scope?.rows.find(entry => entry.engine === engine);
+      if (!panelAttempt) return false;
+      const item = row?.items.find(entry => entry.index === panelAttempt.index &&
+        entry.attemptId === panelAttempt.id);
+      if (!item || (item.tabId != null && item.tabId !== tabId)) return false;
+      const signIn = errorId === 'error_engineSignIn';
+      const verification = errorId === 'error_engineVerification' && !item.submitting;
+      const canResolveSignIn = item.state === 'preSubmitFailed' || (item.state === 'blocked' && item.verification);
+      if (item.state !== 'pending' && !(signIn && canResolveSignIn)) return true;
+      item.tabId = tabId;
+      if (submitting) {
+        item.submitting = true;
+        return true;
+      }
+      if (signIn || verification) {
+        scope.showedRecovery = true;
+        item.state = 'blocked';
+        item.verification = verification;
+        row.tabId = tabId;
+        if (verification) {
+          row.error = errorId;
+          row.errorIndex = item.index;
+        } else if (row.errorIndex === item.index && ['error_engine', 'error_engineVerification'].includes(row.error)) {
+          row.error = null;
+        }
+      } else {
+        const preSubmitFailed = errorId === 'error_engine' && !item.submitting &&
+          ['handoff', 'prepare', 'upload'].includes(stage);
+        item.state = preSubmitFailed ? 'preSubmitFailed' : 'finished';
+        if (errorId) {
+          row.error = errorId === 'error_engineUploadRestricted' || errorId === 'panel_aiTabClosed' ? errorId
+            : stage === 'submit' ? 'panel_enginesUnconfirmed' : 'error_engine';
+          row.errorIndex = item.index;
+        } else if (row.retrying === item.attemptId) {
+          row.recovered = true;
+        }
+        if (preSubmitFailed) this.checkAiTabSignIn(tabId);
+      }
+      this.finishAiRetry(row);
+      return true;
+    },
+
+    onAiRecoveryClick: async function (row) {
+      const scope = this.aiSearch;
+      if (!scope || row.opening || row.retrying) return;
+      if (this.canRetryAiSearch(row)) {
+        await this.retryAiSearch(scope, row);
+        return;
+      }
+      row.opening = true;
+      if (row.error === 'error_engineSignIn') row.error = null;
+      try {
+        const tab = await browser.tabs.get(row.tabId).catch(() => null);
+        if (this.aiSearch !== scope) return;
+        if (tab?.windowId === scope.windowId && this.isAiRecoveryPage(row.engine, tab.url)) {
+          const opened = await browser.tabs.update(tab.id, {active: true}).catch(() => null);
+          if (opened || this.aiSearch !== scope) return;
+        }
+        const opened = await browser.tabs.create({windowId: scope.windowId, url: aiChatUrls[row.engine]});
+        row.tabId = opened.id;
+      } catch {
+        row.error ||= 'error_engineSignIn';
+      } finally {
+        row.opening = false;
+        if (this.aiSearch === scope) this.refreshAiActiveTab(scope.windowId);
+      }
+    },
+
+    retryAiSearch: async function (scope, row) {
+      const items = row.items.filter(item => item.state === 'blocked');
+      if (!items.length) return;
+      const {images, imageUrl, imageSource, searchModeOverride} = scope.source;
+      if (!this.hasSource || (!imageUrl && items.some(item => !images?.[item.index]))) {
+        row.error = 'error_imageNotFound';
+        return;
+      }
+      const attemptId = crypto.randomUUID();
+      row.retrying = attemptId;
+      row.error = null;
+      for (const item of items) {
+        Object.assign(item, {attemptId, tabId: null, state: 'pending', submitting: false});
+      }
+      this.startAiOutcomeTimer(scope, attemptId, true);
+      try {
+        const [tab] = await browser.tabs.query({windowId: scope.windowId, active: true});
+        if (this.aiSearch !== scope) return;
+        if (!Number.isInteger(tab?.id)) {
+          this.settleAiLaunch(scope, attemptId, [], 'panel_noActiveTab', true);
+          return;
+        }
+        const result = await sendLargeMessage({
+          avoidReplay: true,
+          message: {
+            id: 'panelSearchSubmit',
+            selectedEngines: [row.engine],
+            sourceTabId: tab.id,
+            images: images && items.map(item => images[item.index]),
+            imageUrl, imageSource, searchModeOverride,
+            panelAttemptId: attemptId,
+            feedbackSubmissionId: scope.submissionId,
+            imageIndexes: items.map(item => item.index)
+          }
+        });
+        if (this.aiSearch === scope) this.settleAiLaunch(scope, attemptId, result?.aiLaunches ?? [], 'error_engine', true);
+      } catch {
+        if (this.aiSearch === scope) this.settleAiLaunch(scope, attemptId, [], 'panel_enginesUnconfirmed', true);
+      }
+    },
+
     initSearch: async function (engine) {
       const searchMode = this.searchModeAction;
       const imageUrl = searchMode === 'url' ? this.imageUrl : undefined;
+      const imageSource = this.imageSource;
       const previewImages = this.previewImages;
       this.resetSearchFeedback({keepLastSearch: true});
       try {
@@ -501,6 +794,31 @@ export default {
           }
         }
 
+        const aiEngines = this.$env.isChrome ? engine.filter(supportsAiSignInRecovery) : [];
+        const panelAttemptId = aiEngines.length ? crypto.randomUUID() : undefined;
+        if (panelAttemptId) {
+          this.aiSearch = {
+            submissionId: panelAttemptId,
+            windowId: tab.windowId,
+            activeTabUrl: tab.url,
+            activeTabRequest: 0,
+            source: markRaw({images, imageUrl, imageSource, searchModeOverride: searchMode}),
+            timers: markRaw(new Set()),
+            showedRecovery: false,
+            rows: aiEngines.map(engine => ({
+              engine,
+              opening: false,
+              retrying: null,
+              error: null,
+              items: Array.from({length: images?.length ?? 1}, (_, index) => ({
+                index, attemptId: panelAttemptId, tabId: null, state: 'pending'
+              }))
+            }))
+          };
+          this.refreshAiActiveTab(tab.windowId);
+          this.startAiOutcomeTimer(this.aiSearch, panelAttemptId);
+        }
+        const scope = this.aiSearch;
         const result = await sendLargeMessage({
           avoidReplay: true,
           message: {
@@ -509,9 +827,12 @@ export default {
             selectedEngines: engine,
             sourceTabId,
             images,
-            imageUrl
+            imageUrl,
+            imageSource,
+            panelAttemptId
           }
         });
+        if (scope && this.aiSearch === scope) this.settleAiLaunch(scope, panelAttemptId, result?.aiLaunches ?? []);
 
         const incomplete = [...new Set([...(result?.failed || []), ...(result?.unsupported || [])])];
         if (result?.accepted === false) {
@@ -589,12 +910,12 @@ export default {
     },
 
     onPasteFromKeyboard: function (event) {
-      if (this.processing || this.selectorOpen || !event.clipboardData) return;
+      if (this.processing || this.selectorOpen || document.querySelector('.feedback-card:modal') || !event.clipboardData) return;
       const clipboard = event.clipboardData;
       const files = getClipboardFiles(clipboard, 4);
       if (files.length) {
         event.preventDefault();
-        this.acceptFiles(files);
+        this.acceptFiles(files, 'clipboard_image');
         return;
       }
       const target = event.target;
@@ -636,7 +957,7 @@ export default {
         }
       }
       if (content?.files.length) {
-        await this.acceptFiles(content.files);
+        await this.acceptFiles(content.files, 'clipboard_image');
       } else if (isValidWebUrl(content?.text)) {
         this.acceptImageUrl(content.text);
       }
@@ -799,14 +1120,14 @@ export default {
       this.acceptFiles(files);
     },
 
-    acceptFiles: async function (files) {
+    acceptFiles: async function (files, imageSource = 'upload') {
       if (!files.length || !this.startProcessing('panel_preparingImages')) return;
       const previous = this.previewImages;
       const uploadButton = this.$refs.uploadInsteadButton;
       const usingUploadButton = document.activeElement === uploadButton;
       const shouldMoveFocus = !this.hasSource || usingUploadButton;
       try {
-        await this.processSelectedImages(files);
+        await this.processSelectedImages(files, imageSource);
       } finally {
         this.stopProcessing();
       }
@@ -816,7 +1137,7 @@ export default {
       }
     },
 
-    processSelectedImages: async function (files) {
+    processSelectedImages: async function (files, imageSource) {
       try {
         if (!files.length) return;
         this.bulkConfirmOpen = false;
@@ -828,7 +1149,7 @@ export default {
         }
 
         const images = await normalizeImages(files);
-        this.showPreviewImages(images);
+        this.showPreviewImages(images, imageSource);
 
         if (images && images.length < files.length) {
           const skipped = files.length - images.length;
@@ -860,9 +1181,10 @@ export default {
       }
     },
 
-    showPreviewImages: function (images) {
+    showPreviewImages: function (images, imageSource) {
       if (images) {
         this.imageUrl = '';
+        this.imageSource = imageSource;
         this.searchModeAction = 'browse';
         this.urlDraft = '';
         this.resetSearchFeedback();
@@ -903,6 +1225,7 @@ export default {
       this.selectionNotice = null;
       if (url) this.removePreviewImages();
       this.imageUrl = url;
+      this.imageSource = url ? 'image_url' : '';
       this.searchModeAction = url ? 'url' : 'browse';
     },
 
@@ -940,9 +1263,12 @@ export default {
 
     clearCurrentSource: function () {
       if (this.processing) return;
-      this.feedbackInvitationAllowed = this.searchComplete && !this.searchFeedbackIsError;
+      this.feedbackInvitationAllowed = this.searchComplete && !this.searchFeedbackIsError &&
+        !this.aiSearchErrors.length && !this.aiRecoveryRows.length &&
+        !this.aiSearch?.rows.some(row => row.items.some(item => item.state === 'pending'));
       const clearingLink = this.linkActive;
       this.imageUrl = '';
+      this.imageSource = '';
       this.removePreviewImages();
       this.resetSearchFeedback();
       this.bulkConfirmOpen = false;
@@ -960,8 +1286,17 @@ export default {
       this.$refs.imageUrlInput?.focus();
     },
 
-    onFeedbackDismissed: function () {
-      this.$nextTick(this.focusInitialControl);
+    onFeedbackDismissed: function (failedScore) {
+      if (this.ratingPreview) {
+        this.ratingPreview = false;
+        this.$nextTick(this.focusInitialControl);
+        return;
+      }
+      this.ratingPageUnavailable = failedScore || 0;
+      this.$nextTick(() => {
+        if (failedScore) this.$refs.feedbackLink?.focus();
+        else this.focusInitialControl();
+      });
     },
 
     focusInitialControl: function () {
@@ -1062,11 +1397,18 @@ export default {
     if (this.captureEnabled) {
       this.cancelPanelCapture();
       window.removeEventListener('pagehide', this.onCapturePageHide);
-      browser.runtime.onMessage.removeListener(this.onPanelMessage);
       browser.tabs.onActivated?.removeListener(this.onCaptureTabActivated);
       browser.tabs.onUpdated?.removeListener(this.onCaptureTabUpdated);
       browser.tabs.onRemoved?.removeListener(this.onCaptureTabRemoved);
     }
+    browser.runtime.onMessage.removeListener(this.onPanelMessage);
+    if (this.$env.isChrome) {
+      delete window.previewRating;
+      browser.tabs.onActivated.removeListener(this.onAiTabActivated);
+      browser.tabs.onUpdated.removeListener(this.onAiTabUpdated);
+      browser.tabs.onRemoved.removeListener(this.onAiTabRemoved);
+    }
+    this.clearAiSearch();
     this.enginePickerResizeObserver?.disconnect();
     window.removeEventListener('focus', this.focusInitialControl);
     window.removeEventListener('paste', this.onPasteFromKeyboard);
@@ -1077,9 +1419,15 @@ export default {
   mounted: function () {
     window.addEventListener('focus', this.focusInitialControl);
     window.addEventListener('paste', this.onPasteFromKeyboard);
+    browser.runtime.onMessage.addListener(this.onPanelMessage);
+    if (this.$env.isChrome) {
+      window.previewRating = () => { this.ratingPreview = true; };
+      browser.tabs.onActivated.addListener(this.onAiTabActivated);
+      browser.tabs.onUpdated.addListener(this.onAiTabUpdated);
+      browser.tabs.onRemoved.addListener(this.onAiTabRemoved);
+    }
     if (this.captureEnabled) {
       window.addEventListener('pagehide', this.onCapturePageHide);
-      browser.runtime.onMessage.addListener(this.onPanelMessage);
       browser.tabs.onActivated?.addListener(this.onCaptureTabActivated);
       browser.tabs.onUpdated?.addListener(this.onCaptureTabUpdated);
       browser.tabs.onRemoved?.addListener(this.onCaptureTabRemoved);
@@ -1286,6 +1634,17 @@ html, body {
 .selection-save-error,
 .engine-compatibility,
 .search-feedback.is-error {margin: 0; color: var(--ui-notice); font-size: 12px; line-height: 1.35}
+
+.ai-recovery h2 {margin: 0 0 3px; font-size: 13px; font-weight: 650}
+.ai-recovery ul,
+.ai-search-errors {margin: 0; padding: 0; list-style: none}
+.ai-recovery li {display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px}
+.ai-recovery li + li {border-top: 1px solid var(--ui-border)}
+.ai-recovery li span {overflow-wrap: anywhere}
+.ai-recovery .ui-button {padding-inline: 8px; max-width: 62%; text-align: end; overflow-wrap: anywhere}
+.ai-recovery .ui-button[aria-disabled="true"] {opacity: .6; cursor: default}
+.ai-recovery .sidebar-privacy {margin-top: 4px}
+.ai-search-errors {display: grid; gap: 4px; color: var(--ui-notice); font-size: 12px}
 .selection-save-error .ui-link {min-height: 28px; padding: 2px 6px; color: inherit; font-size: inherit}
 
 .bulk-confirm {

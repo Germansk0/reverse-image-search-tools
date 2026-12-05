@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Használati statisztikák megosztása"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "A statisztika tartalmazza a használt keresőmotorokat, a felület nyelvét és a csillagos értékeléseidet."
+  },
+  "error_engineUploadRestricted": {
+    "message": "A $ENGINE$ magasabb szintű csomagot kér a kép feltöltéséhez.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "A kereséshez jelentkezz be"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ megnyitása",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Jelentkezz be ezen az oldalon, majd válaszd az oldalsávon az „$ACTION$” gombot.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "A bekapcsoláshoz jelentkezz be"
+  },
+  "panel_aiOpenButton": {
+    "message": "Megnyitás"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Fejezd be a bejelentkezést a $ENGINE$ lapján.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "A bejelentkezés nem fejeződött be. Az újrapróbálkozáshoz válaszd ki ezt a keresőt."
+  },
+  "panel_aiSearchSent": {
+    "message": "A keresés elküldve ($ENGINES$).",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Bezárult a $ENGINE$ lapja. Új keresés előtt nézd meg, érkezett-e találat.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Jelentkezz be a $ENGINE$ lapján. Ezután kattints jobb gombbal a képre, és a menüből válaszd ki újra ezt a keresőt: $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

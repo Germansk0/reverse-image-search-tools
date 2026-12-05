@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "评价您的使用体验"
+    "message": "为此扩展程序评分"
   },
   "feedback_oneStar": {
-    "message": "一颗星星"
+    "message": "1 星"
   },
   "feedback_stars": {
     "message": "$COUNT$ 星",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$要求你验证访问. 完成其表格中的查询,然后如果需要再尝试.",
+    "message": "请在 $ENGINE$ 标签页中完成验证，然后重新搜索。",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "在其页面中登录$ENGINE$,然后再尝试图像搜索.",
+    "message": "请在 $ENGINE$ 标签页中登录，然后重新搜索图片。",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$拒绝访问其搜索页面. 查看提供商的说明表.",
+    "message": "$ENGINE$ 拒绝访问其搜索页面。请打开该服务的标签页查看详情。",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "没有搜索引擎符合筛选条件。"
   },
   "settings_enableEngine": {
-    "message": "让引擎开始搜索."
+    "message": "启用一个搜索引擎即可开始搜索。"
   },
   "settings_enableContextEngine": {
-    "message": "启用搜索引擎将搜索命令添加到菜单中."
+    "message": "启用搜索引擎后，即可在右键菜单中看到搜索选项。"
   },
   "settings_saving": {
     "message": "正在保存更改…"

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Дели статистику коришћења"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Статистика обухвата претраживаче које користите, језик интерфејса и оцене које дајете звездицама."
+  },
+  "error_engineUploadRestricted": {
+    "message": "За отпремање ове слике $ENGINE$ тражи прелазак на виши пакет.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Пријавите се за претрагу"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Отвори $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Пријавите се на овој страници, па у бочном панелу изаберите „$ACTION$“.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Пријавите се да бисте укључили"
+  },
+  "panel_aiOpenButton": {
+    "message": "Отвори"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Довршите пријаву на картици услуге $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Пријава није довршена. Изаберите овај претраживач да бисте покушали поново."
+  },
+  "panel_aiSearchSent": {
+    "message": "Претрага је послата у $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Картица услуге $ENGINE$ је затворена. Проверите да ли постоји резултат пре нове претраге.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Пријавите се у $ENGINE$ на картици услуге. Затим кликните десним тастером миша на слику и поново претражите помоћу $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

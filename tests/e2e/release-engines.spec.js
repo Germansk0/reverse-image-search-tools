@@ -1,5 +1,6 @@
 import {readdir} from 'node:fs/promises';
 import {expect, imageUrl, test} from './extension.js';
+import {aiChatUrls} from '../../src/utils/aiProviders.js';
 import packageInfo from '../../package.json' with {type: 'json'};
 
 const releaseNames = [
@@ -13,7 +14,10 @@ const releaseNames = [
   'SauceNAO',
   'SHEIN',
   'Wildberries',
-  'ChatGPT'
+  'ChatGPT',
+  'Gemini',
+  'Claude',
+  'Perplexity'
 ];
 const releaseIds = [
   'googleLens',
@@ -26,7 +30,10 @@ const releaseIds = [
   'saucenao',
   'shein',
   'wildberries',
-  'chatgpt'
+  'chatgpt',
+  'gemini',
+  'claude',
+  'perplexity'
 ];
 
 async function previewLink(panel) {
@@ -45,7 +52,7 @@ async function individualMenuItems(extension) {
   );
 }
 
-test('Chrome release selects four default engines for the first search and offers all eleven', async ({
+test('Chrome release selects four default engines for the first search and offers all fourteen', async ({
   extension
 }, testInfo) => {
   const settings = await extension.context.newPage();
@@ -62,13 +69,18 @@ test('Chrome release selects four default engines for the first search and offer
     releaseNames
   );
   await expect(settings.locator('.engine-toggle input:checked')).toHaveCount(4);
-  const chatGPTSetting = settings.locator('[data-engine="chatgpt"]');
-  const chatGPTToggle = chatGPTSetting.getByRole('checkbox', {
-    name: 'ChatGPT Beta',
-    exact: true
-  });
-  await expect(chatGPTSetting.locator('.ui-beta-badge')).toHaveText('Beta');
-  await expect(chatGPTToggle).not.toBeChecked();
+  const aiEngines = releaseIds.slice(-4);
+  for (const [index, engine] of aiEngines.entries()) {
+    const row = settings.locator(`[data-engine="${engine}"]`);
+    const name = releaseNames.at(index - aiEngines.length);
+    const checkbox = row.getByRole('checkbox', {name: `${name} Beta`, exact: true});
+    await expect(checkbox).not.toBeChecked();
+    if (engine !== 'chatgpt') {
+      await expect(checkbox).toHaveAccessibleDescription('Sign in to enable');
+    }
+    await expect(row.getByText('Beta', {exact: true})).toBeVisible();
+  }
+  const chatGPTToggle = settings.getByRole('checkbox', {name: 'ChatGPT Beta', exact: true});
   await settings
     .getByRole('searchbox', {name: 'Filter search engines'})
     .fill('Taobao');
@@ -80,6 +92,7 @@ test('Chrome release selects four default engines for the first search and offer
   await expect(panel.getByRole('button', {name: 'Choose file', exact: true})).toBeFocused();
   const engineButton = await previewLink(panel);
   await expect(engineButton).toContainText('Google Lens');
+  await expect(engineButton).toHaveAccessibleName(/Google Lens.*Bing.*Yandex.*TinEye/);
   await engineButton.click();
   const dialog = panel.getByRole('dialog');
   await expect(dialog.locator('.engine-name')).toHaveText(
@@ -111,7 +124,9 @@ test('Chrome release selects four default engines for the first search and offer
       id
     );
   await expect.poll(() => menuItemExists('search_wildberries_1')).toBe(false);
-  expect(await menuItemExists('search_chatgpt_1')).toBe(false);
+  for (const engine of aiEngines) {
+    expect(await menuItemExists(`search_${engine}_1`)).toBe(false);
+  }
   expect(await menuItemExists('search_taobao_1')).toBe(false);
 
   await settings.getByRole('button', {name: 'Clear filter'}).click();
@@ -132,7 +147,7 @@ test('Chrome release selects four default engines for the first search and offer
   );
   expect(
     bundles.filter(entry => entry.isDirectory()).map(entry => entry.name)
-  ).toEqual(expect.arrayContaining(['bing', 'sogou', 'wildberries', 'chatgpt']));
+  ).toEqual(expect.arrayContaining(['bing', 'sogou', 'wildberries', ...aiEngines]));
   expect(
     bundles
       .filter(entry => entry.isDirectory() && entry.name !== 'css')
@@ -153,9 +168,104 @@ test('Chrome release selects four default engines for the first search and offer
   });
   await expect.poll(() => menuItemExists('search_chatgpt_1')).toBe(true);
 
+  for (const [index, engine] of aiEngines.slice(1).entries()) {
+    const name = releaseNames.at(index - 3);
+    const account = {
+      claude: '<button data-testid="user-menu-button">Account</button>',
+      gemini: '<a href="https://accounts.google.com/SignOutOptions">Account</a>',
+      perplexity: '<aside data-sidebar-session-row><button aria-label="Profile avatar">Account</button></aside>'
+    }[engine];
+    await extension.context.route(aiChatUrls[engine], route =>
+      route.fulfill({contentType: 'text/html', body: '<textarea aria-label="Ask"></textarea>'})
+    );
+    const toggle = settings.locator(`[data-engine="${engine}"] input`);
+    const opened = extension.context.waitForEvent('page');
+    await toggle.click();
+    const provider = await opened;
+    await expect(provider.getByLabel('Ask')).toBeVisible();
+    await expect(toggle).not.toBeChecked();
+    expect(await menuItemExists(`search_${engine}_1`)).toBe(false);
+    await expect(dialog.getByRole('checkbox', {name: `${name} Beta`, exact: true})).toHaveCount(0);
+    await provider.evaluate(html => document.body.insertAdjacentHTML('beforeend', html), account);
+    await expect(toggle).toBeChecked();
+    await expect(toggle).toHaveAccessibleName(`${name} Beta`);
+    await expect(dialog.getByRole('checkbox', {name: `${name} Beta`, exact: true})).toBeChecked();
+    await expect.poll(() => menuItemExists(`search_${engine}_1`)).toBe(true);
+  }
+
   await extension.restart();
   const {disabledEngines} = await extension.readOptions('disabledEngines');
-  expect(disabledEngines).not.toContain('chatgpt');
+  for (const engine of aiEngines) expect(disabledEngines).not.toContain(engine);
+});
+
+test('closing a sign-in tab leaves the engine off even when a guest composer is available', async ({extension}) => {
+  const settings = await extension.context.newPage();
+  await settings.setViewportSize({width: 320, height: 640});
+  await settings.goto(extension.url('options'));
+  await settings.getByRole('button', {name: 'More search engines'}).click();
+  await extension.context.route(aiChatUrls.perplexity, route => route.fulfill({
+    contentType: 'text/html',
+    body: '<button data-testid="sign-in-button" onclick="this.textContent += 1">Sign In</button><button aria-label="Profile avatar">Account</button><textarea></textarea>'
+  }));
+  const toggle = settings.locator('[data-engine="perplexity"] input');
+  const opening = extension.context.waitForEvent('page');
+  await toggle.click();
+  const login = await opening;
+  await expect(login.getByRole('button', {name: 'Sign In1', exact: true})).toBeVisible();
+  await expect(toggle).toHaveAccessibleDescription('Finish signing in on the Perplexity tab.');
+  const nameLines = await settings.locator('#engine-label-perplexity').evaluate(label => {
+    const range = document.createRange();
+    range.selectNodeContents(label);
+    return new Set([...range.getClientRects()].map(rect => rect.top)).size;
+  });
+  expect(nameLines).toBe(1);
+  await toggle.click();
+  expect(extension.context.pages().filter(page => page.url() === aiChatUrls.perplexity)).toEqual([login]);
+  await login.close();
+  await expect(toggle).toHaveAttribute('aria-busy', 'false');
+  await expect(toggle).not.toBeChecked();
+  await expect(toggle).toHaveAccessibleDescription(/Sign-in didn’t finish/);
+  expect((await extension.readOptions('disabledEngines')).disabledEngines).toContain('perplexity');
+  const retry = extension.context.waitForEvent('page');
+  await toggle.press('Space');
+  await expect((await retry).getByRole('button', {name: 'Sign In1'})).toBeVisible();
+});
+
+test('upgrading requires fresh activation of previously enabled gated engines', async ({extension}) => {
+  await extension.worker.evaluate(() => chrome.storage.local.set({
+    storageVersion: '20261205000000_add_ai_chat_engines',
+    disabledEngines: ['tineye']
+  }));
+  await extension.restart();
+  await expect.poll(async () => (await extension.readOptions('disabledEngines')).disabledEngines.sort())
+    .toEqual(['claude', 'gemini', 'perplexity', 'tineye']);
+});
+
+test('Settings opens sign-in when Gemini renders its sign-in button after its guest banner', async ({extension}) => {
+  const settings = await extension.context.newPage();
+  await settings.goto(extension.url('options'));
+  await settings.getByRole('button', {name: 'More search engines'}).click();
+  await extension.context.route(aiChatUrls.gemini, route => route.fulfill({
+    contentType: 'text/html',
+    body: `<p data-test-id="sign-out-banner">Sign in to Gemini</p>
+      <script>
+        setTimeout(() => {
+          const button = document.createElement('button');
+          button.dataset.testId = 'sign-in-button';
+          button.textContent = 'Sign in';
+          button.onclick = () => {
+            document.body.innerHTML = '<a href="https://accounts.google.com/SignOutOptions">Account</a>';
+          };
+          document.body.append(button);
+        }, 1700);
+      </script>`
+  }));
+  const checkbox = settings.getByRole('checkbox', {name: 'Gemini Beta', exact: true});
+  const opened = extension.context.waitForEvent('page');
+  await checkbox.press('Space');
+  const provider = await opened;
+  await expect(provider.getByRole('link', {name: 'Account'})).toBeVisible();
+  await expect(checkbox).toBeChecked();
 });
 
 test('Chrome release preserves saved preferences and falls back from a deferred selection', async ({

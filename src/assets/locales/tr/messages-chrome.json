@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Kullanım istatistiklerini paylaş"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Kullandığın arama motorları, arayüz dilin ve verdiğin yıldız puanları bu istatistiklere dahildir."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$, bu görseli yüklemek için daha üst bir pakete geçmeni istiyor.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Aramak için oturum açın"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ sayfasını aç",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Bu sayfada oturum aç, ardından yan panelden “$ACTION$” seçeneğini seç.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Etkinleştirmek için oturum aç"
+  },
+  "panel_aiOpenButton": {
+    "message": "Aç"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ sekmesinde oturum açmayı tamamla.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Oturum açma işlemi tamamlanmadı. Yeniden denemek için bu arama motorunu seç."
+  },
+  "panel_aiSearchSent": {
+    "message": "Arama $ENGINES$ hizmetine gönderildi.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ sekmesi kapandı. Yeni bir arama başlatmadan önce sonuç gelip gelmediğini kontrol et.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ sekmesinde oturum aç. Ardından görsele sağ tıkla ve $ENGINE$ ile yeniden ara.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

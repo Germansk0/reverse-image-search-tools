@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ പങ്കിടുക"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "നിങ്ങൾ ഉപയോഗിക്കുന്ന സെർച്ച് എൻജിനുകൾ, ഇന്റർഫേസിന്റെ ഭാഷ, നിങ്ങൾ നൽകുന്ന സ്റ്റാർ റേറ്റിങ്ങുകൾ എന്നിവ ഇതിൽ ഉൾപ്പെടുന്നു."
+  },
+  "error_engineUploadRestricted": {
+    "message": "ഈ ചിത്രം അപ്‌ലോഡ് ചെയ്യാൻ നിങ്ങളുടെ പ്ലാൻ അപ്‌ഗ്രേഡ് ചെയ്യണമെന്ന് $ENGINE$ ആവശ്യപ്പെടുന്നു.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "തിരയാൻ സൈൻ ഇൻ ചെയ്യുക"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ തുറക്കുക",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "ഈ പേജിൽ സൈൻ ഇൻ ചെയ്ത ശേഷം സൈഡ് പാനലിൽ “$ACTION$” തിരഞ്ഞെടുക്കുക.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "പ്രവർത്തനക്ഷമമാക്കാൻ സൈൻ ഇൻ ചെയ്യുക"
+  },
+  "panel_aiOpenButton": {
+    "message": "തുറക്കുക"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ ടാബിൽ സൈൻ ഇൻ പൂർത്തിയാക്കുക.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "സൈൻ ഇൻ പൂർത്തിയായില്ല. വീണ്ടും ശ്രമിക്കാൻ ഈ തിരയൽ എൻജിൻ തിരഞ്ഞെടുക്കുക."
+  },
+  "panel_aiSearchSent": {
+    "message": "തിരയൽ $ENGINES$ എന്നതിലേക്ക് അയച്ചു.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ ടാബ് അടച്ചു. പുതിയ തിരയൽ തുടങ്ങും മുമ്പ് ഫലം ലഭിച്ചോ എന്ന് നോക്കുക.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ ടാബിൽ സൈൻ ഇൻ ചെയ്യുക. തുടർന്ന് ചിത്രത്തിൽ റൈറ്റ് ക്ലിക്ക് ചെയ്ത് $ENGINE$ ഉപയോഗിച്ച് വീണ്ടും തിരയുക.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

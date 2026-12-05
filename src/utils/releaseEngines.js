@@ -1,3 +1,5 @@
+import {aiChatUrls} from './aiProviders.js';
+
 export const releaseEngines = [
   'googleLens',
   'bing',
@@ -9,5 +11,5 @@ export const releaseEngines = [
   'saucenao',
   'shein',
   'wildberries',
-  ...(process.env.TARGET_ENV === 'chrome' ? ['chatgpt'] : [])
+  ...(process.env.TARGET_ENV === 'chrome' ? Object.keys(aiChatUrls) : [])
 ];

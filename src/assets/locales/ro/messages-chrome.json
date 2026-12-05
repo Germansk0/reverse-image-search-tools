@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Trimite statistici de utilizare"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Sunt incluse motoarele de căutare pe care le folosești, limba interfeței și evaluările în stele pe care le acorzi."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ solicită trecerea la un abonament superior pentru a încărca această imagine.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Conectează-te pentru a căuta"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Deschide $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Conectează-te pe această pagină, apoi alege „$ACTION$” în panoul lateral.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Conectează-te pentru a activa"
+  },
+  "panel_aiOpenButton": {
+    "message": "Deschide"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Finalizează conectarea în fila $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Autentificarea nu s-a finalizat. Selectează acest motor de căutare pentru a încerca din nou."
+  },
+  "panel_aiSearchSent": {
+    "message": "Căutarea a fost trimisă către $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Fila $ENGINE$ s-a închis. Verifică dacă există un rezultat înainte de a porni o căutare nouă.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Autentifică-te în fila $ENGINE$. Apoi dă clic dreapta pe imagine și caută din nou cu $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

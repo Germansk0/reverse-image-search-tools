@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "اشتراک‌گذاری آمار استفاده"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "این آمار شامل موتورهای جست‌وجویی که استفاده می‌کنید، زبان نمایش و امتیازهای ستاره‌ای شماست."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ برای بارگذاری این تصویر از شما می‌خواهد اشتراکتان را ارتقا دهید.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "برای جستجو وارد شوید"
+  },
+  "panel_aiOpenEngine": {
+    "message": "باز کردن $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "در این صفحه وارد حساب خود شوید و سپس در پنل کناری «$ACTION$» را انتخاب کنید.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "برای فعال‌سازی وارد شوید"
+  },
+  "panel_aiOpenButton": {
+    "message": "باز کردن"
+  },
+  "settings_finishAiSignIn": {
+    "message": "در برگهٔ $ENGINE$ وارد حساب خود شوید.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "ورود کامل نشد. برای تلاش دوباره، این موتور جست‌وجو را انتخاب کنید."
+  },
+  "panel_aiSearchSent": {
+    "message": "جست‌وجو به $ENGINES$ ارسال شد.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "برگهٔ $ENGINE$ بسته شد. پیش از شروع جست‌وجوی جدید، بررسی کنید که نتیجه‌ای وجود دارد یا نه.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "در برگهٔ $ENGINE$ وارد حساب شوید. سپس روی تصویر راست‌کلیک کنید و دوباره با $ENGINE$ جست‌وجو کنید.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

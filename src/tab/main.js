@@ -1,3 +1,5 @@
+import {reportSearchHandoff} from 'utils/feedback';
+
 async function getLocationData() {
   const token = new URL(window.location.href).searchParams.get('id');
 
@@ -29,6 +31,7 @@ async function start() {
   }
 
   setLocation(data.tabUrl, data.keepHistory);
+  reportSearchHandoff(data.feedbackSubmissionId);
 }
 
 function init() {

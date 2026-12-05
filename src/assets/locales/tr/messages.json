@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "Deneyiminizi değerlendirin"
+    "message": "Bu uzantıyı değerlendir"
   },
   "feedback_oneStar": {
-    "message": "Bir yıldız."
+    "message": "Bir yıldız"
   },
   "feedback_stars": {
     "message": "$COUNT$ yıldız",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ erişimini doğrulamalarını istiyor. Tab'daki kontrolü tamamlayın ve gerekirse tekrar deneyin.",
+    "message": "$ENGINE$ sekmesinde doğrulamayı tamamlayıp aramayı yeniden dene.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Tab'ında $ENGINE$'e giriş yapın, sonra görüntü aramalarını tekrar deneyin.",
+    "message": "$ENGINE$ sekmesinde oturum açıp görseli yeniden ara.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ arama sayfasına erişimini reddetti. Detaylar için sağlayıcı sekmesine bak.",
+    "message": "$ENGINE$ arama sayfasına erişimi engelledi. Ayrıntılar için hizmetin sekmesine bak.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Filtreye uyan arama motoru yok."
   },
   "settings_enableEngine": {
-    "message": "Bir motorun arama yapmaya başlamasını sağla."
+    "message": "Aramaya başlamak için bir arama motorunu etkinleştir."
   },
   "settings_enableContextEngine": {
-    "message": "Bir arama motoru menüye bir arama komutunu eklemeyi etkinleştir."
+    "message": "Sağ tıklama menüsüne arama seçeneği eklemek için bir arama motorunu etkinleştir."
   },
   "settings_saving": {
     "message": "Değişiklikler kaydediliyor…"

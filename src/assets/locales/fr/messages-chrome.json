@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Partager les statistiques d’utilisation"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Ces statistiques incluent les moteurs de recherche utilisés, la langue d’affichage et les notes en étoiles que vous attribuez."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ demande de passer à un forfait supérieur pour importer cette image.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Connectez-vous pour lancer la recherche"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Ouvrir $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Connectez-vous sur cette page, puis choisissez « $ACTION$ » dans le panneau latéral.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Connectez-vous pour activer"
+  },
+  "panel_aiOpenButton": {
+    "message": "Ouvrir"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Terminez votre connexion dans l’onglet de $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "La connexion a été interrompue. Sélectionnez ce moteur pour réessayer."
+  },
+  "panel_aiSearchSent": {
+    "message": "La recherche a été envoyée à $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "L’onglet de $ENGINE$ s’est fermé. Vérifiez si un résultat est disponible avant de lancer une nouvelle recherche.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Connectez-vous à $ENGINE$ dans son onglet. Faites ensuite un clic droit sur l’image et relancez la recherche avec $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

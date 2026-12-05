@@ -4,37 +4,24 @@ export const reviewUrl =
   'https://chromewebstore.google.com/detail/reverse-image-search-tool/hccicgceahocikgncfihpmkjamfpacpg/reviews';
 export const feedbackStorageKey = 'feedbackPromptState';
 
-const day = 24 * 60 * 60 * 1000;
+const firstSearches = 3;
+const reminderSearches = 5;
+const reminderDelay = 7 * 24 * 60 * 60 * 1000;
+const maxImpressions = 3;
 
-function initialState() {
-  return {
-    searchCount: 0,
-    firstSearchAt: 0,
-    firstSearchDay: '',
-    usedOnMultipleDays: false,
-    submissionIds: [],
-    impressionCount: 0,
-    lastPromptAt: 0,
-    dismissed: false
-  };
+export function reportSearchHandoff(submissionId) {
+  if (submissionId) browser.runtime.sendMessage({id: 'searchHandoffComplete', submissionId}).catch(() => {});
 }
 
 export function isFeedbackEligible(state, now = Date.now()) {
-  return Boolean(
-    state &&
-    !state.dismissed &&
-    state.searchCount >= 5 &&
-    state.usedOnMultipleDays &&
-    state.firstSearchAt > 0 &&
-    now - state.firstSearchAt >= 7 * day &&
-    state.impressionCount < 2 &&
-    (!state.lastPromptAt || now - state.lastPromptAt >= 30 * day)
-  );
+  if (state.dismissed || state.impressionCount >= maxImpressions) return false;
+  if (!state.impressionCount) return state.successfulSearches >= firstSearches;
+  return state.successfulSearches >= reminderSearches && now - state.lastPromptAt >= reminderDelay;
 }
 
 // Only the background worker owns mutations. Serializing the read/write pair
 // prevents simultaneous panels from claiming the same invitation.
-export function createFeedbackController({storage, openTab, now = Date.now}) {
+export function createFeedbackController({storage, openTab, reportRating, now = Date.now}) {
   let pending = Promise.resolve();
 
   function serialize(action) {
@@ -45,7 +32,11 @@ export function createFeedbackController({storage, openTab, now = Date.now}) {
 
   async function readState() {
     const stored = (await storage.get(feedbackStorageKey))[feedbackStorageKey];
-    return {...initialState(), ...stored};
+    // Older searchCount values included failed attempts. Keep previous choices
+    // and impressions, and start the successful-search count at zero on upgrade.
+    const {successfulSearches = 0, submissionIds = [], impressionCount = 0,
+      lastPromptAt = 0, dismissed = false} = stored || {};
+    return {successfulSearches, submissionIds, impressionCount, lastPromptAt, dismissed};
   }
 
   function saveState(state) {
@@ -58,21 +49,10 @@ export function createFeedbackController({storage, openTab, now = Date.now}) {
         const state = await readState();
         if (
           state.dismissed ||
-          state.impressionCount >= 2 ||
-          (state.searchCount >= 5 && state.usedOnMultipleDays) ||
+          state.impressionCount >= maxImpressions ||
           state.submissionIds.includes(submissionId)
-        )
-          return;
-
-        const timestamp = now();
-        const date = new Date(timestamp);
-        const localDay = `${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`;
-        if (!state.firstSearchAt) {
-          state.firstSearchAt = timestamp;
-          state.firstSearchDay = localDay;
-        }
-        state.usedOnMultipleDays ||= localDay !== state.firstSearchDay;
-        state.searchCount = Math.min(5, state.searchCount + 1);
+        ) return;
+        state.successfulSearches += 1;
         state.submissionIds = [...state.submissionIds.slice(-49), submissionId];
         await saveState(state);
       });
@@ -89,37 +69,38 @@ export function createFeedbackController({storage, openTab, now = Date.now}) {
         const state = await readState();
         if (!isFeedbackEligible(state, now())) return false;
         state.impressionCount += 1;
+        state.successfulSearches = 0;
         state.lastPromptAt = now();
         await saveState(state);
         return true;
       });
     },
 
-    dismiss(permanent) {
+    dismiss() {
       return serialize(async () => {
-        if (permanent) {
-          const state = await readState();
-          state.dismissed = true;
+        const state = await readState();
+        if (!state.dismissed && state.impressionCount && state.impressionCount < maxImpressions) {
+          state.successfulSearches = 0;
+          state.lastPromptAt = now();
           await saveState(state);
         }
-        return true;
       });
     },
 
-    rate(score) {
+    rate(score, {preview = false} = {}) {
       return serialize(async () => {
         if (!Number.isInteger(score) || score < 1 || score > 5) return false;
-        const previous = await readState().catch(() => null);
-        if (previous?.dismissed) return true;
-        await openTab({url: score >= 4 ? reviewUrl : feedbackUrl});
-        // Opening succeeded. A storage failure must not invite a second click
-        // that would open the destination twice.
-        try {
-          const state = previous || (await readState());
+        if (!preview) {
+          const state = await readState();
+          if (state.dismissed) return true;
           state.dismissed = true;
           await saveState(state);
+        }
+        reportRating?.(score, {preview});
+        try {
+          await openTab({url: score >= 4 ? reviewUrl : feedbackUrl});
         } catch {
-          // The current panel still closes its invitation.
+          return 'openFailed';
         }
         return true;
       });

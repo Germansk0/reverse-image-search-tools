@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "به تجربهٔ خود امتیاز دهید"
+    "message": "به این افزونه امتیاز دهید"
   },
   "feedback_oneStar": {
     "message": "یک ستاره"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ ازت ميخواد که دسترسی رو بررسي کني چک رو توي تبشريش تمام کن، و اگه لازم بود دوباره امتحان کن.",
+    "message": "مراحل تأیید را در برگهٔ $ENGINE$ انجام دهید و جست‌وجو را دوباره امتحان کنید.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "به شماره $ENGINE$ وارد شو و بعد دوباره تلاشش رو بکش",
+    "message": "در برگهٔ $ENGINE$ وارد حساب خود شوید و تصویر را دوباره جست‌وجو کنید.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ دسترسی به صفحه جستجوش رو رد کرد برای جزئیات، تب ارائه دهنده را چک کنید.",
+    "message": "$ENGINE$ اجازهٔ دسترسی به صفحهٔ جست‌وجو را نداد. برای دیدن جزئیات، برگهٔ آن را باز کنید.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "هیچ موتوری با این فیلتر مطابقت ندارد."
   },
   "settings_enableEngine": {
-    "message": "موتور رو فعال کن تا شروع به جستجو کنه"
+    "message": "برای شروع جست‌وجو، یک موتور جست‌وجو را فعال کنید."
   },
   "settings_enableContextEngine": {
-    "message": "یک موتور جستجو را قادر به اضافه کردن یک دستور جستجو به مینو کنید."
+    "message": "برای افزودن گزینهٔ جست‌وجو به منوی کلیک راست، یک موتور جست‌وجو را فعال کنید."
   },
   "settings_saving": {
     "message": "در حال ذخیرهٔ تغییرات…"

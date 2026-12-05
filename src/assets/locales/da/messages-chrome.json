@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Del brugsstatistik"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Omfatter de søgemaskiner, du bruger, sproget i udvidelsen og dine stjernebedømmelser."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ beder dig om at opgradere dit abonnement for at uploade dette billede.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Log ind for at søge"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Åbn $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Log ind på denne side, og vælg derefter “$ACTION$” i sidepanelet.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Log ind for at aktivere"
+  },
+  "panel_aiOpenButton": {
+    "message": "Åbn"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Log ind på fanen med $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Login blev ikke gennemført. Vælg denne søgemaskine for at prøve igen."
+  },
+  "panel_aiSearchSent": {
+    "message": "Søgningen er sendt til $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Fanen med $ENGINE$ blev lukket. Se efter et resultat, før du starter en ny søgning.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Log ind på $ENGINE$ på tjenestens fane. Højreklik derefter på billedet, og søg igen med $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

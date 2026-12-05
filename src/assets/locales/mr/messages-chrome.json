@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "वापराची आकडेवारी शेअर करा"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "यात तुम्ही वापरत असलेली सर्च इंजिने, इंटरफेसची भाषा आणि तुम्ही दिलेले स्टार रेटिंग समाविष्ट आहे."
+  },
+  "error_engineUploadRestricted": {
+    "message": "ही प्रतिमा अपलोड करण्यासाठी $ENGINE$ तुमचा प्लॅन अपग्रेड करण्यास सांगत आहे.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "शोधण्यासाठी साइन इन करा"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ उघडा",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "या पेजवर साइन इन करा, नंतर बाजूच्या पॅनेलमध्ये “$ACTION$” निवडा.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "सुरू करण्यासाठी साइन इन करा"
+  },
+  "panel_aiOpenButton": {
+    "message": "उघडा"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ च्या टॅबमध्ये साइन इन पूर्ण करा.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "साइन इन पूर्ण झाले नाही. पुन्हा प्रयत्न करण्यासाठी हे शोध इंजिन निवडा."
+  },
+  "panel_aiSearchSent": {
+    "message": "शोध $ENGINES$ कडे पाठवला आहे.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ टॅब बंद झाला. नवीन शोध सुरू करण्यापूर्वी निकाल आला आहे का ते पहा.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ च्या टॅबमध्ये साइन इन करा. नंतर प्रतिमेवर राइट-क्लिक करून $ENGINE$ ने पुन्हा शोधा.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

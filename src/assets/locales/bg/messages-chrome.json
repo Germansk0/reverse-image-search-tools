@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Споделяне на статистика за употребата"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Включва търсачките, които използвате, езика на интерфейса и оценките ви със звезди."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ изисква по-висок план за качване на това изображение.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Влезте, за да търсите"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Отворете $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Влезте в профила си на тази страница и изберете „$ACTION$“ в страничния панел.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Влезте за активиране"
+  },
+  "panel_aiOpenButton": {
+    "message": "Отворете"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Завършете влизането в раздела на $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Влизането не завърши. Изберете тази търсачка, за да опитате отново."
+  },
+  "panel_aiSearchSent": {
+    "message": "Търсенето е изпратено до $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Разделът на $ENGINE$ се затвори. Проверете за резултат, преди да започнете ново търсене.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Влезте в $ENGINE$ в раздела му, след което щракнете с десния бутон върху изображението и потърсете отново с $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

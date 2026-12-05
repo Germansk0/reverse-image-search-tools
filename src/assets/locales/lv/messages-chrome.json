@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Kopīgot lietojuma statistiku"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statistikā iekļautas izmantotās meklētājprogrammas, saskarnes valoda un jūsu piešķirtie vērtējumi zvaigznēs."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Lai augšupielādētu šo attēlu, $ENGINE$ pieprasa pāriet uz augstāka līmeņa plānu.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Pierakstieties, lai meklētu"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Atvērt $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Pierakstieties šajā lapā un sānu panelī izvēlieties “$ACTION$”.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Pierakstieties, lai iespējotu"
+  },
+  "panel_aiOpenButton": {
+    "message": "Atvērt"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Pabeidziet pierakstīšanos pakalpojuma $ENGINE$ cilnē.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Pierakstīšanās nav pabeigta. Atlasiet šo meklētājprogrammu, lai mēģinātu vēlreiz."
+  },
+  "panel_aiSearchSent": {
+    "message": "Meklējums nosūtīts uz $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Pakalpojuma $ENGINE$ cilne tika aizvērta. Pirms jauna meklējuma pārbaudiet, vai ir rezultāts.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Pierakstieties pakalpojumā $ENGINE$ tā cilnē. Pēc tam ar peles labo pogu noklikšķiniet uz attēla un meklējiet vēlreiz ar $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

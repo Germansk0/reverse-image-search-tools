@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "Hinda oma kogemust"
+    "message": "Hinda seda laiendust"
   },
   "feedback_oneStar": {
-    "message": "Üks tähe"
+    "message": "Üks täht"
   },
   "feedback_stars": {
     "message": "$COUNT$ tähte",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ palub sul juurdepääsu kontrollida. Täiendage selle joonistust ja proovige vajaduse korral uuesti.",
+    "message": "Läbi teenuse $ENGINE$ vahekaardil kontroll ja proovi uuesti otsida.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Saegne sisse $ENGINE$-sse ja proovige pildi otsimist uuesti.",
+    "message": "Logi teenuse $ENGINE$ vahekaardil sisse ja otsi pilti uuesti.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ keeldus juurdepääsu otsingutele. Kontrollige üksikasju pakkuja tabis.",
+    "message": "Teenus $ENGINE$ keelas juurdepääsu otsingulehele. Täpsemat teavet leiad teenuse vahekaardilt.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Ükski otsingumootor ei vasta filtrile."
   },
   "settings_enableEngine": {
-    "message": "Võta otsimisele mootor."
+    "message": "Otsimiseks lülita sisse mõni otsingumootor."
   },
   "settings_enableContextEngine": {
-    "message": "Võta otsingumootor üles lisada menüüle otsingute käsku."
+    "message": "Otsingu lisamiseks paremklõpsu menüüsse lülita sisse mõni otsingumootor."
   },
   "settings_saving": {
     "message": "Muudatuste salvestamine…"

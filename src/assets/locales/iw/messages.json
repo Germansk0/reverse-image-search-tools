@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "דרגו את החוויה שלכם"
+    "message": "דירוג התוסף"
   },
   "feedback_oneStar": {
-    "message": "כוכב אחד."
+    "message": "כוכב אחד"
   },
   "feedback_stars": {
     "message": "דירוג $COUNT$ מתוך 5",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ מבקש ממך לאמת גישה. תשלמו את הצ'ק בתבנית, ואז תנסו שוב אם זה נחוץ.",
+    "message": "יש להשלים את האימות בכרטיסייה של $ENGINE$ ולנסות לחפש שוב.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "כנס ל-$ENGINE$ בתמונה, ואז תנסה שוב את החיפוש.",
+    "message": "יש להיכנס לחשבון בכרטיסייה של $ENGINE$ ולחפש שוב את התמונה.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ סירב גישה לדף החיפוש שלו. בדוק את כרטיס המספק לקבלת פרטים.",
+    "message": "הגישה לדף החיפוש של $ENGINE$ נחסמה. פרטים נוספים מופיעים בכרטיסייה של השירות.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "אין מנועי חיפוש שתואמים למסנן."
   },
   "settings_enableEngine": {
-    "message": "תפעיל את המנוע להתחיל לחפש."
+    "message": "כדי להתחיל לחפש, יש להפעיל מנוע חיפוש."
   },
   "settings_enableContextEngine": {
-    "message": "תפעיל מנועי חיפוש להוסיף פקודה חיפוש למenyu."
+    "message": "כדי להוסיף אפשרות חיפוש לתפריט הלחיצה הימנית, יש להפעיל מנוע חיפוש."
   },
   "settings_saving": {
     "message": "השינויים נשמרים…"

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Jaga kasutusstatistikat"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statistika hõlmab kasutatud otsingumootoreid, kuvakeelt ja sinu antud tärnihinnanguid."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ küsib selle pildi üleslaadimiseks kõrgema taseme paketti.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Otsimiseks logi sisse"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Ava $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Logi sellel lehel sisse ja vali külgpaneelil „$ACTION$“.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Lubamiseks logi sisse"
+  },
+  "panel_aiOpenButton": {
+    "message": "Ava"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Logi teenuse $ENGINE$ vahekaardil sisse.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Sisselogimine jäi pooleli. Uuesti proovimiseks vali see otsingumootor."
+  },
+  "panel_aiSearchSent": {
+    "message": "Otsingupäring saadeti: $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Teenuse $ENGINE$ vahekaart suleti. Enne uue otsingu alustamist kontrolli, kas tulemus on olemas.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Logi teenusesse $ENGINE$ selle vahekaardil sisse. Seejärel tee pildil paremklõps ja otsi teenusega $ENGINE$ uuesti.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

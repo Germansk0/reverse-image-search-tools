@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "የአጠቃቀም ስታቲስቲክስ አጋራ"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "የሚጠቀሙባቸውን የፍለጋ ሞተሮች፣ የቅጥያውን ቋንቋ እና የሚሰጧቸውን የኮከብ ደረጃዎች ያካትታል።"
+  },
+  "error_engineUploadRestricted": {
+    "message": "ይህን ምስል ለመስቀል $ENGINE$ ከፍ ወዳለ ዕቅድ እንዲቀይሩ ይጠይቃል።",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "ለመፈለግ ይግቡ"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ ክፈት",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "በዚህ ገጽ ላይ ይግቡ፣ ከዚያ በጎን ፓነሉ ላይ «$ACTION$» ይምረጡ።",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "ለማንቃት ይግቡ"
+  },
+  "panel_aiOpenButton": {
+    "message": "ክፈት"
+  },
+  "settings_finishAiSignIn": {
+    "message": "በ$ENGINE$ ትር ላይ ወደ መለያዎ ይግቡ።",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "መግባቱ አልተጠናቀቀም። ለመድገም ይህን የፍለጋ ሞተር ይምረጡ።"
+  },
+  "panel_aiSearchSent": {
+    "message": "ፍለጋው ወደ $ENGINES$ ተልኳል።",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "የ$ENGINE$ ትር ተዘግቷል። አዲስ ፍለጋ ከመጀመርዎ በፊት ውጤት መኖሩን ይመልከቱ።",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "በ$ENGINE$ ትር ይግቡ። ከዚያ ምስሉን በቀኝ ጠቅ አድርገው በ$ENGINE$ እንደገና ይፈልጉ።",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

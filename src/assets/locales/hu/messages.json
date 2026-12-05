@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Értékeld a tapasztalataidat"
+    "message": "Értékeld a bővítményt"
   },
   "feedback_oneStar": {
     "message": "Egy csillag"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ kér, hogy ellenőrizd a hozzáférést. Töltse be a jegyzékben a vizsgálatot, majd ha szükséges, próbáld meg újra.",
+    "message": "Végezd el az ellenőrzést a $ENGINE$ lapján, majd indítsd újra a keresést.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Jelentkezzen a $ENGINE$-re a táblázatban, majd próbáld meg újra a képkeresést.",
+    "message": "Jelentkezz be a $ENGINE$ lapján, majd keress rá újra a képre.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ nem engedett hozzáférést a keresési oldalához. A szolgáltató lapja részletei.",
+    "message": "A keresőoldalhoz való hozzáférést a szolgáltatás megtagadta. A részleteket a $ENGINE$ lapján találod.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Egyik keresőmotor sem felel meg a szűrőnek."
   },
   "settings_enableEngine": {
-    "message": "Engedd meg a keresést."
+    "message": "A kereséshez kapcsolj be egy keresőmotort."
   },
   "settings_enableContextEngine": {
-    "message": "A keresőmotor beállítsa a menübe egy keresési parancsot."
+    "message": "Kapcsolj be egy keresőmotort, hogy a jobb gombbal megnyitható menüből is kereshess."
   },
   "settings_saving": {
     "message": "Változtatások mentése…"

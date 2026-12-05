@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "Ocenite svojo izkušnjo"
+    "message": "Ocenite razširitev"
   },
   "feedback_oneStar": {
-    "message": "Ena zvezda."
+    "message": "Ena zvezda"
   },
   "feedback_stars": {
     "message": "Ocena $COUNT$ od 5",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ te prosi, da preverite dostop. Izpolnite pregled v njegovem tablu, nato poskusite znova, če je potrebno.",
+    "message": "Opravite preverjanje na zavihku storitve $ENGINE$ in ponovite iskanje.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Vnesite se na številko $ENGINE$ v vložki, nato poskusite znova iskanje slike.",
+    "message": "Prijavite se na zavihku storitve $ENGINE$ in znova poiščite sliko.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ je zavrnil dostop do strani iskanja. Preverite v vpisniku ponudnika za podrobnosti.",
+    "message": "Storitev $ENGINE$ je zavrnila dostop do strani za iskanje. Podrobnosti so na zavihku storitve.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Noben iskalnik ne ustreza filtru."
   },
   "settings_enableEngine": {
-    "message": "Vključite motor, da začne iskanje."
+    "message": "Za začetek iskanja vklopite iskalnik."
   },
   "settings_enableContextEngine": {
-    "message": "Vključite iskalnik, da v menije doda zapoved za iskanje."
+    "message": "Vklopite iskalnik, da se možnost iskanja prikaže v meniju ob desnem kliku."
   },
   "settings_saving": {
     "message": "Shranjevanje sprememb…"

@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "നിങ്ങളുടെ അനുഭവം വിലയിരുത്തുക"
+    "message": "ഈ എക്സ്റ്റൻഷന് റേറ്റിങ് നൽകൂ"
   },
   "feedback_oneStar": {
     "message": "ഒരു നക്ഷത്രം"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ ആക്സസ് പരിശോധിക്കാൻ നിങ്ങളോട് ആവശ്യപ്പെടുന്നു. അതിന്റെ ടാബിൽ ചെക്ക് പൂര് ത്തിയാക്കുക, പിന്നെ ആവശ്യമെങ്കിൽ വീണ്ടും ശ്രമിക്കുക.",
+    "message": "$ENGINE$ ടാബിൽ പരിശോധന പൂർത്തിയാക്കിയ ശേഷം വീണ്ടും തിരയുക.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "അതിന്റെ ടാബിൽ $ENGINE$ ലേക്ക് സൈൻ ഇൻ ചെയ്ത് ഇമേജ് തിരയൽ വീണ്ടും ശ്രമിക്കുക.",
+    "message": "$ENGINE$ ടാബിൽ സൈൻ ഇൻ ചെയ്ത ശേഷം ചിത്രം വീണ്ടും തിരയുക.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ പേജിലെ തിരയൽ പേജിലേക്കുള്ള പ്രവേശനം നിഷേധിച്ചു. വിശദാംശങ്ങള് ക്ക് വിതരണക്കാരന്റെ ടാബ് പരിശോധിക്കുക.",
+    "message": "തിരയൽ പേജ് തുറക്കാൻ $ENGINE$ അനുമതി നൽകിയില്ല. വിശദാംശങ്ങൾക്ക് ആ ടാബ് നോക്കുക.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "ഈ ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്ന തിരയൽ എഞ്ചിനുകളില്ല."
   },
   "settings_enableEngine": {
-    "message": "ഒരു എഞ്ചിൻ തിരയാൻ തുടങ്ങട്ടെ."
+    "message": "തിരയാൻ തുടങ്ങാൻ ഒരു സെർച്ച് എൻജിൻ പ്രവർത്തനക്ഷമമാക്കുക."
   },
   "settings_enableContextEngine": {
-    "message": "മെനുവിൽ ഒരു തിരയൽ കമാൻഡ് ചേർക്കാൻ ഒരു തിരച്ചിൽ എഞ്ചിൻ പ്രാപ്തമാക്കുക."
+    "message": "റൈറ്റ് ക്ലിക്ക് മെനുവിൽ തിരയാനുള്ള ഓപ്ഷൻ ചേർക്കാൻ ഒരു സെർച്ച് എൻജിൻ പ്രവർത്തനക്ഷമമാക്കുക."
   },
   "settings_saving": {
     "message": "മാറ്റങ്ങൾ സംരക്ഷിക്കുന്നു…"

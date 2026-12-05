@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Udostępniaj statystyki użytkowania"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statystyki obejmują używane wyszukiwarki, język interfejsu i wystawione oceny w gwiazdkach."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Aby przesłać ten obraz, $ENGINE$ wymaga przejścia na wyższy plan.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Zaloguj się, aby wyszukać obraz"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Otwórz $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Zaloguj się na tej stronie, a następnie wybierz „$ACTION$” w panelu bocznym.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Zaloguj się, aby włączyć"
+  },
+  "panel_aiOpenButton": {
+    "message": "Otwórz"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Dokończ logowanie na karcie $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Logowanie nie zostało zakończone. Wybierz tę wyszukiwarkę, aby spróbować ponownie."
+  },
+  "panel_aiSearchSent": {
+    "message": "Wyszukiwanie wysłano do $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Karta $ENGINE$ została zamknięta. Przed rozpoczęciem nowego wyszukiwania sprawdź, czy jest już wynik.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Zaloguj się do $ENGINE$ na jego karcie. Następnie kliknij obraz prawym przyciskiem myszy i ponownie wyszukaj go w $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -21,10 +21,9 @@
         <label class="visually-hidden" for="engine-filter">{{ getText('settings_searchAllEngines') }}</label>
         <input id="engine-filter" ref="engineFilterInput" v-model.trim="engineFilter" class="ui-input" type="search" :placeholder="getText('settings_searchAllEngines')" autocomplete="off" />
       </div>
-      <p v-if="visibleEngineCount" class="engine-help">{{ getText('settings_enabledCount', String(enabledEngineCount)) }}<span v-if="visibleEngineCount > 1"> · {{ getText('settings_reorderHint') }}</span></p>
       <div class="engine-undo" :class="{'has-undo': lastDisabledEngine}">
-        <p role="status">{{ lastDisabledEngine ? getText('settings_engineDisabled', getText(`engineName_${lastDisabledEngine}`)) : '' }}</p>
-        <button v-if="lastDisabledEngine" type="button" class="ui-button ui-link" @click="undoEngineDisable">{{ getText('ui_undo') }}</button>
+        <p role="status">{{ undoNotice }}</p>
+        <button v-if="lastDisabledEngine" ref="undoEngineButton" type="button" class="ui-button ui-link" :aria-busy="lastDisabledEngine in activationTabs" @click="undoEngineDisable">{{ getText('ui_undo') }}</button>
       </div>
       <v-draggable
         v-show="visibleEngineCount"
@@ -46,9 +45,14 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M9 5h.01M15 5h.01M9 12h.01M15 12h.01M9 19h.01M15 19h.01"/></svg>
             </span>
             <label class="engine-toggle">
-              <input class="ui-check" type="checkbox" :checked="engineEnabled(element)" @change="setEngineState(element, $event.target.checked)" />
-              <span>{{ getText(`engineName_${element}`) }}</span>
-              <small v-if="element === 'chatgpt'" class="ui-beta-badge">{{ getText('ui_beta') }}</small>
+              <input class="ui-check" type="checkbox" :checked="engineEnabled(element)"
+                :aria-busy="element in activationTabs"
+                :aria-labelledby="`engine-label-${element}` + (isAiChatEngine(element) ? ` engine-beta-${element}` : '')"
+                :aria-describedby="requiresAccount(element) && !engineEnabled(element) ? `engine-activation-${element}` : undefined"
+                @change="setEngineState(element, $event.target.checked, $event.target)" />
+              <span :id="`engine-label-${element}`">{{ getText(`engineName_${element}`) }}</span>
+              <small v-if="isAiChatEngine(element)" :id="`engine-beta-${element}`" class="ui-beta-badge">{{ getText('ui_beta') }}</small>
+              <small v-if="requiresAccount(element)" :id="`engine-activation-${element}`" class="setting-detail engine-activation" role="status">{{ engineActivationHint(element) }}</small>
             </label>
             <div v-if="visibleEngineCount > 1" class="move-actions">
               <button type="button" class="ui-button ui-quiet ui-icon-button" data-move="-1" :title="getText('settings_moveUp')" :disabled="visibleEngines.indexOf(element) === 0" :aria-label="getText('settings_moveEngineUp', getText(`engineName_${element}`))" @click="moveEngine(element, -1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5m-5 5 5-5 5 5"/></svg></button>
@@ -176,6 +180,14 @@
           ></vn-switch>
           <p id="help-tabInBackgound" class="setting-detail">{{ getText('optionHelp_tabInBackgound') }}</p>
         </div>
+        <div v-if="$env.isChrome" class="option">
+          <vn-switch
+            :label="getText('settings_shareUsageStatistics')"
+            aria-describedby="help-shareUsageStatistics"
+            v-model="options.shareUsageStatistics"
+          ></vn-switch>
+          <p id="help-shareUsageStatistics" class="setting-detail">{{ getText('settings_shareUsageStatisticsHelp') }}</p>
+        </div>
         <details class="advanced-settings">
         <summary class="ui-focus">{{ getText('settings_advanced') }}</summary>
         <div class="option-wrap advanced-options">
@@ -270,9 +282,13 @@ import {
   canShare,
   getAppTheme
 } from 'utils/app';
+import {aiChatUrls, isAiChatEngine, supportsAiSignInRecovery} from 'utils/aiProviders';
+import {accountControls, checkAiAccount} from 'utils/aiAccount';
+import {executeScript, sleep} from 'utils/common';
 import {optionKeys} from 'utils/data';
 import {feedbackUrl, reviewUrl} from 'utils/feedback';
 import {interfaceLanguages, prepareInterfaceLanguage} from 'utils/localization';
+import {isUsageStatisticsEnabled} from 'utils/usageStatistics';
 import {getLanguagePreference, getText} from 'utils/uiLocale';
 
 export default {
@@ -292,6 +308,8 @@ export default {
       engineCatalogOpen: false,
       engineFilter: '',
       lastDisabledEngine: '',
+      activationTabs: {},
+      unfinishedActivations: {},
       dragAnimation: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 150,
       reorderNotice: '',
       saveQueue: null,
@@ -323,6 +341,7 @@ export default {
         viewImageUseViewer: false,
         appTheme: '',
         interfaceLanguage: getLanguagePreference(),
+        shareUsageStatistics: isUsageStatisticsEnabled(),
         yandexHost: ''
       }
     };
@@ -348,6 +367,14 @@ export default {
     availableEngines: function () { return getAvailableEngines(this.options.engines); },
     enabledEngines: function () { return this.availableEngines.filter(this.engineEnabled); },
     enabledEngineCount: function () { return this.enabledEngines.length; },
+    undoNotice: function () {
+      const engine = this.lastDisabledEngine;
+      if (!engine) return '';
+      if (engine in this.activationTabs || this.unfinishedActivations[engine]) {
+        return this.engineActivationHint(engine);
+      }
+      return this.getText('settings_engineDisabled', this.getText(`engineName_${engine}`));
+    },
     rightClickUsesImageDetection: function () {
       return (
         (this.enabledEngineCount > 0 && this.options.searchModeContextMenu !== 'capture') ||
@@ -398,14 +425,62 @@ export default {
   },
 
   methods: {
+    isAiChatEngine,
     getText,
 
+    requiresAccount: function (engine) {
+      return this.$env.isChrome && supportsAiSignInRecovery(engine);
+    },
+
+    engineActivationHint: function (engine) {
+      if (this.engineEnabled(engine)) return '';
+      if (engine in this.activationTabs) return this.getText('settings_finishAiSignIn', this.getText(`engineName_${engine}`));
+      return this.getText(this.unfinishedActivations[engine] ? 'settings_aiSignInIncomplete' : 'settings_signInToEnable');
+    },
+
+    verifyActivation: async function (engine) {
+      if (engine in this.activationTabs) {
+        const id = this.activationTabs[engine];
+        if (id != null) await browser.tabs.update(id, {active: true}).catch(() => {});
+        return false;
+      }
+      this.activationTabs[engine] = null;
+      try {
+        const settings = await browser.tabs.getCurrent();
+        const url = aiChatUrls[engine];
+        const origin = new URL(url).origin;
+        const opened = await browser.tabs.create({windowId: settings.windowId, url});
+        this.activationTabs[engine] = opened.id;
+        const deadline = Date.now() + 10 * 60 * 1000;
+        let openSignIn = true;
+        while (Date.now() < deadline) {
+          const tab = await browser.tabs.get(opened.id).catch(() => null);
+          if (!tab) return false;
+          if (tab.status === 'complete' && tab.url && new URL(tab.url).origin === origin) {
+            const [state] = await executeScript({
+              tabId: tab.id, func: checkAiAccount, args: [origin, accountControls[engine], openSignIn]
+            }).catch(() => []);
+            if (state === 'signInOpened') openSignIn = false;
+            if (state === 'member') {
+              if (tab.active) await browser.tabs.update(settings.id, {active: true}).catch(() => {});
+              return true;
+            }
+          }
+          await sleep(1000);
+        }
+        return false;
+      } finally {
+        delete this.activationTabs[engine];
+      }
+    },
+
     setup: async function () {
-      const options = await storage.get(optionKeys);
+      const options = await storage.get([...optionKeys, 'shareUsageStatistics']);
 
       for (const option of Object.keys(this.options)) {
         if (option === 'interfaceLanguage') continue;
-        this.options[option] = options[option];
+        this.options[option] = option === 'shareUsageStatistics'
+          ? isUsageStatisticsEnabled(options[option]) : options[option];
 
         this.$watch(
           `options.${option}`,
@@ -492,7 +567,7 @@ export default {
           await storage.set({[option]: snapshot});
           if (option === 'interfaceLanguage') {
             await prepareInterfaceLanguage();
-          } else {
+          } else if (option !== 'shareUsageStatistics') {
             await browser.runtime.sendMessage({id: 'optionChange'});
           }
           this.saveFailures = this.saveFailures.filter(item => item !== option);
@@ -527,8 +602,17 @@ export default {
       }
     },
 
-    setEngineState: function (engine, enabled) {
+    setEngineState: async function (engine, enabled, checkbox) {
       if (enabled) {
+        if (this.requiresAccount(engine)) {
+          if (checkbox) checkbox.checked = false;
+          const wasPending = engine in this.activationTabs;
+          if (!wasPending) delete this.unfinishedActivations[engine];
+          if (!await this.verifyActivation(engine).catch(() => false)) {
+            if (!wasPending) this.unfinishedActivations[engine] = true;
+            return false;
+          }
+        }
         this.options.disabledEngines = without(
           this.options.disabledEngines,
           engine
@@ -545,13 +629,18 @@ export default {
           });
         }
       }
+      return true;
     },
 
-    undoEngineDisable: function () {
+    undoEngineDisable: async function () {
       const engine = this.lastDisabledEngine;
-      this.setEngineState(engine, true);
+      const undoButton = this.$refs.undoEngineButton;
+      if (!await this.setEngineState(engine, true) || this.lastDisabledEngine !== engine) return;
       this.lastDisabledEngine = '';
-      this.$nextTick(() => this.$el.querySelector(`[data-engine="${engine}"] input`)?.focus());
+      await this.$nextTick();
+      if (document.activeElement === document.body && !undoButton.isConnected) {
+        (this.$el.querySelector(`[data-engine="${engine}"] input`) || this.$refs.engineCatalogButton)?.focus();
+      }
     }
   },
 
@@ -644,14 +733,12 @@ export default {
 .section-title {font-size: 18px; line-height: 1.25; font-weight: 700; letter-spacing: -.025em; margin: 0}
 .engine-catalog {margin-top: 8px}
 #engine-filter {width: 100%}
-.engine-help,
 .setting-detail {color: var(--ui-muted); font-size: 12px; line-height: 1.4}
-.engine-help {margin: 4px 0 8px}
 .engine-undo {display: flex; align-items: center; gap: 6px; color: var(--ui-muted); font-size: 13px}
 .engine-undo.has-undo {margin: 0 0 4px}
 .engine-undo p,
 .setting-detail {margin: 0}
-.engine-intro {margin-top: 4px}
+.engine-intro {margin: 4px 0 8px}
 .engine-undo .ui-link {padding-inline: 5px}
 
 .engine-list {max-height: 625px; overflow-y: auto; scrollbar-width: thin}
@@ -666,8 +753,23 @@ export default {
 .engine-option:last-child {border-bottom: 0}
 .engine-option:hover,
 .engine-option:focus-within {background: var(--ui-subtle)}
-.engine-toggle {display: flex; align-items: center; gap: 8px; min-width: 0; min-height: var(--ui-control-height); flex: 1; cursor: pointer}
-.engine-toggle span {overflow-wrap: anywhere}
+.engine-toggle {
+  display: grid;
+  grid-template-columns: max-content minmax(0, max-content) max-content;
+  align-items: center;
+  align-content: center;
+  justify-content: start;
+  column-gap: 8px;
+  min-width: 0;
+  min-height: var(--ui-control-height);
+  flex: 1;
+  cursor: pointer;
+}
+.engine-toggle .ui-check {grid-row: span 2}
+.engine-toggle .ui-beta-badge {justify-self: start}
+.engine-toggle span,
+.engine-activation {overflow-wrap: anywhere}
+.engine-activation {grid-column: 2 / -1}
 .drag-handle {
   display: grid;
   place-items: center;
@@ -720,6 +822,8 @@ export default {
 @media (max-width: 380px) {
   .options-shell {--ui-control-height: 32px; --settings-card-padding: 16px}
   .engine-option {gap: 3px}
+  .engine-toggle {grid-template-columns: max-content minmax(0, 1fr) max-content}
+  .option #help-shareUsageStatistics {margin-inline-start: 0}
   .drag-handle {width: 24px}
 }
 </style>

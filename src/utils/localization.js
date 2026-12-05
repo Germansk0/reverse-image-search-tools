@@ -114,9 +114,14 @@ export function getText(key, substitutions, {catalog, fallback} = current) {
   return entry?.message ? formatCatalogMessage(entry, substitutions) : '';
 }
 
-export function configureDocumentLocale(document, i18n = browser.i18n) {
+export function getInterfaceLanguageTag(i18n = browser.i18n) {
   const locale = current.catalog?.localeCode?.message || i18n.getMessage('localeCode') ||
     i18n.getMessage('@@ui_locale') || i18n.getUILanguage() || 'en';
-  document.documentElement.lang = languageTag(locale);
-  document.documentElement.dir = /^(ar|fa|he|iw)(-|_|$)/i.test(locale) ? 'rtl' : 'ltr';
+  return languageTag(locale);
+}
+
+export function configureDocumentLocale(document, i18n = browser.i18n) {
+  const locale = getInterfaceLanguageTag(i18n);
+  document.documentElement.lang = locale;
+  document.documentElement.dir = /^(ar|fa|he|iw)(-|$)/i.test(locale) ? 'rtl' : 'ltr';
 }

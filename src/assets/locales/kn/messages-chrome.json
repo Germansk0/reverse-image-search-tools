@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "ಬಳಕೆಯ ಅಂಕಿಅಂಶಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "ಇದರಲ್ಲಿ ನೀವು ಬಳಸುವ ಹುಡುಕಾಟ ಎಂಜಿನ್‌ಗಳು, ಇಂಟರ್‌ಫೇಸ್‌ನ ಭಾಷೆ ಮತ್ತು ನೀವು ನೀಡಿದ ಸ್ಟಾರ್ ರೇಟಿಂಗ್‌ಗಳು ಸೇರಿವೆ."
+  },
+  "error_engineUploadRestricted": {
+    "message": "ಈ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ನಿಮ್ಮ ಪ್ಲಾನ್ ಅನ್ನು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡುವಂತೆ $ENGINE$ ಕೇಳುತ್ತಿದೆ.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "ಹುಡುಕಲು ಸೈನ್ ಇನ್ ಮಾಡಿ"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ ತೆರೆಯಿರಿ",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "ಈ ಪುಟದಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ಬದಿಯ ಪ್ಯಾನೆಲ್‌ನಲ್ಲಿ “$ACTION$” ಆಯ್ಕೆಮಾಡಿ.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "ಸಕ್ರಿಯಗೊಳಿಸಲು ಸೈನ್ ಇನ್ ಮಾಡಿ"
+  },
+  "panel_aiOpenButton": {
+    "message": "ತೆರೆಯಿರಿ"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಸೈನ್ ಇನ್ ಪೂರ್ಣಗೊಳಿಸಿ.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "ಸೈನ್ ಇನ್ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು ಈ ಹುಡುಕಾಟ ಎಂಜಿನ್ ಆಯ್ಕೆಮಾಡಿ."
+  },
+  "panel_aiSearchSent": {
+    "message": "ಹುಡುಕಾಟವನ್ನು $ENGINES$ ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ ಟ್ಯಾಬ್ ಮುಚ್ಚಿದೆ. ಹೊಸ ಹುಡುಕಾಟ ಆರಂಭಿಸುವ ಮೊದಲು ಫಲಿತಾಂಶವಿದೆಯೇ ಎಂದು ನೋಡಿ.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ. ನಂತರ ಚಿತ್ರದ ಮೇಲೆ ಬಲ ಕ್ಲಿಕ್ ಮಾಡಿ $ENGINE$ ಬಳಸಿ ಮತ್ತೆ ಹುಡುಕಿ.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

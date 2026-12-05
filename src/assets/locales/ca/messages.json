@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Valora la teva experiència"
+    "message": "Valora aquesta extensió"
   },
   "feedback_oneStar": {
     "message": "Una estrella"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ us demana que verifiqui l'accés. Completa la verificació en la seva fitxa, i després torna a intentar-ho si és necessari.",
+    "message": "Completa la verificació a la pestanya de $ENGINE$ i torna a fer la cerca.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "S'inscriu en $ENGINE$ en la seva fitxa, després torna a intentar la recerca d'imatge.",
+    "message": "Inicia la sessió a la pestanya de $ENGINE$ i torna a cercar la imatge.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ va negar l'accés a la seva pàgina de cerca. Consulta la fixa del proveïdor per a detalls.",
+    "message": "$ENGINE$ ha denegat l’accés a la pàgina de cerca. Consulta’n els detalls a la seva pestanya.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Cap motor coincideix amb el filtre."
   },
   "settings_enableEngine": {
-    "message": "Permetre un motor de començar a buscar."
+    "message": "Activa un cercador per començar a cercar."
   },
   "settings_enableContextEngine": {
-    "message": "Abilitar un motor de cerca per afegir un comandament de cerca al menú."
+    "message": "Activa un cercador per afegir l’opció de cerca al menú contextual."
   },
   "settings_saving": {
     "message": "S’estan desant els canvis…"

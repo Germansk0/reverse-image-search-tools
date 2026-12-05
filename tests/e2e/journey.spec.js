@@ -644,8 +644,8 @@ test('upgrading removes Lenso from the saved engine list, selection, and menus',
       extension.readOptions(['engines', 'disabledEngines', 'sidebarEngineSelection'])
     )
     .toEqual({
-      engines: ['pinterest', 'tineye', 'bing', 'chatgpt'],
-      disabledEngines: ['bing', 'chatgpt'],
+      engines: ['pinterest', 'tineye', 'bing', 'chatgpt', 'gemini', 'claude', 'perplexity'],
+      disabledEngines: ['bing', 'chatgpt', 'gemini', 'claude', 'perplexity'],
       sidebarEngineSelection: {mode: 'custom', engines: ['pinterest']}
     });
   await expect

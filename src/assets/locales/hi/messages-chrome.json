@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "इस्तेमाल के आँकड़े शेयर करें"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "इसमें आपके इस्तेमाल किए गए सर्च इंजन, इंटरफ़ेस की भाषा और आपकी दी हुई स्टार रेटिंग शामिल हैं।"
+  },
+  "error_engineUploadRestricted": {
+    "message": "यह इमेज अपलोड करने के लिए $ENGINE$ आपका प्लान अपग्रेड करने को कह रहा है।",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "खोजने के लिए साइन इन करें"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ खोलें",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "इस पेज पर साइन इन करें, फिर साइड पैनल में “$ACTION$” चुनें।",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "चालू करने के लिए साइन इन करें"
+  },
+  "panel_aiOpenButton": {
+    "message": "खोलें"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ के टैब में साइन इन पूरा करें।",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "साइन इन पूरा नहीं हुआ। फिर से कोशिश करने के लिए इस खोज इंजन को चुनें।"
+  },
+  "panel_aiSearchSent": {
+    "message": "खोज $ENGINES$ को भेज दी गई है।",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ का टैब बंद हो गया। नई खोज शुरू करने से पहले देखें कि कोई नतीजा आया है या नहीं।",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ के टैब में साइन इन करें। फिर इमेज पर राइट-क्लिक करके $ENGINE$ से दोबारा खोजें।",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

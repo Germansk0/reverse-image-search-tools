@@ -1,6 +1,7 @@
 import storage from 'storage/storage';
 import {validateUrl, getContentXHR} from 'utils/app';
 import {runOnce} from 'utils/common';
+import {reportSearchHandoff} from 'utils/feedback';
 import {
   initSearch,
   prepareImageForUpload,
@@ -11,17 +12,19 @@ import {
 
 const engine = 'yandex';
 
-function showResults(xhr) {
+function showResults(xhr, submissionId) {
   const params = JSON.parse(xhr.responseText).blocks[0].params;
+  if (!params.cbirId) throw new Error('Missing Yandex search result ID');
 
   const tabUrl = `https://${getValidHostname()}/images/search?cbir_id=${params.cbirId}&rpt=imageview&tabInt=1&url=${params.originalImageUrl}`;
 
   if (validateUrl(tabUrl)) {
     window.location.replace(tabUrl);
+    reportSearchHandoff(submissionId);
   }
 }
 
-async function searchApi({image, storageIds} = {}) {
+async function searchApi({image, storageIds, submissionId} = {}) {
   const url =
     `https://${getValidHostname()}/images/touch/search?rpt=imageview&format=json` +
     `&request={"blocks":[{"block":"cbir-uploader__get-cbir-id"}]}`;
@@ -33,7 +36,7 @@ async function searchApi({image, storageIds} = {}) {
   xhr.addEventListener('load', function () {
     sendReceipt(storageIds);
 
-    uploadCallback(this, showResults, engine);
+    uploadCallback(this, xhr => showResults(xhr, submissionId), engine);
   });
   xhr.open('POST', url);
   xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
@@ -65,7 +68,7 @@ async function search({session, search, image, storageIds} = {}) {
       window.location.replace(tabUrl);
     }
 
-    return;
+    return false;
   }
 
   if (search.assetType === 'image') {
@@ -75,7 +78,8 @@ async function search({session, search, image, storageIds} = {}) {
       target: 'api'
     });
 
-    await searchApi({image, storageIds});
+    await searchApi({image, storageIds, submissionId: session.feedbackSubmissionId});
+    return false; // The upload callback confirms the results URL.
   } else {
     sendReceipt(storageIds);
   }

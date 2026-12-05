@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "మీ అనుభవానికి రేటింగ్ ఇవ్వండి"
+    "message": "ఈ పొడిగింపుకు రేటింగ్ ఇవ్వండి"
   },
   "feedback_oneStar": {
     "message": "ఒక నక్షత్రం"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ మీరు యాక్సెస్ ధృవీకరించడానికి అడుగుతుంది. దాని ట్యాబ్ లో తనిఖీ పూర్తి చేసి, అవసరమైతే మళ్లీ ప్రయత్నించండి.",
+    "message": "$ENGINE$ ట్యాబ్‌లో ధృవీకరణ పూర్తి చేసి, మళ్లీ వెతకండి.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "దాని ట్యాబ్ లో $ENGINE$ లో లాగిన్, అప్పుడు చిత్రం శోధన మళ్ళీ ప్రయత్నించండి.",
+    "message": "$ENGINE$ ట్యాబ్‌లో సైన్ ఇన్ చేసి, చిత్రాన్ని మళ్లీ వెతకండి.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ దాని శోధన పేజీకి ప్రాప్యత నిరాకరించారు. వివరాల కోసం ప్రొవైడర్ ట్యాబ్ను తనిఖీ చేయండి.",
+    "message": "$ENGINE$ తన శోధన పేజీకి అనుమతి ఇవ్వలేదు. వివరాల కోసం ఆ ట్యాబ్ చూడండి.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "ఈ ఫిల్టర్‌కు సరిపోలే శోధన ఇంజిన్‌లు లేవు."
   },
   "settings_enableEngine": {
-    "message": "ఒక ఇంజిన్ శోధన ప్రారంభించడానికి అనుమతిస్తుంది."
+    "message": "వెతకడం ప్రారంభించడానికి ఒక సెర్చ్ ఇంజిన్‌ను ఆన్ చేయండి."
   },
   "settings_enableContextEngine": {
-    "message": "మెనులో శోధన ఆదేశాన్ని జోడించడానికి శోధనా యంత్రాన్ని ప్రారంభించండి."
+    "message": "రైట్-క్లిక్ మెనూలో శోధన ఎంపికను జోడించడానికి ఒక సెర్చ్ ఇంజిన్‌ను ఆన్ చేయండి."
   },
   "settings_saving": {
     "message": "మార్పులను సేవ్ చేస్తోంది…"
