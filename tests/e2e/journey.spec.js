@@ -861,7 +861,7 @@ test('New search clears a link before submitting and returns focus to image entr
   ).toBeEnabled();
 });
 
-test('New search clears the entire batch and its warning in one step', async ({
+test('New search clears the entire batch and its warning in one step', {tag: '@release-panel'}, async ({
   extension
 }, testInfo) => {
   const panel = await extension.openPanel({width: 290, height: 320});
@@ -958,7 +958,7 @@ test('three-file preview and results fit a short side panel', async ({
   await screenshot(panel, testInfo, 'short-results');
 });
 
-test('skipped files and search actions stay visible in a short side panel', async ({
+test('skipped files and search actions stay visible in a short side panel', {tag: '@release-panel'}, async ({
   extension
 }, testInfo) => {
   const panel = await extension.openPanel({width: 290, height: 320});
@@ -982,7 +982,7 @@ test('skipped files and search actions stay visible in a short side panel', asyn
   await screenshot(panel, testInfo, 'short-partial-upload');
 });
 
-test('a dropped batch with a skipped file and bulk confirmation fits a short side panel', async ({
+test('a dropped batch with a skipped file and bulk confirmation fits a short side panel', {tag: '@release-panel'}, async ({
   extension
 }, testInfo) => {
   await extension.worker.evaluate(() =>
@@ -1004,9 +1004,14 @@ test('a dropped batch with a skipped file and bulk confirmation fits a short sid
   }, Array.from(imageBytes));
   await panel.getByRole('main').dispatchEvent('drop', {dataTransfer});
   await expect(panel.getByText(/Couldn’t use 1 file/)).toBeVisible();
-  const {engines} = await extension.readOptions('engines');
+  await engineButton(panel).click();
+  const choices = panel.getByRole('dialog').getByRole('group').getByRole('checkbox');
+  const engineCount = await choices.count();
+  expect(engineCount).toBeGreaterThan(1);
+  await expect(choices.and(panel.getByRole('checkbox', {checked: true}))).toHaveCount(engineCount);
+  await panel.getByRole('button', {name: /^Done/}).click();
   await expect(
-    engineButton(panel).getByText(`+${engines.length - 1}`, {exact: true})
+    engineButton(panel).getByText(`+${engineCount - 1}`, {exact: true})
   ).toBeInViewport({ratio: 1});
   const search = panel.getByRole('button', {
     name: 'Search with 2 images',
@@ -1018,7 +1023,7 @@ test('a dropped batch with a skipped file and bulk confirmation fits a short sid
   await expect(confirm).toBeFocused();
   await expect(confirm).toBeInViewport({ratio: 1});
   await expect(
-    panel.getByText(`Open up to ${engines.length * 2} search tabs?`)
+    panel.getByText(`Open up to ${engineCount * 2} search tabs?`)
   ).toBeInViewport({ratio: 1});
   await expect(
     panel.getByRole('img', {name: 'Preview: first.png'})

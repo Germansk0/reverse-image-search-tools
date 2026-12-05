@@ -34,7 +34,7 @@
     "push": "git push --follow-tags origin main",
     "test:e2e": "npm run test:e2e:all-engines && npm run test:e2e:release",
     "test:e2e:all-engines": "cross-env FULL_ENGINE_CATALOG=true npm run build:chrome && playwright test journey.spec.js provider-adapters.spec.js",
-    "test:e2e:release": "npm run build:chrome && playwright test release-engines.spec.js chatgpt.spec.js ai-engines.spec.js usage-statistics.spec.js feedback.spec.js panel-focus.spec.js --output=test-results/chromium-release --reporter=list"
+    "test:e2e:release": "npm run build:chrome && playwright test release-engines.spec.js chatgpt.spec.js ai-engines.spec.js usage-statistics.spec.js feedback.spec.js panel-focus.spec.js --output=test-results/chromium-release --reporter=list && playwright test journey.spec.js -g @release-panel --output=test-results/chromium-release/panel --reporter=list"
   },
   "dependencies": {
     "@fontsource/roboto": "^5.2.10",
