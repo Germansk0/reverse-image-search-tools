@@ -38,6 +38,28 @@ test('manual language selection rejects unsupported preferences', () => {
   assert.equal(normalizeInterfaceLanguage('../en'), 'auto');
 });
 
+test('all Chrome interface languages localize usage statistics and AI sign-in recovery', () => {
+  const chromeCatalog = locale => JSON.parse(readFileSync(new URL(`${locale}/messages-chrome.json`, root), 'utf8'));
+  const englishChrome = chromeCatalog('en');
+  for (const locale of locales) {
+    const catalog = chromeCatalog(locale);
+    assert.deepEqual(Object.keys(catalog).sort(), Object.keys(englishChrome).sort(), `${locale}: Chrome keys`);
+    const retryLabel = readCatalog(locale).ui_retry.message;
+    for (const [key, source] of Object.entries(englishChrome)) {
+      assert.deepEqual(catalog[key].placeholders, source.placeholders, `${locale}: ${key} substitution definitions`);
+      const substitutions = source.placeholders?.action ? retryLabel :
+        source.placeholders ? 'Claude' : undefined;
+      const message = getText(key, substitutions, {catalog});
+      assert.ok(message.trim(), `${locale}: ${key} is empty`);
+      assert.deepEqual(tokens(catalog[key].message), tokens(englishChrome[key].message), `${locale}: ${key} placeholders`);
+      assert.doesNotMatch(message, /[⁇�]|<unk>/, `${locale}: ${key} contains a damaged character`);
+      assert.doesNotMatch(message, /Umami/i, `${locale}: ${key} names the analytics provider`);
+      if (substitutions) assert.ok(message.includes(substitutions), `${locale}: ${key} omits the substitution`);
+      if (locale !== 'en') assert.notEqual(catalog[key].message, englishChrome[key].message, `${locale}: ${key} still uses English`);
+    }
+  }
+});
+
 test('manual translations handle numbered and named substitutions without rewriting inserted text', () => {
   const entry = {
     message: '$NAME$ · $$ · $2 · $name$ · $3',

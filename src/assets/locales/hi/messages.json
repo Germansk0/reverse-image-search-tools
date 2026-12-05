@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "अपने अनुभव को रेटिंग दें"
+    "message": "इस एक्सटेंशन को रेटिंग दें"
   },
   "feedback_oneStar": {
-    "message": "एक तारा"
+    "message": "एक स्टार"
   },
   "feedback_stars": {
     "message": "$COUNT$ स्टार",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ आप से पहुंच की पुष्टि करने के लिए पूछता है. इसके टैब में चेक पूरा करें, फिर यदि आवश्यक हो तो पुनः प्रयास करें।",
+    "message": "$ENGINE$ के टैब में पुष्टि की प्रक्रिया पूरी करें, फिर दोबारा खोजें।",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "उसके टैब में $ENGINE$ पर साइन इन करें, फिर छवि खोज पुनः प्रयास करें.",
+    "message": "$ENGINE$ के टैब में साइन इन करें, फिर इमेज को दोबारा खोजें।",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ ने उसके खोज पृष्ठ तक पहुंच से इनकार कर दिया। विवरण के लिए प्रदाता टैब की जाँच करें।",
+    "message": "$ENGINE$ ने अपना खोज पेज खोलने की अनुमति नहीं दी। ज़्यादा जानकारी के लिए उसका टैब देखें।",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "फ़िल्टर से किसी खोज इंजन का मिलान नहीं हुआ।"
   },
   "settings_enableEngine": {
-    "message": "खोज शुरू करने के लिए एक इंजन सक्षम करें।"
+    "message": "खोज शुरू करने के लिए कोई सर्च इंजन चालू करें।"
   },
   "settings_enableContextEngine": {
-    "message": "मेनू में खोज कमांड जोड़ने के लिए खोज इंजन को सक्षम करें।"
+    "message": "राइट-क्लिक मेन्यू में खोज का विकल्प जोड़ने के लिए कोई सर्च इंजन चालू करें।"
   },
   "settings_saving": {
     "message": "बदलाव सेव हो रहे हैं…"

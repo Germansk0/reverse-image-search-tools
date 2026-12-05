@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "שיתוף נתוני שימוש"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "הנתונים כוללים את מנועי החיפוש שבשימוש, את שפת התצוגה ואת דירוגי הכוכבים שנתת."
+  },
+  "error_engineUploadRestricted": {
+    "message": "כדי להעלות את התמונה הזו, $ENGINE$ מבקש לשדרג את המינוי.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "כדי לחפש, יש להתחבר"
+  },
+  "panel_aiOpenEngine": {
+    "message": "פתיחה של $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "יש להיכנס לחשבון בדף הזה ואז לבחור באפשרות „$ACTION$” בחלונית הצד.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "יש להתחבר כדי להפעיל"
+  },
+  "panel_aiOpenButton": {
+    "message": "פתיחה"
+  },
+  "settings_finishAiSignIn": {
+    "message": "יש להשלים את הכניסה לחשבון בכרטיסייה של $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "הכניסה לא הושלמה. אפשר לבחור במנוע החיפוש הזה כדי לנסות שוב."
+  },
+  "panel_aiSearchSent": {
+    "message": "החיפוש נשלח אל $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "הכרטיסייה של $ENGINE$ נסגרה. כדאי לבדוק אם התקבלה תוצאה לפני שמתחילים חיפוש חדש.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "יש להיכנס ל-$ENGINE$ בכרטיסייה שלו, ואז ללחוץ לחיצה ימנית על התמונה ולחפש שוב בעזרת $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

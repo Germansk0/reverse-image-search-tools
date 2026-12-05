@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "వినియోగ గణాంకాలను పంచుకోండి"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "ఇందులో మీరు వాడే సెర్చ్ ఇంజిన్‌లు, ఇంటర్‌ఫేస్ భాష, మీరు ఇచ్చే స్టార్ రేటింగ్‌లు ఉంటాయి."
+  },
+  "error_engineUploadRestricted": {
+    "message": "ఈ చిత్రాన్ని అప్‌లోడ్ చేయడానికి మీ ప్లాన్‌ను అప్‌గ్రేడ్ చేయాలని $ENGINE$ కోరుతోంది.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "వెతకడానికి సైన్ ఇన్ చేయండి"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ తెరవండి",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "ఈ పేజీలో సైన్ ఇన్ చేసి, పక్క ప్యానెల్‌లో “$ACTION$” ఎంచుకోండి.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "ప్రారంభించడానికి సైన్ ఇన్ చేయండి"
+  },
+  "panel_aiOpenButton": {
+    "message": "తెరవండి"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ ట్యాబ్‌లో సైన్ ఇన్ పూర్తి చేయండి.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "సైన్ ఇన్ పూర్తి కాలేదు. మళ్లీ ప్రయత్నించడానికి ఈ శోధన ఇంజిన్‌ను ఎంచుకోండి."
+  },
+  "panel_aiSearchSent": {
+    "message": "శోధన $ENGINES$కు పంపబడింది.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ ట్యాబ్ మూసివేయబడింది. కొత్త శోధన ప్రారంభించే ముందు ఫలితం ఉందో లేదో చూడండి.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ ట్యాబ్‌లో సైన్ ఇన్ చేయండి. తర్వాత చిత్రంపై కుడి క్లిక్ చేసి $ENGINE$తో మళ్లీ శోధించండి.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

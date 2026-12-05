@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Kongsi statistik penggunaan"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statistik ini merangkumi enjin carian yang anda gunakan, bahasa paparan dan penilaian bintang yang anda berikan."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ meminta anda menaik taraf pelan untuk memuat naik imej ini.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Log masuk untuk mencari"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Buka $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Log masuk pada halaman ini, kemudian pilih “$ACTION$” dalam panel sisi.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Log masuk untuk mengaktifkan"
+  },
+  "panel_aiOpenButton": {
+    "message": "Buka"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Selesaikan proses log masuk dalam tab $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Log masuk belum selesai. Pilih enjin carian ini untuk mencuba lagi."
+  },
+  "panel_aiSearchSent": {
+    "message": "Carian dihantar kepada $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Tab $ENGINE$ telah ditutup. Semak jika ada hasil sebelum memulakan carian baharu.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Log masuk ke $ENGINE$ dalam tabnya. Kemudian klik kanan pada imej dan cari semula dengan $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

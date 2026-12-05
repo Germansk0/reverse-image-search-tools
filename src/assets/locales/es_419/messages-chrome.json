@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Compartir estadísticas de uso"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Incluye los motores de búsqueda que usas, el idioma de la interfaz y tus calificaciones con estrellas."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ pide que cambies a un plan superior para subir esta imagen.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Inicia sesión para buscar"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Abrir $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Inicia sesión en esta página y selecciona “$ACTION$” en el panel lateral.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Inicia sesión para activar"
+  },
+  "panel_aiOpenButton": {
+    "message": "Abrir"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Completa el inicio de sesión en la pestaña de $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "No se completó el inicio de sesión. Selecciona este buscador para volver a intentarlo."
+  },
+  "panel_aiSearchSent": {
+    "message": "La búsqueda se envió a $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Se cerró la pestaña de $ENGINE$. Comprueba si hay un resultado antes de iniciar otra búsqueda.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Inicia sesión en $ENGINE$ en su pestaña. Luego, haz clic derecho en la imagen y vuelve a buscar con $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

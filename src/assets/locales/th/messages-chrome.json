@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "แชร์สถิติการใช้งาน"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "สถิติรวมถึงเครื่องมือค้นหาที่คุณใช้ ภาษาที่แสดง และคะแนนดาวที่คุณให้"
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ ขอให้คุณอัปเกรดแพ็กเกจเพื่ออัปโหลดรูปภาพนี้",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "ลงชื่อเข้าใช้เพื่อค้นหา"
+  },
+  "panel_aiOpenEngine": {
+    "message": "เปิด $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "ลงชื่อเข้าใช้ในหน้านี้ แล้วเลือก “$ACTION$” ในแผงด้านข้าง",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "ลงชื่อเข้าใช้เพื่อเปิดใช้งาน"
+  },
+  "panel_aiOpenButton": {
+    "message": "เปิด"
+  },
+  "settings_finishAiSignIn": {
+    "message": "ลงชื่อเข้าใช้ให้เสร็จในแท็บ $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "ลงชื่อเข้าใช้ไม่เสร็จ เลือกเครื่องมือค้นหานี้เพื่อลองอีกครั้ง"
+  },
+  "panel_aiSearchSent": {
+    "message": "ส่งการค้นหาไปยัง $ENGINES$ แล้ว",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "แท็บ $ENGINE$ ถูกปิด ตรวจดูว่ามีผลลัพธ์หรือไม่ก่อนเริ่มค้นหาใหม่",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "ลงชื่อเข้าใช้ $ENGINE$ ในแท็บของบริการ จากนั้นคลิกขวาที่รูปภาพแล้วค้นหาด้วย $ENGINE$ อีกครั้ง",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

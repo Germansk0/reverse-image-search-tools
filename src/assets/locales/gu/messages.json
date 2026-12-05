@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "તમારા અનુભવને રેટિંગ આપો"
+    "message": "આ એક્સ્ટેન્શનને રેટિંગ આપો"
   },
   "feedback_oneStar": {
     "message": "એક સ્ટાર"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ તમને ઍક્સેસ ચકાસવા માટે પૂછે છે. તેના ટેબમાં તપાસ પૂર્ણ કરો, પછી જરૂર હોય તો ફરીથી પ્રયાસ કરો.",
+    "message": "$ENGINE$ના ટૅબમાં ચકાસણી પૂરી કરો, પછી ફરી શોધો.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "તેના ટેબમાં $ENGINE$ પર સાઇન ઇન કરો, પછી છબી શોધ ફરીથી પ્રયાસ કરો.",
+    "message": "$ENGINE$ના ટૅબમાં સાઇન ઇન કરો અને છબી ફરી શોધો.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ એ તેના શોધ પૃષ્ઠની ઍક્સેસને નકારી કાઢી છે. વિગતો માટે પ્રદાતા ટેબ તપાસો.",
+    "message": "$ENGINE$એ શોધ પેજ ખોલવાની મંજૂરી આપી નથી. વધુ વિગતો માટે તેનો ટૅબ જુઓ.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "ફિલ્ટર સાથે મેળ ખાતું કોઈ સર્ચ એન્જિન નથી."
   },
   "settings_enableEngine": {
-    "message": "શોધ શરૂ કરવા માટે એન્જિનને સક્ષમ કરો."
+    "message": "શોધ શરૂ કરવા માટે કોઈ સર્ચ એન્જિન ચાલુ કરો."
   },
   "settings_enableContextEngine": {
-    "message": "મેનૂમાં શોધ આદેશ ઉમેરવા માટે શોધ એન્જિનને સક્ષમ કરો."
+    "message": "રાઇટ-ક્લિક મેનૂમાં શોધનો વિકલ્પ ઉમેરવા માટે કોઈ સર્ચ એન્જિન ચાલુ કરો."
   },
   "settings_saving": {
     "message": "ફેરફારો સાચવી રહ્યાં છીએ…"

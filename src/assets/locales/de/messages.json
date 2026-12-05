@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Bewerte deine Erfahrung"
+    "message": "Erweiterung bewerten"
   },
   "feedback_oneStar": {
     "message": "Ein Stern"
@@ -17,7 +17,7 @@
     "message": "Bewertungsanfrage schließen"
   },
   "feedback_openError": {
-    "message": "Die Seite konnte nicht geöffnet werden. Wählen Sie einen Stern, um es erneut zu versuchen."
+    "message": "Die Seite konnte nicht geöffnet werden. Wähle einen Stern, um es erneut zu versuchen."
   },
   "feedback_opening": {
     "message": "Seite wird geöffnet…"
@@ -26,7 +26,7 @@
     "message": "Auswahl wird gespeichert…"
   },
   "feedback_saveError": {
-    "message": "Ihre Auswahl konnte nicht gespeichert werden. Versuchen Sie es erneut."
+    "message": "Deine Bewertung konnte nicht gespeichert werden. Versuche es erneut."
   },
   "feedback_sendFeedback": {
     "message": "Privates Feedback senden"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ bittet Sie um Zugang zu überprüfen. Füllen Sie die Überprüfung in der Tab aus und versuchen Sie es dann erneut.",
+    "message": "Schließe die Überprüfung im Tab von $ENGINE$ ab und starte die Suche erneut.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Melden Sie sich in $ENGINE$ in seinem Registertast, dann versuchen Sie die Bildsuche erneut.",
+    "message": "Melde dich im Tab von $ENGINE$ an und suche erneut nach dem Bild.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ verweigert den Zugriff auf seine Suche. Überprüfen Sie den Tab \"Anbieter\" für Details.",
+    "message": "$ENGINE$ hat den Zugriff auf die Suchseite verweigert. Weitere Informationen findest du im Tab des Anbieters.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Keine Suchmaschine entspricht dem Filter."
   },
   "settings_enableEngine": {
-    "message": "Ein Suchmaschinen starten."
+    "message": "Aktiviere eine Suchmaschine, um die Suche zu starten."
   },
   "settings_enableContextEngine": {
-    "message": "Ein Suchmaschinen kann einen Suchbefehl in das Menü hinzufügen."
+    "message": "Aktiviere eine Suchmaschine, damit du über das Rechtsklickmenü suchen kannst."
   },
   "settings_saving": {
     "message": "Änderungen werden gespeichert…"

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Dijeli statistiku korištenja"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statistika uključuje tražilice koje koristite, jezik sučelja i ocjene zvjezdicama koje dajete."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Za prijenos ove slike $ENGINE$ traži prelazak na viši paket.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Prijavite se za pretraživanje"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Otvori $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Prijavite se na ovoj stranici pa na bočnoj ploči odaberite „$ACTION$“.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Prijavite se za uključivanje"
+  },
+  "panel_aiOpenButton": {
+    "message": "Otvori"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Dovršite prijavu na kartici usluge $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Prijava nije dovršena. Odaberite ovu tražilicu za ponovni pokušaj."
+  },
+  "panel_aiSearchSent": {
+    "message": "Pretraga je poslana tražilici $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Kartica usluge $ENGINE$ zatvorena je. Prije nove pretrage provjerite postoji li rezultat.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Prijavite se u $ENGINE$ na njegovoj kartici. Zatim desnom tipkom miša kliknite na sliku i ponovno pretražite pomoću $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

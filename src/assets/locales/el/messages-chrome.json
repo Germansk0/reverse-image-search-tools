@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Κοινοποίηση στατιστικών χρήσης"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Περιλαμβάνονται οι μηχανές αναζήτησης που χρησιμοποιείτε, η γλώσσα εμφάνισης και οι αξιολογήσεις σας με αστέρια."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Το $ENGINE$ ζητά αναβάθμιση του προγράμματός σας για τη μεταφόρτωση αυτής της εικόνας.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Συνδεθείτε για αναζήτηση"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Άνοιγμα του $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Συνδεθείτε σε αυτή τη σελίδα και επιλέξτε «$ACTION$» στο πλαϊνό πλαίσιο.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Συνδεθείτε για ενεργοποίηση"
+  },
+  "panel_aiOpenButton": {
+    "message": "Άνοιγμα"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Ολοκληρώστε τη σύνδεση στην καρτέλα της υπηρεσίας $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Η σύνδεση δεν ολοκληρώθηκε. Επιλέξτε αυτή τη μηχανή αναζήτησης για να δοκιμάσετε ξανά."
+  },
+  "panel_aiSearchSent": {
+    "message": "Η αναζήτηση στάλθηκε στο $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Η καρτέλα του $ENGINE$ έκλεισε. Ελέγξτε αν υπάρχει αποτέλεσμα πριν ξεκινήσετε νέα αναζήτηση.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Συνδεθείτε στο $ENGINE$ στην καρτέλα του και έπειτα κάντε δεξί κλικ στην εικόνα και αναζητήστε την ξανά με το $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

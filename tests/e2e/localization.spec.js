@@ -3,9 +3,12 @@ import {expect, fixtureOrigin, imageBytes, test} from './extension.js';
 import {selectCaptureArea} from './native-panel.js';
 
 const locales = ['am', 'ar', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el', 'en', 'es', 'es_419', 'et', 'fa', 'fi', 'fil', 'fr', 'gu', 'hi', 'hr', 'hu', 'id', 'it', 'iw', 'ja', 'kn', 'ko', 'lt', 'lv', 'ml', 'mr', 'ms', 'nl', 'no', 'pl', 'pt_BR', 'pt_PT', 'ro', 'ru', 'sk', 'sl', 'sr', 'sv', 'sw', 'ta', 'te', 'th', 'tr', 'uk', 'vi', 'zh_CN', 'zh_TW'];
-const catalogs = Object.fromEntries(await Promise.all(locales.map(async locale => [
-  locale, JSON.parse(await readFile(new URL(`../../src/assets/locales/${locale}/messages.json`, import.meta.url)))
-])));
+const catalogs = Object.fromEntries(await Promise.all(locales.map(async locale => {
+  const root = new URL(`../../src/assets/locales/${locale}/`, import.meta.url);
+  const shared = JSON.parse(await readFile(new URL('messages.json', root)));
+  const chrome = JSON.parse(await readFile(new URL('messages-chrome.json', root)));
+  return [locale, {...shared, ...chrome}];
+})));
 
 // Test browser-language mode independently of the test machine's language.
 async function localizedPage(extension, locale, viewport) {
@@ -67,6 +70,10 @@ for (let start = 0; start < locales.length; start += 6) {
       await expect(settings.getByRole('heading', {name: catalog.ui_settings.message, level: 1, exact: true})).toBeVisible();
       const language = settings.getByRole('combobox', {name: catalog.settings_interfaceLanguage.message});
       await expect(language).toHaveValue(locale);
+      const sharing = settings.getByRole('checkbox', {name: catalog.settings_shareUsageStatistics.message, exact: true});
+      await expect(sharing).toHaveAccessibleDescription(catalog.settings_shareUsageStatisticsHelp.message);
+      await settings.getByRole('button', {name: catalog.settings_addEngines.message, exact: true}).click();
+      await expect(settings.locator('[data-engine="claude"] input[type="checkbox"]')).toHaveAccessibleDescription(catalog.settings_signInToEnable.message);
       await expect(language).toHaveAccessibleDescription(catalog.settings_interfaceLanguageHelp.message);
       await expect(settings.getByRole('link', {name: catalog.feedback_writeReview.message})).toBeVisible();
       await settings.locator('#setting-appTheme').selectOption('dark');
@@ -79,20 +86,10 @@ for (let start = 0; start < locales.length; start += 6) {
 }
 
 test('Arabic rating controls follow the visual keyboard direction', async ({extension}, testInfo) => {
-  const day = 24 * 60 * 60 * 1000;
-  await extension.worker.evaluate(({day}) => chrome.storage.local.set({
+  await extension.worker.evaluate(() => chrome.storage.local.set({
     interfaceLanguage: 'ar',
-    feedbackPromptState: {
-      searchCount: 5,
-      firstSearchAt: Date.now() - 8 * day,
-      firstSearchDay: '2026-11-1',
-      usedOnMultipleDays: true,
-      submissionIds: [],
-      impressionCount: 0,
-      lastPromptAt: 0,
-      dismissed: false
-    }
-  }), {day});
+    feedbackPromptState: {successfulSearches: 3}
+  }));
   const panel = await extension.context.newPage();
   await panel.setViewportSize({width: 290, height: 680});
   await panel.goto(extension.url('sidepanel'));
@@ -163,6 +160,7 @@ test('choosing a language updates open pages and right-click commands and surviv
   await followsBrowser.goto(extension.url('options'));
   await followsBrowser.locator('#setting-interfaceLanguage').selectOption('auto');
   await expect(followsBrowser.getByRole('heading', {name: catalogs.fr.ui_settings.message, level: 1})).toBeVisible();
+  await expect(followsBrowser.getByRole('checkbox', {name: catalogs.fr.settings_shareUsageStatistics.message})).toHaveAccessibleDescription(catalogs.fr.settings_shareUsageStatisticsHelp.message);
   await expect(followsBrowser.locator('html')).toHaveAttribute('dir', 'ltr');
   await expect.poll(() => extension.readOptions('interfaceLanguage')).toEqual({interfaceLanguage: 'auto'});
 });

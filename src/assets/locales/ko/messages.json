@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "사용 경험을 평가해 주세요"
+    "message": "이 확장 프로그램 평가하기"
   },
   "feedback_oneStar": {
     "message": "별 하나"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$은 접근을 확인해달라고 요청하고 있습니다. 그 탭에 체크를 완료하고 필요하다면 다시 시도하십시오.",
+    "message": "$ENGINE$ 탭에서 인증을 마친 후 다시 검색하세요.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "$ENGINE$에 로그인하고 다시 이미지 검색을 시도해보세요.",
+    "message": "$ENGINE$ 탭에서 로그인한 후 이미지를 다시 검색하세요.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$은 검색 페이지에 접속을 거부했습니다. 자세한 사항은 공급자 탭을 확인하세요.",
+    "message": "$ENGINE$ 검색 페이지에 대한 접근이 거부되었습니다. 자세한 내용은 해당 탭에서 확인하세요.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "필터에 일치하는 검색 엔진이 없습니다."
   },
   "settings_enableEngine": {
-    "message": "엔진이 검색을 시작할 수 있게 해"
+    "message": "검색을 시작하려면 검색 엔진을 하나 이상 켜세요."
   },
   "settings_enableContextEngine": {
-    "message": "검색 엔진을 활성화하여 메뉴에 검색 명령을 추가하십시오."
+    "message": "검색 엔진을 켜면 마우스 오른쪽 버튼 메뉴에 검색 옵션이 추가됩니다."
   },
   "settings_saving": {
     "message": "변경사항 저장 중…"

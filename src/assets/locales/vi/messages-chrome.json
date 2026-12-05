@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Chia sẻ số liệu sử dụng"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Số liệu này gồm các công cụ tìm kiếm bạn dùng, ngôn ngữ hiển thị và số sao bạn đánh giá."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ yêu cầu nâng cấp gói để tải ảnh này lên.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Đăng nhập để tìm kiếm"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Mở $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Đăng nhập trên trang này, sau đó chọn “$ACTION$” trong bảng điều khiển bên.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Đăng nhập để bật"
+  },
+  "panel_aiOpenButton": {
+    "message": "Mở"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Hoàn tất đăng nhập trong thẻ $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Chưa đăng nhập xong. Chọn công cụ tìm kiếm này để thử lại."
+  },
+  "panel_aiSearchSent": {
+    "message": "Đã gửi yêu cầu tìm kiếm đến $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Thẻ $ENGINE$ đã đóng. Hãy xem có kết quả chưa trước khi bắt đầu tìm kiếm mới.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Đăng nhập vào $ENGINE$ trong thẻ của dịch vụ. Sau đó nhấp chuột phải vào hình ảnh và tìm lại bằng $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

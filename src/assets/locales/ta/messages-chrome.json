@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "பயன்பாட்டுப் புள்ளிவிவரங்களைப் பகிர்"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "நீங்கள் பயன்படுத்தும் தேடுபொறிகள், இடைமுக மொழி மற்றும் நீங்கள் அளிக்கும் நட்சத்திர மதிப்பீடுகள் இதில் அடங்கும்."
+  },
+  "error_engineUploadRestricted": {
+    "message": "இந்தப் படத்தைப் பதிவேற்ற உங்கள் திட்டத்தை மேம்படுத்துமாறு $ENGINE$ கேட்கிறது.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "தேடுவதற்கு உள்நுழையவும்"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ திறக்கவும்",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "இந்தப் பக்கத்தில் உள்நுழைந்து, பக்கவாட்டுப் பலகத்தில் “$ACTION$” என்பதைத் தேர்ந்தெடுக்கவும்.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "இயக்க உள்நுழையவும்"
+  },
+  "panel_aiOpenButton": {
+    "message": "திறக்கவும்"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ தாவலில் உள்நுழைவை முடிக்கவும்.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "உள்நுழைவு முடிவடையவில்லை. மீண்டும் முயல இந்தத் தேடுபொறியைத் தேர்ந்தெடுக்கவும்."
+  },
+  "panel_aiSearchSent": {
+    "message": "தேடல் $ENGINES$ சேவைக்கு அனுப்பப்பட்டது.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ தாவல் மூடப்பட்டது. புதிய தேடலைத் தொடங்கும் முன் முடிவு கிடைத்துள்ளதா எனப் பார்க்கவும்.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ தாவலில் உள்நுழையவும். பிறகு படத்தின் மீது வலது கிளிக் செய்து $ENGINE$ மூலம் மீண்டும் தேடவும்.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

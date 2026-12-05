@@ -56,15 +56,18 @@ import {getScriptFunction} from 'utils/scripts';
 import {searchGoogleImages, searchPinterest} from 'utils/engines';
 import registry from 'utils/registry';
 import {optionKeys, engines, chromeMobileUA, chromeDesktopUA} from 'utils/data';
+import {aiChatUrls, isAiChatDestination, isAiChatEngine, isAiSignInPage, supportsAiSignInRecovery} from 'utils/aiProviders';
 import {targetEnv, mv3, releaseBuild} from 'utils/config';
 import {releaseEngines} from 'utils/releaseEngines';
 import {createFeedbackController} from 'utils/feedback';
 import {prepareInterfaceLanguage} from 'utils/localization';
+import {trackFeedbackRating, trackSearchFailure, trackSearchUsage} from 'utils/usageStatistics';
 
 const queue = new Queue({concurrency: 1});
 const feedback = createFeedbackController({
   storage,
-  openTab: properties => browser.tabs.create(properties)
+  openTab: properties => browser.tabs.create(properties),
+  reportRating: (score, options) => trackFeedbackRating(score, options).catch(() => {})
 });
 
 async function addContentRequestListener({
@@ -822,9 +825,6 @@ async function getTabUrl(session, search, image, taskId) {
 }
 
 async function initSearch(session, images) {
-  if (targetEnv === 'chrome' && session.feedbackSubmissionId && !browser.extension.inIncognitoContext) {
-    feedback.recordSearch(session.feedbackSubmissionId).catch(() => {});
-  }
   if (['chrome', 'opera'].includes(targetEnv)) {
     checkSearchEngineAccess();
   }
@@ -836,18 +836,25 @@ async function initSearch(session, images) {
   const tab = await browser.tabs.get(session.sourceTabId);
   session.sourceTabIndex = tab.index;
   session.sourceWindowId = tab.windowId;
+  if (tab.incognito) delete session.feedbackSubmissionId;
 
   const summary = {openedCount: 0, failed: [], unsupported: []};
   const resultTabs = [];
+  const openedEngines = targetEnv === 'chrome' && tab.incognito === false ? new Set() : null;
   let firstBatchItem = true;
-  for (const image of images) {
-    const result = await searchImage(session, image, firstBatchItem);
+  for (const [index, image] of images.entries()) {
+    const panelAttempt = session.panelAiAttempts?.[index];
+    const result = await searchImage(session, image, firstBatchItem, openedEngines, panelAttempt);
     summary.openedCount += result.openedCount;
     summary.failed.push(...result.failed);
     summary.unsupported.push(...result.unsupported);
     resultTabs.push(...result.tabs);
+    if (result.aiLaunches?.length) {
+      (summary.aiLaunches ??= []).push(...result.aiLaunches);
+    }
     firstBatchItem = false;
   }
+  if (openedEngines?.size) trackSearchUsage(session, openedEngines).catch(() => {});
 
   if (resultTabs.length > 1 && resultTabs.length === summary.openedCount &&
       resultTabs.every(resultTab => resultTab.windowId === tab.windowId) &&
@@ -866,7 +873,7 @@ async function initSearch(session, images) {
   return summary;
 }
 
-async function searchImage(session, image, firstBatchItem = true) {
+async function searchImage(session, image, firstBatchItem = true, openedEngines, panelAttempt) {
   let tabActive = firstBatchItem;
 
   tabActive = !session.options.tabInBackgound && tabActive;
@@ -880,6 +887,11 @@ async function searchImage(session, image, firstBatchItem = true) {
     item => !supportedEngines.includes(item)
   );
   const result = {openedCount: 0, failed: [], unsupported: unsupportedEngines, tabs: []};
+  function reportFailure(engine, stage) {
+    result.failed.push(engine);
+    if (openedEngines) trackSearchFailure(engine, stage).catch(() => {});
+  }
+
   if (unsupportedEngines.length && !session.inlineFeedback) {
     await showNotification({
       messageId: 'error_invalidSearchMethod',
@@ -917,7 +929,7 @@ async function searchImage(session, image, firstBatchItem = true) {
   // Other engines can still use the original image.
   let runnableSearches = searches.filter(item => {
     if (item.isAltImage && !altImageId) {
-      result.failed.push(item.engine);
+      reportFailure(item.engine, 'prepare');
       return false;
     }
     return true;
@@ -939,7 +951,7 @@ async function searchImage(session, image, firstBatchItem = true) {
     }
     if (!imageId) {
       const unavailable = new Set(receiptSearches);
-      result.failed.push(...receiptSearches.map(item => item.engine));
+      for (const search of receiptSearches) reportFailure(search.engine, 'prepare');
       runnableSearches = runnableSearches.filter(item => !unavailable.has(item));
     }
   }
@@ -958,12 +970,17 @@ async function searchImage(session, image, firstBatchItem = true) {
     }
 
     try {
-      const tab = await searchEngine(session, search, img, imgId, tabActive);
+      const tracked = panelAttempt && supportsAiSignInRecovery(search.engine) ? panelAttempt : undefined;
+      const tab = await searchEngine(session, search, img, imgId, tabActive, tracked);
       result.openedCount += 1;
+      openedEngines?.add(search.engine);
       if (Number.isInteger(tab?.id)) result.tabs.push(tab);
+      if (tracked && Number.isInteger(tab?.id)) {
+        (result.aiLaunches ??= []).push({engine: search.engine, index: tracked.index, tabId: tab.id});
+      }
     } catch (error) {
       console.error(`Could not open search for ${search.engine}`, error);
-      result.failed.push(search.engine);
+      reportFailure(search.engine, 'launch');
       continue;
     }
 
@@ -987,7 +1004,7 @@ async function searchImage(session, image, firstBatchItem = true) {
   return result;
 }
 
-async function searchEngine(session, search, image, imageId, tabActive) {
+async function searchEngine(session, search, image, imageId, tabActive, panelAttempt) {
   let taskId;
   let tabSetupDataId;
 
@@ -995,7 +1012,7 @@ async function searchEngine(session, search, image, imageId, tabActive) {
     tabSetupDataId = uuidv4();
 
     taskId = await registry.addStorageItem(
-      {session, search, imageId, tabSetupDataId},
+      {session, search, imageId, tabSetupDataId, panelAttempt},
       {
         receipts: {expected: 1, received: 0},
         expiryTime: 10.0,
@@ -1030,6 +1047,10 @@ async function searchEngine(session, search, image, imageId, tabActive) {
     tabUrl: beaconToken ? getNewTabUrl(beaconToken) : tabUrl,
     keepHistory: false
   };
+
+  if (!search.sendsReceipt && session.feedbackSubmissionId) {
+    storageItem.feedbackSubmissionId = session.feedbackSubmissionId;
+  }
 
   if (tabSetupData.steps.length) {
     storageItem.tabSetupData = tabSetupData;
@@ -1359,7 +1380,25 @@ function onActionButtonClick(tab) {
   return queue.add(() => openSearchWorkspace(tab));
 }
 
-async function submitPanelSearch({images, imageUrl, searchModeOverride, selectedEngines, sourceTabId}) {
+async function sendPanelAiOutcome({engine, panelAttempt, tabId, errorId, stage, submitting}) {
+  if (!panelAttempt || !supportsAiSignInRecovery(engine) || !Number.isInteger(tabId)) return false;
+  return browser.runtime.sendMessage({
+    id: 'panelAiOutcome', engine, panelAttempt, tabId, errorId, stage, submitting
+  }).catch(() => false);
+}
+
+function isAiProviderSender(engine, sender) {
+  return supportsAiSignInRecovery(engine) && sender.frameId === 0 &&
+    sender.url && new URL(sender.url).origin === new URL(aiChatUrls[engine]).origin;
+}
+
+function getSignInErrorId(engine, fromContextMenu) {
+  return targetEnv === 'chrome' && fromContextMenu && isAiChatEngine(engine)
+    ? 'error_engineSignInContext'
+    : 'error_engineSignIn';
+}
+
+async function submitPanelSearch({images, imageUrl, searchModeOverride, selectedEngines, sourceTabId, imageSource, panelAttemptId, imageIndexes, feedbackSubmissionId}) {
   const rejected = {accepted: false, openedCount: 0, failed: [], unsupported: []};
   const input = searchModeOverride === 'browse' ? images : searchModeOverride === 'url' && imageUrl
     ? {imageUrl}
@@ -1373,12 +1412,22 @@ async function submitPanelSearch({images, imageUrl, searchModeOverride, selected
     searchMode: searchModeOverride,
     sourceTabId: tab.id,
     sourceTabIndex: tab.index,
+    imageSource: searchModeOverride === 'url' ? 'image_url'
+      : ['capture', 'clipboard_image'].includes(imageSource) ? imageSource : 'upload',
     inlineFeedback: true
   });
   const enabled = new Set(await getEnabledEngines(session.options));
   session.engines = [...new Set(selectedEngines)].filter(item => enabled.has(item));
   if (!session.engines.length) return rejected;
 
+  if (typeof panelAttemptId === 'string' && targetEnv === 'chrome') {
+    session.feedbackSubmissionId = feedbackSubmissionId || panelAttemptId;
+    const count = Array.isArray(input) ? input.length : 1;
+    session.panelAiAttempts = Array.from({length: count}, (_, index) => ({
+      id: panelAttemptId,
+      index: imageIndexes?.[index] ?? index
+    }));
+  }
   const summary = await initSearch(session, input);
   return {accepted: summary.openedCount > 0, ...summary};
 }
@@ -1468,15 +1517,22 @@ async function setMessagePort(id, port) {
 }
 
 async function processMessage(request, sender) {
+  if (request.id === 'searchHandoffComplete') {
+    if (targetEnv === 'chrome' && sender.id === browser.runtime.id && sender.frameId === 0 &&
+        sender.tab?.incognito === false && typeof request.submissionId === 'string') {
+      await feedback.recordSearch(request.submissionId).catch(() => {});
+    }
+    return;
+  }
   if (request.id?.startsWith('feedback')) {
     const panelUrl = browser.runtime.getURL('/src/sidepanel/index.html');
-    if (targetEnv !== 'chrome' || browser.extension.inIncognitoContext ||
+    if (targetEnv !== 'chrome' || browser.extension.inIncognitoContext || sender.tab?.incognito ||
         sender.url?.split('?')[0] !== panelUrl) return false;
     try {
       if (request.id === 'feedbackPromptStatus') return await feedback.status();
       if (request.id === 'feedbackPromptClaim') return await feedback.claim();
-      if (request.id === 'feedbackDismiss') return await feedback.dismiss(request.permanent === true);
-      if (request.id === 'feedbackRate') return await feedback.rate(request.score);
+      if (request.id === 'feedbackDismiss') return await feedback.dismiss();
+      if (request.id === 'feedbackRate') return await feedback.rate(request.score, {preview: request.preview === true});
     } catch {
       return false;
     }
@@ -1527,7 +1583,10 @@ async function processMessage(request, sender) {
     }
   } else if (request.id === 'panelSearchSubmit') {
     try {
-      return await submitPanelSearch(request);
+      const panelAttemptId = request.panelAttemptId &&
+        sender.url?.split('?')[0] === browser.runtime.getURL('/src/sidepanel/index.html')
+        ? request.panelAttemptId : undefined;
+      return await submitPanelSearch({...request, panelAttemptId});
     } catch (error) {
       console.error('Could not start search', error);
       return {accepted: false};
@@ -1605,12 +1664,29 @@ async function processMessage(request, sender) {
     const imageDataUrl = imageBlob && (await blobToDataUrl(imageBlob));
     return Promise.resolve(imageDataUrl);
   } else if (request.id === 'notification') {
+    if (targetEnv === 'chrome' && sender.tab?.incognito === false &&
+        Object.hasOwn(engines, request.engine) && request.stage) {
+      trackSearchFailure(request.engine, request.stage).catch(() => {});
+    }
+    if (request.panelAttempt && isAiProviderSender(request.engine, sender)) {
+      await sendPanelAiOutcome({
+        engine: request.engine,
+        panelAttempt: request.panelAttempt,
+        tabId: sender.tab?.id,
+        errorId: request.messageId,
+        stage: request.stage
+      });
+      return;
+    }
     let message = request.message;
     if (request.engine && request.messageId) {
       await prepareInterfaceLanguage();
-      message = request.messageId === 'error_invalidImageSize'
+      const errorId = request.messageId === 'error_engineSignIn'
+        ? getSignInErrorId(request.engine, request.fromContextMenu)
+        : request.messageId;
+      message = errorId === 'error_invalidImageSize'
         ? getLargeImageMessage(request.engine, request.maxSize)
-        : getText(request.messageId, getText(`engineName_${request.engine}`));
+        : getText(errorId, getText(`engineName_${request.engine}`));
     }
     await showNotification({
       message,
@@ -1618,6 +1694,13 @@ async function processMessage(request, sender) {
       title: request.title,
       type: request.type
     });
+  } else if (['aiSearchSubmitting', 'aiSearchSubmitted'].includes(request.id)) {
+    if (isAiProviderSender(request.engine, sender)) {
+      await sendPanelAiOutcome({
+        engine: request.engine, panelAttempt: request.panelAttempt, tabId: sender.tab?.id,
+        submitting: request.id === 'aiSearchSubmitting'
+      });
+    }
   } else if (request.id === 'routeMessage') {
     const routedMessage = request.message;
     if (request.setSenderTabId) {
@@ -1668,30 +1751,51 @@ async function processMessage(request, sender) {
       const task = await registry.getStorageItem({storageId: taskIndex.taskId});
       if (task?.search.isExec && engines[task.search.engine] &&
           getAvailableEngines([task.search.engine]).length) {
-        if (task.search.engine === 'chatgpt') {
+        const {engine} = task.search;
+        if (isAiChatEngine(engine)) {
           if (sender.frameId !== 0 || !await registry.deleteTaskRegistryItem({
             taskId: taskIndex.taskId, tabId: sender.tab.id
           })) return;
           // Claim the destination document once, even across a reload or worker restart.
-          const destination = new URL(sender.url);
-          const freshChat = destination.origin === 'https://chatgpt.com' && destination.pathname === '/';
+          const freshChat = isAiChatDestination(engine, sender.url);
           if (freshChat && sender.documentId) {
             try {
-              await execEngine(sender.tab.id, task.search.engine, taskIndex.taskId, sender.documentId);
+              await execEngine(sender.tab.id, engine, taskIndex.taskId, sender.documentId);
               return;
             } catch {
               // The destination may have closed or navigated before injection.
             }
           }
+          // A login redirect can finish while the original document is being claimed.
+          const currentTab = supportsAiSignInRecovery(engine) && await browser.tabs.get(sender.tab.id).catch(() => null);
+          const signIn = isAiSignInPage(engine, sender.url) ||
+            isAiSignInPage(engine, currentTab?.url) || (engine === 'chatgpt' && !freshChat);
+          const stage = signIn ? 'access' : 'handoff';
+          const errorId = signIn ? getSignInErrorId(engine, task.session.sessionOrigin === 'context') : 'error_engine';
+          if (targetEnv === 'chrome' && sender.tab.incognito === false) {
+            trackSearchFailure(engine, stage).catch(() => {});
+          }
           for (const storageId of [taskIndex.taskId, task.imageId, task.tabSetupDataId]) {
             await registry.saveStorageItemReceipt({storageId});
           }
+          if (task.panelAttempt) {
+            await sendPanelAiOutcome({
+              engine, panelAttempt: task.panelAttempt, tabId: sender.tab.id, errorId, stage
+            });
+            return;
+          }
+          await prepareInterfaceLanguage();
           await showNotification({
-            message: getText(freshChat ? 'error_engine' : 'error_engineSignIn', 'ChatGPT'),
-            type: 'chatgptError'
+            message: getText(errorId, getText(`engineName_${engine}`)),
+            type: `${engine}Error`
           });
         } else {
-          execEngine(sender.tab.id, task.search.engine, taskIndex.taskId);
+          execEngine(sender.tab.id, engine, taskIndex.taskId).catch(error => {
+            console.warn('Could not run the search engine', error);
+            if (targetEnv === 'chrome' && sender.tab.incognito === false) {
+              trackSearchFailure(engine, 'handoff').catch(() => {});
+            }
+          });
         }
       }
     }
@@ -1824,6 +1928,7 @@ async function configureExtensionPages({reason} = {}) {
 
 async function onInstall(details) {
   if (['install', 'update'].includes(details.reason)) {
+    const installedAt = Date.now();
     const {install} = await setup({event: 'install'});
     // Reloading an unpacked extension can report an install with existing storage.
     const freshInstall = details.reason === 'install' && install;
@@ -1852,6 +1957,9 @@ async function onInstall(details) {
         searchDefaults.searchAllEnginesContextMenu = 'sub';
         searchDefaults.viewImageContextMenu = true;
         searchDefaults.shareImageContextMenu = false;
+        if (!browser.extension.inIncognitoContext) {
+          searchDefaults.pendingFirstSearchInstalledAt = installedAt;
+        }
       }
       await storage.set(searchDefaults);
     }

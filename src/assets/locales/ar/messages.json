@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "قيّم تجربتك"
+    "message": "قيّم هذه الإضافة"
   },
   "feedback_oneStar": {
     "message": "نجمة واحدة"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ يطلب منك التحقق من الوصول إكمال التحقق في علامة التبويب، ثم حاول مرة أخرى إذا لزم الأمر.",
+    "message": "أكمل التحقّق في علامة تبويب $ENGINE$، ثم أعد البحث.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "تسجيل الدخول إلى $ENGINE$ في علامته التبويب، ثم حاول البحث عن الصورة مرة أخرى.",
+    "message": "سجّل الدخول في علامة تبويب $ENGINE$، ثم ابحث عن الصورة مجددًا.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ رفض الوصول إلى صفحتها البحثية تحقق من علامة التبويب المزود للتفاصيل.",
+    "message": "رفض $ENGINE$ الوصول إلى صفحة البحث. افتح علامة تبويبه للاطّلاع على التفاصيل.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "لا توجد محركات تطابق عامل التصفية."
   },
   "settings_enableEngine": {
-    "message": "تمكين المحرك من البدء في البحث"
+    "message": "فعّل محرك بحث لبدء البحث."
   },
   "settings_enableContextEngine": {
-    "message": "تمكين محرك البحث لإضافة أمر بحث إلى القائمة."
+    "message": "فعّل محرك بحث لإضافة خيار البحث إلى قائمة النقر بزر الفأرة الأيمن."
   },
   "settings_saving": {
     "message": "جارٍ حفظ التغييرات…"

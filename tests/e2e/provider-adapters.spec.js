@@ -1,4 +1,4 @@
-import {expect, imageBytes, imageUrl, test} from './extension.js';
+import {collectProviderNotices, expect, imageBytes, imageUrl, test} from './extension.js';
 
 async function searchWithUpload(extension, engine) {
   await extension.worker.evaluate(async engine => {
@@ -31,21 +31,6 @@ async function searchWithUpload(extension, engine) {
   );
   expect(result).toMatchObject({accepted: true, openedCount: 1});
   return resultOpened;
-}
-
-async function collectProviderNotices(extension) {
-  await extension.worker.evaluate(() => {
-    self.providerNotices = [];
-    const apis = new Set([chrome.notifications, globalThis.browser?.notifications].filter(Boolean));
-    for (const api of apis) {
-      const create = api.create.bind(api);
-      api.create = function (id, options, callback) {
-        self.providerNotices.push(options.message);
-        return callback ? create(id, options, callback) : create(id, options);
-      };
-    }
-  });
-  return () => extension.worker.evaluate(() => self.providerNotices);
 }
 
 test('Pinterest requests more pins and can retry and continue without duplicates', async ({
@@ -271,13 +256,13 @@ test('provider verification and account gates explain why a search stopped', asy
       'dreamstime',
       'https://www.dreamstime.com/**',
       '<title>Dreamstime is loading ...</title>',
-      /Dreamstime needs you to verify access/
+      /verification in the Dreamstime tab/
     ],
     [
       'kagi',
       'https://kagi.com/**',
       '<title>Verification</title>',
-      /Kagi needs you to verify access/
+      /verification in the Kagi tab/
     ],
     [
       'freepik',
@@ -289,7 +274,7 @@ test('provider verification and account gates explain why a search stopped', asy
       'icons8',
       'https://icons8.com/**',
       '<title>Just a moment...</title>',
-      /Icons8 needs you to verify access/
+      /verification in the Icons8 tab/
     ],
     [
       'unsplash',
@@ -301,7 +286,7 @@ test('provider verification and account gates explain why a search stopped', asy
       'vcg',
       'https://vcg.com/**',
       '<title>安全验证</title>',
-      /VCG needs you to verify access/
+      /verification in the VCG tab/
     ],
     [
       'lexica',

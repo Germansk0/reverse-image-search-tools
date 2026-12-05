@@ -64,7 +64,9 @@
       "20251203085001_add_yandexhost",
       "20261112000000_group_chrome_context_menu",
       "20261112000001_remove_lenso",
-      "20261202000000_add_chatgpt"
+      "20261202000000_add_chatgpt",
+      "20261205000000_add_ai_chat_engines",
+      "20261205000001_verify_ai_activation"
     ],
     "session": [
       "20240514122825_initial_version"

@@ -14,6 +14,7 @@ import {
   isMobile
 } from 'utils/common';
 import {targetEnv} from 'utils/config';
+import {reportSearchHandoff} from 'utils/feedback';
 import {chromeSbiSrc} from 'utils/data';
 
 function getValidHostname({validHostnames = null} = {}) {
@@ -67,12 +68,15 @@ async function unsetUserAgent(storageIds) {
   });
 }
 
-function showEngineError({errorId, engine, maxSize}) {
+function showEngineError({errorId, engine, maxSize, stage, panelAttempt, fromContextMenu}) {
   browser.runtime.sendMessage({
     id: 'notification',
     messageId: errorId,
     engine,
     maxSize,
+    stage,
+    panelAttempt,
+    fromContextMenu,
     type: `${engine}Error`
   });
 }
@@ -81,7 +85,7 @@ function uploadCallback(xhr, callback, engine) {
   try {
     callback(xhr);
   } catch (err) {
-    showEngineError({errorId: 'error_engine', engine});
+    showEngineError({errorId: 'error_engine', engine, stage: 'upload'});
 
     console.log(err.toString());
     throw err;
@@ -124,7 +128,7 @@ async function initSearch(
   if (engineAccess) {
     const access = await engineAccess();
     if (typeof access === 'string') {
-      showEngineError({errorId: access, engine});
+      showEngineError({errorId: access, engine, stage: 'access'});
       return;
     }
     if (!access) return;
@@ -138,6 +142,7 @@ async function initSearch(
 
   if (task) {
     const storageIds = [taskId, task.imageId, task.tabSetupDataId];
+    let stage = 'prepare';
 
     try {
       let image = await sendLargeMessage({
@@ -158,24 +163,43 @@ async function initSearch(
           await waitForCanvasAccess({engine});
         }
 
-        await searchFn({
+        stage = 'handoff';
+        const handedOff = await searchFn({
           session: task.session,
           search: task.search,
           image,
-          storageIds
+          storageIds,
+          beforeSubmit: task.panelAttempt && (() => browser.runtime.sendMessage({
+            id: 'aiSearchSubmitting',
+            engine,
+            panelAttempt: task.panelAttempt
+          }))
         });
+        if (handedOff !== false) reportSearchHandoff(task.session.feedbackSubmissionId);
+        if (task.panelAttempt) {
+          await browser.runtime.sendMessage({
+            id: 'aiSearchSubmitted',
+            engine,
+            panelAttempt: task.panelAttempt
+          }).catch(() => {});
+        }
       } else {
         await sendReceipt(storageIds);
 
-        showEngineError({errorId: 'error_sessionExpiredEngine', engine});
+        showEngineError({errorId: 'error_sessionExpiredEngine', engine, stage, panelAttempt: task.panelAttempt});
       }
     } catch (err) {
       await sendReceipt(storageIds);
 
-      const params = {engine};
+      const params = {engine, stage, panelAttempt: task.panelAttempt};
       if (err.name === 'EngineError') {
         params.errorId = err.message;
         params.maxSize = err.maxSize;
+        if (err.stage) params.stage = err.stage;
+        if (err.message === 'error_engineSignIn') {
+          params.stage = 'access';
+          params.fromContextMenu = task.session.sessionOrigin === 'context';
+        }
       } else {
         params.errorId = 'error_engine';
       }
@@ -186,7 +210,7 @@ async function initSearch(
       throw err;
     }
   } else {
-    showEngineError({errorId: 'error_sessionExpiredEngine', engine});
+    showEngineError({errorId: 'error_sessionExpiredEngine', engine, stage: 'prepare'});
   }
 }
 
@@ -272,10 +296,11 @@ async function searchPinterest({image, bookmark} = {}) {
 }
 
 class EngineError extends Error {
-  constructor(errorId, {maxSize} = {}) {
+  constructor(errorId, {maxSize, stage} = {}) {
     super(errorId);
     this.name = 'EngineError';
     this.maxSize = maxSize;
+    this.stage = stage;
   }
 }
 

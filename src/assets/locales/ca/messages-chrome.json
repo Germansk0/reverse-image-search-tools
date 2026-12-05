@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Comparteix les estadístiques d’ús"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Inclou els cercadors que fas servir, l’idioma de la interfície i les valoracions amb estrelles que envies."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ et demana que milloris el pla per pujar aquesta imatge.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Inicia la sessió per cercar"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Obre $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Inicia la sessió en aquesta pàgina i selecciona «$ACTION$» al tauler lateral.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Inicia la sessió per activar-lo"
+  },
+  "panel_aiOpenButton": {
+    "message": "Obre"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Acaba d’iniciar la sessió a la pestanya de $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "No s’ha completat l’inici de sessió. Selecciona aquest cercador per tornar-ho a provar."
+  },
+  "panel_aiSearchSent": {
+    "message": "S’ha enviat la cerca a $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "S’ha tancat la pestanya de $ENGINE$. Comprova si hi ha cap resultat abans de fer una cerca nova.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Inicia la sessió a $ENGINE$ a la seva pestanya. Després, fes clic amb el botó dret a la imatge i torna a cercar amb $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

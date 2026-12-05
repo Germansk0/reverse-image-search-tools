@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Jaa käyttötilastoja"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Tilastoihin sisältyvät käyttämäsi hakukoneet, käyttöliittymän kieli ja antamasi tähtiarviot."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ pyytää vaihtamaan kattavampaan tilaukseen tämän kuvan lataamiseksi.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Kirjaudu sisään hakua varten"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Avaa $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Kirjaudu sisään tällä sivulla ja valitse sivupaneelista ”$ACTION$”.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Ota käyttöön kirjautumalla"
+  },
+  "panel_aiOpenButton": {
+    "message": "Avaa"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Viimeistele kirjautuminen palvelun $ENGINE$ välilehdellä.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Kirjautuminen jäi kesken. Yritä uudelleen valitsemalla tämä hakukone."
+  },
+  "panel_aiSearchSent": {
+    "message": "Haku lähetettiin palveluun $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Palvelun $ENGINE$ välilehti suljettiin. Tarkista ennen uutta hakua, löytyikö tulosta.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Kirjaudu palveluun $ENGINE$ sen välilehdellä. Napsauta sitten kuvaa hiiren kakkospainikkeella ja hae uudelleen palvelulla $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Делиться статистикой использования"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "В статистику входят используемые поисковые системы, язык интерфейса и ваши оценки в звёздах."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Для загрузки этого изображения $ENGINE$ просит перейти на более высокий тариф.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Войдите, чтобы выполнить поиск"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Открыть $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Войдите в аккаунт на этой странице, затем нажмите «$ACTION$» на боковой панели.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Войдите, чтобы включить"
+  },
+  "panel_aiOpenButton": {
+    "message": "Открыть"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Завершите вход на вкладке $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Вход не завершён. Выберите эту поисковую систему, чтобы повторить попытку."
+  },
+  "panel_aiSearchSent": {
+    "message": "Поисковый запрос отправлен в $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Вкладка $ENGINE$ закрылась. Проверьте, есть ли результат, прежде чем начинать новый поиск.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Войдите в $ENGINE$ на вкладке сервиса. Затем щёлкните изображение правой кнопкой мыши и повторите поиск в $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

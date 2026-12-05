@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Shiriki takwimu za matumizi"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Takwimu hizi zinajumuisha injini za utafutaji unazotumia, lugha ya kiolesura na ukadiriaji wako wa nyota."
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ inakuomba uboreshe mpango wako ili kupakia picha hii.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Ingia ili utafute"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Fungua $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Ingia katika akaunti yako kwenye ukurasa huu, kisha uchague “$ACTION$” kwenye kidirisha cha pembeni.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Ingia ili kuwezesha"
+  },
+  "panel_aiOpenButton": {
+    "message": "Fungua"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Kamilisha kuingia katika akaunti yako kwenye kichupo cha $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Bado hujaingia. Chagua injini hii ya utafutaji ili ujaribu tena."
+  },
+  "panel_aiSearchSent": {
+    "message": "Utafutaji umetumwa kwa $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Kichupo cha $ENGINE$ kimefungwa. Angalia kama kuna matokeo kabla ya kuanzisha utafutaji mpya.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Ingia katika $ENGINE$ kwenye kichupo chake. Kisha bofya kulia picha na utafute tena ukitumia $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

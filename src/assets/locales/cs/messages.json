@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "Ohodnoťte svou zkušenost"
+    "message": "Ohodnoťte toto rozšíření"
   },
   "feedback_oneStar": {
-    "message": "Jedna hvězda."
+    "message": "Jedna hvězda"
   },
   "feedback_stars": {
     "message": "Hodnocení $COUNT$ z 5",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ vás žádá, abyste ověřili přístup. Vyplňte kontrolu v jeho tabuľce a pak to zkusit znovu, pokud je to nutné.",
+    "message": "Dokončete ověření na kartě služby $ENGINE$ a zopakujte vyhledávání.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Vstupte do položky $ENGINE$ a zkuste znovu vyhledávání obrázků.",
+    "message": "Přihlaste se na kartě služby $ENGINE$ a vyhledejte obrázek znovu.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ odmítl přístup na stránku vyhledávání. Pro podrobnosti si přečtěte tabku poskytovatele.",
+    "message": "Služba $ENGINE$ odepřela přístup k vyhledávání. Podrobnosti najdete na její kartě.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Filtru neodpovídá žádný vyhledávač."
   },
   "settings_enableEngine": {
-    "message": "Umožněte motoru, aby začal hledat."
+    "message": "Chcete-li začít hledat, zapněte některý vyhledávač."
   },
   "settings_enableContextEngine": {
-    "message": "Vypnout vyhledávač přidat do menu příkaz k vyhledávání."
+    "message": "Zapnutím vyhledávače přidáte možnost hledání do nabídky po kliknutí pravým tlačítkem."
   },
   "settings_saving": {
     "message": "Ukládání změn…"

@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Nilai pengalaman anda"
+    "message": "Nilaikan sambungan ini"
   },
   "feedback_oneStar": {
     "message": "Satu bintang"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ meminta anda untuk mengesahkan akses. Lengkapkan cek di tabnya, kemudian cuba lagi jika perlu.",
+    "message": "Lengkapkan pengesahan dalam tab $ENGINE$, kemudian cuba cari semula.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Masuk ke $ENGINE$ di tabnya, kemudian cuba lagi cari gambar.",
+    "message": "Log masuk dalam tab $ENGINE$, kemudian cari imej itu semula.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ menolak akses ke laman cariannya. Periksa tab pembekal untuk butiran.",
+    "message": "$ENGINE$ menyekat akses ke halaman cariannya. Buka tab perkhidmatan itu untuk butiran lanjut.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Tiada enjin carian yang sepadan dengan penapis."
   },
   "settings_enableEngine": {
-    "message": "Membolehkan enjin untuk mula mencari."
+    "message": "Aktifkan enjin carian untuk mula mencari."
   },
   "settings_enableContextEngine": {
-    "message": "Membolehkan enjin carian untuk menambah arahan carian ke menu."
+    "message": "Aktifkan enjin carian untuk menambah pilihan carian pada menu klik kanan."
   },
   "settings_saving": {
     "message": "Menyimpan perubahan…"

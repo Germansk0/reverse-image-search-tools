@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Nutzungsstatistiken teilen"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Dazu gehören die verwendeten Suchmaschinen, die Anzeigesprache und deine Sternebewertungen."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Für das Hochladen dieses Bildes verlangt $ENGINE$ einen höheren Tarif.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Zum Suchen anmelden"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ öffnen",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Melde dich auf dieser Seite an und wähle dann „$ACTION$“ in der Seitenleiste.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Zum Aktivieren anmelden"
+  },
+  "panel_aiOpenButton": {
+    "message": "Öffnen"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Schließe die Anmeldung im Tab von $ENGINE$ ab.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Die Anmeldung wurde nicht abgeschlossen. Wähle diese Suchmaschine aus, um es erneut zu versuchen."
+  },
+  "panel_aiSearchSent": {
+    "message": "Die Suche wurde an $ENGINES$ gesendet.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Der Tab von $ENGINE$ wurde geschlossen. Prüfe, ob es ein Ergebnis gibt, bevor du erneut suchst.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Melde dich im Tab von $ENGINE$ an. Klicke dann mit der rechten Maustaste auf das Bild und wähle erneut die Suche mit $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

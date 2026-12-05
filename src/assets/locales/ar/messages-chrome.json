@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "مشاركة إحصاءات الاستخدام"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "تشمل الإحصاءات محركات البحث التي تستخدمها ولغة العرض وتقييماتك بالنجوم."
+  },
+  "error_engineUploadRestricted": {
+    "message": "يطلب $ENGINE$ ترقية باقتك لرفع هذه الصورة.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "سجّل الدخول للبحث"
+  },
+  "panel_aiOpenEngine": {
+    "message": "افتح $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "سجّل الدخول في هذه الصفحة، ثم اختر «$ACTION$» في اللوحة الجانبية.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "سجّل الدخول للتفعيل"
+  },
+  "panel_aiOpenButton": {
+    "message": "افتح"
+  },
+  "settings_finishAiSignIn": {
+    "message": "أكمل تسجيل الدخول في علامة تبويب $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "لم يكتمل تسجيل الدخول. اختر محرك البحث هذا للمحاولة مجددًا."
+  },
+  "panel_aiSearchSent": {
+    "message": "أُرسل البحث إلى $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "أُغلقت علامة تبويب $ENGINE$. تحقّق من وجود نتيجة قبل بدء بحث جديد.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "سجّل الدخول إلى $ENGINE$ في علامة التبويب الخاصة به، ثم انقر بزر الماوس الأيمن على الصورة وابحث باستخدام $ENGINE$ مرة أخرى.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

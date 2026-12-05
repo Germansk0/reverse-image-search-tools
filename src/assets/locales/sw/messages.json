@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Kadiria matumizi yako"
+    "message": "Kadiria kiendelezi hiki"
   },
   "feedback_oneStar": {
     "message": "Nyota moja"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ inakuuliza kuthibitisha ufikiaji. Timiza ukaguzi katika kichupo chake, kisha ujaribu tena ikiwa ni lazima.",
+    "message": "Kamilisha uthibitishaji kwenye kichupo cha $ENGINE$, kisha ujaribu kutafuta tena.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Ingia katika $ENGINE$ katika tab yake, kisha jaribu tena kutafuta picha.",
+    "message": "Ingia katika akaunti yako kwenye kichupo cha $ENGINE$, kisha utafute picha tena.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ alikataa kupata ukurasa wake wa utafutaji. Angalia tab ya mtoa huduma kwa maelezo.",
+    "message": "$ENGINE$ imezuia ufikiaji wa ukurasa wake wa utafutaji. Fungua kichupo chake kwa maelezo zaidi.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Hakuna injini inayolingana na kichujio."
   },
   "settings_enableEngine": {
-    "message": "Weka injini ya kuanza kutafuta."
+    "message": "Washa injini ya utafutaji ili uanze kutafuta."
   },
   "settings_enableContextEngine": {
-    "message": "Kuwezesha search engine kuongeza amri ya utafutaji kwenye orodha."
+    "message": "Washa injini ya utafutaji ili kuongeza chaguo la kutafuta kwenye menyu ya kubofya kulia."
   },
   "settings_saving": {
     "message": "Inahifadhi mabadiliko…"

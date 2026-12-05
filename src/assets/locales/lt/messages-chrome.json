@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Bendrinti naudojimo statistiką"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Statistika apima naudojamas paieškos sistemas, sąsajos kalbą ir jūsų įvertinimus žvaigždutėmis."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Norint įkelti šį vaizdą, $ENGINE$ prašo pereiti prie aukštesnio lygio plano.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Prisijunkite, kad galėtumėte ieškoti"
+  },
+  "panel_aiOpenEngine": {
+    "message": "Atidaryti $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Prisijunkite šiame puslapyje ir šoniniame skydelyje pasirinkite „$ACTION$“.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Prisijunkite, kad įjungtumėte"
+  },
+  "panel_aiOpenButton": {
+    "message": "Atidaryti"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Užbaikite prisijungimą paslaugos „$ENGINE$“ skirtuke.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Prisijungti nepavyko. Pasirinkite šią paieškos sistemą ir bandykite dar kartą."
+  },
+  "panel_aiSearchSent": {
+    "message": "Paieška išsiųsta į $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "„$ENGINE$“ skirtukas uždarytas. Prieš pradėdami naują paiešką patikrinkite, ar yra rezultatas.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Prisijunkite prie „$ENGINE$“ jos skirtuke. Tada dešiniuoju pelės mygtuku spustelėkite vaizdą ir vėl ieškokite naudodami „$ENGINE$“.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "分享使用統計資料"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "統計資料包含您使用的搜尋引擎、介面語言和您給的星等評分。"
+  },
+  "error_engineUploadRestricted": {
+    "message": "$ENGINE$ 要求升級方案才能上傳這張圖片。",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "登入後搜尋"
+  },
+  "panel_aiOpenEngine": {
+    "message": "開啟 $ENGINE$",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "請在此頁面登入，然後在側邊面板選取「$ACTION$」。",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "登入以啟用"
+  },
+  "panel_aiOpenButton": {
+    "message": "開啟"
+  },
+  "settings_finishAiSignIn": {
+    "message": "請在 $ENGINE$ 分頁完成登入。",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "登入未完成。請選取這個搜尋引擎再試一次。"
+  },
+  "panel_aiSearchSent": {
+    "message": "已將搜尋要求傳送至 $ENGINES$。",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$ 的分頁已關閉。開始新的搜尋前，請先查看是否已有結果。",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "請在 $ENGINE$ 的分頁登入，然後在圖片上按一下滑鼠右鍵，再次使用 $ENGINE$ 搜尋。",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

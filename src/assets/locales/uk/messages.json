@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Оцініть свій досвід"
+    "message": "Оцініть розширення"
   },
   "feedback_oneStar": {
     "message": "Одна зірка"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1240,7 +1267,7 @@
     "message": "Sogou не вдалося завантажити зображення за цим посиланням. Спробуйте завантажити файл зображення."
   },
   "error_engine": {
-    "message": "Не вдалося знайти зображення через $ENGINE$.",
+    "message": "Не вдалося виконати пошук за зображенням у $ENGINE$.",
     "description": "Error message.",
     "placeholders": {
       "engine": {
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ просить вас перевірити доступ. Завершити перевірку в її кнопці, а потім спробувати знову, якщо потрібно.",
+    "message": "Пройдіть перевірку на вкладці $ENGINE$ і повторіть пошук.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Підвідайте на $ENGINE$ у його вкладці, а потім спробуйте пошук зображення.",
+    "message": "Увійдіть в обліковий запис на вкладці $ENGINE$ і повторіть пошук за зображенням.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ відмовив доступу до його пошукової сторінки. Проверяйте вкладку провайдера для деталей.",
+    "message": "Сервіс $ENGINE$ відхилив запит на доступ до сторінки пошуку. Докладніше — на вкладці сервісу.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Жодна пошукова система не відповідає фільтру."
   },
   "settings_enableEngine": {
-    "message": "Знайдіть пошуковий механізм."
+    "message": "Увімкніть пошукову систему, щоб почати пошук."
   },
   "settings_enableContextEngine": {
-    "message": "Подібніть пошукову систему, щоб додати команду пошуку до меню."
+    "message": "Увімкніть пошукову систему, щоб додати команду пошуку до контекстного меню."
   },
   "settings_saving": {
     "message": "Збереження змін…"

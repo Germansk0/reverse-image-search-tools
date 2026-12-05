@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "ನಿಮ್ಮ ಅನುಭವವನ್ನು ರೇಟ್ ಮಾಡಿ"
+    "message": "ಈ ವಿಸ್ತರಣೆಗೆ ರೇಟಿಂಗ್ ನೀಡಿ"
   },
   "feedback_oneStar": {
     "message": "ಒಂದು ನಕ್ಷತ್ರ"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ ಪ್ರವೇಶವನ್ನು ಪರಿಶೀಲಿಸಲು ನಿಮ್ಮನ್ನು ಕೇಳುತ್ತಿದೆ. ಅದರ ಟ್ಯಾಬ್ನಲ್ಲಿ ಚೆಕ್ ಮಾಡಿ, ಅಗತ್ಯವಿದ್ದರೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "message": "$ENGINE$ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳಿಸಿ, ನಂತರ ಮತ್ತೆ ಹುಡುಕಿ.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "ಅದರ ಟ್ಯಾಬ್ನಲ್ಲಿ $ENGINE$ ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ಚಿತ್ರ ಹುಡುಕಾಟವನ್ನು ಪುನರಾವರ್ತಿಸಿ.",
+    "message": "$ENGINE$ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ಚಿತ್ರವನ್ನು ಮತ್ತೆ ಹುಡುಕಿ.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ ತನ್ನ ಹುಡುಕಾಟ ಪುಟಕ್ಕೆ ಪ್ರವೇಶವನ್ನು ನಿರಾಕರಿಸಿದೆ. ವಿವರಗಳಿಗಾಗಿ ಪೂರೈಕೆದಾರರ ಟ್ಯಾಬ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "message": "$ENGINE$ ತನ್ನ ಹುಡುಕಾಟ ಪುಟಕ್ಕೆ ಪ್ರವೇಶ ನಿರಾಕರಿಸಿದೆ. ವಿವರಗಳಿಗಾಗಿ ಅದರ ಟ್ಯಾಬ್ ನೋಡಿ.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "ಫಿಲ್ಟರ್‌ಗೆ ಹೊಂದುವ ಹುಡುಕಾಟ ಎಂಜಿನ್ ಇಲ್ಲ."
   },
   "settings_enableEngine": {
-    "message": "ಹುಡುಕಾಟವನ್ನು ಆರಂಭಿಸಲು ಎಂಜಿನ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ."
+    "message": "ಹುಡುಕಲು ಪ್ರಾರಂಭಿಸಲು ಒಂದು ಹುಡುಕಾಟ ಎಂಜಿನ್ ಆನ್ ಮಾಡಿ."
   },
   "settings_enableContextEngine": {
-    "message": "ಮೆನುಗೆ ಹುಡುಕಾಟ ಆಜ್ಞೆಯನ್ನು ಸೇರಿಸಲು ಹುಡುಕಾಡು ಎಂಜಿನ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ."
+    "message": "ಬಲ ಕ್ಲಿಕ್ ಮೆನುಗೆ ಹುಡುಕಾಟದ ಆಯ್ಕೆಯನ್ನು ಸೇರಿಸಲು ಹುಡುಕಾಟ ಎಂಜಿನ್ ಆನ್ ಮಾಡಿ."
   },
   "settings_saving": {
     "message": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತಿದೆ…"

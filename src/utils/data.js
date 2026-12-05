@@ -1,3 +1,5 @@
+import {aiChatUrls} from './aiProviders';
+
 const optionKeys = [
   'engines',
   'disabledEngines',
@@ -63,10 +65,12 @@ const engines = {
       isExec: true
     }
   },
-  chatgpt: {
-    image: {target: 'https://chatgpt.com/', isExec: true},
-    url: {target: 'https://chatgpt.com/', isExec: true}
-  },
+  ...Object.fromEntries(
+    Object.entries(aiChatUrls).map(([engine, target]) => [
+      engine,
+      {image: {target, isExec: true}, url: {target, isExec: true}}
+    ])
+  ),
   sogou: {
     url: {
       target: 'https://pic.sogou.com/',
@@ -646,6 +650,9 @@ const gifEngineSupport = [
 
 const maxImageUploadSize = {
   chatgpt: {ui: 20 * 1024 * 1024},
+  gemini: {ui: 100 * 1024 * 1024},
+  claude: {ui: 500 * 1024 * 1024},
+  perplexity: {ui: 25 * 1024 * 1024},
   bing: {api: 600 * 1024, ui: 20 * 1024 * 1024},
   yandex: {api: 5 * 1024 * 1024, ui: Infinity},
   baidu: {ui: Infinity},

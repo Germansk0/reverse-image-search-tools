@@ -50,6 +50,7 @@ import {App, IconButton} from 'vueton';
 
 import {validateUrl, sendLargeMessage, showPage} from 'utils/app';
 import {getText} from 'utils/uiLocale';
+import {reportSearchHandoff} from 'utils/feedback';
 import {
   prepareImageForUpload,
   searchGoogleImages,
@@ -170,6 +171,7 @@ export default {
         }
         this.searchPending = false;
         this.resultsLoaded = true;
+        reportSearchHandoff(session.feedbackSubmissionId);
       } else if (this.engine === 'googleImages') {
         let tabUrl;
         if (this.$env.isSafari && this.$env.isMobile) {
@@ -192,6 +194,7 @@ export default {
 
         if (validateUrl(tabUrl)) {
           window.location.replace(tabUrl);
+          reportSearchHandoff(session.feedbackSubmissionId);
         }
       }
     },

@@ -115,7 +115,7 @@ export const test = base.extend({
           await page.setViewportSize(viewport);
           await page.goto(`${origin}/src/sidepanel/index.html`);
           await expect(
-            page.getByRole('heading', {name: 'Find matching images'})
+            page.locator('main h1').filter({hasText: 'Find matching images'})
           ).toBeVisible();
           return page;
         },
@@ -144,5 +144,31 @@ export const test = base.extend({
     }
   }
 });
+
+const endpoint = 'https://gateway.umami.is/api/send';
+
+export async function observeUmami(extension) {
+  const searches = [];
+  await extension.context.route(endpoint, async route => {
+    searches.push(route.request());
+    await route.fulfill({status: 200, json: {}});
+  });
+  return searches;
+}
+
+export async function collectProviderNotices(extension) {
+  await extension.worker.evaluate(() => {
+    self.providerNotices = [];
+    const apis = new Set([chrome.notifications, globalThis.browser?.notifications].filter(Boolean));
+    for (const api of apis) {
+      const create = api.create.bind(api);
+      api.create = function (id, options, callback) {
+        self.providerNotices.push(options.message);
+        return callback ? create(id, options, callback) : create(id, options);
+      };
+    }
+  });
+  return () => extension.worker.evaluate(() => self.providerNotices);
+}
 
 export {expect};

@@ -1,9 +1,9 @@
 {
   "feedback_question": {
-    "message": "Beoordeel je ervaring"
+    "message": "Beoordeel deze extensie"
   },
   "feedback_oneStar": {
-    "message": "Een ster."
+    "message": "Een ster"
   },
   "feedback_stars": {
     "message": "$COUNT$ sterren",
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ vraagt u om toegang te controleren. Voltooi de controle in het tabblad en probeer dan opnieuw indien nodig.",
+    "message": "Rond de verificatie af op het tabblad van $ENGINE$ en probeer de zoekopdracht opnieuw.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Log in op $ENGINE$ in het tabblad, en probeer de beeldzoek opnieuw.",
+    "message": "Log in op het tabblad van $ENGINE$ en zoek opnieuw naar de afbeelding.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ heeft de toegang tot zijn zoekpagina geweigerd. Controleer het tabblad provider voor details.",
+    "message": "$ENGINE$ heeft de toegang tot de zoekpagina geweigerd. Bekijk het tabblad van de dienst voor meer informatie.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Geen zoekmachines voldoen aan het filter."
   },
   "settings_enableEngine": {
-    "message": "Een motor starten met zoeken."
+    "message": "Schakel een zoekmachine in om te beginnen met zoeken."
   },
   "settings_enableContextEngine": {
-    "message": "Een zoekmachine in staat stellen een zoekopdracht toe te voegen aan het menu."
+    "message": "Schakel een zoekmachine in om een zoekoptie toe te voegen aan het rechtermuisknopmenu."
   },
   "settings_saving": {
     "message": "Wijzigingen opslaan…"

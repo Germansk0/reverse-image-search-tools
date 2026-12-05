@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "વપરાશના આંકડા શેર કરો"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "આમાં તમે વાપરતા સર્ચ એન્જિન, ઇન્ટરફેસની ભાષા અને તમે આપેલા સ્ટાર રેટિંગનો સમાવેશ થાય છે."
+  },
+  "error_engineUploadRestricted": {
+    "message": "આ છબી અપલોડ કરવા માટે $ENGINE$ તમારો પ્લાન અપગ્રેડ કરવાનું કહે છે.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "શોધવા માટે સાઇન ઇન કરો"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ ખોલો",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "આ પેજ પર સાઇન ઇન કરો, પછી બાજુની પૅનલમાં “$ACTION$” પસંદ કરો.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "ચાલુ કરવા માટે સાઇન ઇન કરો"
+  },
+  "panel_aiOpenButton": {
+    "message": "ખોલો"
+  },
+  "settings_finishAiSignIn": {
+    "message": "$ENGINE$ના ટૅબમાં સાઇન ઇન પૂરું કરો.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "સાઇન ઇન પૂરું થયું નથી. ફરી પ્રયાસ કરવા માટે આ શોધ એન્જિન પસંદ કરો."
+  },
+  "panel_aiSearchSent": {
+    "message": "શોધ $ENGINES$ પર મોકલવામાં આવી છે.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "$ENGINE$નું ટૅબ બંધ થયું. નવી શોધ શરૂ કરતાં પહેલાં કોઈ પરિણામ આવ્યું છે કે નહીં તે તપાસો.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "$ENGINE$ના ટૅબમાં સાઇન ઇન કરો. પછી છબી પર જમણું ક્લિક કરીને $ENGINE$ વડે ફરી શોધો.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

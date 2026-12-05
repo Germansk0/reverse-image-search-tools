@@ -1,12 +1,12 @@
 {
   "feedback_question": {
-    "message": "使い心地を評価"
+    "message": "この拡張機能を評価"
   },
   "feedback_oneStar": {
-    "message": "1つ星"
+    "message": "星1つ"
   },
   "feedback_stars": {
-    "message": "星 $COUNT$ つ",
+    "message": "星$COUNT$つ",
     "placeholders": {
       "count": {
         "content": "$1"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$はアクセス確認を要請している チェックを完了して必要に応じて再試してください.",
+    "message": "$ENGINE$ のタブで確認手続きを済ませてから、もう一度検索してください。",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "$ENGINE$にサインインして 画像検索を再試します",
+    "message": "$ENGINE$ のタブでログインしてから、もう一度画像を検索してください。",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$は検索ページへのアクセスを拒否した. 詳細については,プロバイダータブをチェックしてください.",
+    "message": "$ENGINE$ の検索ページへのアクセスが拒否されました。詳しくはサービスのタブをご確認ください。",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "条件に一致する検索エンジンがありません。"
   },
   "settings_enableEngine": {
-    "message": "検索を始めるエンジンに 力を入れます"
+    "message": "検索するには、検索エンジンを有効にしてください。"
   },
   "settings_enableContextEngine": {
-    "message": "検索エンジンをメニューに検索コマンドを追加できるようにします."
+    "message": "検索エンジンを有効にすると、右クリックメニューから検索できるようになります。"
   },
   "settings_saving": {
     "message": "変更を保存しています…"

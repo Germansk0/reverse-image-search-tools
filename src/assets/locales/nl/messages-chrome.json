@@ -1,0 +1,80 @@
+{
+  "settings_shareUsageStatistics": {
+    "message": "Gebruiksstatistieken delen"
+  },
+  "settings_shareUsageStatisticsHelp": {
+    "message": "Dit omvat de zoekmachines die je gebruikt, de weergavetaal en de sterbeoordelingen die je geeft."
+  },
+  "error_engineUploadRestricted": {
+    "message": "Voor het uploaden van deze afbeelding vraagt $ENGINE$ je om je abonnement te upgraden.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Perplexity"
+      }
+    }
+  },
+  "panel_aiSignInHeading": {
+    "message": "Log in om te zoeken"
+  },
+  "panel_aiOpenEngine": {
+    "message": "$ENGINE$ openen",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "panel_aiSignInHint": {
+    "message": "Log in op deze pagina en kies daarna ‘$ACTION$’ in het zijpaneel.",
+    "placeholders": {
+      "action": {
+        "content": "$1",
+        "example": "Retry"
+      }
+    }
+  },
+  "settings_signInToEnable": {
+    "message": "Log in om in te schakelen"
+  },
+  "panel_aiOpenButton": {
+    "message": "Openen"
+  },
+  "settings_finishAiSignIn": {
+    "message": "Rond het inloggen af op het tabblad van $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "settings_aiSignInIncomplete": {
+    "message": "Inloggen is niet voltooid. Selecteer deze zoekmachine om het opnieuw te proberen."
+  },
+  "panel_aiSearchSent": {
+    "message": "De zoekopdracht is verzonden naar $ENGINES$.",
+    "placeholders": {
+      "engines": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_aiTabClosed": {
+    "message": "Het tabblad van $ENGINE$ is gesloten. Kijk of er een resultaat is voordat je opnieuw zoekt.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "error_engineSignInContext": {
+    "message": "Log in op $ENGINE$ in het bijbehorende tabblad. Klik daarna met de rechtermuisknop op de afbeelding en zoek opnieuw met $ENGINE$.",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  }
+}

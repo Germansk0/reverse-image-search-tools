@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Đánh giá trải nghiệm của bạn"
+    "message": "Đánh giá tiện ích này"
   },
   "feedback_oneStar": {
     "message": "Một ngôi sao"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ yêu cầu bạn xác minh quyền truy cập. Hoàn thành kiểm tra trong thẻ của nó, sau đó thử lại nếu cần thiết.",
+    "message": "Hoàn tất bước xác minh trong thẻ $ENGINE$ rồi tìm lại.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Nhập vào $ENGINE$ trong tab của nó, sau đó thử lại tìm kiếm hình ảnh.",
+    "message": "Đăng nhập trong thẻ $ENGINE$ rồi tìm lại hình ảnh.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ đã từ chối truy cập vào trang tìm kiếm của nó. Kiểm tra tab cung cấp cho chi tiết.",
+    "message": "$ENGINE$ đã từ chối quyền truy cập vào trang tìm kiếm. Mở thẻ của dịch vụ để xem chi tiết.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Không có công cụ tìm kiếm nào khớp với bộ lọc."
   },
   "settings_enableEngine": {
-    "message": "Khả năng một động cơ bắt đầu tìm kiếm."
+    "message": "Bật một công cụ tìm kiếm để bắt đầu."
   },
   "settings_enableContextEngine": {
-    "message": "Khả năng công cụ tìm kiếm để thêm lệnh tìm kiếm vào menu."
+    "message": "Bật một công cụ tìm kiếm để thêm tùy chọn tìm kiếm vào trình đơn nhấp chuột phải."
   },
   "settings_saving": {
     "message": "Đang lưu thay đổi…"

@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "I-rate ang iyong karanasan"
+    "message": "I-rate ang extension na ito"
   },
   "feedback_oneStar": {
     "message": "Isang bituin"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ ay humihingi sa iyo upang suriin ang access. Mag-complete ng check sa tab nito, at pagkatapos ay subukan muli kung kinakailangan.",
+    "message": "Kumpletuhin ang verification sa tab ng $ENGINE$, pagkatapos ay subukang maghanap ulit.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Mag-sign in sa $ENGINE$ sa kanyang tab, at pagkatapos ay subukan muli ang paghahanap ng imahe.",
+    "message": "Mag-sign in sa tab ng $ENGINE$, pagkatapos ay hanapin ulit ang larawan.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ nag-iwan ng access sa kanyang page ng paghahanap. Suriin ang tab ng provider para sa mga detalye.",
+    "message": "Hinarang ng $ENGINE$ ang pag-access sa search page nito. Tingnan ang tab nito para sa mga detalye.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Walang search engine na tumutugma sa filter."
   },
   "settings_enableEngine": {
-    "message": "I-enable ang isang engine upang simulan ang paghahanap."
+    "message": "Mag-enable ng search engine para makapagsimulang maghanap."
   },
   "settings_enableContextEngine": {
-    "message": "I-enable ang isang search engine upang magdagdag ng isang search command sa menu."
+    "message": "Mag-enable ng search engine para maidagdag ang paghahanap sa right-click menu."
   },
   "settings_saving": {
     "message": "Sine-save ang mga pagbabago…"

@@ -1,6 +1,6 @@
 {
   "feedback_question": {
-    "message": "Vurder opplevelsen din"
+    "message": "Vurder utvidelsen"
   },
   "feedback_oneStar": {
     "message": "En stjerne"
@@ -69,6 +69,15 @@
   },
   "engineName_chatgpt": {
     "message": "ChatGPT"
+  },
+  "engineName_gemini": {
+    "message": "Gemini"
+  },
+  "engineName_claude": {
+    "message": "Claude"
+  },
+  "engineName_perplexity": {
+    "message": "Perplexity"
   },
   "engineName_sogou": {
     "message": "Sogou",
@@ -274,6 +283,15 @@
   },
   "menuItemTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "menuItemTitle_gemini": {
+    "message": "Gemini"
+  },
+  "menuItemTitle_claude": {
+    "message": "Claude"
+  },
+  "menuItemTitle_perplexity": {
+    "message": "Perplexity"
   },
   "menuItemTitle_sogou": {
     "message": "Sogou",
@@ -495,6 +513,15 @@
   },
   "optionTitle_chatgpt": {
     "message": "ChatGPT"
+  },
+  "optionTitle_gemini": {
+    "message": "Gemini"
+  },
+  "optionTitle_claude": {
+    "message": "Claude"
+  },
+  "optionTitle_perplexity": {
+    "message": "Perplexity"
   },
   "optionTitle_sogou": {
     "message": "Sogou Images",
@@ -1250,7 +1277,7 @@
     }
   },
   "error_engineVerification": {
-    "message": "$ENGINE$ ber deg om å verifisere tilgang. Fullfør sjekken i fliken, og prøv igjen om nødvendig.",
+    "message": "Fullfør bekreftelsen i fanen til $ENGINE$, og prøv søket på nytt.",
     "description": "Message when a search provider requires verification.",
     "placeholders": {
       "engine": {
@@ -1260,7 +1287,7 @@
     }
   },
   "error_engineSignIn": {
-    "message": "Logg inn på $ENGINE$ i fliken, og prøv deretter å søke etter bildet.",
+    "message": "Logg inn i fanen til $ENGINE$, og søk etter bildet på nytt.",
     "description": "Message when a search provider requires sign-in.",
     "placeholders": {
       "engine": {
@@ -1270,7 +1297,7 @@
     }
   },
   "error_engineAccessDenied": {
-    "message": "$ENGINE$ nektet tilgang til søkesiden. Sjekk på leverandør- tab for detaljer.",
+    "message": "$ENGINE$ avviste tilgangen til søkesiden. Åpne fanen til tjenesten for mer informasjon.",
     "description": "Message when a search provider denies access.",
     "placeholders": {
       "engine": {
@@ -1622,10 +1649,10 @@
     "message": "Ingen søkemotorer samsvarer med filteret."
   },
   "settings_enableEngine": {
-    "message": "La en motor begynne å søke."
+    "message": "Slå på en søkemotor for å begynne å søke."
   },
   "settings_enableContextEngine": {
-    "message": "Aktiver en søkemotor for å legge til en søk kommando til menyen."
+    "message": "Slå på en søkemotor for å legge til et søkevalg i høyreklikkmenyen."
   },
   "settings_saving": {
     "message": "Lagrer endringer…"
