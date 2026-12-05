@@ -1,5 +1,6 @@
 import {expect, fixtureOrigin, imageBytes, imageUrl, observeUmami, test} from './extension.js';
 import {selectCaptureArea} from './native-panel.js';
+import release from '../../package.json' with {type: 'json'};
 
 async function search(panel) {
   await panel.getByRole('button', {name: /Search by image|Search with \d+ images/}).click();
@@ -131,7 +132,7 @@ test('all five search sources send one search event with each opened engine', as
           source: sources[index],
           entry_point: rightClick ? 'right_click' : 'side_panel',
           language,
-          version: '2.2.0',
+          version: release.version,
           engine: rightClick ? ['tineye'] : ['bing', 'tineye'],
           ...(index === 0 ? {first_search_within_24h: true} : {})
         }
