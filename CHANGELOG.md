@@ -3,6 +3,7 @@
 ## 2.3.1
 
 - Moved the skipped-file warning beneath the filename so the search and confirmation controls stay visible in short Chrome side panels.
+- Adjusted the compact preview and bulk-search confirmation so longer translations fit alongside the feedback link.
 
 ## 2.3.0
 
