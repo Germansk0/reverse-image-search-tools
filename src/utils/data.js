@@ -35,7 +35,8 @@ const engines = {
       target:
         'https://www.bing.com/images/search?q=imgurl:{imgUrl}&view=detailv2' +
         '&iss=sbi&FORM=IRSBIQ&redirecturl=https%3A%2F%2Fwww.bing.com' +
-        '%2Fimages%2Fdiscover%3Fform%3DHDRSC2#enterInsights'
+        '%2Fimages%2Fdiscover%3Fform%3DHDRSC2#enterInsights',
+      uploadFromChromeContextMenu: true
     },
     image: {
       target: 'https://www.bing.com/images',

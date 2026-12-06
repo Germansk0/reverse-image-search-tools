@@ -1,6 +1,38 @@
-import {expect, fixtureOrigin, imageUrl, test} from './extension.js';
+import {expect, fixtureOrigin, imageBytes, imageUrl, test} from './extension.js';
 
-async function clickAllEngines(extension, source, parsePage) {
+const bingUploader = 'https://www.bing.com/images';
+
+async function stubBingUploader(context) {
+  await context.route(bingUploader, route => route.fulfill({
+    contentType: 'text/html',
+    body: `<button id="sb_sbi">Search using an image</button>
+           <h1 hidden>Visual Search results</h1>
+           <script>
+             document.querySelector('#sb_sbi').addEventListener('click', () => {
+               const input = document.createElement('input');
+               input.type = 'file';
+               input.id = 'sb_fileinput';
+               input.addEventListener('change', async () => {
+                 const file = input.files[0];
+                 if (!file) return;
+                 document.body.dataset.bytes = [...new Uint8Array(await file.arrayBuffer())].join(',');
+                 document.querySelector('h1').hidden = false;
+               });
+               document.body.append(input);
+             });
+           </script>`
+  }));
+}
+
+async function expectBingResults(context) {
+  const pages = () => context.pages().filter(page => page.url() === bingUploader);
+  await expect.poll(() => pages().length).toBe(1);
+  const [results] = pages();
+  await expect(results.getByRole('heading', {name: 'Visual Search results'})).toBeVisible({timeout: 12000});
+  await expect(results.locator('body')).toHaveAttribute('data-bytes', [...imageBytes].join(','));
+}
+
+async function clickSearchCommand(extension, source, parsePage, engine = 'allEngines') {
   await source.bringToFront();
   if (parsePage) {
     await source
@@ -10,12 +42,12 @@ async function clickAllEngines(extension, source, parsePage) {
   }
 
   return extension.worker.evaluate(
-    async ({sourceUrl, imageUrl}) => {
+    async ({sourceUrl, imageUrl, engine}) => {
       const [tab] = await chrome.tabs.query({url: sourceUrl});
       // Exercise the registered production handler with Chrome's event dispatch.
       chrome.contextMenus.onClicked.dispatch(
         {
-          menuItemId: 'search_allEngines_1',
+          menuItemId: `search_${engine}_1`,
           mediaType: 'image',
           srcUrl: imageUrl,
           pageUrl: sourceUrl,
@@ -25,7 +57,7 @@ async function clickAllEngines(extension, source, parsePage) {
       );
       return {id: tab.id, windowId: tab.windowId};
     },
-    {sourceUrl: source.url(), imageUrl}
+    {sourceUrl: source.url(), imageUrl, engine}
   );
 }
 
@@ -37,10 +69,19 @@ async function resultTabs(extension) {
   );
 }
 
+test('the Bing right-click command uploads the selected image and renders results', async ({extension}) => {
+  await stubBingUploader(extension.context);
+  const source = await extension.context.newPage();
+  await source.goto(fixtureOrigin);
+  await clickSearchCommand(extension, source, true, 'bing');
+  await expectBingResults(extension.context);
+});
+
 for (const parsePage of [false, true]) {
   test(`right-click searches create separate groups with ${parsePage ? 'page parsing' : 'direct image URLs'}`, async ({
     extension
   }) => {
+    await stubBingUploader(extension.context);
     await extension.worker.evaluate(
       options => chrome.storage.local.set(options),
       {
@@ -54,7 +95,7 @@ for (const parsePage of [false, true]) {
     );
     const source = await extension.context.newPage();
     await source.goto(`${fixtureOrigin}/`);
-    const sourceTab = await clickAllEngines(extension, source, parsePage);
+    const sourceTab = await clickSearchCommand(extension, source, parsePage);
 
     await expect
       .poll(async () => {
@@ -66,12 +107,13 @@ for (const parsePage of [false, true]) {
         );
       })
       .toBe(true);
+    await expectBingResults(extension.context);
     const first = await resultTabs(extension);
     expect(first.every(tab => tab.windowId === sourceTab.windowId)).toBe(true);
     const firstIds = first.map(tab => tab.id);
     const firstGroupId = first[0].groupId;
 
-    await clickAllEngines(extension, source, parsePage);
+    await clickSearchCommand(extension, source, parsePage);
     await expect
       .poll(async () => {
         const tabs = await resultTabs(extension);

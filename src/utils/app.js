@@ -83,7 +83,7 @@ async function getSupportedEngines(image, engines, searchMode) {
   return supportedEngines;
 }
 
-async function getSearches(image, targetEngines, searchMode) {
+async function getSearches(image, targetEngines, {searchMode, sessionOrigin}) {
   const searches = [];
   for (const engine of targetEngines) {
     const isAltImage = !imageTypeSupport(image.imageType, engine);
@@ -95,11 +95,16 @@ async function getSearches(image, targetEngines, searchMode) {
     ))
       ? 'image'
       : 'url';
-    const isExec = engines[engine][assetType].isExec;
-    const isTaskId = engines[engine][assetType].isTaskId;
+    const config = engines[engine][assetType];
+    // Keep the URL input, but use the provider's uploader from Chrome's menu.
+    const {target, isExec, isTaskId} = targetEnv === 'chrome' &&
+      sessionOrigin === 'context' && config.uploadFromChromeContextMenu
+      ? engines[engine].image
+      : config;
     searches.push({
       engine,
       assetType,
+      target,
       isExec,
       isTaskId,
       isAltImage,
