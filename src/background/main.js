@@ -795,13 +795,13 @@ async function hideContentSelectionPointer(tabId) {
 
 async function getTabUrl(session, search, image, taskId) {
   const engine = search.engine;
-  let tabUrl = engines[engine][search.assetType].target;
+  let tabUrl = search.target;
 
   if (search.isTaskId) {
     tabUrl = tabUrl.replace('{id}', taskId);
   }
 
-  if (search.assetType === 'url') {
+  if (search.assetType === 'url' && tabUrl.includes('{imgUrl}')) {
     let imgUrl = image.imageUrl;
     if (engine !== 'ascii2d') {
       imgUrl = encodeURIComponent(imgUrl);
@@ -899,11 +899,7 @@ async function searchImage(session, image, firstBatchItem = true, openedEngines,
     }).catch(() => {});
   }
 
-  const searches = await getSearches(
-    image,
-    supportedEngines,
-    session.searchMode
-  );
+  const searches = await getSearches(image, supportedEngines, session);
 
   const altReceiptSearches = searches.filter(item => item.isAltImage);
 

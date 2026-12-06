@@ -1,5 +1,13 @@
 import {findNode, isMobile, runOnce} from 'utils/common';
 import {
+  dataToImage,
+  fetchImageFromBackgroundScript,
+  getDataFromImageUrl,
+  processImage,
+  validateUrl
+} from 'utils/app';
+import {
+  EngineError,
   initSearch,
   prepareImageForUpload,
   setFileInputData,
@@ -8,8 +16,19 @@ import {
 
 const engine = 'bing';
 
-async function search({session, search, image, storageIds} = {}) {
+async function search({image, storageIds} = {}) {
   const mobile = await isMobile();
+
+  if (!image.imageDataUrl) {
+    const url = image.imageUrl;
+    const blob = validateUrl(url) && await fetchImageFromBackgroundScript(url);
+    const file = blob && await dataToImage({blob, name: getDataFromImageUrl(url).name});
+    image = file && await processImage(file);
+
+    if (!image) {
+      throw new EngineError('error_imageNotFound', {stage: 'prepare'});
+    }
+  }
 
   image = await prepareImageForUpload({
     image,
