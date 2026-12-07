@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.3
+
+- Removed legacy Internet Explorer fallback code from the Chrome package and made the bundled JavaScript readable for Chrome Web Store review.
+
 ## 2.3.2
 
 - Fixed Chrome's Bing right-click handoff so the individual Bing command and Search all engines submit the selected image to Visual Search.
