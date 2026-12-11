@@ -14,24 +14,37 @@ jobs:
     name: Chrome unit and browser tests
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    env:
+      RIST_QA_REPORT_DIR: test-results/qa-input
     steps:
       - name: Check out code
+        id: checkout
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           persist-credentials: 'false'
       - name: Set up Node.js
+        id: node
         uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
         with:
           node-version-file: '.nvmrc'
       - name: Install dependencies
+        id: dependencies
         run: npm ci
       - name: Run unit tests
-        run: node --test tests/*.test.js
+        id: unit
+        run: |
+          mkdir -p "$RIST_QA_REPORT_DIR"
+          node --test --test-reporter=spec --test-reporter-destination=stdout \
+            --test-reporter=junit --test-reporter-destination="$RIST_QA_REPORT_DIR/unit.xml" \
+            tests/*.test.js
       - name: Install Chromium and system dependencies
+        id: chromium
         run: npx playwright install --with-deps chromium
       - name: Run browser tests
+        id: browser
         run: npm run test:e2e
       - name: Save browser test diagnostics
+        id: diagnostics
         if: failure()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
@@ -41,4 +54,26 @@ jobs:
             test-results/chromium-report/
             test-results/chromium-release/
           if-no-files-found: ignore
+          retention-days: 7
+      - name: Write QA summary
+        id: qa_summary
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        env:
+          QA_CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          QA_JOB_STATUS: ${{ job.status }}
+          QA_DIAGNOSTICS_URL: ${{ steps.diagnostics.outputs.artifact-url }}
+          QA_STEPS: >-
+            {"node":"${{ steps.node.outcome }}",
+            "dependencies":"${{ steps.dependencies.outcome }}",
+            "unit":"${{ steps.unit.outcome }}",
+            "chromium":"${{ steps.chromium.outcome }}",
+            "browser":"${{ steps.browser.outcome }}"}
+        run: python3 .github/write-chrome-qa-summary.py "$RIST_QA_REPORT_DIR" test-results/qa-summary.json
+      - name: Upload QA summary
+        if: ${{ !cancelled() && steps.qa_summary.outcome == 'success' }}
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: chrome-qa-summary-${{ github.run_attempt }}
+          path: test-results/qa-summary.json
+          if-no-files-found: error
           retention-days: 7
