@@ -3,7 +3,9 @@ import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {chromium, expect, test as base} from '@playwright/test';
 
-const extensionPath = path.resolve(import.meta.dirname, '../../dist/chrome');
+export const extensionPath = process.env.RIST_CHROME_EXTENSION_PATH
+  ? path.resolve(process.env.RIST_CHROME_EXTENSION_PATH)
+  : path.resolve(import.meta.dirname, '../../dist/chrome');
 export const fixtureOrigin = 'https://images.example.test';
 export const imageUrl = `${fixtureOrigin}/image.png?size=original&name=a%20b`;
 export const imageBytes = await readFile(
