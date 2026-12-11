@@ -1,6 +1,8 @@
 name: CI
 
-on: push
+on:
+  push:
+  workflow_dispatch:
 
 jobs:
   build:
@@ -21,22 +23,39 @@ jobs:
           node-version-file: '.nvmrc'
       - name: Install dependencies
         run: npm ci
-      - name: Build artifacts
+      - name: Build Chrome ZIP
+        run: npm run build:prod:zip:chrome
+      - name: Build other browser ZIPs
+        if: github.event_name == 'push'
         run: |
-          npm run build:prod:zip:chrome
           npm run build:prod:zip:edge
           npm run build:prod:zip:firefox
           npm run build:prod:zip:opera
           npm run build:prod:zip:safari
           npm run build:prod:zip:samsung
+      - name: Install Chromium for package verification
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+        run: npx playwright install --with-deps chromium
+      - name: Verify the Chrome ZIP
+        id: chrome_zip
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+        run: python3 .github/verify-chrome-zip.py
+      - name: Upload the verified Chrome Store ZIP
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          path: ${{ steps.chrome_zip.outputs.path }}
+          archive: false
+          if-no-files-found: 'error'
+          retention-days: 7
       - name: Create attestation
         uses: actions/attest@59d89421af93a897026c735860bf21b6eb4f7b26 # v4.1.0
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
         with:
           subject-path: artifacts/*/*
       - name: Upload artifacts
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
         with:
           name: artifacts
           path: artifacts/
@@ -46,7 +65,7 @@ jobs:
     name: Release on GitHub
     runs-on: ubuntu-24.04
     needs: [build]
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
     permissions:
       contents: write
     steps:

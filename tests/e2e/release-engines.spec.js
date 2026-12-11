@@ -1,5 +1,6 @@
 import {readdir} from 'node:fs/promises';
-import {expect, imageUrl, test} from './extension.js';
+import path from 'node:path';
+import {expect, extensionPath, imageUrl, test} from './extension.js';
 import {aiChatUrls} from '../../src/utils/aiProviders.js';
 import packageInfo from '../../package.json' with {type: 'json'};
 
@@ -139,12 +140,9 @@ test('Chrome release selects four default engines for the first search and offer
     'Wildberries'
   ]);
   await expect.poll(() => menuItemExists('search_wildberries_1')).toBe(true);
-  const bundles = await readdir(
-    new URL('../../dist/chrome/src/engines/', import.meta.url),
-    {
-      withFileTypes: true
-    }
-  );
+  const bundles = await readdir(path.join(extensionPath, 'src/engines'), {
+    withFileTypes: true
+  });
   expect(
     bundles.filter(entry => entry.isDirectory()).map(entry => entry.name)
   ).toEqual(expect.arrayContaining(['bing', 'sogou', 'wildberries', ...aiEngines]));
