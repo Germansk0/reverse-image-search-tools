@@ -15,3 +15,9 @@ The Chrome toolbar action is configured to open the side panel. The native panel
 The right-click settings test checks whether Chromium registered the expected command after reordering engines and toggling the menu. Selecting a command in Chrome’s native menu requires a separate manual check.
 
 Run the existing logic tests with `node --test tests/*.test.js`.
+
+## Verify a Chrome Web Store upload
+
+Open **Actions → CI → Run workflow** on GitHub and select the ref you intend to release. CI builds the Chrome ZIP, checks the manifest version, and runs the release engine and Bing right-click fixtures against a copy unpacked from that ZIP.
+
+After the run passes, download the Chrome ZIP from its artifacts and upload that file to the Chrome Web Store. The job summary lists its version and SHA-256. A push of a release tag also verifies the Chrome ZIP before creating the draft GitHub release.
