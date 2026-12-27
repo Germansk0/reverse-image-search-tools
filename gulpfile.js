@@ -74,6 +74,22 @@ async function publish() {
   await updateBuildDirectory(buildDir, distDir);
 }
 
+async function checkChromeScripts() {
+  if (targetEnv !== 'chrome' || !isProduction) return;
+
+  const scripts = await recursiveReadDir(buildDir, [
+    (file, stats) => stats.isFile() && !/\.[cm]?js$/.test(file)
+  ]);
+  for (const script of scripts) {
+    const source = await readFile(script, 'utf8');
+    if (/\bActiveXObject\b|document\.F\s*=\s*Object/.test(source)) {
+      throw new Error(
+        `Legacy Internet Explorer code in ${path.relative(buildDir, script)}`
+      );
+    }
+  }
+}
+
 function js(done) {
   execFile(
     process.execPath,
@@ -301,6 +317,7 @@ function build(done) {
   return series(
     init,
     parallel(js, html, css, images, fonts, locale, manifest, license),
+    checkChromeScripts,
     publish
   )(async error => {
     try {

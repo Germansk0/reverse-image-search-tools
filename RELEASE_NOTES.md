@@ -1,3 +1,3 @@
-# Reverse Image Search Tools 2.3.2
+# Reverse Image Search Tools 2.3.3
 
-In Chrome, right-clicking an image and choosing **Bing** or **Search all engines** now submits the selected image to Bing Visual Search.
+The Chrome package uses native object APIs in place of legacy Internet Explorer fallbacks and ships readable JavaScript for Chrome Web Store review. It includes the Bing right-click search fix from 2.3.2.

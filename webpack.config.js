@@ -17,6 +17,7 @@ const {
 export default async function (env, argv) {
   const targetEnv = process.env.TARGET_ENV || 'chrome';
   const isProduction = process.env.NODE_ENV === 'production';
+  const optimizeJavaScript = isProduction && targetEnv !== 'chrome';
   const releaseBuild =
     isProduction || process.env.FULL_ENGINE_CATALOG !== 'true';
 
@@ -62,6 +63,26 @@ export default async function (env, argv) {
       ignoreOrder: true
     })
   ];
+
+  if (targetEnv === 'chrome') {
+    // Keep the iterator polyfills, but use native Object APIs in Chrome 123+.
+    // The core-js fallback for Object.create emits scripts for legacy IE.
+    plugins.push(
+      new webpack.NormalModuleReplacementPlugin(
+        /[/\\]core-js[/\\]internals[/\\]object-create\.js$/,
+        path.resolve(__dirname, 'build/object-create.cjs')
+      ),
+      new webpack.NormalModuleReplacementPlugin(
+        /[/\\]core-js[/\\]internals[/\\]object-get-prototype-of\.js$/,
+        path.resolve(__dirname, 'build/object-get-prototype-of.cjs')
+      ),
+      // Vue.Draggable's prebuilt bundle includes its own older core-js copy.
+      new webpack.NormalModuleReplacementPlugin(
+        /^vuedraggable$/,
+        'vuedraggable/src/vuedraggable.js'
+      )
+    );
+  }
 
   const enginesRootDir = path.join(__dirname, 'src/engines');
 
@@ -112,6 +133,9 @@ export default async function (env, argv) {
       asyncChunks: false
     },
     optimization: {
+      // Preserve JavaScript formatting and export names for Chrome Web Store review.
+      minimize: optimizeJavaScript,
+      mangleExports: optimizeJavaScript,
       splitChunks: {
         cacheGroups: {
           default: false,
